@@ -153,12 +153,39 @@ def alinti():
             if len(g)>=3: break
         R[w]=(say[w],g)
     return R
+def ek():
+    """ek_sozluk.txt: kaynak sözlükte olmayan kelimeler (YENI) ve eski kitaplardaki anlamlar (ESKI)"""
+    Y={}; E={}; b=""
+    for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"ek_sozluk.txt"),encoding="utf-8"):
+        l=l.strip()
+        if not l or l[0]=="#": continue
+        if l[0]=="[": b=l[1:-1]; continue
+        w,t=l.split("=",1)
+        if b=="eski": p,t=t.split(":",1); E[w]=(p,t.lstrip("!"),t[0]=="!")
+        else: Y[w]=[kis(b) if b!="phrase" else "",t]
+    return Y,E
+def kisalt(ls,n=60):
+    """özet satırı: kelimeyi ortadan bölmeden, virgülden keserek"""
+    o=[]
+    for x in dict.fromkeys(ls):
+        if o and len(", ".join(o+[x]))>n: break
+        o.append(x)
+    r=", ".join(o); return r if len(r)<=n+20 else r[:n].rsplit(" ",1)[0]
 def main():
+    YENI,ESKI=ek()
     C=esdizim(); print("eşdizim",len(C)); AL=alinti(); print("alıntı",len(AL)); 
     os.makedirs(KOK+"/sozluk",exist_ok=True); [os.remove(f) for f in glob.glob(KOK+"/sozluk/*")]
-    keys=sorted(set(w for w in D if not KABA.search(w) and re.fullmatch(r"[A-Za-z][A-Za-z '\-.]*",w))|set(VT)); P=collections.defaultdict(dict); oz=[]; st=collections.Counter()
+    keys=sorted(set(w for w in D if not KABA.search(w) and re.fullmatch(r"[A-Za-z][A-Za-z '\-.]*",w))|set(VT)|set(YENI)); P=collections.defaultdict(dict); oz=[]; st=collections.Counter()
+    NOTU=re.compile(r"(fiilinin|eyleminin|sözcüğünün|kelimesinin|sözünün).*(kip|çekim|hâl|hal|çoğul|biçim|zaman|ortac)|çoğulu",re.I)
+    def bicim(w):
+        """kendi başına madde değil, başka kelimenin çekimi mi? (went, mice) -> özet dosyasında köke yönlenir"""
+        l=LEM.get(w); l=[x for x in (l if isinstance(l,list) else [l] if l else []) if x!=w and x in D]
+        if not l or w in LEX or w in VT or w in ESKI: return False
+        return bool(NOTU.search(" ".join(x[1] for x in D[w][0]))) or not re.search(r"(ed|ing|er|est|s|ly)$",w)
     for w in keys:
-        t=anlam(w); v=VT.get(w)
+        if w not in YENI and bicim(w): st["çekim"]+=1; continue
+        t=anlam(w) if not KABA.search(w) else []; v=VT.get(w)
+        if w in YENI and not t and not v: t=[YENI[w]]; st["ek"]+=1
         if v: t=[[tur(p),tr] for p,tr,lv,ex in v]+t
         gor=set(); y=[]
         for x in t:  # aynı karşılığı iki kez gösterme
@@ -167,9 +194,11 @@ def main():
             gor|={tl(z) for z in m}; y.append([x[0],", ".join(m)]+x[2:])
         t=y
         if not t: continue
+        t=t[:7]
+        if w in ESKI: p,m,once=ESKI[w]; t.insert(0 if once else min(2,len(t)),[p,m,"",1]); st["eski anlam"]+=1
         lw=w.lower(); e={}
         if IPA.get(w): i=IPA[w]; e["i"]=(i[0] if isinstance(i,list) else i).strip("/[]").replace("ɹ","r").replace("ɡ","g")
-        e["t"]=t[:7]
+        e["t"]=t
         df=[[kis(x[0]),x[1]] for x in (G.get(w) or []) if len(x)>1 and isinstance(x[1],str) and not BAD.search(x[1]) and not KABA.search(x[1])][:3]
         df=tanim(w) or df
         if df: e["d"]=df
@@ -181,9 +210,9 @@ def main():
         if f: e["f"]=f
         if w in C: e["c"]=C[w]; st["eşdizimli"]+=1
         if w in AL: n,g=AL[w]; e["k"]=g; e["kn"]=n; st["alıntılı"]+=1
-        lv=LEX.get(w); kod=str(RANK[lv]+1) if lv else "abcdef"[RANK[bant(lw)]]
+        lv="A1" if w in FUNC else LEX.get(w); kod=str(RANK[lv]+1) if lv else "abcdef"[RANK[bant(lw)]]
         if lv: e["l"]=lv
-        q=re.sub(r"[^a-z]","",lw)[:2] or "xx"; P[q][w]=e; oz.append(f"{w}\t{', '.join(dict.fromkeys(y.strip() for x in t[:3] for y in x[1].split(',')[:2]))[:60]}\t{kod}")
+        q=re.sub(r"[^a-z]","",lw)[:2] or "xx"; P[q][w]=e; oz.append(f"{w}\t{kisalt([y.strip() for x in [x for x in t if len(x)<4 or x is t[0]][:3] for y in x[1].split(',')[:2]])}\t{kod}")
     for q,d in P.items(): json.dump(d,open(f"{KOK}/sozluk/{q}.json","w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
     open(KOK+"/sozluk/ozet.tsv","w",encoding="utf-8").write("\n".join(oz)); print("madde",len(oz),"parça",len(P),dict(st))
 if __name__=="__main__": main()

@@ -14,3 +14,8 @@ node bicim.mjs <apexfloww klasörü> $VERI   # düzensiz çekimler + bilgi.json
 
 Yeni kitap: `kitaplar.py` içindeki `K` listesine bir satır; ses kaydı varsa `SES`'e bir satır.
 Sade metin: `sade.py`. Uygulama kodu değişmez.
+
+`ek_sozluk.txt`: kaynak sözlükte olmayan kelimeler ve klasiklerdeki eski anlamlar (`[eski]` bölümü).
+Bir satır eklemek yeter: `kelime=Türkçesi`. Sonra `sozluk.py` ile `bicim.mjs` çalıştırılır.
+
+`deneme/`: tam denemelerin düz metin kaynakları. `python3 deneme/derle.py` denetler ve `kaynak/deneme/` altına yazar.

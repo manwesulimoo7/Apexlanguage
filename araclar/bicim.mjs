@@ -10,5 +10,5 @@ for (const [b, l] of Object.entries(LEM)) { const l0 = Array.isArray(l) ? l.find
 fs.writeFileSync(f, [...satir, ...ek].join("\n"));
 let anlam = 0; const bilinen = [...kitap].filter((w) => var_.has(w) || lemmas(w).some((x) => var_.has(x)) || ek.some((e) => e.startsWith(w + "\t"))).length;
 const K = JSON.parse(fs.readFileSync(kok + "kitaplik.json")).k, C = JSON.parse(fs.readFileSync(kok + "cumle/dizin.json"));
-const bilgi = { v: +new Date().toISOString().slice(0, 10).replaceAll("-", ""), kitap: K.length, bolum: K.reduce((a, x) => a + x.b.length, 0), kelime: K.reduce((a, x) => a + x.n, 0), ses: Math.round(K.reduce((a, x) => a + (x.sn || 0), 0) / 3600), madde: satir.length, cumle: Object.values(C.n).reduce((a, b) => a + b, 0) };
+const bilgi = { v: +new Date().toISOString().slice(0, 16).replace(/\D/g, ""), kitap: K.length, bolum: K.reduce((a, x) => a + x.b.length, 0), kelime: K.reduce((a, x) => a + x.n, 0), ses: Math.round(K.reduce((a, x) => a + (x.sn || 0), 0) / 3600), madde: satir.length, cumle: Object.values(C.n).reduce((a, b) => a + b, 0) };
 fs.writeFileSync(kok + "bilgi.json", JSON.stringify(bilgi)); console.log("düzensiz", ek.length, ek.slice(0, 12), "kitaplardaki ayrı sözcük", kitap.size, "sözlükte", bilinen, bilgi);

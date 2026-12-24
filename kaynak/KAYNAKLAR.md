@@ -8,7 +8,7 @@ Bu klasör ApexFlow'un kitaplığını, sözlüğünü ve cümle bankasını ta�
 | `kitap/hoca.json`, `kitap/kolay.json` | ApexFlow için yazıldı | Bu depo |
 | Ses kayıtları (bağlantı) | [LibriVox](https://librivox.org/) gönüllüleri, [Internet Archive](https://archive.org/) üzerinden | Kamu malı |
 | `cumle/` ve sözlükteki çevirili örnekler | [Tatoeba](https://tatoeba.org/) cümleleri, [Tatoeba Challenge](https://github.com/Helsinki-NLP/Tatoeba-Challenge) derlemesinden; süzüldü ve düzeylere ayrıldı | [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/) |
-| `sozluk/` anlam, okunuş | [Langle](https://github.com/stkhat/langle) verisi (Wiktionary ve Vikisözlük katkıcıları); süzüldü ve biçimi değiştirildi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `sozluk/` anlam, okunuş | [Langle](https://github.com/stkhat/langle) verisi (Wiktionary ve Vikisözlük katkıcıları); süzüldü, biçimi değiştirildi, klasik kitaplardaki 890 kadar eksik kelime ve 129 eski anlam ApexFlow için eklendi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `sozluk/` tanım, eşanlam, kelime ailesi | [WordNet 3.1](https://wordnet.princeton.edu/), Princeton University | [WordNet lisansı](https://wordnet.princeton.edu/license-and-commercial-use) |
 | `kelime-ek.json` düzeyleri | Octanove Vocabulary Profile C1/C2, [Open Language Profiles](https://github.com/openlanguageprofiles/olp-en-cefrj) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 

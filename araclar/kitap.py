@@ -17,6 +17,7 @@ KUCUK = set("a an the and or but nor of in on at to by for from with into onto a
 def baslik(s):
     s = re.sub(r"\s+", " ", s.replace("_", "")).strip(" .:—-|"); s = re.sub(r"\s*\[.*?\]\s*$", "", s)
     if len(s) < 2: return s
+    s = re.sub(r"\s*--?\s*[Cc]ontinued$", " (continued)", s); s = re.sub(r"\s*--+\s*", ": ", s)
     harf = [c for c in s if c.isalpha()]
     if harf and sum(c.isupper() for c in harf) / len(harf) > .7:
         w = s.lower().split(" "); o = []
@@ -248,7 +249,7 @@ def yaz():
     for id, ad, yazar, yil, tr, raf, t1, t2, metin, dz in sade.KITAP:
         b = [{"h": m[0], "ht": m[1], "p": [x[0] for x in m[2]], "t": [x[1] for x in m[2]]} for m in metin]; cum, _ = olc([x["p"] for x in b])
         json.dump({"id": id, "ad": ad, "yazar": yazar, "yil": yil, "tr": tr, "b": b}, open(f"{CIKTI}/kitap/{id}.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-        dizin.append({"id": id, "ad": ad, "yazar": yazar, "yil": yil, "tr": tr, "raf": raf, "tt": t1, "te": t2, "lv": dz, "n": sum(say(x["p"]) for x in b), "kap": [round(x*100) for x in cum], "iki": 1, "b": [[x["h"], say(x["p"]), 0, x["ht"]] for x in b]})
+        dizin.append({"id": id, "ad": ad, "yazar": yazar, "yil": yil, "tr": tr, "raf": raf, "tt": t1, "te": t2, "lv": dz, "n": sum(say(x["p"]) for x in b), "kap": [round(x*100) for x in cum], "iki": 1, **({"ye": "Turkish folk stories"} if id == "hoca" else {}), "b": [[x["h"], say(x["p"]), 0, x["ht"]] for x in b]})
     for k, b in hepsi():
         id, g, ad, yazar, yil, tr, raf, t1, t2 = k[:9]; B = []
         for i, (h, ps) in enumerate(b):
