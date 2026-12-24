@@ -1,0 +1,1067 @@
+{
+ "id": "toefl-l1",
+ "sinav": "TOEFL",
+ "tur": "t-listening",
+ "ad": "TOEFL Listening 1",
+ "sure": 1740,
+ "bolum": [
+  {
+   "ad": "Responses",
+   "baslik": "Listen and Choose a Response",
+   "g": [
+    {
+     "tur": "mcq",
+     "y": "Listen, then choose the best response.",
+     "yt": "Dinleyin, en uygun karşılığı seçin.",
+     "s": [
+      {
+       "q": "",
+       "ses": [
+        [
+         "f1",
+         "Did you manage to find the lecture hall?"
+        ]
+       ],
+       "o": [
+        "It lasts about an hour.",
+        "I'd rather sit at the front, if you don't mind.",
+        "Yes, but only after asking three people.",
+        "The lecture was about history."
+       ],
+       "a": 2,
+       "e": "Yeri bulup bulamadığını soruyor."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "m1",
+         "When is the assignment due?"
+        ]
+       ],
+       "o": [
+        "Professor Lee gave us until Friday.",
+        "It's about daily life in ancient Rome.",
+        "I did it on my own.",
+        "In the library, I think."
+       ],
+       "a": 0,
+       "e": "Teslim tarihini soruyor: until Friday."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "f1",
+         "Would you mind turning the music down a little?"
+        ]
+       ],
+       "o": [
+        "Yes, I love this song.",
+        "I turned it on this morning.",
+        "It's a new band from Canada.",
+        "Not at all. Sorry about that."
+       ],
+       "a": 3,
+       "e": "\"Would you mind\" sorusuna olumlu karşılık \"Not at all\"dur."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "m2",
+         "The printer on the second floor isn't working again."
+        ]
+       ],
+       "o": [
+        "I'll take the second one.",
+        "Try the one next to the café.",
+        "No, I've never printed it.",
+        "It works until ten every night."
+       ],
+       "a": 1,
+       "e": "Sorunu söylüyor; çözüm öneren yanıt uygun."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "f1",
+         "How was your presentation?"
+        ]
+       ],
+       "o": [
+        "Better than I'd expected, actually.",
+        "It's on Thursday afternoon.",
+        "I presented it to her.",
+        "With slides, probably."
+       ],
+       "a": 0,
+       "e": "Nasıl geçtiğini soruyor."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "m1",
+         "You've taken chemistry with Dr. Owens before, haven't you?"
+        ]
+       ],
+       "o": [
+        "No, she takes the bus.",
+        "I'll take it back to her.",
+        "The chemistry labs are all on the third floor.",
+        "Last year. Her exams are tough but fair."
+       ],
+       "a": 3,
+       "e": "\"Dersini almıştın, değil mi?\" Doğruluyor ve bilgi veriyor."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "f1",
+         "I can't believe the campus store charges ten dollars for a notebook."
+        ]
+       ],
+       "o": [
+        "Yes, it opens at ten.",
+        "I'll write it down for you.",
+        "You'd find the same one online for half the price.",
+        "Thanks, but I already have ten of them in my room at home."
+       ],
+       "a": 2,
+       "e": "Pahalılıktan yakınıyor; daha ucuz bir yer öneriliyor."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "m2",
+         "Could you cover my shift at the help desk on Saturday?"
+        ]
+       ],
+       "o": [
+        "It's covered with papers.",
+        "I would, but I'm away this weekend.",
+        "The desk is just to the right of the entrance.",
+        "Yes, I helped him on Saturday."
+       ],
+       "a": 1,
+       "e": "cover a shift = birinin vardiyasını devralmak. Kibarca reddediyor."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "f1",
+         "Why was the field trip cancelled?"
+        ]
+       ],
+       "o": [
+        "Not enough people signed up.",
+        "To the science museum.",
+        "By bus, I suppose.",
+        "It was a great trip."
+       ],
+       "a": 0,
+       "e": "Neden soruyor."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "m1",
+         "Is this seat taken?"
+        ]
+       ],
+       "o": [
+        "I took it yesterday.",
+        "It seats four people.",
+        "No, go ahead.",
+        "I'll take two, please."
+       ],
+       "a": 2,
+       "e": "\"Burası dolu mu?\" Boşsa: No, go ahead."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "f1",
+         "Let's go over the notes once more before the quiz."
+        ]
+       ],
+       "o": [
+        "The quiz was a lot easier than I'd thought it would be.",
+        "He goes there more than once.",
+        "I noticed it too.",
+        "Good idea. I'm still confused about chapter four."
+       ],
+       "a": 3,
+       "e": "go over = gözden geçirmek. Öneriye katılıyor."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "m2",
+         "Do you know whether the gym is open during the holidays?"
+        ]
+       ],
+       "o": [
+        "I don't need to lose weight.",
+        "There should be a schedule on its website.",
+        "We spent them by the sea.",
+        "Yes, I've known him quite well since we were children."
+       ],
+       "a": 1,
+       "e": "Bilmiyor ama nereden öğrenileceğini söylüyor."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "f1",
+         "I was hoping to speak to someone about changing my major."
+        ]
+       ],
+       "o": [
+        "You'll need to make an appointment with an adviser.",
+        "The major problem is the cost.",
+        "She speaks three languages.",
+        "I'm afraid I can't change a twenty-dollar bill at the moment."
+       ],
+       "a": 0,
+       "e": "major = ana dal. Kiminle görüşeceğini söylüyor."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "m1",
+         "How long have you been waiting for the shuttle?"
+        ]
+       ],
+       "o": [
+        "It goes to the station and back again.",
+        "About two miles.",
+        "Since a quarter past eight.",
+        "In ten minutes."
+       ],
+       "a": 2,
+       "e": "\"How long have you been\" süre ya da başlangıç ister: since."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "f1",
+         "Which of these two articles should I read first?"
+        ]
+       ],
+       "o": [
+        "Yes, you should.",
+        "I read it last week.",
+        "Both of them were late for the first class.",
+        "The shorter one is a good introduction."
+       ],
+       "a": 3,
+       "e": "Seçim soruyor."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "m2",
+         "Sorry, I think I picked up your umbrella by mistake."
+        ]
+       ],
+       "o": [
+        "It's going to rain tomorrow.",
+        "Oh, I was wondering where it had gone.",
+        "I'll pick you up at six.",
+        "You should have brought one with you this morning."
+       ],
+       "a": 1,
+       "e": "Şemsiyesini yanlışlıkla almış; sahibi nerede olduğunu merak ediyormuş."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "f1",
+         "Has anyone told Marcus that the meeting has been moved?"
+        ]
+       ],
+       "o": [
+        "I sent him a message this morning.",
+        "He moved to Boston last year.",
+        "We met him at a party.",
+        "It was a very moving story."
+       ],
+       "a": 0,
+       "e": "move a meeting = toplantıyı ertelemek ya da öne almak."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "m1",
+         "I don't suppose you have a charger I could borrow?"
+        ]
+       ],
+       "o": [
+        "I was charged twenty dollars.",
+        "I suppose he does.",
+        "The battery lasts all day.",
+        "Sorry, mine's at home."
+       ],
+       "a": 3,
+       "e": "Çok kibar bir rica: \"Acaba şarj aletin var mı?\""
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "f1",
+         "The professor said we could work in pairs on this one."
+        ]
+       ],
+       "o": [
+        "I bought a new pair.",
+        "She's been working here for years.",
+        "Great. Do you want to be my partner?",
+        "There's only one left."
+       ],
+       "a": 2,
+       "e": "in pairs = ikişer kişi."
+      },
+      {
+       "q": "",
+       "ses": [
+        [
+         "m2",
+         "It's freezing in here, isn't it?"
+        ]
+       ],
+       "o": [
+        "It was here a minute ago.",
+        "I'll ask them to turn up the heating.",
+        "No, just put it in the refrigerator, please.",
+        "I prefer ice cream."
+       ],
+       "a": 1,
+       "e": "Dolaylı bir yakınma: ısıtmayı açtırmayı öneriyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Conversations",
+   "baslik": "Listen to a Conversation",
+   "g": [
+    {
+     "tur": "mcq",
+     "ad": "Conversation 1",
+     "ses": [
+      [
+       "W",
+       "Hi. I'd like to return these two books, but I'm afraid one of them is late."
+      ],
+      [
+       "M",
+       "Let me see. Yes, this one was due last Tuesday."
+      ],
+      [
+       "W",
+       "How much do I owe you?"
+      ],
+      [
+       "M",
+       "Actually, nothing. We stopped charging for late books in September."
+      ],
+      [
+       "W",
+       "Really? That's good news."
+      ],
+      [
+       "M",
+       "The only thing is, you can't borrow anything new until everything has been returned. But you've just taken care of that."
+      ],
+      [
+       "W",
+       "Great. In that case, could I take the first one again? I haven't finished it."
+      ],
+      [
+       "M",
+       "Let me check. No, someone else is waiting for it. I can put your name on the list, though."
+      ],
+      [
+       "W",
+       "Yes, please."
+      ]
+     ],
+     "kim": {
+      "W": "f1",
+      "M": "m1"
+     },
+     "s": [
+      {
+       "q": "What does the man say about late books?",
+       "o": [
+        "Students no longer have to pay for them.",
+        "They must be returned to another desk.",
+        "The library has too many of them this term.",
+        "Students receive an email about them."
+       ],
+       "a": 0,
+       "e": "\"We stopped charging for late books in September.\""
+      },
+      {
+       "q": "Why can't the woman borrow the first book again?",
+       "o": [
+        "She returned it too late.",
+        "The library is about to close.",
+        "Another person has asked for it.",
+        "She has already borrowed too many books."
+       ],
+       "a": 2,
+       "e": "\"someone else is waiting for it\"."
+      }
+     ],
+     "y": "Listen to a conversation.",
+     "yt": "Konuşmayı dinleyip soruları cevaplayın."
+    },
+    {
+     "tur": "mcq",
+     "ad": "Conversation 2",
+     "ses": [
+      [
+       "M",
+       "Are we still going hiking on Saturday?"
+      ],
+      [
+       "W",
+       "I was going to call you about that. Have you seen the weather forecast?"
+      ],
+      [
+       "M",
+       "No. Don't tell me it's going to rain."
+      ],
+      [
+       "W",
+       "All day. Sunday looks perfect, though."
+      ],
+      [
+       "M",
+       "I'm working on Sunday until two."
+      ],
+      [
+       "W",
+       "We could start after that. The lake trail only takes about three hours, and it doesn't get dark until eight."
+      ],
+      [
+       "M",
+       "All right. Shall I drive?"
+      ],
+      [
+       "W",
+       "My sister needs the car, so that would be a big help. I'll bring the sandwiches."
+      ]
+     ],
+     "kim": {
+      "M": "m2",
+      "W": "f1"
+     },
+     "s": [
+      {
+       "q": "Why do the speakers change their plan?",
+       "o": [
+        "The man has to work on Saturday.",
+        "The trail is closed until the end of the month.",
+        "The woman's sister is visiting.",
+        "The weather will be bad on Saturday."
+       ],
+       "a": 3,
+       "e": "Cumartesi bütün gün yağmur bekleniyor."
+      },
+      {
+       "q": "What will the man probably do on Sunday afternoon?",
+       "o": [
+        "Prepare some food",
+        "Drive to the trail",
+        "Lend his car to a friend",
+        "Look at the weather forecast"
+       ],
+       "a": 1,
+       "e": "\"Shall I drive?\" önerisi kabul ediliyor."
+      }
+     ],
+     "y": "Listen to a conversation.",
+     "yt": "Konuşmayı dinleyip soruları cevaplayın."
+    },
+    {
+     "tur": "mcq",
+     "ad": "Conversation 3",
+     "ses": [
+      [
+       "W",
+       "Excuse me, I left my bicycle here on Monday. The name's Park."
+      ],
+      [
+       "M",
+       "Oh yes, the blue one. I've replaced the chain, but I found another problem while I was working on it."
+      ],
+      [
+       "W",
+       "That doesn't sound good."
+      ],
+      [
+       "M",
+       "It's the back brake. It still works, but the cable is almost worn through. I didn't want to change it without asking you."
+      ],
+      [
+       "W",
+       "How much would that be?"
+      ],
+      [
+       "M",
+       "Fifteen dollars, and I could do it while you wait. It takes ten minutes."
+      ],
+      [
+       "W",
+       "Then please go ahead. I ride down a steep hill every morning."
+      ],
+      [
+       "M",
+       "In that case, you've made the right decision."
+      ]
+     ],
+     "kim": {
+      "W": "f1",
+      "M": "m1"
+     },
+     "s": [
+      {
+       "q": "Why did the man not repair the brake earlier?",
+       "o": [
+        "He wanted to ask the woman first.",
+        "He did not have the right cable.",
+        "He noticed the problem too late in the day.",
+        "He thought that the brake was still new."
+       ],
+       "a": 0,
+       "e": "\"I didn't want to change it without asking you.\""
+      },
+      {
+       "q": "Why does the woman mention a steep hill?",
+       "o": [
+        "To explain why the chain broke",
+        "To say where she found the bicycle",
+        "To explain why she needs good brakes",
+        "To ask for directions to her home"
+       ],
+       "a": 2,
+       "e": "Her sabah dik bir yokuştan indiği için frene ihtiyacı var."
+      }
+     ],
+     "y": "Listen to a conversation.",
+     "yt": "Konuşmayı dinleyip soruları cevaplayın."
+    },
+    {
+     "tur": "mcq",
+     "ad": "Conversation 4",
+     "ses": [
+      [
+       "M",
+       "The kitchen is a mess again. Wasn't it Tom's turn this week?"
+      ],
+      [
+       "W",
+       "It was, but he's had three exams since Monday."
+      ],
+      [
+       "M",
+       "I know, but last week I had exams too, and I still did the dishes."
+      ],
+      [
+       "W",
+       "Maybe the problem is the schedule. What if we clean together, for half an hour every Sunday evening?"
+      ],
+      [
+       "M",
+       "All four of us at the same time?"
+      ],
+      [
+       "W",
+       "Yes. My cousin's apartment does it that way. They put on some music and it's done before they notice."
+      ],
+      [
+       "M",
+       "It might work. Let's ask the others at dinner."
+      ]
+     ],
+     "kim": {
+      "M": "m1",
+      "W": "f1"
+     },
+     "s": [
+      {
+       "q": "What are the speakers mainly discussing?",
+       "o": [
+        "Who should cook dinner this week",
+        "How to prepare for their exams",
+        "Whether to look for a new apartment",
+        "How to share the housework"
+       ],
+       "a": 3,
+       "e": "Mutfağın temizliği ve yeni bir düzen konuşuluyor."
+      },
+      {
+       "q": "What does the woman suggest?",
+       "o": [
+        "Asking Tom to pay for a cleaner",
+        "Cleaning together once a week",
+        "Moving in with her cousin",
+        "Making a list of rules for the kitchen"
+       ],
+       "a": 1,
+       "e": "\"What if we clean together, for half an hour every Sunday evening?\""
+      }
+     ],
+     "y": "Listen to a conversation.",
+     "yt": "Konuşmayı dinleyip soruları cevaplayın."
+    },
+    {
+     "tur": "mcq",
+     "ad": "Conversation 5",
+     "ses": [
+      [
+       "W",
+       "Professor Hale, do you have a minute?"
+      ],
+      [
+       "M",
+       "Of course. Come in, Nina."
+      ],
+      [
+       "W",
+       "It's about my term paper. I wanted to write about the history of the city's bridges, but I can only find two sources in the library."
+      ],
+      [
+       "M",
+       "Have you tried the city archive? It's on Park Street. They have the original plans and hundreds of photographs."
+      ],
+      [
+       "W",
+       "I didn't know that students could use it."
+      ],
+      [
+       "M",
+       "Anyone can, but you need to tell them a few days in advance what you're looking for. They bring the material to a reading room."
+      ],
+      [
+       "W",
+       "Then I might need a little more time. Would it be possible to hand in the paper a week later?"
+      ],
+      [
+       "M",
+       "If you send me a one-page outline by Friday, yes."
+      ]
+     ],
+     "kim": {
+      "W": "f1",
+      "M": "m2"
+     },
+     "s": [
+      {
+       "q": "What problem does the woman have?",
+       "o": [
+        "She has lost the photographs for her paper.",
+        "She cannot find enough sources for her topic.",
+        "She does not like the topic that she was given.",
+        "She has not been allowed to use the archive."
+       ],
+       "a": 1,
+       "e": "\"I can only find two sources in the library.\""
+      },
+      {
+       "q": "What must the woman do in order to get more time?",
+       "o": [
+        "Visit the archive before Friday",
+        "Choose a topic that is easier to research",
+        "Ask the library to order more books",
+        "Send the professor a short plan of her paper"
+       ],
+       "a": 3,
+       "e": "\"If you send me a one-page outline by Friday, yes.\""
+      }
+     ],
+     "y": "Listen to a conversation.",
+     "yt": "Konuşmayı dinleyip soruları cevaplayın."
+    }
+   ]
+  },
+  {
+   "ad": "Announcements",
+   "baslik": "Listen to an Announcement",
+   "g": [
+    {
+     "tur": "mcq",
+     "ad": "Announcement 1",
+     "ses": [
+      [
+       "A",
+       "Before we start, a quick word about Thursday's class. We won't be meeting in this room. Because the projector is being repaired, we'll be in the small theatre on the ground floor of the Arts Building. Please come five minutes early, as the doors are locked once the class has begun, and bring your textbook. We'll be reading a scene together."
+      ]
+     ],
+     "kim": {
+      "A": "f1"
+     },
+     "s": [
+      {
+       "q": "Why should students arrive early on Thursday?",
+       "o": [
+        "The class will be shorter than usual.",
+        "It will not be possible to enter after the class has started.",
+        "They have to help the staff to move the projector to another room.",
+        "The theatre has only a few seats."
+       ],
+       "a": 1,
+       "e": "\"the doors are locked once the class has begun\"."
+      }
+     ],
+     "y": "Listen to an announcement.",
+     "yt": "Duyuruyu dinleyip soruyu cevaplayın."
+    },
+    {
+     "tur": "mcq",
+     "ad": "Announcement 2",
+     "ses": [
+      [
+       "A",
+       "Attention, please. The campus shuttle to the train station will not run between noon and four o'clock today because of the marathon. If you need to catch a train this afternoon, you can walk to Green Street, where city bus number twelve leaves every fifteen minutes. Your student card is valid on this bus today. Normal service will start again at four."
+      ]
+     ],
+     "kim": {
+      "A": "m1"
+     },
+     "s": [
+      {
+       "q": "What are students advised to do if they want to reach the station at two o'clock?",
+       "o": [
+        "Take a city bus from Green Street",
+        "Wait for the next campus shuttle",
+        "Run part of the marathon route",
+        "Buy a ticket at the train station"
+       ],
+       "a": 0,
+       "e": "\"walk to Green Street, where city bus number twelve leaves\"."
+      }
+     ],
+     "y": "Listen to an announcement.",
+     "yt": "Duyuruyu dinleyip soruyu cevaplayın."
+    },
+    {
+     "tur": "mcq",
+     "ad": "Announcement 3",
+     "ses": [
+      [
+       "A",
+       "I have some good news to share. Our chemistry team came second in the state competition last weekend, the best result in the history of this college. There were forty-one teams, and ours was the only one made up entirely of first-year students. There will be a small celebration in the main hall on Wednesday at noon. Come and congratulate them, and try the cake!"
+      ]
+     ],
+     "kim": {
+      "A": "f1"
+     },
+     "s": [
+      {
+       "q": "What was special about the chemistry team?",
+       "o": [
+        "It won the state competition for the second time.",
+        "It had forty-one members.",
+        "All of its members were in their first year.",
+        "It had prepared for the competition for a year."
+       ],
+       "a": 2,
+       "e": "\"the only one made up entirely of first-year students\"."
+      }
+     ],
+     "y": "Listen to an announcement.",
+     "yt": "Duyuruyu dinleyip soruyu cevaplayın."
+    },
+    {
+     "tur": "mcq",
+     "ad": "Announcement 4",
+     "ses": [
+      [
+       "A",
+       "The university art studio is offering free drawing classes on Monday evenings, starting next week. You don't need any experience, and all the materials will be provided. The only thing we ask is that you come to at least six of the eight classes. There are twenty places, and last year they were gone in two days, so put your name on the list outside the studio as soon as you can."
+      ]
+     ],
+     "kim": {
+      "A": "m2"
+     },
+     "s": [
+      {
+       "q": "What does the speaker imply about the classes?",
+       "o": [
+        "They are more difficult than last year's classes.",
+        "Students must bring their own pencils and paper.",
+        "They will take place only if twenty people come.",
+        "They are likely to fill up quickly."
+       ],
+       "a": 3,
+       "e": "Geçen yıl yerler iki günde dolmuş: hemen kaydolmak gerek."
+      }
+     ],
+     "y": "Listen to an announcement.",
+     "yt": "Duyuruyu dinleyip soruyu cevaplayın."
+    },
+    {
+     "tur": "mcq",
+     "ad": "Announcement 5",
+     "ses": [
+      [
+       "A",
+       "This is a reminder for everyone who is taking part in Saturday's beach clean-up. We're meeting at the north gate at eight, not at nine as it says on the poster. Gloves and bags will be there, but please bring your own water bottle, since we're trying not to use any plastic cups. We should be back by one."
+      ]
+     ],
+     "kim": {
+      "A": "f1"
+     },
+     "s": [
+      {
+       "q": "What mistake is there on the poster?",
+       "o": [
+        "The meeting time",
+        "The meeting place",
+        "The day of the event",
+        "The list of things to bring"
+       ],
+       "a": 0,
+       "e": "\"at eight, not at nine as it says on the poster\"."
+      }
+     ],
+     "y": "Listen to an announcement.",
+     "yt": "Duyuruyu dinleyip soruyu cevaplayın."
+    }
+   ]
+  },
+  {
+   "ad": "Academic Talks",
+   "baslik": "Listen to an Academic Talk",
+   "g": [
+    {
+     "tur": "mcq",
+     "ad": "Talk 1",
+     "ses": [
+      [
+       "A",
+       "Imagine that you spill coffee on your shirt just before a class. You walk in feeling that everybody is staring at you. Are they? Probably not. Psychologists call this the spotlight effect. We behave as if a spotlight were following us around, when in fact most people are busy thinking about themselves."
+      ],
+      [
+       "A",
+       "In a well-known experiment, students were asked to put on a T-shirt with a large picture of a singer whom most of them found embarrassing. They then had to enter a room full of other students. Afterwards, they were asked how many people had noticed the shirt. On average they guessed about half. The real figure was closer to a quarter."
+      ],
+      [
+       "A",
+       "Why do we get it so wrong? Because we know our own appearance so well. We start from our own feelings, which are strong, and we don't adjust enough for the fact that others don't share them. The practical lesson is a comforting one. The next time you make a small mistake during a presentation, just carry on. The chances are that you're the only one who will remember it."
+      ]
+     ],
+     "kim": {
+      "A": "f1"
+     },
+     "s": [
+      {
+       "q": "What is the talk mainly about?",
+       "o": [
+        "Why so many students are afraid of giving presentations in class",
+        "Why we think that others notice us more than they really do",
+        "How clothes influence what people think of us",
+        "How to improve our memory for faces"
+       ],
+       "a": 1,
+       "e": "\"The spotlight effect\": başkalarının bizi olduğundan çok fark ettiğini sanmak."
+      },
+      {
+       "q": "Why did the researchers use a T-shirt with a singer's picture?",
+       "o": [
+        "They wanted the students to feel embarrassed.",
+        "They wanted to find out which singer was most popular.",
+        "The singer had paid for the experiment.",
+        "It was easier to see than a coffee stain."
+       ],
+       "a": 0,
+       "e": "\"a singer whom most of them found embarrassing\"."
+      },
+      {
+       "q": "What did the experiment show?",
+       "o": [
+        "Most people in the room had noticed the shirt.",
+        "Nobody in the room had noticed the shirt.",
+        "Most students refused to answer any questions about the shirt afterwards.",
+        "Students greatly overestimated how many people had noticed the shirt."
+       ],
+       "a": 3,
+       "e": "Yarısı sandılar, gerçekte dörtte bire yakındı."
+      },
+      {
+       "q": "What advice does the speaker give?",
+       "o": [
+        "To apologise at once after making a mistake",
+        "To practise a presentation in front of friends",
+        "To continue calmly after making a small mistake",
+        "To avoid wearing unusual clothes in class"
+       ],
+       "a": 2,
+       "e": "\"just carry on\" = devam et, sürdür."
+      }
+     ],
+     "y": "Listen to a talk.",
+     "yt": "Konuşmayı dinleyip soruları cevaplayın."
+    },
+    {
+     "tur": "mcq",
+     "ad": "Talk 2",
+     "ses": [
+      [
+       "A",
+       "Today I'd like to introduce one of the toughest animals on the planet, and it's smaller than a grain of sand. Tardigrades, sometimes called water bears, have eight short legs and live almost everywhere, from the deep sea to the moss on your roof."
+      ],
+      [
+       "A",
+       "What makes them special is what they do when their surroundings dry out. Most animals would die. A tardigrade pulls in its legs, loses nearly all the water in its body and turns into a tiny dry ball. In this state its life processes almost stop. It can wait like this for years. Then, when it gets wet again, it simply wakes up and walks away, often within an hour."
+      ],
+      [
+       "A",
+       "In 2007 scientists sent some of these dried animals into space on the outside of a spacecraft. Many of them came back alive, although there had been no air and they had been exposed to cosmic radiation. Researchers are now studying the proteins that protect them, because the same trick could be useful in medicine. At the moment most vaccines have to be kept cold. If we could dry them safely, as a tardigrade dries itself, they could be sent anywhere in the world without a refrigerator."
+      ]
+     ],
+     "kim": {
+      "A": "m1"
+     },
+     "s": [
+      {
+       "q": "What does a tardigrade do when its surroundings dry out?",
+       "o": [
+        "It moves quickly to a wetter place.",
+        "It lays its eggs in the moss.",
+        "It becomes dry itself and waits.",
+        "It stores water in its legs."
+       ],
+       "a": 2,
+       "e": "\"loses nearly all the water in its body and turns into a tiny dry ball\"."
+      },
+      {
+       "q": "Why does the speaker mention the spacecraft?",
+       "o": [
+        "To show how extreme the conditions were that tardigrades survived",
+        "To explain how tardigrades first reached the Earth",
+        "To suggest that there may be similar forms of life on other planets",
+        "To describe a new method of sending vaccines"
+       ],
+       "a": 0,
+       "e": "Havasız ortamda ve kozmik ışınıma karşı bile hayatta kaldılar."
+      },
+      {
+       "q": "Why are researchers interested in the proteins of tardigrades?",
+       "o": [
+        "They could be used as food in space.",
+        "They could help to clean polluted water.",
+        "They could protect people who work with radiation in hospitals or factories.",
+        "They could make it possible to store vaccines without cooling them."
+       ],
+       "a": 3,
+       "e": "\"they could be sent anywhere in the world without a refrigerator\"."
+      },
+      {
+       "q": "What does the speaker imply about most vaccines?",
+       "o": [
+        "They are too expensive for many countries.",
+        "They are difficult to send to places without electricity.",
+        "They were developed after scientists had studied tardigrades.",
+        "They lose their effect when they are frozen."
+       ],
+       "a": 1,
+       "e": "Soğukta saklanmaları gerekiyor: soğutucu olmayan yere göndermek zor."
+      }
+     ],
+     "y": "Listen to a talk.",
+     "yt": "Konuşmayı dinleyip soruları cevaplayın."
+    },
+    {
+     "tur": "mcq",
+     "ad": "Talk 3",
+     "ses": [
+      [
+       "A",
+       "Why don't things last as long as they used to? Sometimes that's just an impression, but there's at least one case in history where products were made worse on purpose. I'm talking about the light bulb."
+      ],
+      [
+       "A",
+       "In the early nineteen-twenties, a good bulb could last for two thousand hours or more. For customers this was excellent. For the manufacturers it was a problem, since people who own a good bulb don't buy a new one. So in nineteen twenty-four, the biggest companies in the world met in Geneva and made a secret agreement. No bulb should last longer than a thousand hours. Every company had to send its bulbs to a laboratory for testing, and if they lasted too long, the company had to pay a fine."
+      ],
+      [
+       "A",
+       "The agreement ended when the Second World War began, but the idea behind it did not disappear. Economists call it planned obsolescence: designing a product so that it will soon need to be replaced. Some countries have now started to fight back. In France, for example, it has been against the law since two thousand and fifteen, and several countries require companies to make products that can be repaired."
+      ]
+     ],
+     "kim": {
+      "A": "f1"
+     },
+     "s": [
+      {
+       "q": "What is the main topic of the talk?",
+       "o": [
+        "The invention of the electric light bulb",
+        "The history of making products that do not last",
+        "The effect of the Second World War on industry",
+        "The advantages of modern light bulbs"
+       ],
+       "a": 1,
+       "e": "planned obsolescence: ürünün kısa sürede yenilenmesi gereksin diye tasarlanması."
+      },
+      {
+       "q": "Why were long-lasting bulbs a problem for manufacturers?",
+       "o": [
+        "Customers bought new ones less often.",
+        "They were dangerous to use at home.",
+        "They were more expensive to produce.",
+        "They used too much electricity."
+       ],
+       "a": 0,
+       "e": "\"people who own a good bulb don't buy a new one\"."
+      },
+      {
+       "q": "What happened to a company whose bulbs lasted too long?",
+       "o": [
+        "It had to leave the agreement.",
+        "It was not allowed to sell them in Geneva.",
+        "It had to pay money as a punishment.",
+        "It had to share its design with the others."
+       ],
+       "a": 2,
+       "e": "\"the company had to pay a fine\"."
+      },
+      {
+       "q": "Why does the speaker mention France?",
+       "o": [
+        "To name the country where the bulbs were tested",
+        "To show that some of the biggest companies refused to sign",
+        "To describe where the agreement was made",
+        "To give an example of a country that has taken action"
+       ],
+       "a": 3,
+       "e": "\"Some countries have now started to fight back. In France, for example ...\""
+      }
+     ],
+     "y": "Listen to a talk.",
+     "yt": "Konuşmayı dinleyip soruları cevaplayın."
+    }
+   ]
+  }
+ ]
+}

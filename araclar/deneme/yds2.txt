@@ -216,7 +216,7 @@ E "whether" isim cümleciğini alan bir yüklem gerekir: have long debated wheth
 Q The festival was cancelled at the last moment, ----.
 - so that nobody would be disappointed
 - if the weather had been better
-- whose organisers had sold every ticket
+- whose organisers had sold every ticket for it weeks before
 - unless the storm changed direction
 * which came as a great disappointment to the musicians
 E Virgülden önceki cümlenin tamamına gönderme: ", which came as ...".
@@ -230,7 +230,7 @@ E "As long as" = -dığı sürece: genel geçer sonuç, geniş zaman.
 Q ----, the city had already spent twice as much as it had planned.
 - Until the new stadium is ready to use
 - Now that the project has been completed
-- If the costs had been calculated correctly
+- If the costs had been calculated correctly from the very beginning
 * By the time the underground line was finally opened
 - Since the citizens voted against the plan
 E "had already spent" için "By the time + past simple".
@@ -239,10 +239,10 @@ Q The more a word is used in everyday conversation, ----.
 - it becomes shorter than it used to be
 - people find it much easier to remember
 - the shorter form was more common
-- so its original meaning may be forgotten
+- so its original meaning may be forgotten by most speakers
 E "The more ..., the more ..." kalıbı.
 Q ---- instead of relying entirely on what they read online.
-- Many people today get their news from social media
+- Many people today get their news from social media and share it with friends
 - Websites are updated several times a day
 - It is hard to tell whether the story is true
 - Patients who search for their symptoms
@@ -250,7 +250,7 @@ Q ---- instead of relying entirely on what they read online.
 E "instead of relying" için öznesi hastalar olan bir öneri cümlesi gerekir.
 Q Only after the volcano had been silent for several months ----.
 - people returned to their villages
-- the villagers who had returned home
+- the villagers who had returned home were warned to leave again
 * did the authorities allow people to return to their villages
 - that people were allowed to return
 - returning to the villages was considered safe
@@ -275,7 +275,7 @@ Q No matter how advanced machine translation becomes, it is unlikely to replace 
 - Makine çevirisi, küçük hataların ciddi sonuçlar doğurduğu alanlarda insan çevirmenlerin yerini alacak kadar gelişmemiştir.
 - Küçük bir hatanın bile ciddi sonuçlar doğurabildiği alanlarda insan çevirmenler, gelişmiş makine çevirisinden yararlanmamalıdır.
 - Makine çevirisi geliştikçe insan çevirmenler yalnızca küçük hataların ciddi sonuçlar doğurduğu alanlarda çalışacaktır.
-- Ciddi sonuçlar doğurabilecek küçük hatalar yüzünden makine çevirisinin insan çevirmenlerin yerini alması imkânsızdır.
+- Ciddi sonuçlar doğurabilecek küçük hatalar yaptığı için makine çevirisinin, ne kadar gelişirse gelişsin, hiçbir alanda insan çevirmenlerin yerini alması mümkün değildir.
 E "No matter how advanced ... becomes" = ne kadar gelişirse gelişsin; "is unlikely to" = pek olası değil.
 Q The discovery was made by chance when a farmer who was digging a well came across fragments of a life-size clay soldier.
 - Bir çiftçi, kuyu kazarken gerçek boyutlu kilden bir askere ait parçaları bilinçli olarak arıyordu ve sonunda buldu.
@@ -288,7 +288,7 @@ Q Although the treatment was once thought to be completely safe, doctors now pre
 - Doktorlar tedavinin tamamen güvenli olduğunu düşünse de onu yalnızca diğer seçenekler işe yaramadığında öneriyor.
 - Diğer bütün seçenekler başarısız olduğundan doktorlar bir zamanlar güvenli sayılan bu tedaviyi yeniden öneriyor.
 * Tedavinin bir zamanlar tamamen güvenli olduğu düşünülse de doktorlar artık onu yalnızca diğer bütün seçenekler başarısız olduğunda öneriyor.
-- Bir zamanlar yalnızca diğer seçenekler başarısız olduğunda önerilen tedavinin artık tamamen güvenli olduğu düşünülüyor.
+- Bir zamanlar yalnızca diğer bütün seçenekler başarısız olduğunda önerilen bu tedavinin artık doktorların çoğu tarafından tamamen güvenli olduğu düşünülüyor.
 - Tedavi tamamen güvenli olsaydı doktorlar onu yalnızca diğer bütün seçenekler başarısız olduğunda önermezdi.
 E "was once thought to be" = bir zamanlar ... olduğu düşünülüyordu; "now ... only when" = artık yalnızca.
 Q Çocukların okuldan sonra dışarıda oynamaya ne kadar çok zaman ayırırlarsa geceleri o kadar iyi uyudukları görülmüştür.
@@ -296,7 +296,7 @@ Q Çocukların okuldan sonra dışarıda oynamaya ne kadar çok zaman ayırırla
 * It has been found that the more time children spend playing outside after school, the better they sleep at night.
 - Children should be allowed to play outside after school so that they can sleep better at night.
 - It has been found that children sleep better at night only if they do not spend time outside after school.
-- The more time children spent playing outside after school, the less they needed to sleep at night.
+- It has been found that the more time children spend playing outside after school, the less they need to sleep at night.
 E "ne kadar çok ... o kadar iyi" = the more ..., the better ...; "görülmüştür" = It has been found that.
 Q Yazar, son romanını tamamlamadan önce olayların geçtiği kasabada iki yıl yaşamış.
 - The author lived for two years in the town where he completed his last novel.
@@ -307,7 +307,7 @@ Q Yazar, son romanını tamamlamadan önce olayların geçtiği kasabada iki yı
 E "-mış" aktarması: is said to have lived; "olayların geçtiği kasaba" = the town where the novel is set.
 Q Hükûmetin aldığı önlemler yeterli olmasa da işsizlik oranı geçen yıla göre belirgin biçimde düştü.
 - The measures taken by the government were sufficient, so the unemployment rate fell noticeably last year.
-- The unemployment rate has not fallen as noticeably as last year because the government's measures were not sufficient.
+- Although the measures taken by the government were sufficient, the unemployment rate has not fallen as noticeably as it did last year.
 - Even if the government takes sufficient measures, the unemployment rate is unlikely to fall noticeably this year.
 * Although the measures taken by the government were not sufficient, the unemployment rate has fallen noticeably compared with last year.
 - Unless the government takes sufficient measures, the unemployment rate will not fall noticeably compared with last year.
@@ -330,7 +330,7 @@ P r1
 - To help visitors from other countries
 - To make sure that at least one of them worked
 - To protest against the high cost of rail travel
-- To show both the arrival and the departure times
+- To show both the arrival and the departure times of the trains
 E "one for local time and one for 'railway time'".
 Q It is stated in the passage that a single national time in Britain ----.
 P r1
@@ -372,7 +372,7 @@ P r2
 - it has a layered cortex like that of a mammal
 - it is larger than scientists had expected
 - it continues to grow throughout the bird's life
-- it contains fewer neurons than other birds' brains
+- it contains fewer neurons than the brains of most other birds of its size
 * its neurons are very close together despite its small size
 E "the neurons ... are packed together far more tightly than in a mammal's".
 Q What conclusion does the author draw?
@@ -405,7 +405,7 @@ E "had not wanted to stand out" = göze batmak istememek.
 Q The author thinks that saying "people behave like sheep" is wrong because ----.
 P r3
 * many answers in the experiment were in fact independent
-- the experiment was carried out with too few people
+- the experiment was carried out with too few people to be taken seriously
 - the volunteers were all university students
 - sheep do not always follow one another
 - Asch never published the results of his experiment
@@ -431,7 +431,7 @@ P r4
 E "mainly to stop weeds" = yabani otları önlemek için.
 Q Drying out the fields several times a season ----.
 P r4
-- makes it necessary to use more fertiliser
+- makes it necessary to use more fertiliser than farmers can usually afford
 - always results in a smaller harvest
 * reduces the activity of the bacteria that produce methane
 - is possible only in the cooler parts of Asia
@@ -442,7 +442,7 @@ P r4
 - Because scientists disagree about its advantages
 * Because farmers often lack a reason or the freedom to use it
 - Because it requires expensive modern machines
-- Because consumers prefer rice grown under water
+- Because consumers prefer the taste of rice that has been grown under water
 - Because it has been tested only in laboratories
 E Sabit ücret nedeniyle neden yok, kanalı komşular denetlediği için özgürlük yok.
 Q The author calls the cost of growing rice "hidden" because ----.
@@ -469,7 +469,7 @@ P r5
 - had been repaired several times
 * was far more complicated than it had seemed
 - had never been completed
-- was made of several different metals
+- was made of several different metals found near the island
 - had been used to steer the ship
 E En az otuz dişli ortaya çıktı.
 Q According to the passage, historians believe that the mechanism was Greek because ----.
@@ -478,7 +478,7 @@ P r5
 - it was found near a Greek island
 - it showed the dates of athletic games
 * the writing on it is Greek and similar devices are mentioned by Roman authors
-- it is similar to machines built a thousand years later
+- it is similar to machines that were built in other parts of Europe a thousand years later
 E "Roman authors mention similar devices, and the inscriptions ... are in ordinary Greek."
 Q Why do we have no other machines of this kind, according to the author?
 P r5
@@ -514,11 +514,11 @@ Q Reporter: Your new film is based on a true story, isn't it? — Director: ----
 * Partly. I had to change a few things to make it work on screen.
 - No, every character in it is imaginary.
 - Yes, I didn't change a single detail.
-- I haven't decided what my next film will be about.
+- I haven't decided what my next film will be about, but it won't be a comedy.
 - The story takes place in the 1950s.
 E "Hangi bölümleri uydurdunuz?" sorusu, öykünün kısmen gerçek olduğu yanıtını gerektirir.
 Q Zoe: I sleep eight hours a night, but I'm always tired. — Sam: Do you use your phone in bed? — Zoe: ---- — Sam: That may be the reason. Try leaving it in another room for a week.
-- No, I always read a book before I go to sleep.
+- No, I always read a book for half an hour before I go to sleep.
 - I bought a new one last month.
 - My doctor told me to sleep longer.
 * Usually, for an hour or so before I turn off the light.
@@ -534,7 +534,7 @@ Q Few people were aware of how much the scientist had contributed to the project
 E "Few people were aware" = pek az kişi biliyordu, yani yaygın olarak bilinmiyordu.
 Q You had better have the brakes checked before you set off.
 - You have checked the brakes better than you did last time.
-- You would rather check the brakes yourself before you leave.
+- You would rather check the brakes yourself than ask someone else to do it before you leave.
 * I strongly advise you to get someone to check the brakes before you leave.
 - You must have had the brakes checked before you set off.
 - The brakes were in better condition before you set off.
@@ -549,7 +549,7 @@ E Değerini olduğundan çok sanmış: overestimate = fazla değer biçmek.
 Q But for the quick reaction of the pilot, the accident might have been much worse.
 - The pilot reacted quickly, but he could not make the accident less serious.
 * The accident was not as bad as it could have been because the pilot reacted quickly.
-- The accident was very serious because the pilot did not react quickly enough.
+- The accident was very serious because the pilot did not react quickly enough to prevent it.
 - If the pilot reacts quickly, accidents are usually less serious.
 - The pilot might have caused the accident by reacting too quickly.
 E "But for" = -masaydı: pilotun hızlı tepkisi sayesinde kaza daha kötü olmadı.
@@ -564,14 +564,14 @@ E "The salt, however, stays behind" öncesinde suyun buharlaştığı söylenmel
 Q When we make a decision, we like to believe that we have weighed the facts calmly. ---- In one well-known study, shoppers who were offered twenty-four kinds of jam were far less likely to buy any than those who were offered only six. Too many possibilities, it seems, can leave us unable to choose at all.
 - Jam was originally a way of keeping fruit through the winter.
 - Shops usually place expensive products at eye level.
-- People who live alone buy less food than families do.
+- People who live alone buy less food than families do, but they throw more of it away.
 * In practice, the way the choices are presented has a powerful effect on us.
 - Facts can be found easily on the internet nowadays.
 E Reçel örneği, seçeneklerin sunuluşunun etkisini gösteriyor.
 Q The cheetah is the fastest animal on land, but its speed comes at a price. It can run at full speed for only a few hundred metres before it has to stop and rest. ---- Lions and hyenas know this, and they often steal its food before it has eaten anything.
 * At such moments it is too exhausted to defend what it has just caught.
 - It has black marks under its eyes that protect them from the sun.
-- Female cheetahs usually have three to five young at a time.
+- Female cheetahs usually have three to five young at a time and raise them alone.
 - Unlike lions, cheetahs cannot roar.
 - In ancient Egypt, some rulers kept cheetahs as pets.
 E "Lions and hyenas know this": avını savunamayacak kadar yorgun olduğunu bilirler.
@@ -579,7 +579,7 @@ Q In 1928 Alexander Fleming returned from his holiday to find that mould had gro
 - Fleming's laboratory in London is now a museum.
 * However, he was unable to separate it in a pure and stable form.
 - Mould can also be found on old bread and fruit.
-- He had served as an army doctor during the First World War.
+- He had served as an army doctor in France during the First World War.
 - Bacteria are much smaller than most human cells.
 E "managed to do so" ifadesi, Fleming'in başaramadığı bir işe gönderme yapıyor.
 #B Anlatımı bozan cümle | Irrelevant sentence | Cümleler sırasıyla okunduğunda parçanın anlam bütünlüğünü bozan cümleyi bulun.

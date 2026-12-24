@@ -263,7 +263,7 @@
 "o": [
 "few scientists are interested in fungi.",
 "the threads are easily broken when they are followed.",
-"old forests are protected by law.",
+"old forests are protected by law and may not be dug up by scientists.",
 "the necessary equipment is too expensive."
 ],
 "a": 1,
@@ -284,7 +284,7 @@
 "q": "What is the writer's opinion about leaving old trees standing?",
 "o": [
 "It should be stopped until more research is done.",
-"It is mainly useful because it feeds young trees.",
+"It is mainly useful because the old trees feed the young ones nearby.",
 "It is too expensive for most forest managers.",
 "It can be justified by reasons other than the network theory."
 ],
@@ -340,7 +340,7 @@
 "Most of them enjoyed thinking on their own.",
 "They were willing to pay to take part.",
 "Many chose something they had said they wanted to avoid.",
-"Women pressed the button more often than men."
+"Women in the experiment pressed the button far more often than men did."
 ],
 "a": 2,
 "e": "Kaçınmak için para vereceklerini söyledikleri şoku kendilerine uyguladılar."
@@ -359,7 +359,7 @@
 {
 "q": "The example of the room full of books supports the idea that boredom",
 "o": [
-"affects educated people less often.",
+"affects educated people less often than those who left school early.",
 "is a problem of attention rather than a lack of things to do.",
 "is caused by having too many choices.",
 "disappears when we begin to read."

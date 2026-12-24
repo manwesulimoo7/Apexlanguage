@@ -208,7 +208,7 @@ Q ----, archaeologists have been able to reconstruct the diet of people who live
 E "Beslenmeyi yeniden kurabildiler" sonucunun yolu: kap içindeki kalıntıları inceleyerek.
 Q While many people associate deserts with extreme heat, ----.
 - they usually receive very little rainfall each year
-- the Sahara is the best-known example of a hot desert
+- the Sahara, the best-known hot desert, is almost as large as the United States
 - plants there have adapted to survive without water
 * some of the largest ones on Earth are in fact bitterly cold
 - few travellers cross them without a guide
@@ -218,17 +218,17 @@ Q The manuscript would probably have been lost forever ----.
 - because it was written on unusually thin paper
 - whenever scholars attempted to translate it
 - although nobody knew who its author was
-- unless it is kept in a carefully controlled environment
+- unless it is kept in a carefully controlled environment away from sunlight and damp
 E Type 3 koşul: would have been lost ... if ... had not noticed.
 Q ---- that the company decided to withdraw the product from the market.
 - Only a small number of customers complained
-- The engineers were asked to improve the design
+- The engineers were asked to improve the design as quickly as they could
 - There was hardly any evidence of a defect
 - It is likely to be sold in other countries
 * So serious were the safety concerns raised by the tests
 E "So + sıfat + be + özne ... that" devrik sonuç kalıbı.
 Q Bilingual children may start speaking slightly later than their peers; ----.
-- in fact, they rarely hear both languages at home
+- in fact, they rarely hear both of their parents' languages at home every day
 - therefore, parents should avoid using two languages
 * nevertheless, they usually catch up well before school age
 - for example, some of them confuse the two grammars
@@ -244,7 +244,7 @@ E Ana cümlede present perfect var: "Since + past simple".
 Q Economists disagree about ----.
 - because inflation has been rising steadily
 * whether raising the minimum wage reduces employment
-- that small businesses are the first to suffer
+- that small businesses are always the first to suffer in a crisis
 - although wages have fallen behind prices
 - if unemployment were to increase suddenly
 E "disagree about" edatından sonra isim cümleciği gelir: whether ...
@@ -259,12 +259,12 @@ Q ---- than critics began to compare the young author with the great novelists o
 * No sooner had her first book been published
 - Her second novel sold more copies
 - She was much less confident
-- Hardly had she finished her education
+- Hardly had she finished her education at a small provincial university
 - Scarcely anyone had heard of her
 E "No sooner had ... than" kalıbı. (Hardly/scarcely "when" ile kullanılır.)
 Q What makes the octopus remarkable is not only its intelligence ----.
 - so it is able to open jars and escape from tanks
-- because its brain is larger than that of any fish
+- because its brain is larger than that of any fish living in the same waters
 * but also the fact that most of its neurons are in its arms
 - as well as having three hearts and blue blood
 - in spite of living for only a few years
@@ -280,7 +280,7 @@ E Devrik type 3 koşul (Had ... taken): gerçekleşmemiş geçmiş. "alsalardı 
 Q It is widely believed that people use only a small part of their brains, but brain scans show that almost every region is active at some point during the day.
 - Beyin taramaları her bölgenin gün içinde etkin olduğunu gösterse de insanlar beyinlerinin küçük bir bölümünü kullandıklarına inanmak ister.
 * İnsanların beyinlerinin yalnızca küçük bir bölümünü kullandığına yaygın olarak inanılır, ancak beyin taramaları neredeyse her bölgenin gün içinde bir noktada etkin olduğunu gösterir.
-- İnsanların çoğu beyninin küçük bir bölümünü kullanır, ancak taramalar gün içinde etkin olmayan bölgelerin de bulunduğunu gösterir.
+- İnsanların çoğunun beyninin yalnızca küçük bir bölümünü kullandığı yaygın bir inanıştır ve beyin taramaları da gün içinde neredeyse hiçbir bölgenin sürekli etkin olmadığını gösterir.
 - Beyin taramalarına göre insanların beyinlerinin küçük bir bölümünü kullandığı inancı, gün içinde etkin olan bölgeler sayesinde yayılmıştır.
 - Yaygın inanışa göre beynin neredeyse her bölgesi gün içinde etkindir, oysa taramalar küçük bir bölümün kullanıldığını gösterir.
 E "It is widely believed that" = yaygın olarak inanılır; "almost every region ... at some point" eksiksiz karşılanmalı.
@@ -302,7 +302,7 @@ Q Kent merkezindeki tarihi binaların çoğu, bakım masrafları karşılanamad�
 - Most of the historic buildings in the city centre were demolished as nobody paid for their maintenance.
 - Many historic buildings in the city centre are expensive to maintain, but they are not in danger of being demolished.
 * Most of the historic buildings in the city centre are in danger of being demolished because their maintenance costs cannot be met.
-- Since they are in danger of collapsing, most of the historic buildings in the city centre need costly maintenance.
+- Since they are in danger of collapsing, most of the historic buildings in the city centre need maintenance, the cost of which has not been calculated yet.
 - The maintenance costs of historic buildings in the city centre are so high that most of them face the risk of being sold.
 E "yıkılma tehlikesiyle karşı karşıya" = in danger of being demolished; neden: maintenance costs cannot be met.
 Q Deniz seviyesi bu hızla yükselmeye devam ederse yüzyılın sonuna kadar milyonlarca insan yer değiştirmek zorunda kalacak.
@@ -343,7 +343,7 @@ E Kurulda astronomların ağır bastığı ve başarısını geç tanıdıkları
 Q What is the passage mainly about?
 P r1
 - Why Britain lost so many ships in the eighteenth century
-- How astronomy helped sailors to cross the oceans safely
+- How astronomy helped sailors to cross the oceans safely in the eighteenth century
 - The difference between local time and home port time
 - The effect of temperature on early pocket watches
 * How a craftsman solved a problem that experts expected astronomy to solve
@@ -413,7 +413,7 @@ E "in several wealthy countries the upward trend has recently slowed or even rev
 Q It can be inferred from the passage that Flynn ----.
 P r3
 * did not regard higher scores as proof of greater intelligence
-- believed that people in the past gave foolish answers
+- believed that people in the past gave foolish answers because they had no schools
 - thought that nutrition was the only cause of the increase
 - expected scores to continue rising for ever
 - designed the first intelligence test in New Zealand
@@ -449,7 +449,7 @@ Q What does the passage tell us about the period after Hanway's death?
 P r4
 - Coachmen began to use umbrellas themselves.
 - Umbrellas were once again carried only by women.
-- Londoners forgot how useful umbrellas were.
+- Londoners forgot how useful umbrellas were and went back to using hats and cloaks.
 - The government protected the income of coachmen.
 * His name was used as a word for the object he had made familiar.
 E "soon many Londoners called an umbrella simply 'a Hanway'".
@@ -482,7 +482,7 @@ P r5
 E "giving the tired mind a chance to rest".
 Q It can be understood from the passage that the 1984 study ----.
 P r5
-- was criticised for including too many patients
+- was criticised for including too many patients from a single hospital
 - was carried out by a group of architects
 - proved why nature is good for health
 - has been shown to be completely wrong
@@ -493,7 +493,7 @@ Q Lena: Have you read the article about four-day working weeks? — Marc: Yes, a
 - So you believe employees should be paid less?
 - I'd love to work for a company like that.
 * Really? I can't see how people could do the same amount of work in less time.
-- Did the article explain which countries took part?
+- Did the article explain which countries took part and how long the experiment lasted?
 - I agree. Most people waste their weekends anyway.
 E Marc'ın "That's true, but ... meetings" yanıtı, aynı işin daha az sürede nasıl yapılacağı itirazını karşılıyor.
 Q Student: I'm thinking of quoting this website in my essay. — Professor: ---- — Student: No, there's no name at all, only the date it was last updated. — Professor: Then I would look for a more reliable source.
@@ -505,7 +505,7 @@ Q Student: I'm thinking of quoting this website in my essay. — Professor: ----
 E Öğrenci "hiç ad yok" diyor: soru yazarın kim olduğudur.
 Q Doctor: Your results are much better than last month. — Patient: So can I stop taking the tablets? — Doctor: ---- — Patient: All right, I'll make another appointment for June then.
 - Certainly. There's no need for you to come back.
-- I'm afraid your results are worse than I expected.
+- I'm afraid your results are worse than I expected, so we must start the treatment again.
 - You should have stopped taking them last month.
 - No, the tablets have never helped anyone.
 * Not just yet. I'd like to see the same results after three more months.
@@ -540,7 +540,7 @@ Q Scarcely any of the letters he wrote during the war have survived.
 - Some of the letters which survived the war were written by him.
 E "Scarcely any ... have survived" = neredeyse hiçbiri kalmadı, yani neredeyse hepsi yitti.
 Q She would have accepted the job if the salary had been a little higher.
-- She accepted the job although the salary was rather low.
+- She accepted the job although the salary was rather lower than she had hoped.
 - She will accept the job if they offer her a higher salary.
 * She turned the job down because the salary was not quite high enough.
 - She would rather have a higher salary than a better job.
@@ -550,13 +550,13 @@ Q It is not so much the cost of the project as its impact on wildlife that worri
 - Local people are worried about neither the cost of the project nor its effect on wildlife.
 - Local people think that the project costs too much and harms wildlife.
 - The project will cost so much that local people cannot protect wildlife.
-- What worries local people most is that wildlife protection is costly.
+- What worries local people most is that protecting the wildlife in the area will cost far more than the project itself.
 * Local people are more concerned about how the project will affect wildlife than about what it will cost.
 E "not so much A as B" = A'dan çok B.
 #B Paragraf tamamlama | Paragraph completion | Boş bırakılan yere, parçada anlam bütünlüğünü sağlamak için getirilebilecek cümleyi bulun.
 Q Honeybees have a remarkable way of telling one another where food can be found. When a bee returns to the hive after discovering a rich patch of flowers, it performs a dance on the vertical surface of the comb. ---- The longer it lasts, the farther away the flowers are. Other bees follow the dancer closely and then fly off to find the food themselves.
 - Most species of bee, however, live alone rather than in large colonies.
-- Flowers produce nectar in order to attract insects such as bees and butterflies.
+- Flowers produce nectar in order to attract insects such as bees and butterflies, which carry their pollen.
 - Beekeepers can collect honey only at certain times of the year.
 * The angle of the movement shows the direction, while its duration indicates the distance.
 - Scientists are worried because the number of honeybees has been falling.
@@ -571,14 +571,14 @@ E "Yet" kendisinden önce olumlu bir sonuç ister: ölüm oranı hızla düştü
 Q Learning a musical instrument is often recommended for children because it is thought to improve their results at school. The evidence, however, is mixed. Children who play an instrument do tend to get better marks. ---- In other words, music may be a sign of a supportive home rather than the cause of good marks.
 * But they also tend to come from families that give them more help with their studies.
 - The piano and the violin are the most popular instruments among beginners.
-- Some schools have reduced the number of hours given to music.
+- Some schools have reduced the number of hours given to music in order to save money for other subjects.
 - Therefore, every child should be made to learn an instrument.
 - Adults, too, can enjoy learning to play an instrument.
 E "In other words, ... supportive home" cümlesinin açıkladığı bilgi: bu çocukların aileleri daha çok destek veriyor.
 Q ---- Instead of travelling in a straight line, it follows the shape of the land, turning again and again to avoid hills and marshes. This made it longer than necessary, but it allowed the engineers to avoid building expensive tunnels and bridges. Two hundred years later, walkers and cyclists enjoy the gentle, winding route that economy created.
 - Railways replaced canals in most parts of Europe after 1840.
 - The canal was closed because it had become too expensive to repair.
-- Cycling has become one of the most popular leisure activities in the region.
+- Cycling along the water has become one of the most popular leisure activities in the region in recent years.
 - Engineers today prefer to dig tunnels wherever they can.
 * The course of the old canal looks strange to anyone who sees it on a map for the first time.
 E "it follows the shape of the land, turning again and again" ile anlatılan şey: haritada tuhaf görünen eski kanal.
