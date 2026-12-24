@@ -1,4 +1,4 @@
-// Uygulamadaki kural tabanlı kök bulucunun bulamadığı çekimler (went -> go) özet sözlüğe eklenir; sayım dosyası yazılır.
+// Uygulamadaki kural tabanlı kök bulucunun bulamadığı çekimler (went -> go) özet sözlüğe eklenir; ardından sürüm yenilenir.
 import fs from "fs";
 const [, , uygulama, veri] = process.argv; const { lemmas } = await import(uygulama + "/src/speech.js");
 const kok = new URL("../kaynak/", import.meta.url).pathname; const f = kok + "sozluk/ozet.tsv";
@@ -8,7 +8,6 @@ const kitap = new Set(); for (const x of fs.readdirSync(kok + "kitap")) for (con
 const ek = [];
 for (const [b, l] of Object.entries(LEM)) { const l0 = Array.isArray(l) ? l.find((x) => var_.has(x)) : l; if (!l0 || !var_.has(l0) || var_.has(b) || (!FREQ.has(b) && !kitap.has(b))) continue; if (lemmas(b).slice(1).find((x) => var_.has(x)) !== l0) ek.push(b + "\t>" + l0); }
 fs.writeFileSync(f, [...satir, ...ek].join("\n"));
-let anlam = 0; const bilinen = [...kitap].filter((w) => var_.has(w) || lemmas(w).some((x) => var_.has(x)) || ek.some((e) => e.startsWith(w + "\t"))).length;
-const K = JSON.parse(fs.readFileSync(kok + "kitaplik.json")).k, C = JSON.parse(fs.readFileSync(kok + "cumle/dizin.json"));
-const bilgi = { v: +new Date().toISOString().slice(0, 16).replace(/\D/g, ""), kitap: K.length, bolum: K.reduce((a, x) => a + x.b.length, 0), kelime: K.reduce((a, x) => a + x.n, 0), ses: Math.round(K.reduce((a, x) => a + (x.sn || 0), 0) / 3600), madde: satir.length, cumle: Object.values(C.n).reduce((a, b) => a + b, 0) };
-fs.writeFileSync(kok + "bilgi.json", JSON.stringify(bilgi)); console.log("düzensiz", ek.length, ek.slice(0, 12), "kitaplardaki ayrı sözcük", kitap.size, "sözlükte", bilinen, bilgi);
+const bilinen = [...kitap].filter((w) => var_.has(w) || lemmas(w).some((x) => var_.has(x)) || ek.some((e) => e.startsWith(w + "\t"))).length;
+console.log("düzensiz", ek.length, "kitaplardaki ayrı sözcük", kitap.size, "sözlükte", bilinen);
+await import("./surum.mjs");
