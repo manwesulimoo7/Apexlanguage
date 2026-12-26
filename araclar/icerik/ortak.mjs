@@ -64,6 +64,7 @@ export function sorular(satirlar, { id, ps = null, beceri = null, nerede = "p", 
     else if (i === "x") { const [h, tr, en] = bol(v); if (!tr) throw new Hata(`${no} x satırı "seçenek | neden | why" olmalı`); s.x[h] = en ? [tr, en] : [tr]; }
     else if (i === "k") s.k = v.split(" // ").map((z) => z.trim()); else if (i === "e") s.e = v; else if (i === "n") s.n = v;
     else if (i === "p") s.pt = (s.pt ? s.pt + "\n" : "") + v;             // sorunun kendi kısa metni
+    else if (i === "a") s.ses = bol(v);                                    // duyulan söz: a ses | cümle (metin cevaptan sonra görünür)
     else if (i === "i") s.i = bol(v); else if (i === "b") s.b = v; else if (i === "d") s.ders = v; else if (i === "v") s.m = +v;
     else throw new Hata(`${no} soruda beklenmeyen işaret: ${i}`);
   }
@@ -74,6 +75,7 @@ const yerSec = (blok, j, n) => karistir([...Array(n).keys()], blok + ":" + Math.
 function soruKur(s, id, j, blok, ps, nerede, liste) {
   const hata = (m) => { throw new Hata(`${s.no} ${m}`); }, q = { tur: s.tur, b: s.b || undefined, q: s.q.replace(/\\n/g, "\n") };
   if (s.pt) q.pt = s.pt;
+  if (s.ses) { if (s.ses.length !== 2 || !["f1", "m1", "m2"].includes(s.ses[0])) hata('ses satırı "a f1 | cümle" olmalı'); q.ses = s.ses; }
   if (!s.e) hata("Türkçe açıklama (e) yok"); if (!s.n) hata("İngilizce açıklama (n) yok");
   if (s.tur === "mcq") {
     const d = s.op.filter((x) => x.dogru); if (d.length !== 1) hata("tek doğru şık olmalı"); if (s.op.length < 3) hata("en az üç şık");
