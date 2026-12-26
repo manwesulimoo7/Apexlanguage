@@ -1,0 +1,387 @@
+// TOEFL iBT (21 Ocak 2026 sonrası biçim): Read in Daily Life ve Read an Academic Passage. Dört şık.
+// Günlük hayat metinleri kurgudur; akademik metinlerin kaynakları altlarındadır.
+
+@@ toefl-gunluk-01 | TOEFL | gunluk | B1 | genel | TOEFL iBT 2026
+h Duyuru: yurtta kargo dolapları | Notice: package lockers in a residence hall
+P **Residence Hall Package Room: New Rules from 3 March**
+P From Monday, 3 March, packages will no longer be kept at the front desk. They will be placed in the new lockers next to the laundry room.
+P **How it works.** When your package arrives, you will receive an email with a six-digit code. Enter the code on the screen, and the right locker will open. Each code can be used only once.
+P **Please note.** Packages that have not been collected within five days will be returned to the sender. Food deliveries are not accepted at the lockers; please meet the driver at the main entrance. If your package is too large for a locker, the email will tell you to collect it from the housing office, which is open on weekdays from 9 a.m. to 5 p.m.
+W residence hall=öğrenci yurdu; front desk=danışma, ön büro; locker=kilitli dolap; no longer=artık (değil); sender=gönderen
+? mcq amac | What is the main purpose of the notice?
+* To explain a new way of collecting packages
+- To apologise for packages that have been lost | Kaybolan paketten hiç söz edilmiyor; metin yalnız yeni düzeni anlatıyor. | Lost packages are never mentioned; the notice only explains the new system.
+- To tell students that the laundry room is moving | Çamaşırhane yalnız dolapların yerini tarif etmek için geçiyor. | The laundry room appears only to say where the lockers are.
+- To ask students to help at the front desk | "Front desk" geçiyor ama paketlerin artık orada durmayacağını söylemek için. | The front desk is mentioned only because packages will no longer be kept there.
+k packages will no longer be kept at the front desk // They will be placed in the new lockers next to the laundry room
+e Başlıktaki **New Rules** ile ilk iki cümle amacı verir: paketler artık danışmada değil, yeni dolaplarda. Geri kalan her şey bu düzenin nasıl işlediğini açıklar.
+n The words **New Rules** in the title and the first two sentences give the purpose: packages move from the desk to the lockers. Everything else explains how that works.
+i Bütün paragrafların ortak konusunu ara; tek bir ayrıntıyı değil. | Look for what all the paragraphs share, not for one detail.
+? mcq cikarim | What will probably happen if a student waits a week before collecting a package?
+* The package will be sent back.
+- The student will receive a second code. | Her kodun yalnız bir kez kullanılabildiği söyleniyor; ikinci koddan söz edilmiyor. | The notice says that each code works only once; a second code is not mentioned.
+- The student will have to pay a fee. | Ücret mantıklı görünür ama metinde hiçbir ücret yok. | A fee sounds reasonable, but no payment is mentioned.
+- The package will be moved to the housing office. | Housing office yalnız dolaba sığmayan büyük paketler için. | The housing office is only for packages that are too large.
+k Packages that have not been collected within five days will be returned to the sender.
+e Bir hafta, beş günden uzundur. Beş gün içinde alınmayan paket **returned to the sender**, yani gönderene iade edilir.
+n A week is longer than five days, and packages not collected within five days are **returned to the sender**.
+i Bir haftayı metindeki süreyle karşılaştır. | Compare a week with the time limit in the notice.
+? mcq ayrinti | Why might a student need to go to the housing office?
+* The package does not fit in a locker.
+- The package contains food. | Yemek siparişi için ana girişte sürücüyle buluşmak gerekiyor. | For food deliveries, students meet the driver at the main entrance.
+- The package arrived at the weekend. | Hafta sonu, ofisin açık olduğu günleri okurken akla gelir; ama metin böyle bir kural koymuyor. | The weekend comes to mind because the office opens on weekdays, but there is no such rule.
+- The email with the code did not arrive. | Olabilecek bir sorun, fakat metinde bunun için ne yapılacağı yazmıyor. | This could happen, but the notice does not say what to do about it.
+k If your package is too large for a locker, the email will tell you to collect it from the housing office
+e **Too large for a locker** ile **does not fit in a locker** aynı durumu anlatır. TOEFL'da doğru şık çoğu zaman metindeki sözün başka kelimelerle söylenmişidir.
+n **Too large for a locker** and **does not fit in a locker** describe the same situation. In the TOEFL the right answer is usually a paraphrase of the text.
+
+@@ toefl-gunluk-02 | TOEFL | gunluk | B1 | genel | TOEFL iBT 2026
+h E-posta: arazi gezisi | Email: a field trip
+P **To:** Geology 210 students
+P **From:** Professor Marta Ruiz
+P **Subject:** Saturday's field trip
+P Dear all,
+P The forecast for Saturday has improved, so the trip to Red Canyon will go ahead as planned. The bus leaves from the north parking lot at 7:30 a.m. sharp. Last year we had to leave two people behind, and I would rather not do that again.
+P Please wear boots that cover your ankles. Running shoes are not safe on loose rock, and anyone who turns up in them will have to stay by the bus with the driver. Hard hats will be provided, but you need to bring your own lunch and at least two litres of water.
+P One more thing: the worksheet I gave out on Tuesday contains a mistake. In question 4, the scale should be 1:500, not 1:5,000. Please correct it before you start measuring.
+P See you on Saturday,
+P Marta Ruiz
+W forecast=hava tahmini; go ahead=(plan) gerçekleşmek; sharp=tam (saat için); ankle=ayak bileği; turns up=çıkagelir; hard hat=baret; scale=ölçek
+? mcq amac | Why does Professor Ruiz mention last year's trip?
+* To warn students that the bus will not wait for them
+- To explain why the date of the trip was changed | Tarih değişmedi: gezi planlandığı gibi yapılacak (go ahead as planned). | The date has not changed; the trip will go ahead as planned.
+- To show that Red Canyon is a dangerous place | Güvenlik, ikinci paragrafta ayakkabı ve baret konusunda geçiyor; geçen yıl ile ilgisi yok. | Safety comes up in the next paragraph, about boots and hard hats, not in connection with last year.
+- To complain that few students joined it | İki kişi geziye katılmak istemediği için değil, geç kaldığı için geride kaldı. | Two people were left behind because they were late, not because they did not want to come.
+k The bus leaves from the north parking lot at 7:30 a.m. sharp. // Last year we had to leave two people behind
+e **7:30 a.m. sharp** cümlesinin hemen ardından gelen örnek bir uyarıdır: geç kalan geride kalır. "Neden söz ediyor?" sorularında bir önceki cümleye bak; örnek onu destekler.
+n The example comes right after **7:30 a.m. sharp**, so it works as a warning: people who are late are left behind. In "why does the writer mention" questions, look at the sentence before the example.
+? mcq ayrinti | What will happen to students who come in running shoes?
+* They will not be able to walk around the site.
+- They will be sent home before the bus leaves. | Eve gönderilmiyorlar; otobüsle gidip onun yanında kalıyorlar. | They are not sent home; they travel but stay by the bus.
+- They will be given boots by the driver. | Verilecek olan şey baret; bot verileceği söylenmiyor. | Hard hats will be provided, not boots.
+- They will have to buy a hard hat. | Baretler herkese sağlanacak (will be provided). | Hard hats will be provided for everyone.
+k anyone who turns up in them will have to stay by the bus with the driver
+e **Stay by the bus**, alanı gezememek demektir. Şık metindeki cümlenin sonucunu söylüyor, kelimelerini değil.
+n **Stay by the bus** means that they cannot walk around the site. The option gives the result of the rule, not its words.
+? mcq ayrinti | What are students asked to do with the worksheet?
+* Change a number in one of the questions
+- Hand it in on Tuesday | Salı, kâğıdın dağıtıldığı gün; teslim günü değil. | Tuesday is the day the worksheet was given out, not a deadline.
+- Answer question 4 before the trip | Dördüncü soru cevaplanmayacak, içindeki ölçek düzeltilecek. | Question 4 is to be corrected, not answered in advance.
+- Bring two copies to the canyon | İki sayısı su miktarı için geçiyor (two litres). | The number two belongs to the water: two litres.
+k In question 4, the scale should be 1:500, not 1:5,000. // Please correct it before you start measuring.
+e Düzeltilecek tek şey ölçek: 1:5,000 yerine 1:500. Yani bir sorudaki bir sayı değişecek.
+n Only the scale has to be corrected: 1:500 instead of 1:5,000. In other words, one number in one question changes.
+
+@@ toefl-gunluk-03 | TOEFL | gunluk | B2 | genel | TOEFL iBT 2026
+h Mesajlaşma: bilim fuarında masa | Text messages: a table at the science fair
+P **Dana, 9:02:** Has anyone seen the sign-up sheet for the science fair? It isn't on the board any more.
+P **Owen, 9:05:** I took it down last night because it was full. I'm typing up the list now.
+P **Dana, 9:06:** Full already? My roommate hasn't signed up yet, and she's been working on her model bridge for weeks.
+P **Owen, 9:08:** All 30 tables are gone, so I'd have to put her on the waiting list. People drop out every year, though.
+P **Priya, 9:11:** She can have half of mine. My project is a poster, so all I really need is some wall behind me.
+P **Dana, 9:12:** Are you sure? That would save her!
+P **Priya, 9:13:** Just ask her to bring her own extension cord. There's only one outlet by table 12, and my laptop is using it.
+P **Owen, 9:15:** Works for me. I'll write both names next to 12.
+W sign-up sheet=kayıt listesi; waiting list=yedek liste; drop out=vazgeçmek, çekilmek; extension cord=uzatma kablosu; outlet=priz
+? mcq cikarim | What does Owen suggest about the waiting list?
+* Someone on it may still get a table.
+- It is longer than it was last year. | Listenin uzunluğundan söz edilmiyor; geçen yıllardan yalnız vazgeçenler için bahsediliyor. | The length of the list is not mentioned; earlier years come up only because some people drop out.
+- It will be put on the board tonight. | Panoda asılı olan kayıt listesiydi, dün gece indirildi. | It was the sign-up sheet that hung on the board, and it was taken down last night.
+- Only first-year students can join it. | Kimlerin yazılabileceğine dair bir kural yok. | No rule about who can join is given.
+k People drop out every year, though.
+e **Though** umudu geri getirir: masalar dolu, *ama* her yıl vazgeçenler oluyor. Yani yedek listedeki biri masa bulabilir. Bu tür soruda söylenmeyen ama sözden çıkan sonuç aranır.
+n **Though** brings hope back: the tables are gone, *but* people drop out every year, so a person on the list may get a table. The answer is what the words lead to, not what they say.
+i "though" kelimesinden önceki ve sonraki bilgi birbirini nasıl etkiliyor? | How does the word "though" change the message before it?
+? mcq neden-sonuc | Why is Priya able to share her table?
+* Her project needs very little space on the table.
+- She has decided not to take part. | Priya çekilmiyor; projesini posterle sunuyor. | She is not dropping out; she is showing a poster.
+- Her table is larger than the others. | Masaların büyüklüğü karşılaştırılmıyor. | The size of the tables is never compared.
+- She is working on the model bridge too. | Köprü maketi Dana'nın oda arkadaşının projesi. | The model bridge belongs to Dana's roommate.
+k My project is a poster, so all I really need is some wall behind me.
+e **All I really need is some wall**: poster duvara asılır, masa neredeyse boş kalır. **So** neden ile sonucu bağlar.
+n **All I really need is some wall**: a poster hangs on the wall, so the table is almost empty. The word **so** links reason and result.
+? mcq cikarim | What will Dana probably do next?
+* Tell her roommate to bring an extension cord
+- Put the sheet back on the board | Listeyi Owen indirdi ve bilgisayara geçiriyor; Dana'nın yapacağı bir şey değil. | Owen took the sheet down and is typing it up; this is not Dana's job.
+- Lend her laptop to Priya | Priya'nın zaten kendi dizüstü bilgisayarı var ve prizi o kullanıyor. | Priya already has a laptop; it is the one using the outlet.
+- Ask Owen for a larger table | Daha büyük masa isteyen yok; masa paylaşılıyor. | Nobody asks for a larger table; the table will be shared.
+k Just ask her to bring her own extension cord.
+e Priya'nın Dana'dan tek isteği bu: oda arkadaşına uzatma kablosu getirmesini söylemek. "Next" sorularında son mesajlardaki ricaya bak.
+n This is the only thing that Priya asks Dana to do. In questions about what happens next, look for a request in the last messages.
+
+@@ toefl-gunluk-04 | TOEFL | gunluk | B2 | genel | TOEFL iBT 2026
+h Web sayfası: ekipman ödünç alma kuralları | Web page: rules for borrowing equipment
+P **Media Lab: Borrowing Equipment**
+P **Who can borrow?** Any student who is enrolled in a film, design or journalism course this semester. Students from other departments may use the equipment inside the lab but may not take it away.
+P **For how long?** Cameras and lights: three days. Microphones and tripods: seven days. You may extend a loan once, online, as long as nobody else has reserved the item.
+P **Late returns.** We charge $5 per item for each day. More importantly, if you return anything more than a week late, you will not be able to borrow again until the following semester.
+P **Damage.** Accidents happen. Tell us at once, and in most cases you will pay nothing. If we discover the damage ourselves, you will be charged for the repair.
+W enrolled in=(derse) kayıtlı; extend=uzatmak; loan=ödünç alma; reserve=ayırtmak; charge=ücret almak; tripod=üç ayaklı sehpa
+? mcq cikarim | Which student could take a camera home today?
+* A design student who needs it for the weekend
+- A biology student who needs it for one evening | Başka bölümden öğrenciler aleti yalnız laboratuvarda kullanabilir. | Students from other departments may use equipment only inside the lab.
+- A journalism student who returned a tripod ten days late this month | Bir haftadan fazla geciken, gelecek döneme kadar ödünç alamaz. | Anyone who is more than a week late cannot borrow again until the following semester.
+- A film student who finished all her courses last semester | Bu dönem bir derse kayıtlı olmak gerekiyor. | Students must be enrolled in a course this semester.
+k Any student who is enrolled in a film, design or journalism course this semester.
+e Bu soru üç kuralı birden sınar: bölüm, bu dönem kayıtlı olmak ve bir haftadan fazla gecikmemiş olmak. Yalnız tasarım öğrencisi hepsine uyar; hafta sonu da üç günlük süreye sığar.
+n The question tests three rules at once: department, enrolment this semester, and no return more than a week late. Only the design student meets them all, and a weekend fits into three days.
+i Her öğrenciyi sırayla "Who can borrow?" ve "Late returns" kurallarıyla karşılaştır. | Check each student against "Who can borrow?" and "Late returns".
+? mcq ayrinti | When is it NOT possible to extend a loan?
+* When another student is waiting for the item
+- When the item is a camera or a light | Kameralar için süre daha kısa ama uzatma yasak değil. | Cameras have a shorter loan period, but they can be extended.
+- When the lab is closed | Uzatma internetten yapıldığı için laboratuvarın açık olması gerekmez. | Loans are extended online, so the lab does not have to be open.
+- When the item has been used outside the lab | Ödünç alınan alet zaten dışarıda kullanılır. | Borrowed items are used outside the lab anyway.
+k You may extend a loan once, online, as long as nobody else has reserved the item.
+e **As long as** burada "-dığı sürece, yeter ki" demektir: *kimse ayırtmadıysa* uzatabilirsin. Tersi: biri ayırttıysa uzatamazsın.
+n **As long as** means "only if" here: you can extend *if nobody has reserved the item*. If somebody has, you cannot.
+d gr_x2_conditionals
+? mcq tutum | What does the policy encourage students to do about damage?
+* Report it to the lab immediately
+- Repair it before returning the item | Öğrencinin onarması istenmiyor; bildirmesi isteniyor. | Students are asked to report damage, not to repair it.
+- Pay for it before they borrow anything else | Hemen söylersen çoğu zaman hiç ödemezsin. | If you tell the lab at once, you usually pay nothing.
+- Wait until the staff have checked the item | Beklemek tam tersi sonuç verir: hasarı laboratuvar bulursa ücret alınır. | Waiting has the opposite effect: if the lab finds the damage, you will be charged.
+k Tell us at once, and in most cases you will pay nothing.
+e Kural iki durumu karşılaştırır: hemen söyleyen çoğunlukla ödemez, söylemeyen onarım parasını öder. Bu karşılaştırma öğrenciyi **at once** bildirmeye yöneltir.
+n The rule compares two cases: those who tell the lab usually pay nothing, and those who do not pay for the repair. The contrast encourages students to report damage **at once**.
+
+@@ toefl-gunluk-05 | TOEFL | gunluk | B1 | genel | TOEFL iBT 2026
+h Fiş: bisiklet onarımı | Receipt: a bicycle repair
+P **Riverside Bike Shop: Repair Receipt No. 4417**
+P Customer: T. Okafor. Received: Tuesday, May 6. Ready: Thursday, May 8.
+P New chain: $24.00
+P Front brake pads: $0.00 (under warranty)
+P Labor: $15.00
+P Student discount (10% of labor): –$1.50
+P **Total paid: $37.50**
+P **Mechanic's note.** The rear tire is badly worn. It should last until the end of the month, but I wouldn't ride on it in heavy rain. We can replace it for $30, including labor. Bring this receipt, and we will take $5 off.
+P **Unclaimed bikes.** After 14 days we charge $2 a day for storage.
+W receipt=fiş, makbuz; chain=zincir; brake pad=fren balatası; warranty=garanti; labor=işçilik; rear tire=arka lastik; worn=aşınmış; storage=depolama
+? mcq neden-sonuc | Why did the customer pay nothing for the brake pads?
+* They were covered by a guarantee.
+- The mechanic did not change them. | Listede yer alıyorlar; değiştirilmiş ama ücreti alınmamış. | They are on the list: they were replaced, but free of charge.
+- The student discount paid for them. | Öğrenci indirimi yalnız işçiliğin yüzde onu. | The student discount is only 10% of the labor.
+- They were included in the price of the chain. | Zincir ayrı satırda, kendi fiyatıyla duruyor. | The chain has its own line and its own price.
+k Front brake pads: $0.00 (under warranty)
+e **Under warranty** "garanti kapsamında" demektir; şıkta aynı anlam **covered by a guarantee** ile verilmiş.
+n **Under warranty** means that the shop or the maker pays; the option says the same with **covered by a guarantee**.
+? mcq karsilastirma | How much will the customer pay for a new rear tire if he or she brings the receipt?
+* $25
+- $30 | Bu, fişi getirmeyenin ödeyeceği tutar. | This is the price without the receipt.
+- $35 | 5 dolar ekleniyor değil, düşülüyor (take $5 off). | The $5 is taken off, not added.
+- $45 | İşçilik (15 dolar) ayrıca eklenmez; 30 doların içinde. | The $15 for labor is not added; it is already included in the $30.
+k We can replace it for $30, including labor. Bring this receipt, and we will take $5 off.
+e 30 − 5 = 25. **Take $5 off** "5 dolar indirmek" demektir; **including labor** da işçiliğin 30 doların içinde olduğunu söyler.
+n 30 − 5 = 25. **Take $5 off** means a reduction, and **including labor** tells you that the work is part of the $30.
+? mcq cikarim | What does the mechanic imply about the rear tire?
+* It can be used for a while, but with care.
+- It must be replaced before the bike leaves the shop. | Ay sonuna kadar dayanır diyor; hemen değiştirmek şart değil. | The mechanic says it should last until the end of the month.
+- It was damaged during the repair. | Lastik aşınmış (worn); onarımda zarar gördüğü söylenmiyor. | The tire is worn; nothing suggests that the repair damaged it.
+- It is still under warranty. | Garanti fren balataları için geçiyor. | The warranty is mentioned for the brake pads.
+k It should last until the end of the month, but I wouldn't ride on it in heavy rain.
+e **Should last** "büyük olasılıkla dayanır", **I wouldn't ride on it in heavy rain** ise "ben olsam yağmurda binmezdim" demektir: kullanılabilir ama dikkatle.
+n **Should last** means that it will probably be fine, and **I wouldn't ride on it in heavy rain** is polite advice: it can be used, but with care.
+d gr_x6_past_modals
+
+@@ toefl-akademik-01 | TOEFL | akademik | B2 | genel | TOEFL iBT 2026
+h When London's River Froze | When London's River Froze
+% London Museum, frost fairs | https://www.londonmuseum.org.uk/collections/london-stories/frost-fairs-festivities-frozen-river-thames/
+% Lockwood et al. 2017, Astronomy & Geophysics | https://doi.org/10.1093/astrogeo/atx057
+P Between the early seventeenth and the early nineteenth century, the River Thames in London froze over many times, sometimes for several weeks. Londoners made the most of it. They set up tents on the ice, sold food and drink, played football and bought cards that were printed on the spot as souvenirs. The first event to be called a frost fair took place in the winter of 1607 to 1608, and the last one in 1814.
+P These fairs are often presented as proof of the Little Ice Age, a cooler period that lasted from around 1400 to 1850. The connection is real but limited. The years in which the Thames froze do match cold winters in central England. They reveal little, however, about average temperatures around the world. The river had also frozen in much earlier centuries, for example in 1150 and 1309.
+P Moreover, the climate was not the only thing that changed after 1814. Old London Bridge, whose nineteen narrow arches had slowed the water down, was replaced in 1831 by a bridge with only five. Later in the century, walls were built along the banks, and the river became deeper and faster. Fast water does not freeze easily. Even if the winters of that period returned, skaters in central London would probably be disappointed.
+W on the spot=anında, orada; souvenir=hatıra eşyası; limited=sınırlı; reveal=ortaya koymak; arch=kemer; bank=kıyı
+? mcq ana-fikir | What is the passage mainly about?
+* Why frozen rivers in old records are not simple evidence about climate
+- How Londoners earned money during hard winters | Satış ve eğlence yalnız ilk paragrafta, sahneyi kurmak için geçiyor. | Selling and entertainment appear only in the first paragraph, to set the scene.
+- Why Old London Bridge had to be replaced | Köprünün neden yenilendiği söylenmiyor; yalnız sonucu anlatılıyor. | The passage does not say why the bridge was replaced, only what followed.
+- How scientists measured temperatures before 1850 | Ölçüm yöntemi hiç anlatılmıyor. | No method of measurement is described.
+k The connection is real but limited. // the climate was not the only thing that changed after 1814
+e Birinci paragraf olayı, ikincisi "iklimle bağ sınırlı", üçüncüsü "köprü ve duvarlar da etkiledi" der. Üçünü birlikte taşıyan tek şık, donan nehrin iklim için basit bir kanıt olmadığıdır.
+n Paragraph 1 describes the fairs, paragraph 2 says that the link with climate is limited, and paragraph 3 adds the bridge and the walls. Only one option covers all three.
+i Her paragrafı üç dört kelimeyle özetle, sonra üçünü birden kapsayan şıkkı ara. | Sum up each paragraph in a few words and look for the option that covers them all.
+? mcq kelime-baglam | The phrase "made the most of it" in the passage is closest in meaning to
+* used the opportunity well
+- complained about it loudly | Çadır kuran, futbol oynayan insanlar yakınmıyor, eğleniyor. | People who put up tents and play football are enjoying themselves, not complaining.
+- did most of the work themselves | **Most** kelimesi "çoğu" diye çevrilince bu şık çekici görünür; kalıbın anlamı bu değil. | The word **most** makes this tempting, but the phrase as a whole does not mean this.
+- hoped that it would soon end | Metin bir an önce bitmesini istediklerine dair ipucu vermiyor. | Nothing suggests that they wanted it to end.
+k Londoners made the most of it.
+e **Make the most of something** = bir fırsatı en iyi biçimde değerlendirmek. Ardından gelen cümle (çadırlar, yiyecek, futbol) bunun nasıl yapıldığını gösterir.
+n **Make the most of something** means to use a situation as well as you can. The next sentence (tents, food, football) shows how they did it.
+? mcq amac | Why does the author mention the years 1150 and 1309?
+* To show that the Thames also froze before the Little Ice Age
+- To give the dates of the first two frost fairs | İlk buz panayırı 1607–1608 kışında; bu yıllarda yalnız nehir dondu. | The first frost fair was in 1607–1608; in these years only the river froze.
+- To explain when the Little Ice Age began | Küçük Buz Çağı 1400 dolaylarında başlıyor. | The Little Ice Age began around 1400.
+- To prove that those winters were the coldest of all | En soğuk kışlar hangileriydi, metin söylemiyor. | The passage does not say which winters were the coldest.
+k The river had also frozen in much earlier centuries, for example in 1150 and 1309.
+e Küçük Buz Çağı 1400 civarında başlıyor; 1150 ve 1309 bundan önce. Demek ki donan nehir yalnız o döneme özgü değil, bu da kanıtı zayıflatır.
+n The Little Ice Age started around 1400, and both dates are earlier. The river did not freeze only in that period, which weakens the evidence.
+? mcq cikarim | What can be inferred about Old London Bridge?
+* It helped the river to freeze.
+- It was damaged by the ice in 1814. | 1814 yalnız son panayırın tarihi; hasardan söz edilmiyor. | 1814 is only the date of the last fair; no damage is mentioned.
+- It was narrower than the new bridge. | Dar olan köprü değil, kemerleri (narrow arches). | It was the arches that were narrow, not the bridge.
+- It was closed during frost fairs. | Panayır sırasında köprünün kapatıldığı söylenmiyor. | The passage does not say that it was closed.
+k whose nineteen narrow arches had slowed the water down // Fast water does not freeze easily.
+e İki cümleyi birleştir: köprü suyu yavaşlatıyordu ve hızlı su kolay donmaz. O hâlde köprü donmayı kolaylaştırıyordu.
+n Put two sentences together: the bridge slowed the water down, and fast water does not freeze easily. So the bridge made freezing easier.
+i Kemerlerin suya ne yaptığını son cümlelerdeki bilgiyle birleştir. | Combine what the arches did to the water with the sentence about fast water.
+? mcq kesinlik | What does the author say about a return of very cold winters?
+* It would probably not bring back skating on the Thames in central London.
+- It is expected to happen before long. | **Even if** olmuş ya da beklenen bir şeyi değil, varsayımı anlatır. | **Even if** introduces something imagined, not something expected.
+- It would make the river deeper and faster. | Nehri derinleştiren soğuk değil, kıyıya yapılan duvarlar. | The walls made the river deeper and faster, not the cold.
+- It would prove that the Little Ice Age was worldwide. | Yazar böyle bir çıkarım yapmıyor; tam tersine donan nehrin dünya hakkında az şey söylediğini belirtiyor. | The author says the opposite: a frozen river reveals little about the world.
+k Even if the winters of that period returned, skaters in central London would probably be disappointed.
+e **Even if** "-se bile" demektir: kışlar geri dönse bile kayak yapmak isteyenler hayal kırıklığına uğrardı. **Probably** ise yazarın kesin konuşmadığını gösterir.
+n **Even if** means that the condition would not change the result: skaters would still be disappointed. **Probably** shows that the author is not completely certain.
+d bc_kesinlik
+
+@@ toefl-akademik-02 | TOEFL | akademik | B2 | genel | TOEFL iBT 2026
+h Where Do First Memories Go? | Where Do First Memories Go?
+% Bauer & Larkina 2014, Memory | https://doi.org/10.1080/09658211.2013.854806
+% Josselyn & Frankland 2012, Learning & Memory | https://doi.org/10.1101/lm.021311.110
+P Most adults remember almost nothing from the first few years of their lives. Sigmund Freud named this gap infantile amnesia in the late nineteenth century. One might suppose that very young children are simply unable to form memories that last.
+P Research with children tells a different story. In one study, three-year-olds talked with their mothers about unusual events in their recent lives. Years later, researchers asked the same children about those events. Children who were five, six or seven at the second interview still remembered at least 60 percent of them. Among eight- and nine-year-olds, the figure was below 40 percent. The memories had been formed, then, but many of them did not survive.
+P Why they fade is still debated. Some psychologists point to language and to a sense of self, which help us to arrange our memories into a life story. Yet young animals show the same kind of forgetting, and a rat has no life story to tell. One proposal therefore concerns the brain itself. In early life, a region called the hippocampus produces new cells at a high rate, and these may disturb the connections in which older memories are stored.
+W gap=boşluk; suppose=varsaymak; survive=ayakta kalmak; fade=silikleşmek; point to=işaret etmek; hippocampus=hipokampus (bellekle ilgili beyin bölgesi)
+? mcq karsilastirma | What did the study in paragraph 2 find?
+* Older children had forgotten more of the early events than younger ones.
+- Children who were three could not describe recent events. | Üç yaşındakiler anneleriyle bu olaylar hakkında konuşabildi. | The three-year-olds did talk about these events with their mothers.
+- Children aged eight and nine remembered at least 60 percent of the events. | Yüzde 60 beş, altı ve yedi yaşındakilerin oranı. | Sixty percent belongs to the five-, six- and seven-year-olds.
+- Mothers remembered the events better than their children did. | Annelerin ne kadar hatırladığı ölçülmüyor. | How much the mothers remembered is not reported.
+k still remembered at least 60 percent of them // Among eight- and nine-year-olds, the figure was below 40 percent.
+e Beş–yedi yaş: en az yüzde 60; sekiz–dokuz yaş: yüzde 40'ın altı. Yaş büyüdükçe hatırlanan azalıyor, yani unutulan artıyor.
+n Ages five to seven: at least 60 percent; ages eight and nine: below 40 percent. As the children grew older, more had been forgotten.
+i İki yaş grubunun yüzdelerini yan yana yaz. | Write the percentages of the two age groups side by side.
+? mcq kelime-baglam | The word "figure" in the passage is closest in meaning to
+* percentage
+- person | "Tanınmış kişi" de bir anlamıdır (a public figure) ama burada bir oran anlatılıyor. | This is another meaning (a public figure), but here the sentence gives a rate.
+- drawing | Kitaplardaki "Figure 1" bu anlamdadır; burada resim yok. | "Figure 1" in a book has this meaning, but there is no picture here.
+- shape | "Vücut biçimi, şekil" anlamı bu cümleye uymaz. | The meaning "shape of a body" does not fit this sentence.
+k the figure was below 40 percent
+e **Figure** çok anlamlıdır: sayı, şekil, kişi. **Below 40 percent** ile birlikte kullanıldığında "oran, sayı" demektir. TOEFL kelimenin bilinen anlamını değil, bu cümledeki anlamını sorar.
+n **Figure** has several meanings: number, shape, person. Next to **below 40 percent** it means a number or rate. The TOEFL asks for the meaning in this sentence.
+? mcq amac | Why does the author mention a rat in paragraph 3?
+* To question an explanation based on language and the self
+- To show that animals have better memories than children | Hayvanların belleği daha iyi denmiyor; onlarda da aynı unutma görülüyor. | Animals are not said to remember better; they show the same forgetting.
+- To describe the animals used in the study in paragraph 2 | İkinci paragraftaki araştırma çocuklarla yapıldı. | The study in paragraph 2 was done with children.
+- To suggest that rats can learn to tell stories | Tam tersi söyleniyor: farenin anlatacak bir hayat hikâyesi yok. | The passage says the opposite: a rat has no life story to tell.
+k Yet young animals show the same kind of forgetting, and a rat has no life story to tell.
+e **Yet** bir itiraz başlatır. Dil ve benlik açıklaması doğruysa bunlara sahip olmayan hayvanlar unutmamalıydı; oysa unutuyorlar. Fare, açıklamanın yetersiz kaldığını gösteren örnektir.
+n **Yet** introduces an objection. If language and the self were the whole explanation, animals without them should not forget in this way, but they do.
+? mcq kesinlik | What does the passage say about new cells in the hippocampus?
+* They may interfere with memories that are already stored.
+- They have been proved to cause infantile amnesia. | **One proposal** ve **may** kanıtlanmış bir sonuç değil, öneri anlatır. | **One proposal** and **may** describe a suggestion, not a proven cause.
+- They are produced faster in adults than in children. | Hızlı üretim erken yaşta (in early life). | The high rate belongs to early life.
+- They help young children to learn languages. | Dil, başka bir açıklamanın parçası; yeni hücrelerle bağ kurulmuyor. | Language belongs to a different explanation.
+k One proposal therefore concerns the brain itself. // these may disturb the connections in which older memories are stored
+e **Disturb the connections in which older memories are stored** şıkta **interfere with memories that are already stored** olmuş. **May** iki yerde de korunmuş; kanıtlandı diyen şık bu yüzden yanlış.
+n **Disturb the connections** becomes **interfere with** in the option, and **may** is kept in both. An option that says "proved" goes too far.
+d bc_kesinlik
+? mcq tutum | With which statement would the author most likely agree?
+* Very young children can form memories that they will later lose.
+- Early memories disappear because parents rarely talk about them. | Anneler çalışmada olayları konuşuyor; unutmanın nedeni olarak gösterilmiyor. | The mothers did talk about the events; this is not given as a cause of forgetting.
+- Freud was wrong to think that such a gap exists. | Yazar boşluğun varlığını kabul ediyor; tartışılan, nedeni. | The author accepts that the gap exists; only its cause is debated.
+- Adults could recall their first years if they tried harder. | Metin çabayla hatırlanabileceğini söylemiyor. | The passage does not say that effort would help.
+k The memories had been formed, then, but many of them did not survive.
+e **Then** burada "demek ki" anlamında: yazar sonucu kendi ağzından söylüyor. Anılar oluşmuş ama kalıcı olmamış.
+n **Then** means "so" here: the author draws the conclusion. The memories had been formed but did not last.
+
+@@ toefl-akademik-03 | TOEFL | akademik | B2 | genel | TOEFL iBT 2026
+h Seeing What We Look For | Seeing What We Look For
+% Drew, Võ & Wolfe 2013, Psychological Science | https://doi.org/10.1177/0956797613479386
+% American Psychological Association, Monitor on Psychology | https://www.apa.org/monitor/apr01/blindness
+P In a well-known experiment, people watched a video of a basketball game and counted how many times one team passed the ball. During the video, a person in a gorilla suit walked into the middle of the game. About half of the viewers did not notice.
+P Psychologists call this inattentional blindness: when our attention is busy with one task, we can miss something unexpected even though it is in full view. It would be comforting to think that training protects us. To find out, researchers asked 24 radiologists, doctors who study medical images, to search lung scans for small growths. In the last set of scans, they had hidden a picture of a gorilla that was 48 times the size of an average growth. Eighty-three percent of the doctors did not report it. Recordings of their eye movements showed that most of those who missed the gorilla had looked straight at it.
+P The result does not mean that these doctors were careless. Years of practice had taught them what a growth looks like, and a gorilla is not a growth. Expertise tells us what to look for, which is exactly why something of a different kind may escape it. A simple final question, such as "Is there anything else here?", might therefore help even the sharpest eyes.
+W suit=kostüm; in full view=apaçık ortada; comforting=içi rahatlatan; radiologist=radyolog; growth=(tıpta) kitle; careless=dikkatsiz; expertise=uzmanlık; escape=gözden kaçmak
+? mcq ana-fikir | What is the main idea of the passage?
+* Even trained observers can miss things that they are not looking for.
+- Radiologists need better equipment to examine lungs. | Aletlerin niteliği tartışılmıyor; sorun dikkatin nerede olduğu. | The equipment is never discussed; the point is where attention goes.
+- Counting is a poor way to test attention. | Sayma görevi dikkati meşgul etmek için; yazar onu eleştirmiyor. | The counting task keeps attention busy; the author does not criticise it.
+- People notice animals more easily than objects. | Tam tersi: goril fark edilmiyor. | The opposite happens: the gorilla is missed.
+k Expertise tells us what to look for, which is exactly why something of a different kind may escape it.
+e Önce sıradan izleyiciler, sonra uzmanlar aynı duruma düşüyor. Yazarın vardığı nokta: uzmanlık neyi arayacağını öğretir, bu yüzden aranmayan şey kaçabilir.
+n First ordinary viewers and then experts miss the gorilla. The author's point is that training teaches us what to look for, so other things can escape.
+? mcq amac | Why does the author mention that the gorilla was 48 times the size of an average growth?
+* To show how surprising it is that the doctors missed it
+- To explain why the doctors stopped their search | Doktorların aramayı bıraktığı söylenmiyor. | The passage does not say that they stopped.
+- To prove that growths are difficult to find | Kitlelerin bulunma zorluğu değil, gorilin görülmemesi anlatılıyor. | The point is that the gorilla was missed, not that growths are hard to find.
+- To describe how the first video was changed | Video basketbol deneyindendi; büyüklük bilgisi akciğer görüntülerindeki resim için. | The video belongs to the basketball experiment; the size describes the picture in the scans.
+k a picture of a gorilla that was 48 times the size of an average growth
+e Küçük kitleleri arayan gözlerin 48 kat büyük bir şeyi kaçırması beklenmez. Sayı, şaşırtıcılığı artırmak için verilmiş.
+n You would not expect people who search for tiny growths to miss something 48 times larger. The number makes the result more striking.
+? mcq kelime-baglam | The phrase "in full view" in the passage is closest in meaning to
+* completely visible
+- seen by everyone | Herkesin gördüğü söylenmiyor; tersine yarısı görmüyor. | The passage says the opposite: half of the viewers miss it.
+- in the distance | Uzaklıkla ilgisi yok; goril oyunun ortasında. | It has nothing to do with distance; the gorilla is in the middle of the game.
+- carefully hidden | Zıt anlam. Aynı paragrafta "hidden" geçtiği için çekici görünür. | This is the opposite; it is tempting because "hidden" appears later in the paragraph.
+k we can miss something unexpected even though it is in full view
+e **Even though** zıtlık kurar: göremiyoruz, *oysa* apaçık ortada. Bu zıtlık "tamamen görünür" anlamını gerektirir.
+n **Even though** creates a contrast: we miss it *although* it can be seen perfectly well. The contrast requires the meaning "completely visible".
+? mcq cikarim | What do the recordings of eye movements suggest?
+* Looking in the wrong place was not the reason why the doctors missed it.
+- The doctors had seen the gorilla but refused to mention it. | Bilerek söylemediklerine dair bir ipucu yok; "did not notice" durumu anlatılıyor. | Nothing suggests that they kept silent on purpose.
+- The scans were shown too quickly to be examined. | Görüntülerin süresi hakkında bilgi verilmiyor. | No information is given about how long the scans were shown.
+- The doctors with the best eyesight found the gorilla. | Görme gücü karşılaştırılmıyor. | Eyesight is not compared.
+k most of those who missed the gorilla had looked straight at it
+e Gözleri tam oradaydı ama fark etmediler. Demek ki neden "başka yere bakmaları" değil. Bakmak ile fark etmek ayrı şeylerdir.
+n Their eyes were on the gorilla, yet they did not notice it. So the reason was not that they looked in the wrong place. Looking and noticing are different.
+i Göz kayıtları hangi olası açıklamayı ortadan kaldırıyor? | Which possible explanation do the recordings rule out?
+? mcq kesinlik | What does the author say about asking "Is there anything else here?"
+* It might help experts to notice unexpected things.
+- It has reduced mistakes in hospitals. | Yazar bir öneri yapıyor (might); denenmiş ve işe yaramış demiyor. | The author makes a suggestion (might) and does not report a result.
+- It is useful only for doctors with little experience. | Metin "even the sharpest eyes" diyor: en usta gözler için bile. | The passage says "even the sharpest eyes", so experts are included.
+- It should be asked before the search begins. | **Final question** aramanın sonunda sorulur. | It is a **final** question, asked at the end.
+k A simple final question, such as "Is there anything else here?", might therefore help even the sharpest eyes.
+e **Might** "yardımcı olabilir" der, "yardımcı oldu" demez. Doğru şık bu olasılığı koruyor.
+n **Might** says that it could help, not that it has helped. The right option keeps this possibility.
+d bc_kesinlik
+
+@@ toefl-akademik-04 | TOEFL | akademik | B2 | genel | TOEFL iBT 2026
+h An Architect with an Audience | An Architect with an Audience
+% Kelley & Endler 2012, PNAS (açık erişim) | https://pmc.ncbi.nlm.nih.gov/articles/PMC3529017
+% Kelley & Endler 2012, Science | https://doi.org/10.1126/science.1212443
+P The male great bowerbird of northern Australia builds an avenue of sticks, and at the end of it he prepares a stage: a floor covered with stones, bones and bleached shells. The objects are not scattered at random. The smallest ones lie closest to the avenue, and the largest ones lie farthest away.
+P To a female who stands in the avenue, this order changes the view. Normally, things look smaller the farther away they are. Here, the larger objects at the back look about as big as the small ones at the front, so the floor appears more even than it really is. Film-makers use the same trick, known as forced perspective, to make actors look like giants or dwarfs.
+P The pattern clearly matters to the birds. When researchers reversed the order of the objects, the males restored it within three days. A later study found that males whose stages created a better illusion had more success in mating. What remains unclear is whether the male understands the effect. He may simply move objects around until the view from the avenue looks right, much as we straighten a picture on a wall without thinking about geometry.
+W avenue=iki yanı kapalı yol; bleached=ağarmış; scattered=dağılmış; at random=rastgele; even=düzgün, eşit; reverse=tersine çevirmek; restore=eski hâline getirmek; mating=çiftleşme; straighten=düzeltmek
+? mcq ayrinti | According to paragraph 1, how are the objects arranged?
+* From small ones near the avenue to large ones farther away
+- In groups of stones, bones and shells | Malzemeler sayılıyor ama türlerine göre gruplandığı söylenmiyor. | The materials are listed, but the text does not say that they are grouped by kind.
+- With the largest objects closest to the female | Tam tersi: en küçükler ona en yakın. | It is the other way round: the smallest ones are closest to her.
+- In a different order every few days | Üç gün, araştırmacıların bozduğu düzenin geri getirilme süresi. | Three days is the time it took to restore the order after the researchers changed it.
+k The smallest ones lie closest to the avenue, and the largest ones lie farthest away.
+e Metin düzeni açıkça verir: küçükler yolun ağzında, büyükler uzakta. Şık aynı bilgiyi **from … to …** ile söylüyor.
+n The text gives the order directly: small ones near the avenue, large ones far from it. The option says this with **from … to …**.
+? mcq kelime-baglam | The word "even" in the passage is closest in meaning to
+* regular
+- surprising | "Bile" anlamındaki **even** şaşkınlık bildirir; burada sıfat olarak kullanılmış. | **Even** can express surprise ("even now"), but here it is an adjective.
+- colourful | Renkten söz edilmiyor. | Colour is not mentioned.
+- larger | Zeminin büyük değil, düzenli göründüğü anlatılıyor. | The floor looks regular, not larger.
+k so the floor appears more even than it really is
+e Burada **even** sıfattır: "her yeri aynı, düzgün". Arkadaki büyükler öndeki küçüklerle aynı boyda göründüğü için zemin düzenli görünür. "Bile" anlamı bu cümleye uymaz.
+n Here **even** is an adjective meaning "the same everywhere". The large objects look as big as the small ones, so the floor looks regular.
+i Kelimeden önce "more" var; demek ki sıfat arıyorsun. | The word follows "more", so it is an adjective here.
+? mcq amac | Why does the author mention film-makers?
+* To explain the illusion with an example that readers may know
+- To suggest that they learned the trick from birds | Kimin kimden öğrendiği söylenmiyor; yalnız aynı yöntemin kullanıldığı belirtiliyor. | The text says only that the same trick is used, not who learned it from whom.
+- To show that female birds enjoy watching films | Dişi kuş sahneye bakıyor; film izlemiyor. | The female looks at the stage, not at films.
+- To compare the skills of birds and actors | Oyuncular, hilenin sonucunu göstermek için geçiyor. | Actors are mentioned only to show the effect of the trick.
+k Film-makers use the same trick, known as forced perspective
+e Okur sinemadaki dev ve cüce sahnelerini bilir. Tanıdık bir örnek, tanıdık olmayan bir kuş davranışını anlaşılır kılar.
+n Readers know scenes with giants and dwarfs. A familiar example makes an unfamiliar behaviour easier to understand.
+? mcq verilmemis | Which of the following is NOT mentioned in the passage?
+* How long it takes a male to build the avenue
+- What the stage is made of | Taş, kemik ve deniz kabuğu: birinci paragraf. | Stones, bones and shells: paragraph 1.
+- What the males did when the order was changed | Üç gün içinde eski hâline getirdiler: üçüncü paragraf. | They restored it within three days: paragraph 3.
+- How the illusion is connected with success in mating | Daha iyi yanılsama yaratanlar daha başarılı: üçüncü paragraf. | Better illusions went with more success: paragraph 3.
+k the males restored it within three days
+e Metindeki tek süre (**three days**) yolun yapımı için değil, bozulan düzenin onarılması için. "NOT mentioned" sorusunda her şıkkı metinde tek tek ara; bulamadığın cevaptır.
+n The only period in the text (**three days**) is about restoring the order, not about building the avenue. In NOT questions, find each option in the text; the one you cannot find is the answer.
+? mcq cikarim | What does the comparison with straightening a picture suggest?
+* The male may produce the effect without understanding how it works.
+- The male learns the pattern by watching other birds. | Başka kuşları izlediğine dair bilgi yok. | Nothing is said about watching other birds.
+- People are better than birds at judging distances. | İnsan ile kuşun becerisi karşılaştırılmıyor; davranış benzetiliyor. | The abilities are not compared; the behaviour is.
+- The researchers changed the pattern too often. | Araştırmacıların ne sıklıkta değiştirdiği söylenmiyor. | The passage does not say how often they changed it.
+k What remains unclear is whether the male understands the effect. // much as we straighten a picture on a wall without thinking about geometry
+e **Without thinking about geometry** anahtar sözdür: tabloyu düzeltirken geometri bilmemiz gerekmez, "doğru görünmesi" yeter. Kuş için de aynı olasılık öneriliyor.
+n The key words are **without thinking about geometry**: we straighten a picture until it looks right, without any theory. The same may be true of the bird.

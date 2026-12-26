@@ -1,0 +1,333 @@
+// @@ id | düzey | konu | aksan | Title | Başlık | sınavlar | tip
+// S konuşan=ses   W sözlükçe   D Konuşan: söz   G plan (JSON)   O ortak seçenek listesi   y soru yönergesi (TR | EN)
+
+@@ dl_a1_sinif | A1 | egitim | en-GB | First day in class | Sınıfta ilk gün |  | konusma
+S Mia=f1; Omar=m1
+W seat=oturacak yer; free=boş; friendly=cana yakın
+D Mia: Hello! Is this seat free?
+D Omar: Yes, it is. Please sit down.
+D Mia: Thanks. I'm Mia. What's your name?
+D Omar: My name's Omar. Nice to meet you.
+D Mia: Nice to meet you too. Where are you from, Omar?
+D Omar: I'm from Egypt. And you?
+D Mia: I'm from Brazil, but I live in London now.
+D Omar: Is your class in the morning or in the afternoon?
+D Mia: In the afternoon. It's at two o'clock, in room seven.
+D Omar: Really? My class is in room seven too!
+D Mia: Great! We're in the same class.
+D Omar: Who is our teacher?
+D Mia: Her name is Mrs Green. She's very friendly.
+? mcq ayrinti | Where is Omar from?
+* Egypt
+- Brazil | Brezilya Mia'nın ülkesidir. | Brazil is Mia's country.
+- London | Londra Mia'nın yaşadığı yerdir. | London is where Mia lives.
+k I'm from Egypt.
+e *I'm from …* ülkeni söyleme kalıbıdır. Omar *Egypt* der.
+n We use *I'm from …* to say our country. Omar says *Egypt*.
+? mcq ayrinti | Where does Mia live now?
+* In London
+- In Brazil | *I'm from Brazil* der ama şimdi orada yaşamıyor. | She is from Brazil, but she doesn't live there now.
+- In Egypt
+k I live in London now
+e *But* iki yeri ayırır: *I'm from Brazil, **but** I live in London now.*
+n *But* separates two places: she is from Brazil, but she lives in London now.
+? fill sayi-ad | The class is at ____ o'clock.
+= two / 2
+x seven | Yedi, saat değil sınıfın numarasıdır. | Seven is the room number, not the time.
+k It's at two o'clock, in room seven.
+e *At two o'clock* saati, *in room seven* yeri verir.
+n *At two o'clock* tells you the time; *in room seven* tells you the place.
+? fill sayi-ad | The class is in room ____.
+= seven / 7
+x two | İki, dersin saatidir. | Two is the time of the class.
+k It's at two o'clock, in room seven.
+e Oda numarası *room* sözünden sonra gelir: *room seven*.
+n The room number comes after *room*: *room seven*.
+? mcq cikarim | What is the same for Mia and Omar?
+* Their class
+- Their country | Biri Brezilya'dan, öteki Mısır'dan. | One is from Brazil, the other from Egypt.
+- Their name
+k We're in the same class.
+e *We're in the same class* = aynı sınıftayız.
+n *The same class* means one class for both of them.
+? mcq ayrinti | What does Mia say about the teacher?
+* She is friendly.
+- She is from London.
+- She is new.
+k She's very friendly.
+e Mia öğretmen için *very friendly* der: çok cana yakın.
+n Mia says the teacher is *very friendly*.
+
+@@ dl_a1_kart | A1 | gunluk | en-GB | A library card | Kütüphane kartı |  | konusma
+S Librarian=f1; Ben=m1
+W surname=soyadı; address=adres; keep=tutmak, elinde bulundurmak
+y Boşluğa bir kelime ya da bir sayı yaz. | Write one word or a number.
+D Librarian: Good morning. Can I help you?
+D Ben: Good morning. I'd like a library card, please.
+D Librarian: Of course. What's your first name?
+D Ben: It's Ben. B, E, N.
+D Librarian: And your surname?
+D Ben: Cook. C, O, O, K.
+D Librarian: Thank you, Ben. How old are you?
+D Ben: I'm nineteen.
+D Librarian: And your address?
+D Ben: Twelve Park Street.
+D Librarian: Twelve Park Street. Good. What's your phone number?
+D Ben: It's zero seven seven, four five two, six one eight.
+D Librarian: And what do you like reading?
+D Ben: I like books about animals.
+D Librarian: Good! Here's your card. You can take four books today.
+D Ben: Can I keep them for two weeks?
+D Librarian: Yes. You can keep them for three weeks.
+D Ben: Perfect. Thank you!
+? fill sayi-ad | Name: Ben ____
+= Cook
+k Cook. C, O, O, K.
+e *Surname* soyadıdır. Harf harf söylenen adı yazarken *double O* ya da *O, O* aynı harfin iki kez geldiğini gösterir.
+n *Surname* means family name. Ben spells it letter by letter: C, O, O, K.
+? fill sayi-ad | Age: ____
+= nineteen / 19
+x ninety | *Nineteen* ile *ninety* karışır: *nineteen* sonda vurgulanır. | *Nineteen* is stressed at the end, *ninety* at the beginning.
+x 90 | *Nineteen* 19'dur; *ninety* 90 olurdu. | *Nineteen* is 19; *ninety* would be 90.
+k I'm nineteen.
+e İngilizcede yaş *to be* ile söylenir: *I'm nineteen.* "Have" kullanılmaz.
+n In English we use *be* for age: *I'm nineteen.*
+? fill sayi-ad | Address: ____ Park Street
+= twelve / 12
+x twenty | *Twelve* 12, *twenty* 20'dir. | *Twelve* is 12; *twenty* is 20.
+x 20 | *Twelve* 12, *twenty* 20'dir. | *Twelve* is 12; *twenty* is 20.
+k Twelve Park Street.
+e Adreste önce kapı numarası, sonra sokak adı gelir. Görevli de tekrar ederek doğrular.
+n In an English address the number comes first, then the street. The librarian repeats it.
+? fill sayi-ad | Phone: 077 452 ____
+= 618 / six one eight
+k It's zero seven seven, four five two, six one eight.
+e Telefon numarası rakam rakam söylenir. Son üçü: *six, one, eight*.
+n We say phone numbers one digit at a time. The last three are *six, one, eight*.
+? mcq ayrinti | What does Ben like reading about?
+* Animals
+- Cooking | *Cook* Ben'in soyadıdır, okumayı sevdiği konu değil. | *Cook* is Ben's surname, not a topic he likes.
+- Parks
+k I like books about animals.
+e *Books about animals* = hayvanlar hakkında kitaplar.
+n *Books about animals* means the topic is animals.
+? fill ayrinti | Ben can keep the books for ____ weeks.
+= three / 3
+x two | İki hafta Ben'in sorusudur; görevli üç haftayı söyler. | Two weeks is Ben's question; the librarian says three.
+x 2 | İki hafta Ben'in sorusudur; görevli üç haftayı söyler. | Two weeks is Ben's question; the librarian says three.
+x four | Dört, alabileceği kitap sayısıdır. | Four is the number of books.
+x 4 | Dört, alabileceği kitap sayısıdır. | Four is the number of books.
+k You can keep them for three weeks.
+e Dikkat: Önce *two weeks* duyarsın ama bu sorudur. Kural görevlinin cevabındadır.
+n Be careful: you hear *two weeks* first, but that is a question. The answer comes from the librarian.
+
+@@ dl_a1_aile | A1 | gunluk | en-US | A photo of my family | Ailemin fotoğrafı |  | ders
+S Lena=f1
+W tall=uzun boylu; next to=yanında; nurse=hemşire; soup=çorba
+D Lena: Hi! I'm Lena, and this is a photo of my family.
+D Lena: The tall man is my father. His name is Peter, and he's a bus driver.
+D Lena: The woman next to him is my mother. She works in a hospital. She's a nurse.
+D Lena: I have two brothers, Tom and Alex. Tom is fifteen, and Alex is nine.
+D Lena: I don't have a sister, but I have a lovely dog. Her name is Coco.
+D Lena: In this photo, we are at my grandmother's house. She lives by the sea.
+D Lena: We visit her every summer. My grandmother makes very good fish soup!
+D Lena: Look, Coco isn't in the photo. She's under the table. She doesn't like cameras!
+? mcq ayrinti | What is Peter's job?
+* He is a bus driver.
+- He is a nurse. | Hemşire olan annedir. | The nurse is Lena's mother.
+- He is a doctor in a hospital. | Hastane annenin iş yeridir. | The hospital is where Lena's mother works.
+k His name is Peter, and he's a bus driver.
+e Meslek söylerken *a* gelir: *he's **a** bus driver*.
+n We use *a* before a job: *he's **a** bus driver*.
+? fill sayi-ad | Lena has ____ brothers.
+= two / 2
+k I have two brothers, Tom and Alex.
+e *Two brothers*: birden çok olunca isim *-s* alır.
+n *Two brothers*: the noun takes *-s* when there is more than one.
+? fill sayi-ad | Alex is ____ years old.
+= nine / 9
+x fifteen | On beş yaşında olan Tom'dur. | Tom is fifteen.
+x 15 | On beş yaşında olan Tom'dur. | Tom is fifteen.
+k Tom is fifteen, and Alex is nine.
+e İki ad, iki yaş var. Hangi yaşın hangi ada ait olduğunu birlikte not al.
+n There are two names and two ages. Write each age next to its name.
+? mcq cikarim | Who is Coco?
+* Lena's dog
+- Lena's sister | *I don't have a sister* denir. *Her* köpek için de kullanılabilir. | Lena says she doesn't have a sister. *Her* can also be used for a dog.
+- Lena's grandmother
+k I have a lovely dog. Her name is Coco.
+e *Her name* köpeği anlatır: İngilizcede evcil hayvana *he* ya da *she* denir.
+n *Her* refers to the dog. In English we often use *he* or *she* for pets.
+? mcq ayrinti | Where is the family in this photo?
+* At the grandmother's house
+- At a hotel by the sea, on holiday
+- In the hospital
+k In this photo, we are at my grandmother's house.
+e *My grandmother's house* = büyükannemin evi. *'s* sahipliği gösterir.
+n *My grandmother's house*: *'s* shows who the house belongs to.
+? mcq neden-sonuc | Why isn't Coco in the photo?
+* She doesn't like cameras.
+- She is at home with her brother.
+- She is in the sea. | Deniz, evin yakınındaki yerdir; Coco masanın altında. | The sea is near the house; Coco is under the table.
+k She's under the table. She doesn't like cameras!
+e Coco masanın altında, çünkü fotoğraf makinelerini sevmiyor. Lena iki kısa cümleyle nedeni söyler.
+n Coco is under the table because she doesn't like cameras.
+
+@@ dl_a1_tisort | A1 | gunluk | en-GB | Buying a T-shirt | Tişört alırken |  | konusma
+S Customer=f1; Assistant=m2
+W size=beden; try it on=giyip denemek; changing room=deneme kabini; cash=nakit
+D Customer: Excuse me. How much is this T-shirt?
+D Assistant: It's fifteen euros.
+D Customer: Have you got it in blue?
+D Assistant: I'm sorry, we haven't got blue. We've got black, white and green.
+D Customer: Green is nice. Can I try it on?
+D Assistant: Yes, of course. What size are you?
+D Customer: I'm a medium.
+D Assistant: Here you are. The changing rooms are over there, next to the shoes.
+D Customer: Thank you. Hmm, this one is too small.
+D Assistant: No problem. Here's a large.
+D Customer: Oh yes, this is perfect. I'll take it.
+D Assistant: Great. Cash or card?
+D Customer: Card, please.
+D Assistant: Thank you. Have a nice day!
+? mcq sayi-ad | How much is the T-shirt?
+* €15
+- €50 | *Fifteen* 15, *fifty* 50'dir. *Fifteen* sonda vurgulanır. | *Fifteen* is 15 and *fifty* is 50. *Fifteen* is stressed at the end.
+- €5
+k It's fifteen euros.
+e *How much is …?* fiyat sorar; cevap *fifteen euros*.
+n *How much is …?* asks about the price: *fifteen euros*.
+? mcq ayrinti | Which colour does she buy?
+* Green
+- Blue | Mavi ister ama mağazada yoktur. | She asks for blue, but the shop hasn't got it.
+- White | Beyaz da vardır ama yeşili seçer. | They have white, but she chooses green.
+k Green is nice.
+e Mavi yoktur; üç renk arasından yeşili beğenir.
+n There is no blue. She likes the green one.
+? mcq ayrinti | What size does she buy?
+* Large
+- Medium | *Medium* önce denediği bedendir; küçük gelir. | Medium is the first one she tries, and it is too small.
+- Small
+k Here's a large.
+e *Too small* = fazla küçük. Bu yüzden bir büyüğünü, *large* olanı alır.
+n *Too small* means it doesn't fit, so she takes the large one.
+? mcq ayrinti | Where are the changing rooms?
+* Next to the shoes
+- Next to the door
+- Under the T-shirts
+k The changing rooms are over there, next to the shoes.
+e *Next to* = yanında.
+n *Next to* means beside.
+? mcq konusan | What does "I'll take it" mean here?
+* I want to buy it.
+- I want to carry it. | Burada *take* taşımak değil, satın almaya karar vermektir. | Here *take* doesn't mean carry; it means decide to buy.
+- I want a different one.
+k Oh yes, this is perfect. I'll take it.
+e Mağazada *I'll take it* "bunu alıyorum" demektir.
+n In a shop, *I'll take it* means *I want to buy it*.
+? mcq ayrinti | How does she pay?
+* By card
+- In cash | *Cash or card?* sorusunda ikisi de geçer, cevap *Card, please*. | You hear both words in the question; the answer is *Card, please*.
+- By phone
+k Card, please.
+e *Cash or card?* = nakit mi, kart mı?
+n She chooses the second option: *Card, please*.
+
+@@ dl_a1_firinci | A1 | is | en-GB | A baker's day | Fırıncının bir günü |  | ders
+S Sam=m1
+W baker=fırıncı; get up=yataktan kalkmak; open=açılmak; warm=sıcak, ılık
+D Sam: Hello, I'm Sam, and I'm a baker.
+D Sam: My day starts very early. I get up at half past three in the morning!
+D Sam: I drink a cup of tea, but I don't eat breakfast at home.
+D Sam: I go to work by bike, because there are no buses at that time.
+D Sam: I start work at four o'clock. First I make the bread, and then I make the cakes.
+D Sam: The shop opens at seven. People like our warm bread.
+D Sam: I finish work at twelve o'clock. Then I have lunch with my wife.
+D Sam: In the afternoon I sleep for two hours.
+D Sam: In the evening I play the guitar or watch TV, and I go to bed at nine.
+D Sam: I work from Monday to Saturday. On Sunday I don't work. On Sunday I sleep!
+? mcq sayi-ad | When does Sam get up?
+* At 3.30
+- At 4.00 | Dörtte işe başlar. | At four he starts work.
+- At 3.00
+k I get up at half past three in the morning!
+e *Half past three* = üç buçuk, 3.30. Sıradaki saati değil, geçilen saati söyler.
+n *Half past three* is 3.30: thirty minutes after three.
+? mcq neden-sonuc | Why does Sam go to work by bike?
+* There are no buses so early.
+- He likes sport.
+- The shop is near his house.
+k because there are no buses at that time
+e *Because* nedeni verir: o saatte otobüs yoktur.
+n *Because* gives the reason: there are no buses at that time.
+? mcq sira | What does Sam make first?
+* Bread
+- Cakes | Kekler ekmekten sonradır: *and then I make the cakes*. | The cakes come second: *and then I make the cakes*.
+- Tea
+k First I make the bread, and then I make the cakes.
+e *First … and then …* sırayı gösterir.
+n *First … and then …* shows the order.
+? fill sayi-ad | The shop opens at ____ o'clock.
+= seven / 7
+k The shop opens at seven.
+e Üç saat duyarsın: *four* iş başı, *seven* açılış, *twelve* paydos.
+n You hear three times: four (Sam starts), seven (the shop opens), twelve (Sam finishes).
+? mcq ayrinti | What does Sam do in the afternoon?
+* He sleeps.
+- He plays the guitar. | Gitar akşam işidir. | He plays the guitar in the evening.
+- He works in the shop. | İşi on ikide biter. | He finishes work at twelve.
+k In the afternoon I sleep for two hours.
+e *In the afternoon* öğleden sonra, *in the evening* akşamdır; ikisini karıştırma.
+n *In the afternoon* and *in the evening* are different parts of the day.
+? fill ayrinti | Sam doesn't work on ____.
+= Sunday / Sundays
+x monday | *From Monday to Saturday* çalıştığı günlerdir. | He works from Monday to Saturday.
+x saturday | *From Monday to Saturday* çalıştığı günlerdir. | He works from Monday to Saturday.
+k On Sunday I don't work.
+e Günlerin önüne *on* gelir ve gün adı büyük harfle yazılır: *on Sunday*.
+n We use *on* with days, and the day has a capital letter: *on Sunday*.
+
+@@ dl_a1_anahtar | A1 | gunluk | en-GB | Where are my keys? | Anahtarlarım nerede? |  | konusma
+S Jack=m1; Anna=f1
+W keys=anahtarlar; floor=yer, zemin; glasses=gözlük; above=üstünde, yukarısında
+G {"ad":"Jack's room","o":[["bina",4,10,30,34,"Bed"],["bina",4,2,30,6,"Shelf"],["bina",44,30,24,18,"Table"],["bina",78,48,14,14,"Chair"],["bina",78,66,18,5,"Door"],["bina",56,1,34,5,"Window"]],"n":[["A",28,5],["B",19,36],["C",62,43],["D",73,14],["E",85,59],["F",48,62]]}
+O A ; B ; C ; D ; E ; F
+y Plandaki harfi seç. Bir harf fazladır. | Choose the letter on the plan. There is one extra letter.
+D Jack: Anna, where are my keys? I'm late for work!
+D Anna: Are they on the table?
+D Jack: No, only your book is on the table.
+D Anna: Look under the chair, next to the door.
+D Jack: No. There's a shoe under the chair, but there are no keys.
+D Anna: What about your bag? It's on the floor, in front of the window.
+D Jack: Let me see. No, only my phone is in the bag.
+D Anna: Is your jacket on the bed?
+D Jack: Yes, it is. Wait. Yes! My keys are in the jacket!
+D Anna: Good. And take your glasses. They're on the shelf, above the bed.
+D Jack: Thank you, Anna. See you tonight!
+? sec ayrinti | Where is Anna's book?
+= 3
+k only your book is on the table
+e *On the table* = masanın üstünde. Jack *your book* der, yani Anna'nın kitabı.
+n The book is *on the table*. Jack says *your book*, so it is Anna's.
+? sec ayrinti | Where is the shoe?
+= 5
+k There's a shoe under the chair
+e *Under the chair* = sandalyenin altında; sandalye kapının yanındadır.
+n The shoe is *under the chair*, and the chair is next to the door.
+? sec ayrinti | Where is Jack's phone?
+= 4
+k It's on the floor, in front of the window.
+e Telefon çantadadır; çanta da yerde, pencerenin önündedir. *In front of* = önünde.
+n The phone is in the bag, and the bag is on the floor *in front of the window*.
+? sec ayrinti | Where are Jack's keys?
+= 2
+x 3 | Masada yalnız Anna'nın kitabı vardır. | Only Anna's book is on the table.
+x 5 | Sandalyenin altında yalnız bir ayakkabı vardır. | There is only a shoe under the chair.
+k My keys are in the jacket!
+e Anahtarlar ceketin cebinde, ceket yatağın üstünde. İki bilgiyi birleştir.
+n The keys are in the jacket, and the jacket is on the bed. Put the two facts together.
+? sec ayrinti | Where are Jack's glasses?
+= 1
+k They're on the shelf, above the bed.
+e *On the shelf, above the bed*: raf yatağın yukarısındadır. *Above* değmeden üstte olmaktır.
+n They are on the shelf, and the shelf is *above the bed*.

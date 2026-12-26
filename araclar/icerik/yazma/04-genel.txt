@@ -1,0 +1,499 @@
+// Genel İngilizce yazma: A1'den C1'e 20 görev. Kişiler, işletmeler ve sayılar kurgudur.
+
+@@ w_intro | ge | A1 | Introduce yourself | Kendini tanıt | 30 | 10
+q Introduce yourself: your name, where you are from, what you do, and one thing you like.
+h Dört küçük bilgi, dört ya da beş kısa cümle. | Four small facts in four or five short sentences.
+1 Adını söyle: My name is … | Say your name: My name is …
+1 Nerelisin: I am from … | Where are you from: I am from …
+1 Ne yapıyorsun: I am a student / I work in … | What do you do: I am a student / I work in …
+1 Bir şey sev: I like … | Say one thing you like: I like …
+S Hello! My name is Elif. I am nineteen years old, and I am from Izmir. I am a student at a language school. I live with my parents and my brother. In the evening I watch films, and I like music very much. My favourite day is Saturday because I play volleyball with my friends.
+N Her cümlede bir özne ve bir fiil var. | Every sentence has a subject and a verb.
+N "And" ve "because" kısa cümleleri birbirine bağlıyor. | "And" and "because" join the short sentences.
+y I am … years old = … yaşındayım
+y I live with my parents = Annem ve babamla yaşıyorum
+y in the evening = akşamları
+y My favourite day is … = En sevdiğim gün …
+x I have nineteen years old. => I am nineteen years old. | Yaş **be** ile söylenir: I **am** nineteen. | We use **be** for age: I **am** nineteen.
+x I am student. => I am a student. | Meslek ve durum önüne **a** gelir. | Use **a** before a job or role.
+x I like very much music. => I like music very much. | **Very much** cümlenin sonuna gider. | **Very much** goes at the end.
+z Her cümlende bir fiil var mı? | Does every sentence have a verb?
+z Cümleler büyük harfle başlayıp noktayla bitiyor mu? | Do your sentences begin with a capital letter and end with a full stop?
+
+@@ yz_ge_gun | ge | A1 | A normal day | Sıradan bir gün | 35 | 10
+q Write about a normal day in your life. What time do you get up? What do you do in the morning, in the afternoon and in the evening?
+h Sabahtan geceye saat sırasıyla yaz. | Go from morning to night in order.
+1 Sabah: kaçta kalkıyorsun, ne yiyorsun? | Morning: when do you get up, what do you eat?
+1 Gündüz: iş ya da okul. | Day: work or school.
+1 Akşam: ne yapıyorsun, kaçta yatıyorsun? | Evening: what do you do, when do you go to bed?
+S I get up at seven o'clock. I have a shower and eat breakfast with my sister. We usually have bread, cheese and tea. At eight I take the bus to work. I work in a small shop, and I finish at five. After work I go to the park or meet my friends. We have dinner at half past seven. In the evening I read or watch a series. I go to bed at eleven because I am always tired!
+N Hepsi geniş zaman: her gün olan şeyler için. | It is all in the present simple, for things that happen every day.
+N Saatler **at** ile: at seven, at eleven. | Times take **at**: at seven, at eleven.
+y get up = kalkmak
+y have a shower = duş almak
+y take the bus = otobüse binmek
+y after work = işten sonra
+y go to bed = yatmak
+x I go to home at five. => I go home at five. | **Home** önüne *to* gelmez. | There is no *to* before **home**.
+x I am go to work by bus. => I go to work by bus. | Geniş zamanda *am* yok: I **go**. | There is no *am* in the present simple: I **go**.
+z Her gün yaptığın şeyleri geniş zamanla mı yazdın? | Did you use the present simple for things you do every day?
+z En az iki saat söyledin mi (at …)? | Did you mention at least two times (at …)?
+
+@@ yz_ge_not | ge | A1 | A note for a flatmate | Ev arkadaşına not | 30 | 10
+q You share a flat with Sam. You are going out, and you will come back late. Leave a note. Say where you are, ask Sam to do one thing, and say when you will be back.
+h Not kısadır: nerede, ne lazım, ne zaman? | A note is short: where, what, when?
+1 Selam ver: Hi Sam, | Say hello: Hi Sam,
+1 Neredesin? | Where are you?
+1 Bir şey rica et: Can you …, please? | Ask for one thing: Can you …, please?
+1 Ne zaman döneceksin? | When will you be back?
+S Hi Sam,
+S I am at Laura's house. It is her birthday today! There is some soup in the fridge for you.
+S Can you take the rubbish out, please? The bin is full.
+S I will be back at about midnight, so don't wait for me.
+S See you tomorrow!
+S Ada
+N Rica **Can you …, please?** ile kibar. | **Can you …, please?** makes the request polite.
+N "So" sonucu bağlıyor: geç geleceğim, bekleme. | "So" gives the result: I will be late, so don't wait.
+y There is some soup in the fridge. = Buzdolabında çorba var.
+y take the rubbish out = çöpü çıkarmak
+y be back = dönmüş olmak
+y don't wait for me = beni bekleme
+x Can you to buy milk? => Can you buy milk? | **Can** sonrası fiil yalın: buy. | After **can** the verb has no *to*: buy.
+x In the fridge there is soups. => There is some soup in the fridge. | "Var" = **there is**; çorba sayılamaz: **some** soup. | Use **there is** and **some** soup, because soup is uncountable.
+z Üç bilgi de notta var mı: yer, rica, saat? | Does the note give all three: the place, the request and the time?
+z "Please" dedin mi? | Did you say "please"?
+
+@@ yz_ge_hafta | ge | A2 | Last weekend | Geçen hafta sonu | 50 | 12
+q What did you do last weekend? Write about where you went, who you were with, and what you liked or did not like.
+h Bitmiş bir zamanı anlatıyorsun: fiiller geçmiş zamanda. | You are telling a finished story, so the verbs are in the past.
+1 Nereye, kiminle? | Where, and with whom?
+1 Cumartesi ne oldu? | What happened on Saturday?
+1 Pazar ne oldu? | What happened on Sunday?
+1 Nasıldı? Bir duygu yaz. | How was it? Add a feeling.
+S Last weekend I went to Bursa with two friends from my course. We travelled by ferry and bus, and the journey took about three hours.
+S On Saturday we visited the old market and ate a famous local kebab. It was delicious, but it wasn't cheap! On Sunday it rained all morning, so we couldn't walk in the mountains. We sat in a café and played cards instead.
+S I was a little sad about the weather, but I laughed a lot. I would like to go back in spring.
+N Düzensiz fiiller doğru: went, took, ate, sat. | The irregular verbs are correct: went, took, ate, sat.
+N "But", "so" ve "instead" olayları birbirine bağlıyor. | "But", "so" and "instead" link the events.
+y the journey took three hours = yolculuk üç saat sürdü
+y all morning = bütün sabah
+y instead = onun yerine
+y I laughed a lot = çok güldüm
+y I would like to go back = tekrar gitmek isterim
+x I didn't went to the beach. => I didn't go to the beach. | **Didn't** geçmişi zaten taşır; fiil yalın kalır. | **Didn't** already shows the past, so the verb stays in its base form.
+x It was rainy, because of we stayed inside. => It was rainy, so we stayed inside. | "Bu yüzden" = **so**. | For a result, use **so**.
+z Bütün fiiller geçmiş zamanda mı? | Are all the verbs in the past?
+z Günlerden önce **on** kullandın mı (on Saturday)? | Did you use **on** before days (on Saturday)?
+
+@@ w_email | ge | A2 | Inviting a friend | Arkadaşını davet et | 40 | 12
+q Write a short email to a friend inviting them to do something this weekend. Say what, where, and when.
+h Arkadaşın tek okuyuşta anlasın: ne, nerede, ne zaman? | Your friend should understand it at once: what, where, when?
+1 Selamlaşma ve bir cümle hâl hatır. | Greeting and one friendly sentence.
+1 Teklif: Would you like to …? | The invitation: Would you like to …?
+1 Yer ve saat. | Place and time.
+1 Cevap iste. | Ask for an answer.
+S Hi Marta,
+S How are you? My exams are finally over! Would you like to go to the cinema with me on Saturday? There is a new comedy at the Star Cinema next to the station.
+S It starts at seven o'clock, so we could meet in front of the cinema at half past six. After the film we can have a pizza.
+S Does that work for you? Let me know by Friday, because I want to buy the tickets online.
+S See you soon,
+S Ayşe
+N Davet soru olarak yazılmış; arkadaş rahatça "hayır" diyebilir. | The invitation is a question, so the friend can easily say no.
+N Buluşma yeri ile film saati ayrı ayrı verilmiş. | The meeting time and the starting time are given separately.
+y Would you like to …? = … ister misin?
+y Does that work for you? = Sana uyar mı?
+y Let me know by Friday. = Cumaya kadar haber ver.
+y in front of = …in önünde
+y be over = bitmek
+x Do you want come to the cinema? => Do you want to come to the cinema? | **Want** ardından **to** gelir. | **Want** is followed by **to**.
+x We meet in Saturday at six. => Let's meet on Saturday at six. | Günler **on** alır; öneri için **Let's**. | Days take **on**, and a suggestion begins with **Let's**.
+z Ne, nerede, ne zaman: üçü de var mı? | What, where, when: are all three there?
+z Bir soruyla cevap istedin mi? | Did you ask for an answer with a question?
+
+@@ w_opinion | ge | B1 | City or countryside? | Şehir mi, kır mı? | 100 | 20
+q Some people prefer to live in a city; others prefer the countryside. Which do you prefer, and why?
+h Bir taraf seç, iki neden ver, her nedene bir örnek bağla. | Choose a side, give two reasons and attach an example to each.
+1 Tercihini söyle. | State your preference.
+1 Birinci neden ve örnek. | First reason and example.
+1 İkinci neden ve örnek. | Second reason and example.
+1 Karşı tarafın iyi yanı, sonra kapanış. | One good thing about the other side, then close.
+S I grew up in a village, but today I prefer to live in the city. The main reason is that there is always something to do. In my street alone, there are two cafés, a library and a small theatre. When I have a free evening, I can decide at the last minute. In the village, on the other hand, we had to drive for forty minutes to see a film.
+S The second reason is work. I would like to become a nurse, and the large hospitals are all in the city.
+S It is true that the countryside is quieter, and I still miss the smell of the garden after rain. However, I can visit my grandparents whenever I want fresh air. Overall, the city suits my life better at the moment, although I may change my mind when I am older.
+N Örnekler sayılabilir ve gözle görülür: iki kafe, kırk dakika yol. | The examples can be counted and seen: two cafés, a forty-minute drive.
+N "It is true that … However, …" karşı görüşe yer açıyor. | "It is true that … However, …" makes room for the other view.
+y the main reason is that = asıl nedeni şu ki
+y at the last minute = son dakikada
+y It is true that … = … olduğu doğru
+y whenever I want = ne zaman istersem
+y change my mind = fikrimi değiştirmek
+x I prefer live in a city. => I prefer living in a city. | **Prefer** ardından **-ing** ya da **to** gelir. | **Prefer** takes **-ing** or **to**.
+x City life is more better. => City life is better. | **Better** zaten karşılaştırmadır; *more* eklenmez. | **Better** is already a comparative, so do not add *more*.
+z Tercihin ilk cümlelerde belli mi? | Is your preference clear from the first sentences?
+z Her nedenin bir örneği var mı? | Does each reason have an example?
+
+@@ w_advdis | ge | B1 | Online learning: good and bad | Çevrim içi öğrenme: artı ve eksi | 110 | 20
+q What are the advantages and disadvantages of online learning?
+h Bir paragraf artılar, bir paragraf eksiler, bir cümle karar. | One paragraph for advantages, one for disadvantages, one sentence for your decision.
+1 Giriş cümlesi. | Opening sentence.
+1 Artılar: bir örnekle. | Advantages, with an example.
+1 Eksiler: ikisini sırala. | Disadvantages: name two.
+1 Kararın: kimin için iyi? | Your decision: who is it good for?
+S Online learning has become common, and it has both good and bad sides. One advantage is that you can study wherever you are. My brother, for example, works in a hotel and follows a computer course in the evenings. He saves the time that he would spend on the bus, and he can watch a lesson again if he has not understood it. Online courses are often cheaper as well.
+S However, there are also some disadvantages. First, it is difficult to stay motivated when nobody is waiting for you in a classroom. Many people start a course and never finish it. Second, you have less contact with other students, so it is harder to make friends or practise speaking.
+S In my view, online learning is a good choice for adults who can organise their own time. Younger students, however, still need a teacher and a classroom.
+N Paragraflar "One advantage is that …" ve "However, there are also …" ile ayrılıyor; okur nerede olduğunu biliyor. | "One advantage is that …" and "However, there are also …" separate the paragraphs, so the reader knows where they are.
+N Sonuç "ikisi de var" demekle kalmıyor, kimin için uygun olduğunu söylüyor. | The ending does not just say that both exist; it says who online learning suits.
+y One advantage is that … = Bir avantajı şudur: …
+y stay motivated = isteğini korumak
+y have less contact with = … ile daha az iletişim kurmak
+y as well = de, ayrıca
+y organise your own time = zamanını kendin düzenlemek
+x Online learning has many advantage. => Online learning has many advantages. | **Many** ardından çoğul gelir. | **Many** needs a plural noun.
+x It saves time. On the other hand, it is cheap. => It saves time. What is more, it is cheap. | **On the other hand** yalnız karşıtlık için; ekleme için **what is more**. | **On the other hand** is only for contrast; to add a point, use **what is more**.
+z Artıları ve eksileri ayrı paragraflara koydun mu? | Did you put advantages and disadvantages in separate paragraphs?
+z Sonunda bir karar verdin mi? | Did you reach a decision at the end?
+
+@@ ext_complaint | ge | B1 | Complaint: a damaged product | Şikâyet: hasarlı ürün | 120 | 20
+q Write a formal email to a company about a product that arrived damaged. Explain the problem and say what you want them to do.
+h Kızgınlık değil, bilgi: ne aldın, ne oldu, ne istiyorsun? | Information, not anger: what did you buy, what happened, what do you want?
+1 Konu satırı ve ilk cümle: hangi sipariş? | Subject line and first sentence: which order?
+1 Sorun: ne zaman geldi, ne kırıktı? | The problem: when did it arrive, what was broken?
+1 İstek: değişim mi, iade mi? | Your request: exchange or refund?
+1 Süre ver ve kibarca bitir. | Give a time limit and end politely.
+S Subject: Damaged desk lamp, order 48213
+S Dear Sir or Madam,
+S I am writing to complain about a desk lamp that I ordered from your website on 3 May. The parcel arrived yesterday, two days later than promised, and the lamp was damaged.
+S When I opened the box, I found that the glass shade was broken and that one screw was missing. There was nothing inside the box to protect the lamp, so I believe that it was damaged on the way. I have attached two photographs.
+S I would like you to send me a new lamp as soon as possible and to collect the broken one at your own expense. If you no longer have this model, I would prefer a full refund of 39 euros.
+S I look forward to hearing from you within the next ten days.
+S Yours faithfully,
+S Zeynep Arslan
+N Sipariş numarası konu satırında: görevli aramadan bulur. | The order number is in the subject line, so the clerk finds it at once.
+N İki çözüm sırayla verilmiş: önce değişim, olmazsa iade. | Two solutions are given in order: an exchange first, otherwise a refund.
+N "Dear Sir or Madam" ile "Yours faithfully" birlikte gider; ad biliniyorsa "Yours sincerely". | "Dear Sir or Madam" goes with "Yours faithfully"; if you know the name, use "Yours sincerely".
+y I am writing to complain about = … hakkında şikâyette bulunmak için yazıyorum
+y two days later than promised = söz verilenden iki gün geç
+y at your own expense = masrafı size ait olmak üzere
+y a full refund = tam para iadesi
+y I look forward to hearing from you = Cevabınızı bekliyorum
+x I look forward to hear from you. => I look forward to hearing from you. | Buradaki **to** edattır; ardından **-ing** gelir. | Here **to** is a preposition, so **-ing** follows.
+x The lamp was arrived broken. => The lamp arrived broken. | **Arrive** edilgen olmaz. | **Arrive** cannot be passive.
+z Sipariş numarası ve tarih var mı? | Are the order number and the date there?
+z Ne istediğin tek okuyuşta anlaşılıyor mu? | Is your request clear at first reading?
+z Kısaltmalardan (I'm, don't) kaçındın mı? | Did you avoid short forms (I'm, don't)?
+
+@@ wr_x2_email_friend | ge | B1 | A weekend at your house | Hafta sonu misafirliği | 100 | 20
+q Write an informal email to a friend inviting them to spend the weekend at your house. Suggest some activities and explain how to get there.
+h Samimi yaz ama yolu eksiksiz anlat. | Be friendly, but give complete directions.
+1 Sıcak bir giriş ve davet. | A warm opening and the invitation.
+1 Etkinlikler: iyi hava ve kötü hava için. | Activities: for good and bad weather.
+1 Yol tarifi: hangi tren, nerede inilecek? | Directions: which train, where to get off?
+1 Cevap iste ve kapat. | Ask for an answer and close.
+S Hi Jonas,
+S It was great to hear from you! Since you have a free weekend at last, why don't you come and stay with us? My parents would love to meet you, and we have a spare bed in my room.
+S On Saturday we could rent bikes and ride along the lake. If the weather is bad, there's a climbing hall nearby, and my dad has promised to teach us how to make his famous dumplings. On Sunday morning there's a flea market in the old town, so bring some cash!
+S Getting here is easy. Take the 5.15 train from the central station and get off at Lindau, which is the fourth stop. When you come out, you'll see a bakery on the left. I'll be waiting there with the car.
+S Let me know by Wednesday if you can make it.
+S Take care,
+S Defne
+N Kısaltmalar (don't, there's, I'll) burada doğru ton. | Short forms (don't, there's, I'll) give the right tone here.
+N Yol tarifi dört sırada: tren, durak, işaret, buluşma. | The directions have four steps: train, stop, landmark, meeting point.
+y why don't you …? = neden …mıyorsun? (öneri)
+y a spare bed = fazladan yatak
+y ride along the lake = göl boyunca bisiklete binmek
+y get off at = …de inmek
+y if you can make it = gelebilirsen
+x Why you don't come? => Why don't you come? | Soruda yardımcı fiil öne geçer. | In a question the auxiliary comes first.
+x I am waiting your answer. => I'm waiting for your answer. | **Wait** ardından **for** ister. | **Wait** needs **for**.
+z Yolu bilmeyen biri tarifinle gelebilir mi? | Could someone who does not know the way follow your directions?
+z En az iki etkinlik önerdin mi? | Did you suggest at least two activities?
+
+@@ wr_x2_describe_place | ge | B1 | Your favourite place | En sevdiğin yer | 100 | 20
+q Describe your favourite place in your town or city. Explain what it looks like and why you like it.
+h Okur orayı gözünde canlandırsın: ne görülüyor, ne duyuluyor? | Help the reader to see it: what can you see and hear?
+1 Neresi ve nasıl gidiliyor? | Where is it, and how do you get there?
+1 Ne görülüyor? En az üç ayrıntı. | What can you see? At least three details.
+1 Neden seviyorsun? | Why do you like it?
+S My favourite place in Izmir is a small tea garden on a hill above the old bazaar. You reach it by climbing a narrow staircase between two shops, and most tourists walk past without noticing it.
+S There are about ten wooden tables under a huge plane tree. In summer its leaves keep the whole garden cool, and in autumn they fall into your tea. From the wall at the end you can see the bay, the ferries and, on a clear day, the mountains on the other side. The owner, an old man with a white moustache, remembers what everybody drinks.
+S I like it because it is quiet, although it is only two minutes from one of the busiest streets in the city. I go there when I have to make a decision. Somehow, things always look simpler from up there.
+N "Beautiful" ve "nice" yok; onların yerine görülen şeyler var. | There is no "beautiful" or "nice"; there are things that you can see.
+N Neden bölümü yerin kendisiyle bağlantılı: sessizlik ve yükseklik. | The reason is linked to the place itself: the quiet and the height.
+y walk past without noticing = fark etmeden yanından geçmek
+y keep … cool = serin tutmak
+y on a clear day = hava açıkken
+y make a decision = karar vermek
+y from up there = oradan, yukarıdan bakınca
+x There have ten tables. => There are ten tables. | "Var" = **there is / there are**, *have* değil. | For existence use **there is / there are**, not *have*.
+x It is a place which I go there often. => It is a place where I often go. | **Where** kullanınca *there* tekrarlanmaz. | With **where**, do not repeat *there*.
+z "Beautiful" ya da "nice" yerine bir ayrıntı koyabildin mi? | Could you replace "beautiful" or "nice" with a detail?
+z Neden sevdiğini yerin bir özelliğine bağladın mı? | Did you link your reason to a feature of the place?
+
+@@ wr_x2_short_story | ge | B1 | A story: something was wrong | Öykü: bir terslik vardı | 120 | 25
+q Write a short story that begins with this sentence: 'When I opened the door, I knew something was wrong.'
+h Bir soru uyandır, bekletip cevapla. | Raise a question, make the reader wait, then answer it.
+1 İlk cümle ve bir ipucu. | The first sentence and a clue.
+1 Gerilim: ne gördün, ne duydun? | Tension: what did you see and hear?
+1 Dönüm noktası: gerçek ne? | The turn: what is the truth?
+1 Son: kısa bir gülümseme ya da ürperti. | The end: a small smile or a shiver.
+S When I opened the door, I knew something was wrong. The flat was dark and quiet, but I could hear water running in the kitchen. I had turned everything off that morning; I was sure of it.
+S I took my umbrella and walked slowly down the hall. There were wet footprints on the floor, but they were far too small for a thief. I held my breath and pushed the kitchen door.
+S In the sink stood a large grey cat. It had somehow opened the tap and was drinking, as calmly as if it paid the rent. Behind it, the window was wide open.
+S I laughed so loudly that my neighbour came to see what had happened. 'Ah,' she said, 'you've met Boris. He visited the last tenant every evening.'
+S That was two years ago. Since then I have never closed that window completely, and there is always a bowl of fresh water beside it.
+N Üç geçmiş zaman üç iş yapıyor: opened (olay), was drinking (o anda süren), had turned off (daha önce). | Three past tenses do three jobs: opened (event), was drinking (in progress), had turned off (earlier).
+N Kısa ipuçları merakı artırıyor: su sesi, ıslak izler, açık pencere. | Small clues build curiosity: running water, wet footprints, an open window.
+N Son, baştaki soruya cevap veriyor. | The ending answers the question raised at the start.
+y I could hear water running = su sesi duyuyordum
+y far too small = fazlasıyla küçük
+y hold your breath = nefesini tutmak
+y as calmly as if it paid the rent = sanki kirayı o ödüyormuş gibi sakin
+y wide open = ardına kadar açık
+x I have turned the tap off that morning. => I had turned the tap off that morning. | Öyküdeki olaydan **önce** olan şey past perfect ister. | Something that happened **before** the story needs the past perfect.
+x She said me that the cat was called Boris. => She told me that the cat was called Boris. | **Tell** + kişi; **say** ardından kişi doğrudan gelmez. | **Tell** takes a person directly; **say** does not.
+z Verilen cümleyle başladın mı? | Did you begin with the given sentence?
+z Daha önce olan şeyler için **had** kullandın mı? | Did you use **had** for things that happened earlier?
+
+@@ wr_x5_thankyou_email | ge | B1 | A thank-you email | Teşekkür e-postası | 80 | 15
+q A friend helped you move into your new flat last weekend. Write a short email to thank them and invite them for dinner.
+h Neye teşekkür ettiğini göster: tek bir anı yeter. | Show what you are thankful for: one memory is enough.
+1 Teşekkür ve somut bir anı. | Thanks and one concrete memory.
+1 Evden bir haber. | Some news about the flat.
+1 Yemek daveti: gün ve yemek. | The invitation: a day and a dish.
+S Hi Paula,
+S I just wanted to say thank you for last Saturday. I still can't believe that you carried my bookcase up four floors! Without you, I would probably be sleeping between boxes.
+S The flat is beginning to look like a home. The curtains are up, the kitchen works, and the plant you gave me has already got a new leaf.
+S I'd love to cook for you as soon as possible. Are you free next Friday evening? I'm planning to make lasagne, and you can finally see the place without dust. Just tell me if there is anything you don't eat.
+S Thanks again. You're a real friend.
+S Selim
+N "Carried my bookcase up four floors" genel bir teşekkürden daha içten. | "Carried my bookcase up four floors" sounds warmer than a general thank-you.
+N Davet gün ve yemekle geliyor; cevaplaması kolay. | The invitation includes a day and a dish, so it is easy to answer.
+y I just wanted to say = yalnız şunu söylemek istedim
+y Without you, I would … = Sen olmasaydın …rdım
+y be beginning to look like = …e benzemeye başlamak
+y I'd love to = …yı çok isterim
+x Thank you for help me. => Thank you for helping me. | **For** ardından **-ing**. | **For** is followed by **-ing**.
+x I invite you to a dinner in Friday. => I'd like to invite you to dinner on Friday. | Kibar davet **I'd like to** ile; günler **on** alır. | A polite invitation uses **I'd like to**, and days take **on**.
+z Teşekkürün somut bir yardıma mı? | Do you thank your friend for something specific?
+z Davette gün var mı? | Does the invitation include a day?
+
+@@ wr_x5_apology_letter | ge | B1 | Saying sorry | Özür mektubu | 100 | 20
+q You missed your friend's birthday party. Write a letter to apologise, explain why you could not come, and suggest meeting soon.
+h Önce özür, sonra neden, sonra telafi. Bahane sıralama. | First the apology, then the reason, then a way to make up for it. Do not list excuses.
+1 Özür dile ve üzüldüğünü göster. | Apologise and show that you mean it.
+1 Ne olduğunu anlat. | Explain what happened.
+1 Aramadığın için hatayı üstlen. | Take responsibility for not calling.
+1 Telafi öner. | Suggest a way to make up for it.
+S Dear Nora,
+S I'm so sorry that I missed your party on Saturday. I had been looking forward to it for weeks, and your present is still on my desk.
+S On Friday night my little brother fell off his bike and hurt his arm. My parents were away, so I spent most of Saturday with him at the hospital. When we finally got home, it was after eleven. I should have called you, but my phone had no battery and, to be honest, I was too tired to think.
+S I'd really like to make it up to you. Could we meet next weekend? There's a new cake shop near the river, and everything is on me, of course.
+S I hope that you had a wonderful evening and that you can forgive me.
+S Lots of love,
+S İrem
+N "I should have called you" hatayı kabul ediyor; özrü inandırıcı yapan bu cümledir. | "I should have called you" admits the mistake, and that is what makes the apology believable.
+N Neden kısa ve olay sırasıyla anlatılmış. | The reason is short and in order of time.
+y I had been looking forward to it = …i iple çekiyordum
+y I should have called you = seni aramalıydım
+y to be honest = açıkçası
+y make it up to you = bunu telafi etmek
+y everything is on me = hepsi benden
+x I should called you. => I should have called you. | Geçmişteki pişmanlık: **should have** + üçüncü hâl. | A regret about the past needs **should have** + past participle.
+x I couldn't came to your party. => I couldn't come to your party. | **Couldn't** ardından yalın fiil. | **Couldn't** is followed by the base form.
+z Özrün ilk cümlede mi? | Is the apology in the first sentence?
+z Bir telafi önerdin mi? | Did you suggest a way to make up for it?
+
+@@ wr_x5_event_announcement | ge | B1 | Announcement: a book sale | Duyuru: kitap satışı | 80 | 15
+q Your class is organising a charity book sale at school. Write a short announcement to inform other students about it.
+h Koridordan geçen biri on saniyede anlasın. | Somebody walking past should understand it in ten seconds.
+1 Dikkat çeken kısa bir başlık. | A short title that catches the eye.
+1 Ne, ne zaman, nerede, kaça? | What, when, where, how much?
+1 Nasıl katkı verilir, para nereye gidiyor? | How can people help, and where does the money go?
+1 İletişim. | A contact.
+S Old books, new readers!
+S Do you have books at home that nobody reads any more? Class 11B is organising a charity book sale, and we need your help.
+S - When: Thursday 14 March, 12.00 to 15.30
+S - Where: the main hall, next to the canteen
+S - Prices: from one to five euros
+S You can bring your old books to room 204 every morning next week. Novels, comics, dictionaries and travel guides are all welcome, as long as the pages are complete.
+S All the money will go to the children's ward of the city hospital, where a new reading room is being built. There will also be home-made cakes. Come hungry and leave with a story!
+S Questions? Talk to Mina in class 11B.
+N Zaman, yer ve fiyat alt alta: okunmadan görülüyor. | Time, place and price are listed, so they can be seen at a glance.
+N Soru cümlesiyle başlayıp okura sesleniyor. | It opens with a question and speaks to the reader.
+y be organising = düzenliyor olmak
+y as long as = …dığı sürece, yeter ki
+y all the money will go to = bütün gelir …e gidecek
+y home-made cakes = ev yapımı kekler
+x The sale will be in Thursday. => The sale will be on Thursday. | Günler **on** alır. | Days take **on**.
+x Everyone are welcome. => Everyone is welcome. | **Everyone** tekildir. | **Everyone** is singular.
+z Gün, saat ve yer ilk bakışta bulunuyor mu? | Can the day, time and place be found at a glance?
+z Paranın nereye gideceğini söyledin mi? | Did you say where the money will go?
+
+@@ wr_x5_advice_email | ge | B1 | Advice for a visitor | Ziyaretçiye öneriler | 100 | 20
+q A friend from abroad is going to visit your city for three days and asks what to do. Write an email giving advice.
+h Her gün için bir iki seçim; bütün şehri sıralama. | One or two choices for each day; do not list the whole city.
+1 Sıcak bir giriş. | A warm opening.
+1 Gün gün öneriler ve nedenleri. | Suggestions day by day, with reasons.
+1 Bir uyarı. | One warning.
+1 Kapanış. | Closing.
+S Hi Luca,
+S I can't wait to see you in Istanbul! Three days aren't much, so here is what I would do.
+S On the first day, stay in the old town. You should visit Hagia Sophia early in the morning, before the groups arrive. The Basilica Cistern is just across the road, and it's pleasantly cool when it's hot outside.
+S On the second day, take a ferry to Kadıköy. It costs very little, and the view is better than on any tour. If I were you, I'd have lunch at the market and walk along the sea in the afternoon. Keep the last day free for whatever you liked best.
+S One more thing: don't take a taxi during the rush hour. The tram is much faster. And bring comfortable shoes, because the city is full of hills!
+S Write to me if you need anything.
+S Best,
+S Mert
+N Öneri kalıpları değişiyor: You should …, If I were you, I'd …, Don't …, emir kipi. | The ways of giving advice vary: You should …, If I were you, I'd …, Don't …, the imperative.
+N Her önerinin bir nedeni var: kalabalık gelmeden, serin, ucuz, hızlı. | Every suggestion has a reason: before the crowds, cool, cheap, faster.
+y I can't wait to = …i iple çekiyorum
+y If I were you, I'd … = Yerinde olsam …rdım
+y the rush hour = trafiğin en yoğun saati
+y be full of = …le dolu olmak
+y whatever you liked best = en çok neyi sevdiysen
+x I advice you to visit the market. => I advise you to visit the market. | Fiil **advise** (s), isim **advice** (c). | The verb is **advise**; **advice** is the noun.
+x You should to take the ferry. => You should take the ferry. | **Should** ardından *to* gelmez. | There is no *to* after **should**.
+z Üç günün üçü için de bir önerin var mı? | Is there a suggestion for each of the three days?
+z Önerilerine neden ekledin mi? | Did you give reasons for your suggestions?
+
+@@ wr_x2_cover_letter | ge | B2 | A cover letter for an internship | Staj başvuru mektubu | 180 | 30
+q Write a formal cover letter applying for a summer internship at an international company. Explain your skills and why you would be a suitable candidate.
+h Sıfat sıralama; yaptığın bir işi ve sonucunu anlat. | Do not list adjectives; describe something you did and what came of it.
+1 Hangi ilana, neden başvuruyorsun? | Which position, and why?
+1 Bir başarı: durum, yaptığın, sonuç. | One achievement: situation, action, result.
+1 Beceriler: dil, program, çalışma. | Skills: languages, software, work.
+1 Uygun olduğun tarihler ve kapanış. | Your dates and a closing.
+S Dear Ms. Lindgren,
+S I am writing to apply for the summer internship in your marketing department, which was advertised on your website. I am a third-year student of economics, and I am particularly interested in the way your company introduces its products in new countries.
+S Last year I was responsible for the social media accounts of our student theatre. When I took over, our performances were half empty. I interviewed thirty visitors, found out that most of them had heard about us from friends, and started a campaign in which every ticket included a second one at half price. By the end of the season, four of our six evenings were sold out. This experience taught me to begin with questions rather than with slogans.
+S I speak Turkish and English fluently and have a good knowledge of German. I am used to working with spreadsheets, and I learn new programs quickly. Since I have also worked as a waiter for two summers, I know how to stay friendly when everything happens at once.
+S I would welcome the opportunity to contribute to your team and to learn from it. I am available from 15 June to 15 September and would be glad to come for an interview. My CV is attached.
+S Thank you for your time and consideration.
+S Yours sincerely,
+S Baran Yıldız
+N "Hard-working, dynamic, punctual" yok. Yerine bir öykü var: yarı boş salon → otuz görüşme → dolu salon. | There is no "hard-working, dynamic, punctual". There is a story instead: half-empty hall → thirty interviews → full hall.
+N Garsonluk bile bir beceri olarak sunulmuş. | Even the job as a waiter is presented as a skill.
+N Kişi adı bilindiği için "Yours sincerely". | "Yours sincerely" is right because the name is known.
+y apply for = …e başvurmak
+y be responsible for = …den sorumlu olmak
+y take over = devralmak
+y be sold out = biletleri tükenmiş olmak
+y be used to working with = … ile çalışmaya alışkın olmak
+y I would welcome the opportunity to = … fırsatı bulmaktan memnuniyet duyarım
+x I am interested with marketing. => I am interested in marketing. | **Interested in**. | The preposition is **in**: **interested in**.
+x I have graduated from university last year. => I graduated from university last year. | **Last year** bitmiş zaman: past simple. | **Last year** is finished time, so use the past simple.
+x I am a hard-working and successful person. => I doubled the number of visitors to our student theatre. | Bunu herkes yazar; kanıtı yaz. | Everybody writes this; give the evidence instead.
+z Bir becerini yaptığın bir işle kanıtladın mı? | Did you prove one skill with something you did?
+z Neden bu şirket sorusuna cevap verdin mi? | Did you answer the question "why this company"?
+z Kısaltma ve günlük sözlerden kaçındın mı? | Did you avoid short forms and casual words?
+
+@@ wr_x2_review | ge | B2 | A review | Film ya da restoran incelemesi | 150 | 25
+q Write a review of a film you have seen recently or a restaurant you have visited. Describe it and say whether you would recommend it.
+h Okur para ve zaman harcayacak: iyi yanını da kötü yanını da söyle. | The reader will spend time and money, so mention both strengths and weaknesses.
+1 Başlık ve ilk izlenim. | Title and first impression.
+1 Ayrıntılar: iyi olan. | Details: what was good.
+1 Ayrıntılar: kusur. | Details: a weakness.
+1 Kime önerirsin, kime önermezsin? | Who would you recommend it to, and who not?
+S The Blue Door: worth the queue?
+S From the outside, the Blue Door looks like somebody's living room, and inside it feels like one too. There are only seven tables, and you may have to wait for half an hour, because the owners do not take bookings.
+S The menu fits on a small blackboard and changes every week. I started with a lentil soup that tasted of lemon and smoke, followed by sea bass with fennel. The fish was perfectly cooked, crisp on the outside and tender inside. My friend was less lucky. Her mushroom pie was tasty but almost cold in the middle, although the waiter replaced it at once and without any discussion.
+S The prices are reasonable for this part of town: two main courses, a dessert and drinks came to 48 euros. The only real weakness is the noise. When all the tables are full, you have to lean forward to hear each other.
+S I would recommend the Blue Door to anyone who enjoys honest food and doesn't mind a bit of chaos. For a romantic evening or a business dinner, however, I would look elsewhere.
+N "Delicious" demeden tadı anlatıyor: lemon and smoke, crisp, tender. | It describes the taste without saying "delicious": lemon and smoke, crisp, tender.
+N Öneri koşullu: kime uygun, kime değil. | The recommendation has conditions: who it suits and who it does not.
+y take bookings = rezervasyon almak
+y taste of = … tadında olmak
+y crisp on the outside and tender inside = dışı çıtır, içi yumuşak
+y come to 48 euros = 48 avro tutmak
+y I would look elsewhere = başka yere bakardım
+x The foods were very delicious. => The food was delicious. | **Food** burada sayılamaz; **delicious** zaten güçlüdür, *very* almaz. | **Food** is uncountable here, and **delicious** is already strong, so it does not take *very*.
+x The film was boring, so I was boring too. => The film was boring, so I was bored too. | Hissettiren **-ing**, hisseden **-ed**. | **-ing** describes the cause and **-ed** the person who feels it.
+z En az bir kusur yazdın mı? | Did you mention at least one weakness?
+z Kime önerdiğini söyledin mi? | Did you say who you would recommend it to?
+
+@@ wr_x2_opinion_socialmedia | ge | B2 | Does social media bring us closer? | Sosyal medya yakınlaştırır mı? | 150 | 25
+q Some people think social media brings people closer together, while others believe it makes us more isolated. What is your opinion?
+h "Duruma göre değişir" diyeceksen, neye göre değiştiğini söyle. | If you want to say "it depends", say on what.
+1 Tez: neye bağlı? | Thesis: what does it depend on?
+1 Yakınlaştırdığı durum, örnekle. | When it brings people closer, with an example.
+1 Uzaklaştırdığı durum, örnekle. | When it isolates them, with an example.
+1 Pratik bir ölçüt. | A practical test.
+S Whether social media unites or isolates us depends, in my opinion, on what we use it for.
+S When it prepares or continues real contact, it clearly brings people closer. My grandmother learned to use a messaging app at the age of seventy-four, and she now sees photos of her great-grandchildren on the day they are taken. A friend who moved to Canada found her first flatmates, and later her football team, through a group for newcomers. In both cases, a screen led to a person.
+S The effect is different when it replaces contact. It is easy to spend an evening scrolling through the holidays of people we hardly know and to go to bed with the feeling that everyone else is having more fun. We have seen hundreds of faces, but nobody has seen ours.
+S For this reason, I do not think that deleting every app is the answer. A simple test is more useful: after half an hour online, have I arranged, shared or learned something with somebody? If so, the time was social. If not, it was only media.
+N "Prepares or continues" / "replaces" ayrımı "duruma göre" cevabını gerçek bir teze dönüştürüyor. | The contrast between "prepares or continues" and "replaces" turns "it depends" into a real thesis.
+N Son iki kısa cümle, kelime oyunuyla akılda kalıyor. | The last two short sentences stay in the mind because of the play on words.
+y depend on = …e bağlı olmak
+y at the age of = … yaşında
+y lead to = …e yol açmak, …e götürmek
+y scroll through = (ekranda) kaydırıp bakmak
+y hardly know = pek tanımamak
+y If so, … If not, … = Öyleyse … Değilse …
+x It effects our relationships. => It affects our relationships. | Fiil **affect**. | The verb is **affect**.
+x People spend much time to look at photos. => People spend a lot of time looking at photos. | **Spend time** + **-ing**. | **Spend time** is followed by **-ing**.
+z Tezin "ikisi de" demekten fazlasını söylüyor mu? | Does your thesis say more than "both"?
+z Her duruma bir örnek verdin mi? | Did you give an example for each case?
+
+@@ wr_x5_blog_post | ge | B2 | A blog post about a hobby | Bir hobi üzerine blog yazısı | 150 | 25
+q Write a blog post about a hobby that has changed your life, explaining what it is and why you recommend it to others.
+h Bir olayla başla, bir şey öğret, okura soruyla bitir. | Begin with an event, teach something, and end with a question to the reader.
+1 Merak uyandıran başlık. | A title that makes people curious.
+1 Nasıl başladı? | How did it begin?
+1 Sende neyi değiştirdi? | What has it changed in you?
+1 Başlamak isteyene öneri ve soru. | Advice for beginners and a question.
+S How a box of broken clocks slowed me down
+S Three years ago I inherited a cardboard box from my uncle. There were eleven clocks in it, and not one of them worked. I nearly threw it away. Instead, I watched a video, bought a set of tiny screwdrivers and ruined the first clock completely. The second one started ticking at two in the morning, and I woke up the whole house to tell them.
+S Repairing clocks has changed the way I deal with problems. A clock doesn't care how much of a hurry you are in. If you force a part, it breaks. If you stop, make a drawing and look again, the solution is usually a grain of dust. These days I do the same with difficult emails: I leave them for an hour and come back with fresh eyes.
+S You don't need much to begin. Buy an old alarm clock at a flea market for the price of a coffee, clear a table and take photos of every step. Expect to fail at first.
+S What about you? Is there something broken in your cupboard that deserves a second chance? Tell me in the comments!
+N Hobi soyut övülmüyor; tek bir ders çıkarılıyor: acele etme. | The hobby is not praised in general; one lesson is drawn from it: do not hurry.
+N Okura "you" diye sesleniyor, kısaltmalar doğal. | It speaks to the reader as "you", and short forms sound natural.
+y not one of them worked = hiçbiri çalışmıyordu
+y deal with problems = sorunlarla baş etmek
+y be in a hurry = acelesi olmak
+y with fresh eyes = taze bir gözle
+y for the price of a coffee = bir kahve parasına
+y deserve a second chance = ikinci bir şansı hak etmek
+x I have this hobby since three years. => I have had this hobby for three years. | Hâlâ süren: present perfect; süre: **for**. | It still continues, so use the present perfect, with **for** for the length of time.
+x I suggest you to try it. => I suggest that you try it. | **Suggest** + kişi + *to* kurulmaz. | **Suggest** is not followed by a person + *to*.
+z Başlığın merak uyandırıyor mu? | Does your title make people curious?
+z Hobinin sende neyi değiştirdiğini bir örnekle gösterdin mi? | Did you show with an example what the hobby has changed?
+
+@@ wr_x5_formal_report | ge | C1 | A formal report: the staff canteen | Resmî rapor: personel yemekhanesi | 200 | 35
+q Your manager has asked you to assess the staff canteen and suggest improvements. Write a formal report with findings and recommendations.
+h Başlıklar, bulgular, öneriler: yöneticinin yalnız başlıklara bakarak bile ne yapılacağını anlaması gerekir. | Headings, findings, recommendations: a manager should see what to do from the headings alone.
+1 Giriş: amaç ve yöntem. | Introduction: aim and method.
+1 Bulgular: başlık başlık, olumlu ve olumsuz. | Findings: by heading, positive and negative.
+1 Öneriler: bulgulara dayanan, uygulanabilir. | Recommendations: practical and based on the findings.
+1 Sonuç. | Conclusion.
+S # Report on the staff canteen
+S The aim of this report is to assess the staff canteen and to recommend improvements. It is based on a questionnaire completed by 86 employees and on three visits at different times of day.
+S # Findings
+S The food is generally regarded as good value. Nearly three quarters of those who replied were satisfied with the prices, and the soups were praised repeatedly. However, the choice for vegetarians is limited to a single dish, which is often sold out by half past twelve.
+S Queues were the most frequent complaint. Between 12.15 and 12.45, employees wait for up to eighteen minutes, since only one of the two tills is open. Outside this period there is hardly any queue at all.
+S Several employees described the room as dark and noisy, and a third of them prefer to eat at their desks.
+S # Recommendations
+S In the light of these findings, the following steps are recommended:
+S - The second till should be opened between 12.00 and 13.00.
+S - At least two vegetarian dishes should be offered every day.
+S - Departments should be encouraged to take their breaks at different times.
+S - Panels that absorb sound should be considered when the room is next painted.
+S # Conclusion
+S The canteen is valued for its prices and its cooking. Most of its weaknesses are a matter of organisation and could be removed at little cost. The first three measures could be introduced immediately.
+N Her öneri bir bulguya dayanıyor: kuyruk → ikinci kasa; tek vejetaryen yemek → en az iki. | Every recommendation rests on a finding: queues → second till; one vegetarian dish → at least two.
+N Kişisel "I think" yok; edilgen ve "should be" raporu tarafsız tutuyor. | There is no "I think"; the passive and "should be" keep the report neutral.
+N Ölçülü dil: generally, nearly, several, up to. | The language is measured: generally, nearly, several, up to.
+y The aim of this report is to = Bu raporun amacı …
+y be based on = …e dayanmak
+y be regarded as good value = fiyatına değer bulunmak
+y in the light of these findings = bu bulgular ışığında
+y a matter of organisation = bir düzenleme meselesi
+y at little cost = az masrafla
+x I think you must open second till. => The second till should be opened between 12.00 and 13.00. | Raporda *I think* ve *must* yerine edilgen **should be**. | In a report, use the passive with **should be** instead of *I think* and *must*.
+x The most of employees are satisfied. => Most employees are satisfied. | **Most** + isim; ya da **most of the** + isim. | Say **most** + noun or **most of the** + noun.
+x According to the questionnaire says, … => According to the questionnaire, … | **According to** ardından yalnız isim gelir, fiil gelmez. | **According to** is followed by a noun only, not by a verb.
+z Her önerinin dayandığı bir bulgu var mı? | Does every recommendation rest on a finding?
+z Başlık kullandın mı? | Did you use headings?
+z "I think" yerine tarafsız kalıplar mı seçtin? | Did you choose neutral phrases instead of "I think"?

@@ -1,0 +1,368 @@
+// TOEFL iBT (21 Ocak 2026 sonrası biçim): Listen and Choose a Response ve Build a Sentence.
+// "a ses | cümle" satırı duyulan sözdür; öğrenci cevaplayana kadar yazısını görmez. Ses, cihazın kendi sesidir.
+
+@@ toefl-cevap-01 | TOEFL | cevap | B1 | genel | TOEFL iBT 2026
+h Sorulan soruyu duy: who, how often, when | Catch the question word: who, how often, when
+? mcq konusan |
+a f1 | Who's giving the talk this afternoon?
+* Someone from the history department.
+- It's about old maps. | "Ne hakkında?" sorusunun cevabı. | This answers "What is it about?"
+- In the main hall, I think. | "Nerede?" sorusunun cevabı. | This answers "Where is it?"
+- About forty minutes. | "Ne kadar sürecek?" sorusunun cevabı. | This answers "How long is it?"
+e Soru **Who** ile başlıyor: bir kişi ya da kişiyi tanıtan bir söz gerekir. Öteki üç şık da aynı konuşmayla ilgili ama başka soruların cevabı.
+n The question begins with **Who**, so the answer has to name or describe a person. The other three are about the same talk but answer different questions.
+i İlk kelimeyi yakala: kim, nerede, ne zaman? | Catch the first word: who, where, when?
+? mcq konusan |
+a m1 | How often does the bus to campus run?
+* Every fifteen minutes in the mornings.
+- About fifteen minutes by car. | Süre bildiriyor: "How long does it take?" sorusunun cevabı. | This is a length of time: it answers "How long does it take?"
+- It runs on electricity. | **Run** burada "çalışmak" anlamında kullanılmış; soru seferleri soruyor. | Here **run** means "work"; the question is about how often the bus goes.
+- I usually go running in the evenings. | **Run** kelimesine takılmış: koşmak. | This picks up **run** in the sense of sport.
+e **How often** sıklık sorar: every fifteen minutes. **How long** ile karışırsa ikinci şık doğru gibi görünür; iki soru kelimesini kulağında ayır.
+n **How often** asks about frequency: every fifteen minutes. If you confuse it with **how long**, the second option sounds right.
+? mcq konusan |
+a m2 | Don't you have a class now?
+* It was moved to tomorrow.
+- Yes, it's a very big classroom. | Sınıfın büyüklüğü sorulmuyor; **class** ile **classroom** benzer duyulur. | Nobody asked about the room; **class** and **classroom** only sound alike.
+- No, I've never been there. | Bir yere gidip gitmediği sorulmuyor. | The question is not about visiting a place.
+- She's in my class too. | Dersi soruyor, bir kişiyi değil. | The question is about a lesson, not about a person.
+e **Don't you …?** şaşkınlık bildirir: "Senin şimdi dersin yok mu?" Uygun karşılık neden derste olmadığını açıklar: ders yarına alınmış.
+n **Don't you …?** shows surprise: the speaker thought that there was a class. A fitting reply explains why the person is free: the class was moved.
+? mcq konusan |
+a f1 | I can't find my student ID anywhere.
+* Did you check your other jacket?
+- Yes, I'm a student here too. | Soru öğrenci olup olmadığı değil; kimliğin kaybolduğu söyleniyor. | The speaker is not asking whether you are a student.
+- It's a very good photo of you. | Kimlik ortada yok; fotoğrafına bakılamaz. | The card is missing, so nobody can look at the photo.
+- I found the exam quite easy. | **Find** burada "bulmak" değil "öyle görmek" anlamında; konu da farklı. | Here **find** means "think", and the topic is different.
+e Bu bir soru değil, bir sorun. TOEFL'da konuşan yakınıyorsa uygun karşılık çoğu zaman öneri ya da yardım sorusudur.
+n This is not a question but a problem. When the speaker complains, the best reply is often a suggestion or an offer of help.
+? mcq konusan |
+a m1 | Are you going to eat the rest of that sandwich?
+* No, go ahead. I'm full.
+- You're right, I need some rest. | **Rest** burada "dinlenme"; soruda "kalan kısım". | Here **rest** means "relaxation"; in the question it means "what is left".
+- It was cheese and tomato. | Sandviçin içinde ne olduğu sorulmuyor. | Nobody asked what was in it.
+- Yes, I ate there yesterday. | **There** bir yeri gösterir; ortada bir yer yok. | **There** refers to a place, but no place was mentioned.
+e "Kalanını yiyecek misin?" çoğu zaman kibar bir ricadır: "Yemeyeceksen ben alabilir miyim?" **Go ahead** = buyur, al.
+n This question is often a polite request: "If you don't want it, can I have it?" **Go ahead** gives permission.
+? mcq konusan |
+a m2 | Shall we take the stairs or wait for the elevator?
+* Let's walk. It's only two floors.
+- Yes, I'd love to. | İki seçenekli soruya "evet" denmez; hangisi olduğunu söylemek gerekir. | You cannot answer a choice question with "yes"; you have to choose.
+- I waited for almost an hour. | Geçmişteki bir bekleyişi anlatıyor; öneriye karşılık vermiyor. | This describes waiting in the past and does not respond to the suggestion.
+- The stairs were cleaned this morning. | Merdivenle ilgili ama seçim yapmıyor. | It is about the stairs, but it does not choose.
+e **A or B?** sorusu seçim ister. "Let's walk" merdiveni seçiyor ve nedenini de ekliyor.
+n An **A or B?** question asks for a choice. "Let's walk" chooses the stairs and gives a reason.
+? mcq konusan |
+a f1 | You look tired today.
+* I was up late finishing my essay.
+- No, I don't wear a tie. | **Tired** ile **tie** benzer duyulur. | **Tired** and **tie** only sound similar.
+- Thanks, it's new. | İltifata verilen cevap; burada iltifat yok. | This is a reply to a compliment, and this is not one.
+- I look for it every day. | **Look** "görünmek" anlamında; şıkta **look for** "aramak". | In the sentence **look** means "seem"; **look for** means "search".
+e Söz bir gözlem: "Yorgun görünüyorsun." Doğal karşılık nedenini açıklamaktır. **Be up late** = geç saate kadar uyumamak.
+n The sentence is an observation, and the natural reply gives a reason. **Be up late** means not to go to bed until late.
+? mcq konusan |
+a m1 | When did you last speak to your adviser?
+* Just before the spring break.
+- It lasted about half an hour. | **Last** burada fiil: sürmek. Soruda "en son" demek. | Here **last** is a verb meaning "continue"; in the question it means "most recently".
+- She's in room twelve. | "Nerede?" sorusunun cevabı. | This answers "Where is she?"
+- Next Monday at ten. | Soru geçmişi soruyor (did); bu bir randevu, gelecekte. | The question is about the past (did); this is a future appointment.
+e **When did you last …?** geçmişte bir an ister. **Did** kelimesini duyarsan gelecek zamanlı şıkkı eleyebilirsin.
+n **When did you last …?** asks for a moment in the past. If you hear **did**, you can rule out the option about the future.
+i Yardımcı fiil hangi zamanı gösteriyor? | Which time does the auxiliary verb point to?
+
+@@ toefl-cevap-02 | TOEFL | cevap | B2 | genel | TOEFL iBT 2026
+h Dolaylı karşılıklar: evet ya da hayır demeden cevaplamak | Indirect replies: answering without yes or no
+? mcq konusan |
+a m2 | Did Professor Lin say anything about the final exam?
+* Only that it won't include the first unit.
+- Yes, I'm finally finished. | **Final** ile **finally** benzer duyulur. | **Final** and **finally** only sound alike.
+- She didn't say hello to me. | Profesörün selamı değil, sınav hakkında söylediği soruluyor. | The question is about the exam, not about a greeting.
+- It's her first year at this college. | Profesörle ilgili ama sınavla ilgili değil. | It is about the professor but not about the exam.
+e **Only that …** "yalnızca şunu söyledi" demektir ve cümlenin başındaki "Evet, bir şey söyledi" bölümünü atlar. Konuşma dilinde cevap çoğu zaman böyle kısalır.
+n **Only that …** means "Yes, but only this": the first part is left out. Spoken answers are often shortened in this way.
+? mcq konusan |
+a f1 | I thought you were going home for the weekend.
+* I was, but the trains are on strike.
+- Yes, I went there on foot. | Hafta sonu gidilmiş gibi anlatıyor; oysa hâlâ burada. | This describes a trip that already took place, but the person is still here.
+- It's a small house with a garden. | Evin nasıl olduğu sorulmuyor. | Nobody asked what the house is like.
+- I'll think about it. | **Thought** kelimesine takılmış; ortada düşünülecek bir teklif yok. | This picks up **thought**, but there is no offer to think about.
+e **I thought you were …** "Gidiyordun sanıyordum, neden buradasın?" demektir. **I was, but …** planın değiştiğini açıklar.
+n **I thought you were …** really asks, "Why are you still here?" **I was, but …** explains what changed the plan.
+d gr_x6_future_in_past
+? mcq konusan |
+a m1 | This is the third time the projector has stopped working.
+* Maybe it's time to ask for a new one.
+- It's a quarter past three. | **Time** ve **third** kelimeleri saat gibi duyulabilir. | **Time** and **third** may make you think of a clock.
+- The project is due next week. | **Projector** ile **project** benzer duyulur. | **Projector** and **project** only sound alike.
+- I stopped by on Monday. | **Stop by** uğramak demek; alet hakkında bir şey söylemiyor. | **Stop by** means "visit" and says nothing about the machine.
+e Yakınmaya uygun karşılık çözüm önerir. **One** burada projector yerine geçer.
+n A good reply to a complaint offers a solution. **One** stands for the projector.
+? mcq konusan |
+a m2 | Would it be all right if I handed in the lab report on Monday?
+* As long as it's on my desk by noon.
+- No, I wrote it by hand. | **Hand in** "teslim etmek"; **by hand** "elle". | **Hand in** means "give to the teacher"; **by hand** means "not on a computer".
+- It was all right, but a little long. | Bitmiş bir raporu değerlendiriyor; oysa izin isteniyor. | This judges a finished report, but the speaker is asking for permission.
+- The lab is closed on Mondays. | Laboratuvarın açık olması raporu teslim etmeyi ilgilendirmiyor. | Whether the lab is open does not matter for handing in a report.
+e İzin sorusuna koşullu "evet": **As long as …** = "yeter ki …". Sınavda cevap her zaman yes ya da no ile başlamaz.
+n This is a "yes" with a condition: **As long as …** means "only if …". In the test, answers often do not begin with yes or no.
+d gr_x6_conditional_alternatives
+? mcq konusan |
+a f1 | Is there any chance you could proofread my application?
+* Sure, if it isn't longer than two pages.
+- Yes, I applied last year. | Kendi başvurusunu anlatıyor; ricaya karşılık vermiyor. | This is about the listener's own application and does not answer the request.
+- There's a good chance of rain. | **Chance** burada hava olasılığı. | Here **chance** is about the weather.
+- I'm afraid I have no proof of that. | **Proofread** ile **proof** benzer duyulur ama anlamları ayrı. | **Proofread** and **proof** sound alike but mean different things.
+e **Is there any chance you could …?** çok kibar bir ricadır. **Proofread** = yazım yanlışlarına bakmak. "Sure, if …" kabul edip sınır koyuyor.
+n **Is there any chance you could …?** is a very polite request. **Proofread** means to check a text for mistakes. "Sure, if …" accepts with a limit.
+? mcq konusan |
+a m1 | How come you didn't join us last night?
+* I had no idea you were meeting.
+- I came by bicycle. | **How come** "neden" demek; **how** diye duyulursa ulaşım sorusu sanılır. | **How come** means "why"; if you hear only **how**, it sounds like a question about transport.
+- At about half past seven. | "Ne zaman?" sorusunun cevabı. | This answers "When?"
+- It was great to see everyone. | Gelmemiş biri "Herkesi görmek güzeldi" diyemez. | A person who did not come cannot say this.
+e **How come …?** günlük dilde **Why …?** ile aynıdır, ama ardından düz sıra gelir: *How come you didn't …* Cevap bir neden olmalı: haberi yokmuş.
+n **How come …?** is an informal **Why …?** and is followed by normal word order. The reply has to be a reason: the listener did not know about it.
+? mcq konusan |
+a m2 | The cafeteria's going to close early all this week.
+* Then we'd better have dinner before six.
+- It's right next to the library. | Yerini soran yok. | Nobody asked where it is.
+- No, it isn't close to here. | **Close** burada "yakın" anlamında (ve başka okunur: /kləʊs/). | Here **close** means "near", and it is pronounced differently (/kloʊs/).
+- They have a new menu every week. | Menü haftalık olabilir ama erken kapanma haberine karşılık değil. | This may be true, but it does not respond to the news about closing early.
+e Bir haber duyduğunda uygun karşılık onun *sonucunu* söyler: erken kapanıyorsa erken yemeliyiz. **We'd better** = yapsak iyi olur.
+n A fitting reply to a piece of news is often its *result*: if it closes early, we should eat early. **We'd better** gives strong advice.
+? mcq konusan |
+a f1 | Haven't you returned those books yet?
+* I'm on my way to the library right now.
+- Yes, I'll be back by five. | **Return** "geri dönmek" değil, "iade etmek" anlamında soruluyor. | In the question **return** means "give back", not "come back".
+- They turned left at the corner. | **Returned** ile **turned** benzer duyulur. | **Returned** and **turned** only sound alike.
+- Yes, both of them were really good. | Kitapların nasıl olduğu değil, geri verilip verilmediği soruluyor. | The question is whether they were given back, not whether they were good.
+e **Haven't you … yet?** hafif bir sitemdir. "Şimdi kütüphaneye gidiyorum" dolaylı bir "Hayır, ama vermek üzereyim" cevabıdır.
+n **Haven't you … yet?** is a gentle reproach. "I'm on my way" is an indirect answer: "No, but I'm about to."
+i "yet" ne bekliyor: yapıldı mı, yapılmadı mı? | What does "yet" ask: has it happened or not?
+
+@@ toefl-cevap-03 | TOEFL | cevap | B2 | genel | TOEFL iBT 2026
+h Söylenen ile kastedilen: kalıplar ve ima | What is said and what is meant: idioms and hints
+? mcq konusan |
+a m1 | I could use a hand with these boxes.
+* Where do you want me to put them?
+- My hands are clean. | **A hand** burada organ değil, yardım. | **A hand** means "help" here, not a part of the body.
+- You can use them if you like. | **Could use** "kullanabilirdim" değil, "işime yarardı" demek. | **Could use** does not mean "was able to use"; it means "would be glad to have".
+- They're made of cardboard. | Kutuların neden yapıldığı sorulmuyor. | Nobody asked what the boxes are made of.
+e **I could use a hand** = "Biri yardım etse iyi olurdu." Konuşan yardım istiyor; doğru karşılık yardıma başlayıp nereye koyacağını soruyor.
+n **I could use a hand** means "I would be glad of some help". The best reply starts helping: it asks where the boxes should go.
+? mcq konusan |
+a f1 | It's pouring outside. So much for our picnic.
+* We can always eat in the common room.
+- It didn't cost that much. | **So much** fiyatla ilgili sanılmış. | This takes **so much** as a question of price.
+- Yes, there's enough food for everyone. | **So much** yemeğin çokluğu sanılmış. | This takes **so much** as a quantity of food.
+- Thank you, it was a lovely day. | Piknik yapılmadı; teşekkür edilecek bir gün yok. | The picnic did not take place, so there is nothing to thank for.
+e **So much for …** bir planın suya düştüğünü söyler: "Pikniğimiz de yattı." Uygun karşılık başka bir plan önerir.
+n **So much for …** says that a plan has failed. A fitting reply offers another plan.
+i Yağmur yağıyor: piknik ne oldu? | It is raining: what has happened to the picnic?
+? mcq konusan |
+a m2 | If I'd known the talk would be in French, I'd have stayed at home.
+* Didn't you see the note on the poster?
+- Then let's stay in tonight. | Cümle bu akşamı değil, olup bitmiş bir şeyi anlatıyor. | The sentence is about something that has already happened, not about tonight.
+- Yes, they've lived in France for years. | **French** ile **France** benziyor; konu bir konuşma. | **French** and **France** are related, but the topic is a talk.
+- I'll tell you as soon as I know. | **Known** kelimesine takılmış; bilgi isteyen yok. | This picks up **known**, but nobody is asking for information.
+e **If I'd known …, I'd have stayed** gerçekleşmemiş geçmiştir: bilmiyordu, gitti, pişman. Karşısındaki "Afişteki notu görmedin mi?" diye soruyor.
+n **If I'd known …, I'd have stayed** describes a past that did not happen: the speaker did not know, went, and regrets it. The reply asks about the poster.
+d gr_x2_conditionals
+? mcq konusan |
+a f1 | You wouldn't happen to know where the health center is, would you?
+* It's right behind the gym.
+- No, that has never happened to me. | **Happen to know** "tesadüfen bilmek"; olay anlatılmıyor. | **Happen to know** means "know by chance"; no event is described.
+- I'm feeling much better, thanks. | Kimse sağlığını sormadı. | Nobody asked how you feel.
+- No, I wouldn't do that if I were you. | **Wouldn't** kelimesine takılmış; ortada bir tavsiye konusu yok. | This picks up **wouldn't**, but nobody asked for advice.
+e Olumsuz cümle + kısa soru, İngilizcenin en kibar soru biçimlerinden biridir: "Acaba … biliyor olabilir misiniz?" Sorulan şey basit: sağlık merkezi nerede?
+n A negative sentence with a tag is one of the most polite ways to ask. The real question is simple: where is the health center?
+d gr_x6_question_tags
+? mcq konusan |
+a m1 | Marta's been looking for you all morning.
+* Did she say what it was about?
+- She looks a lot like her sister. | **Look like** "benzemek", **look for** "aramak". | **Look like** means "resemble"; **look for** means "search".
+- I'm really looking forward to it. | **Look forward to** "dört gözle beklemek". | **Look forward to** means "wait for with pleasure".
+- She wakes up very early. | Sabahla ilgili ama aramayla ilgili değil. | It is about mornings but not about the search.
+e Üç şık da **look** fiilinin başka bir edatla kurduğu başka bir anlamı kullanıyor. Doğru karşılık doğal bir merak: "Neden aradığını söyledi mi?"
+n The wrong options play with other meanings of **look**. The right reply shows natural interest: did she say why?
+d ds_b1_phrasal_verbs
+? mcq konusan |
+a m2 | I'm having second thoughts about taking organic chemistry.
+* Why? You were so excited about it last week.
+- The class starts in a few seconds. | **Second** saniye anlamında alınmış. | This takes **second** as a unit of time.
+- Yes, I thought it was the second one. | **Second** sıra sayısı sanılmış. | This takes **second** as a number in order.
+- Mine is organic too. | **Organic** gıda gibi düşünülmüş. | This takes **organic** as a word about food.
+e **Have second thoughts** = karardan caymaya başlamak, tereddüt etmek. Geçen haftaki hevesiyle bugünkü tereddüdü arasındaki fark merak uyandırıyor.
+n **Have second thoughts** means to begin to doubt a decision. The reply points to the change from last week's excitement.
+? mcq konusan |
+a f1 | The bookstore says the textbook won't be in until next Thursday.
+* You can share mine until then.
+- It's in the second chapter. | Kitabın içindeki bir yeri söylüyor; kitap henüz gelmedi. | This gives a place inside the book, but the book has not arrived.
+- No, I haven't finished it yet. | Kitabı bitirip bitirmediği sorulmuyor. | Nobody asked whether you have finished it.
+- They close at five on Thursdays. | Perşembe geçiyor diye çekici; ama sorun kapanış saati değil. | It repeats Thursday, but the problem is not the closing time.
+e **Won't be in until Thursday** = "Perşembeden önce gelmeyecek." Sorun kitapsız geçecek günler; **until then** ("o zamana kadar") tam bunu çözüyor.
+n **Won't be in until Thursday** means that it will not arrive before Thursday. The problem is the days without a book, and **until then** solves exactly that.
+? mcq konusan |
+a m1 | There's no way we can finish all of this by five.
+* What if we split it up?
+- It's about five kilometers from here. | **Way** yol sanılmış. | This takes **way** as a road.
+- We bought it at five. | **By five** ile **buy** benzer duyulur. | **By five** and **buy** only sound alike.
+- That's great. See you at five, then. | İyi haber sanılmış; oysa konuşan yetişmeyeceğini söylüyor. | This reacts to good news, but the speaker says that the work will not be done in time.
+e **There's no way** = "mümkün değil". Sorun iş yükü; "Bölüşsek nasıl olur?" bir çözüm önerisi. **What if we …?** öneri kalıbıdır.
+n **There's no way** means "it is impossible". The problem is the amount of work, and **What if we …?** suggests a solution: divide it.
+
+@@ toefl-dizi-01 | TOEFL | dizi | B1 | genel | TOEFL iBT 2026
+h Soru sırası ve karşılaştırma | Question order and comparison
+? dizi yapi | The library is closed today.
+= Do you know / when / it / will / open again?
+i "Do you know" ile başlayınca ikinci soru artık düz cümledir. | After "Do you know", the second question becomes a statement.
+e Soru cümlenin içine girince düz sıra gelir: özne + yardımcı fiil. *When will it open?* → *Do you know when **it will** open?*
+n Inside another question the order is subject + auxiliary: *When will it open?* → *Do you know when **it will** open?*
+d gr_x5_noun_clauses
+? dizi yapi | How was the museum?
+= It was / more / interesting / than / I / expected.
++ the most
+e **Than** varsa karşılaştırma vardır: **more** interesting than. **The most** ise "en" anlamı verir ve than ile kullanılmaz.
+n **Than** needs a comparative: **more** interesting than. **The most** is a superlative and does not go with than.
+d gr_x2_comparatives
+? dizi yapi | Why didn't you call me back?
+= My phone / had / run / out of / battery.
++ ran
+e Arayamamasından *önce* pil bitmişti: **had** + üçüncü hâl. Run'ın üçüncü hâli yine **run**; **ran** ikinci hâlidir.
+n The battery died *before* the time of the call, so we need **had** + past participle. The participle of run is **run**; **ran** is the past simple.
+d gr_x6_past_perfect
+? dizi yapi | I've lost my keys again.
+= Where / did / you / last / see / them? // Where / did / you / see / them / last?
++ saw
+e **Did** geçmişi zaten gösterir; ardından fiilin yalın hâli gelir: did you **see**. **Last** "en son" demektir ve see'den önce ya da cümle sonunda durabilir.
+n **Did** already shows the past, so the verb stays in its base form: did you **see**. **Last** can stand before the verb or at the end.
+d ds_a1_questions
+? dizi yapi | Are you ready to order?
+= Could / you / give us / a few / more / minutes? // Could / you / give us / a few / minutes / more?
++ little
+e **Minutes** sayılır ve çoğuldur: **a few** minutes. **Little** sayılamayanlarla gider (a little time).
+n **Minutes** can be counted: **a few** minutes. **Little** goes with things that you cannot count (a little time).
+d gr_x5_quantifiers
+? dizi yapi | This soup is really good.
+= Would you like / to know / how / I / made / it?
++ did I make
+e Yine cümle içinde soru: *How did you make it?* → *to know how **I made** it*. Did düşer, fiil geçmiş hâline döner.
+n Again, a question inside a sentence: *How did you make it?* → *to know how **I made** it*. Did disappears, and the verb goes into the past.
+d gr_x5_noun_clauses
+
+@@ toefl-dizi-02 | TOEFL | dizi | B1 | genel | TOEFL iBT 2026
+h Zamanlar ve edilgen | Tenses and the passive
+? dizi yapi | Is the new lab open?
+= It is / still / being / painted.
++ painting
+e Laboratuvar boyanıyor; boyayan söylenmiyor. Şu anda süren edilgen: **is being** + üçüncü hâl.
+n The lab does not paint; somebody paints it. For a passive action in progress we use **is being** + past participle.
+d gr_x2_passive
+? dizi yapi | Why are you so late?
+= The train / was / delayed / because of / the snow.
++ because
+e **Because of** + isim: because of the snow. **Because** ise bir cümle ister: because it snowed.
+n **Because of** is followed by a noun: because of the snow. **Because** needs a clause: because it snowed.
+d gr_x5_linking_devices
+? dizi yapi | Did you enjoy your exchange year?
+= It was / the best / year / I have / ever / had.
++ never
+e En üstünlük + **ever** + present perfect: "bugüne kadar yaşadığım en iyi yıl". **Never** olumsuz yapar ve anlamı bozar.
+n Superlative + **ever** + present perfect: the best year of my whole life so far. **Never** would make the sentence negative.
+d gr_x2_comparatives
+? dizi yapi | When did the team start the project?
+= They / have been / working / on it / since / March.
++ for
+e **Since** başlangıç anını (March), **for** süreyi (three months) gösterir. Başlayıp süren iş: **have been working**.
+n **Since** gives the starting point (March); **for** gives the length (three months). The work is still going on: **have been working**.
+d gr_x6_present_perfect_continuous
+? dizi yapi | Is Emma still looking for a room?
+= She has / already / found / one / near the campus. // She has / found / one / near the campus / already.
++ yet
+e Olumlu cümlede **already** (çoktan); **yet** soru ve olumsuz cümle içindir. **One** = a room.
+n **Already** is used in positive sentences; **yet** is for questions and negatives. **One** stands for a room.
+d gr_x6_presentperfect_vs_past
+? dizi yapi | Who wrote this report?
+= It was / written / by / two / first-year / students.
++ wrote
+e Edilgen: **was** + üçüncü hâl (**written**) + **by** + yapan. *It was wrote* denmez.
+n The passive needs **was** + past participle (**written**) + **by** + the person. *It was wrote* is not possible.
+d gr_x2_passive
+
+@@ toefl-dizi-03 | TOEFL | dizi | B2 | genel | TOEFL iBT 2026
+h İlgi cümlesi, koşul ve dilek | Relative clauses, conditionals and wishes
+? dizi yapi | Which laptop is yours?
+= The one / with / the red sticker / is / mine.
++ my
+e **Mine** tek başına durur ("benimki"); **my** ise ardından isim ister (my laptop). Özne uzun: *the one with the red sticker*.
+n **Mine** stands alone; **my** needs a noun after it (my laptop). The subject is long: *the one with the red sticker*.
+d ds_a1_pronouns
+? dizi yapi | Do you remember our biology teacher?
+= You mean / the one / who / always / wore / a hat?
++ which
+e Kişi için **who**, nesne için **which**. Sıklık zarfı **always** fiilden hemen önce gelir.
+n Use **who** for people and **which** for things. The adverb **always** comes right before the verb.
+d ds_b1_relative_basic
+? dizi yapi | I failed the driving test again.
+= If I / were / you, / I would / take / a few more lessons.
++ am
+e Tavsiye kalıbı: **If I were you, I would …** Gerçek olmayan durum olduğu için **am** değil **were**.
+n This is a fixed way to give advice: **If I were you, I would …** The situation is not real, so we say **were**, not **am**.
+d g_conditionals
+? dizi yapi | The tickets are sold out.
+= I wish / we / had / booked / them / earlier.
++ have
+e **I wish** + geçmişteki pişmanlık = **had** + üçüncü hâl. Türkçesi: "Keşke daha erken alsaydık."
+n For a regret about the past, **I wish** is followed by **had** + past participle.
+d gr_x2_wish_ifonly
+? dizi yapi | What was the lecture about?
+= It explained / how / languages / change / over time.
++ do
+e *How do languages change?* sorusu cümlenin içine girince **do** düşer: how languages change.
+n When *How do languages change?* becomes part of a sentence, **do** disappears: how languages change.
+d gr_x5_noun_clauses
+? dizi yapi | Is this the café you told me about?
+= No, / that one / is / on / the other side / of the river.
++ another side
+e Nehrin iki yakası var, konuşan birinde; geriye belli tek yaka kalıyor: **the other** side. **Another** "başka herhangi biri" demektir.
+n A river has two sides, so there is only one left: **the other** side. **Another** means any other one of several.
+d gr_x2_articles
+
+@@ toefl-dizi-04 | TOEFL | dizi | C1 | genel | TOEFL iBT 2026
+h Ettirgen, devrik cümle ve -ing / to | Causatives, inversion and -ing or to
+? dizi yapi | Your bike looks like new.
+= I had / it / repaired / before / the holidays.
++ repair
+e **Have something done** = bir işi yaptırmak: I had **it repaired**. Nesne ortaya, fiilin üçüncü hâli sona gelir.
+n **Have something done** means that somebody else did the work: I had **it repaired**. The object stands in the middle, and the participle follows.
+d gr_x5_causatives
+? dizi yapi | Why didn't you rent the apartment?
+= It was / too small / for all of us / to live / in.
++ enough
+e **Too** + sıfat + **for** kişi + **to** fiil: "hepimizin yaşaması için fazla küçük". Sondaki **in** gerekli, çünkü bir evin *içinde* yaşanır.
+n **Too** + adjective + **for** somebody + **to** do. The final **in** is necessary because we live *in* an apartment.
+d gr_x6_so_such_too_enough
+? dizi yapi | Did the meeting go well?
+= Not only / did it / start late, / but it / also / ended / without a decision.
++ it started
+e **Not only** başa gelince cümle devrilir: did it start. Bu yüzden "it started" parçası boşta kalır.
+n When **Not only** comes first, the order changes as in a question: did it start. The chip "it started" is left over.
+d gr_x2_inversion
+? dizi yapi | How was the new restaurant?
+= The food / was not / as good / as / we had / hoped.
++ than
+e **As … as** eşitliği kurar; olumsuzu "umduğumuz kadar iyi değildi" demektir. **Than** yalnız better / more ile kullanılır.
+n **As … as** compares two equal things; in the negative it means "less good". **Than** goes only with better or more.
+d gr_x2_comparatives
+? dizi yapi | I can't open this file.
+= You / may need / to install / a newer version / of / the program.
++ installing
+e **Need** kişi özneyle **to** alır: need to install. **Installing** yalnız "bir şeyin yapılması gerek" anlamında gelir (The program needs installing).
+n With a person as subject, **need** takes **to**: need to install. The -ing form has a passive meaning (The program needs installing).
+d gr_x2_gerund_infinitive
+? dizi yapi | Have you decided where to study?
+= I am / still / waiting / to hear / from / two universities.
++ hearing
+e **Wait to** + fiil: haber almayı bekliyorum. **Hear from** = birinden haber almak; burada **about** değil **from** gerekir.
+n **Wait** is followed by **to** + verb. **Hear from** somebody means to receive news from them.
+d gr_x2_gerund_infinitive

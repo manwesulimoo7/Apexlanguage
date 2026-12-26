@@ -1,0 +1,232 @@
+// Konuşma Sınavı, IELTS setleri 1–6. Sorular ve örnek cevaplar özgündür; anlatılan kişiler ve olaylar kurgudur.
+// @@ kimlik | Türkçe ad | İngilizce ad
+// %1 görevlinin giriş cümlesi · ? soru · > örnek cevap · %2 kart · - madde · & son cümle · # kalıplar · ?+ takip sorusu · %3 tartışma · W ifade = Türkçesi · i not TR | EN
+// Cevabın parçaları: {c} cevap, {n} neden, {o} örnek, {a} ayrıntı, {k} öteki yan, {s} kapanış; kartta {1}…{4} kartın maddeleri
+
+@@ ie_story | Hikâyeler ve efsaneler | Stories and legends
+%1 Let's talk about the place where you live.
+? What do you like most about the place where you live?
+> {c} I'd say the sea. {a} I live in a small town on the coast, and wherever you are, you're never more than ten minutes from the water. {n} After a long day of studying, just walking along the harbour clears my head.
+? Has it changed much since you were a child?
+> {c} Yes, quite a lot, actually. {o} There used to be orange gardens behind our street, and now there are blocks of flats. {k} The good thing is that the buses are far better than they were.
+? Would you recommend it to a visitor? Why?
+> {c} Definitely, but not in August. {n} It gets so crowded then that you can hardly find a place to sit. {a} If you come in May, you get warm weather, empty beaches and much lower prices.
+%1 Now let's talk about reading.
+? Do you read more on paper or on a screen?
+> {c} It depends on what I'm reading. {a} I read the news and my course notes on my phone, because it's always with me. {k} But if it's a novel, I still prefer paper, since there are no messages to interrupt me.
+? What did you enjoy reading as a child?
+> {c} Adventure stories, mostly. {o} I remember a series about four cousins who spent every summer on an island, and I read those books until the covers fell off. {s} I think they're the reason I still like maps.
+? When do you usually find time to read?
+> {c} Mostly on the bus, to be honest. {a} My journey takes forty minutes each way, so I can get through a whole chapter. {k} At home I tend to fall asleep after two pages.
+%2 Describe a story or legend that you know well.
+- what the story is about
+- where or when you first heard it
+- who usually tells it
+& and explain why you still remember it.
+# passed down through generations ; there is a twist in the tale ; it has stayed with me ever since ; what strikes me most is
+> {1} I'd like to talk about Shahmaran, a legend that's told in the south-east of Turkey. She's the queen of the snakes: half woman, half snake. In the story, a young man falls into a cave and finds a whole underground kingdom there. She looks after him and finally lets him go home, on one condition: he must never tell anyone where she lives. {2} I first heard it when I was about seven, at my grandmother's house. There was a picture of Shahmaran on the wall, painted on glass, and one evening I asked who the strange lady was. {3} It's mainly the older women who tell it in my family, and each of them tells it a little differently, because it's been passed down through generations. My grandmother always stopped just before the end, so I had to wait until the next day. {4} As for why I still remember it, well, there is a twist in the tale. The king falls ill, and the young man breaks his promise. What strikes me most is that she knew he would, and she helped him anyway. As a child I was angry with him. Now I think it's a story about how hard it is to keep a secret when somebody offers you a reward. That's probably why it has stayed with me ever since.
+?+ Do you think you will tell this story to other people?
+> {c} I'm sure I will. {a} I've already told it to my little cousin, and she asked exactly the same question I did: why didn't he just keep quiet? {s} So it looks as if I'm next in line.
+%3
+? Why do you think every culture has its own legends?
+> {c} I think it's because people everywhere ask the same questions. {n} Before there was science, a legend could explain why a mountain had that shape or why the river flooded. {o} They also taught children what was dangerous; plenty of old stories basically say "don't go into the forest alone". {s} So they were useful as well as entertaining.
+? Are old stories still useful to young people today? In what way?
+> {c} Yes, although perhaps not in the way they used to be. {n} We don't need them to explain the weather any more, but they're a safe way of talking about fear, jealousy or greed. {o} For instance, a teenager might not want to discuss a problem with a friend directly, but talking about a character who was betrayed is much easier. {s} In that sense, they still do their job.
+? Who should be responsible for keeping traditional stories alive?
+> {c} Families, first of all, because a story needs a voice. {k} That said, not every grandmother has the time, so schools and libraries have a part to play too. {o} In my town, the library records older people telling stories in their own dialect, and I think that's a brilliant idea. {n} Once those people are gone, the recordings will be all we have.
+? Some people say films have replaced storytelling. To what extent do you agree?
+> {c} I'd agree only up to a point. {n} It's true that most of us get our stories from a screen now. {k} But a film is the same every time, whereas a storyteller can change things when the listeners look bored. {o} If you think about it, people still tell each other stories every day, about their boss or their journey to work. {s} So the habit hasn't gone; only the subject has changed.
+? Do you think new legends will be created in the digital age?
+> {c} I believe it's already happening. {o} Think of the stories that go round online about a haunted road or a mysterious photo; nobody knows who started them, and everyone adds a detail. {n} That's exactly how legends used to grow, just much faster. {k} The difference is that most of them disappear within a week, so I'm not sure how many will last a hundred years.
+W clears my head = kafamı dağıtıyor ; to be honest = dürüst olmak gerekirse ; on one condition = tek bir şartla ; passed down through generations = kuşaktan kuşağa aktarılan ; there is a twist in the tale = hikâyede beklenmedik bir dönüş var ; What strikes me most is = beni en çok etkileyen şey ; it has stayed with me ever since = o günden beri aklımdan çıkmadı ; In that sense = bu anlamda ; That said = bununla birlikte ; have a part to play = üzerine düşen bir iş olmak ; up to a point = bir noktaya kadar ; whereas = oysa
+i Kartın dört maddesi dört bölüm oldu: hikâye, ilk duyuş, kim anlatır, neden unutulmadı. Son bölüm iki zamanı karşılaştırıyor: *As a child … Now …* | The four points on the card became four parts: the story, hearing it first, who tells it, and why it stayed. The last part compares two times: *As a child … Now …*
+
+@@ ie_skill | Zor öğrenilen bir beceri | A skill that took time
+%1 Let's talk about your daily routine.
+? Which part of the day do you enjoy most?
+> {c} The early morning, without a doubt. {n} The house is quiet, nobody needs anything from me, and my coffee is still hot. {a} I usually get my hardest work done before nine.
+? Do you plan your day, or do you just see what happens?
+> {c} I'm a planner, I'm afraid. {a} Every evening I write three things on a piece of paper, and I try to finish them by lunchtime. {k} Weekends are different; I leave those completely empty.
+? Is there anything about your routine you would like to change?
+> {c} Yes, I'd like to spend less time on my phone before bed. {o} I tell myself it'll be five minutes, and suddenly it's one o'clock. {s} I've started leaving it in the kitchen, so we'll see how long that lasts.
+%1 Now let's talk about food.
+? Can you cook?
+> {c} A little. {a} I can make about five dishes well, and I can follow a recipe for the rest. {o} My lentil soup is the only thing my friends actually ask for.
+? What kind of food did you eat as a child?
+> {c} Very simple home cooking. {o} We had beans, rice, vegetables in olive oil and a lot of yoghurt. {k} We hardly ever had fast food, so a hamburger felt like a party.
+? Do you prefer eating at home or eating out? Why?
+> {c} At home, most of the time. {n} It's cheaper, and I know exactly what's on my plate. {k} But for dishes that take all day to prepare, I'd rather let a professional do it.
+%2 Describe a skill that took you a long time to learn.
+- what the skill is
+- how you learned it
+- what was difficult about it
+& and explain how you felt when you could finally do it well.
+# a steep learning curve ; through trial and error ; it finally clicked ; get the hang of it
+> {1} The skill I'd like to describe is swimming, which may sound strange, because most people learn it when they're six. I was twenty-one. {2} I grew up a long way from the sea, and there wasn't a pool in my town. So when I moved to a coastal city to study, I signed up for a beginners' course at the university. There were eight of us, all adults and all a bit embarrassed. We had two lessons a week, and between the lessons I practised on my own. {3} It was a steep learning curve. The arms and legs weren't the real problem; it was the breathing. I kept lifting my head too high, and as soon as you do that, your legs sink. For about two months I swallowed more water than I'd like to admit. My teacher never gave long explanations. She let me work it out through trial and error, and every week she corrected one tiny thing. {4} Then one Thursday evening it finally clicked. I swam a whole length without stopping, and when I touched the wall I actually looked back, because I couldn't believe I'd come from the other side. I felt proud, of course, but more than that, I felt free. It taught me that getting the hang of it late is still getting the hang of it, and I've been much less afraid of being a beginner since then.
+?+ Would you like to teach this skill to someone else?
+> {c} Yes, I'd love to, especially to other adults. {n} I remember exactly what they're afraid of. {k} I'd need to get much better at diving first, though.
+%3
+? Is it easier to learn a skill as a child or as an adult?
+> {c} It depends on the skill. {n} Children aren't afraid of looking silly, so with things like languages or skiing they have a real advantage. {k} Adults, on the other hand, know why they're learning, and they can organise their own practice. {o} My uncle took up the violin at fifty, and he improved faster than my sister did, simply because nobody was forcing him.
+? What makes someone a good teacher of practical skills?
+> {c} Patience, above all, and the ability to remember being a beginner. {n} Experts often forget which steps are difficult, so they explain too much or too little. {o} My driving instructor was excellent because she only ever corrected one mistake at a time. {s} If you correct five things at once, the learner just freezes.
+? Which traditional skills are disappearing in your country? Does it matter?
+> {c} Quite a few, I'm afraid: repairing copper pots, weaving carpets by hand, making shoes to measure. {n} Machines do these things faster, and young people can't make a living from them. {k} Some would say it doesn't matter as long as we have the products. {s} I think it does, because once the last person who knows a technique stops working, you can't simply look it up.
+? Should schools spend more time on practical skills and less on theory?
+> {c} I'd like to see a better balance rather than a complete change. {n} Many of us left school able to solve equations but not able to change a plug or read a contract. {k} Still, theory is what allows you to learn new things later. {o} Perhaps one afternoon a week for cooking, repairs or first aid would be enough.
+? How might artificial intelligence change the skills people need at work?
+> {c} I suspect that routine writing and calculation will matter less, and judgement will matter more. {n} If a program can produce a report in ten seconds, somebody still has to decide whether it's right. {o} An accountant, for example, may spend less time adding up numbers and more time asking why they look strange. {s} So checking, questioning and dealing with people could become the key skills.
+W without a doubt = hiç kuşkusuz ; I'm afraid = maalesef ; a steep learning curve = zorlu, dik bir öğrenme süreci ; through trial and error = deneye yanıla ; it finally clicked = sonunda oturdu ; getting the hang of it = işin püf noktasını kavramak ; on the other hand = öte yandan ; above all = her şeyden önce ; make a living = geçimini sağlamak ; as long as = … olduğu sürece ; rather than = … yerine
+i En uzun bölüm üçüncü madde: zorluk anlatılırken örnek vermek kolaydır. Sonda duygu tek kelimeyle geçilmiyor: önce *proud*, sonra *free* ve bir ders. | The third point is the longest, because it is easy to give examples of a difficulty. The feeling at the end is more than one word: first *proud*, then *free*, then a lesson.
+
+@@ ie_place | Tarihî bir yer | A historic place
+%1 Let's talk about the weather.
+? What is your favourite season?
+> {c} Autumn. {n} The heat is finally over, but it isn't cold enough to stay indoors yet. {a} And in my city the light in October is beautiful; everything looks a little golden.
+? Does the weather affect your mood?
+> {c} More than I'd like it to. {o} After three grey days I get tired and I put everything off. {s} Then the sun comes out, and suddenly I want to clean the whole flat.
+? Would you like to live in a much colder country?
+> {c} For a year, perhaps, but not for good. {n} I'd love to see real snow and those long summer evenings. {k} It's the dark winters that would be hard for me, not the cold.
+%1 Now let's talk about getting around.
+? How do you usually travel to school or work?
+> {c} I take the metro and then walk for about ten minutes. {a} Door to door, it's half an hour. {k} If it's raining, I sometimes share a taxi with a friend, but that's a treat.
+? What is public transport like in your city?
+> {c} It's cheap and fairly reliable, but it gets extremely crowded. {o} Between eight and nine in the morning you're lucky if you can move your arms. {s} A few more trains at that time would make a huge difference.
+? Do you enjoy long journeys?
+> {c} By train, yes; by bus, not really. {n} On a train you can walk around, read and look out of the window. {o} I once spent almost a whole day on a train to the east of the country, and I was nearly sorry when it ended.
+%2 Describe a historic place that impressed you.
+- where it is
+- when you went there
+- what you saw there
+& and explain why it made such an impression on you.
+# steeped in history ; it took my breath away ; off the beaten track ; a far cry from
+> {1} The place I'm going to describe is Ephesus, an ancient city near the west coast of Turkey. {2} I went there two years ago, in early November, with two friends. We got there as soon as the gates opened, because we'd been told that the tour buses arrive at ten. {3} At first there was only a wide marble street, going gently downhill, and then suddenly, at the bottom, you see the front of the library. It's two storeys high, with statues between the columns, and honestly, it took my breath away. We also visited the terrace houses, which are a little off the beaten track, because most groups walk straight past them. There you can see floors with pictures made of tiny stones, and clay pipes inside the walls that once carried warm air. {4} It's hard to explain why it made such an impression on me. The whole city is steeped in history, of course, but it was the small things that got to me: the worn edges of the steps, and a game that somebody had scratched into the stone. It was a far cry from the dates I'd memorised at school. For the first time I thought of those people not as "the Romans", but as neighbours who were bored on a hot afternoon.
+?+ Would you go back there?
+> {c} Yes, and I'd like to go in spring next time. {n} Apparently the hills around it are covered with flowers. {a} I'd also take a guide, because we missed a lot on our own.
+%3
+? Why do people travel to see old buildings?
+> {c} Partly out of curiosity, and partly because a photograph can't give you the size or the silence of a place. {o} You can read that a wall is fifteen metres high, but it only means something when you're standing underneath it. {k} Of course, some people just want a picture for their friends. {s} Even they usually go home with a question or two.
+? Who should pay for protecting historic sites: governments, visitors or local people?
+> {c} I'd say mainly governments, with some help from visitors. {n} These places belong to everybody, including people who aren't born yet, so public money makes sense. {k} It wouldn't be fair to ask local people to pay, since they already live with the crowds and the building restrictions. {o} A small entrance fee that goes directly to repairs seems reasonable to me.
+? Can tourism harm the places it depends on? How?
+> {c} It certainly can. {o} Thousands of feet wear down old steps, and the breath of visitors can even damage wall paintings. {a} There's also a social side: when every house becomes a hotel, the people who gave the place its character move away. {s} That's why limiting numbers, however unpopular, is sometimes the only answer.
+? Is it ever acceptable to pull down an old building to make room for a new one?
+> {c} Yes, I think it is, as long as the decision isn't only about money. {n} Not everything old is valuable, and people need hospitals and safe homes. {o} If a building is likely to collapse in an earthquake, for example, keeping it for its beautiful windows would be irresponsible. {k} But I'd want experts to record it properly first, because there's no way back.
+? Do you think virtual visits could one day replace real ones?
+> {c} Replace them, no; but I can see them becoming a very good second choice. {n} They're perfect for people who can't travel, or for places that are too fragile to open. {k} What you lose is the smell, the heat and the long walk up the hill. {s} Strangely enough, those are the things we tend to remember.
+W for good = temelli ; that's a treat = o özel bir keyif ; it took my breath away = nefesimi kesti ; off the beaten track = herkesin uğramadığı bir yerde ; steeped in history = tarihle yoğrulmuş ; a far cry from = …-den çok uzak ; out of curiosity = meraktan ; wear down = aşındırmak ; as long as = … şartıyla ; there's no way back = geri dönüşü yok ; Strangely enough = ne tuhaftır ki ; tend to = genellikle … -mek
+i Betimleme uzaktan yakına gidiyor: cadde, kütüphane, yerdeki küçük taşlar. *At first … and then suddenly* dinleyeni de yürütüyor. | The description moves from far to near: the street, the library, the tiny stones on the floor. *At first … and then suddenly* takes the listener on the walk.
+
+@@ ie_decision | Önemli bir karar | An important decision
+%1 Let's talk about friends.
+? Do you prefer a few close friends or a large group?
+> {c} A few close friends, definitely. {n} In a big group I end up listening to everyone and talking to no one. {a} I've had the same three best friends since secondary school.
+? How do you usually keep in touch with your friends?
+> {c} Mainly by sending voice messages. {n} They're quicker than typing, and you can hear how the other person really feels. {k} With my oldest friend, though, I have a proper phone call every Sunday.
+? What do you like doing together?
+> {c} Nothing very exciting, really. {o} We cook, we walk, and we complain about our teachers. {a} Once a year we go camping, and that always ends in rain.
+%1 Now let's talk about shopping.
+? Do you enjoy shopping for clothes?
+> {c} Not particularly. {n} I get tired after the second shop, and nothing looks the same at home. {k} Shoes are the exception; I could look at those all day.
+? Do you buy more online or in shops?
+> {c} Online, if it's books or electronics. {n} You can compare prices and read what other people say. {k} For fruit and vegetables I go to the street market, because I like to choose them myself.
+? Have you ever bought something you never used?
+> {c} Oh, plenty of times. {o} The worst was a bread machine: I used it twice, and it took up half the kitchen for three years. {s} I finally gave it to my neighbour, who uses it every day.
+%2 Describe an important decision that you made.
+- what the decision was
+- how long it took you
+- who you talked to about it
+& and explain how it changed your life.
+# weigh up the pros and cons ; take the plunge ; in hindsight ; a turning point
+> {1} I'm going to talk about the decision to change my course at university. I'd started out in engineering, mainly because my marks were good and everyone said it was a safe choice. {2} It took me almost a year to decide. By the end of the first term I knew that something was wrong, but I kept telling myself that it would get better. I must have made ten different lists to weigh up the pros and cons, and the lists never helped, because the numbers always said "stay". {3} The person I talked to most was my older cousin. She didn't give me any advice; she just asked me which books I read when nobody was making me. The answer was history, every single time. I also spoke to a lecturer, who warned me honestly that jobs would be harder to find. {4} In the end I decided to take the plunge, and in hindsight it was a turning point. I had to repeat a year, and some of my relatives still shake their heads at family dinners. But I started going to classes because I wanted to, not because somebody was checking a list. My marks went up, I found work in an archive, and perhaps most importantly, I learned that I could disappoint people and survive. If I hadn't changed, I'd probably be a bored engineer now, and not a very good one.
+?+ Do you usually make decisions quickly?
+> {c} Small ones, yes; big ones, never. {o} I can order in a restaurant in ten seconds, but it took me two years to buy a laptop.
+%3
+? Why do some people find it hard to make decisions?
+> {c} Often it's not the choice that scares them but the idea of regretting it. {n} If you never decide, you can always imagine that the other road was better. {a} Perfectionists suffer from this most, I think, because they're looking for an option with no disadvantages. {s} And of course there's no such thing.
+? Should parents make important decisions for teenagers?
+> {c} Some of them, yes, especially when health or safety is involved. {k} But if parents decide everything, young people reach eighteen without any practice. {o} Choosing school subjects, for example, could be a shared decision: the parents explain the consequences, and the teenager has the final word. {s} That way a mistake becomes a lesson instead of an argument.
+? Do people have too many choices nowadays?
+> {c} In some areas, definitely. {o} I once stood in front of a shelf with about forty kinds of shampoo and walked out with nothing. {k} On the other hand, when it comes to things that really matter, like housing or work, many people hardly have any choice at all. {s} So I'd say we have too many small choices and too few big ones.
+? How can leaders avoid making bad decisions?
+> {c} By making sure that somebody in the room is allowed to disagree. {n} Leaders often hear only what people think they want to hear. {o} A simple trick is to let the youngest member speak first, before anyone knows the boss's opinion. {a} It also helps to sleep on it; very few decisions really have to be made within the hour.
+? Would you trust a computer to make an important decision for you?
+> {c} I'd trust it to give me information, but not to decide. {n} A computer can compare thousands of cases, which no human being could do. {k} What it can't do is take responsibility if things go wrong. {o} If a program suggested an operation, for instance, I'd still want a doctor to look me in the eye and explain why.
+W Not particularly = pek değil ; weigh up the pros and cons = artısını eksisini tartmak ; take the plunge = cesaret edip atılmak ; in hindsight = geriye dönüp bakınca ; a turning point = dönüm noktası ; every single time = her defasında ; there's no such thing = öyle bir şey yok ; has the final word = son sözü söyler ; when it comes to = … söz konusu olunca ; sleep on it = üstüne bir gece uyumak ; look me in the eye = gözümün içine bakmak
+i Kapanışta gerçekleşmemiş bir geçmişin bugünkü sonucu var: *If I hadn't changed, I'd probably be …* Tek cümlede iki zamanı birlikte kurar. | The ending gives the present result of a past that never happened: *If I hadn't changed, I'd probably be …* One sentence joins two times.
+
+@@ ie_tech | Teknoloji yarı yolda bırakınca | When technology lets you down
+%1 Let's talk about your phone.
+? How often do you use your phone?
+> {c} Far too often. {a} According to the phone itself, it's about four hours a day, which is a bit frightening. {k} To be fair, half of that is music and maps.
+? What do you use it for most?
+> {c} Messages, first of all, and then podcasts. {o} I listen to one while I'm washing up, and it's the only reason the dishes get done.
+? Could you live without it for a week?
+> {c} I think I could, if everybody else did the same. {o} Last summer I lost it for three days, and I actually slept better. {k} The difficult part was meeting people, because nobody makes fixed plans any more.
+%1 Now let's talk about photographs.
+? Do you take a lot of photos?
+> {c} Yes, but not very good ones. {a} I mostly photograph things I want to remember, like bus timetables or a recipe in a magazine. {k} When I'm somewhere beautiful, I often forget to take any.
+? Do you ever print them?
+> {c} Once a year, as a present for my grandparents. {n} They don't use a computer, so I make them a small album every winter. {s} Secretly, I enjoy it more than they do.
+? Do you like being in photos yourself?
+> {c} Not really; I never know what to do with my hands. {k} I don't mind group photos, though, because nobody looks at just one person.
+%2 Describe a time when technology let you down.
+- what you were doing
+- what went wrong
+- how you reacted
+& and explain what you learned from the experience.
+# at the worst possible moment ; take something for granted ; had no choice but to ; a blessing in disguise
+> {1} I'd like to tell you about my first online job interview, which was for a summer position at a museum. I'd prepared for a week, I'd tidied the part of the room that the camera could see, and I was feeling quite confident. {2} About five minutes in, at the worst possible moment, just as they'd asked me why I wanted the job, the screen froze. I could still hear them, but they couldn't hear or see me properly. Apparently, all they had was a picture of me with my mouth open. Then the connection went completely. {3} For a few seconds I simply panicked. I restarted the router, which took three minutes and felt like an hour. When it still didn't work, I had no choice but to call the museum from my phone. I apologised, and I asked whether we could go on by telephone. To my surprise, they laughed and said yes. {4} I learned two things from it. The first is practical: we take the internet for granted, so now I always have a second plan and a phone number written on paper. The second is more personal. In a way it was a blessing in disguise, because after that disaster I stopped trying to be perfect and just talked to them. I got the job, and on my first day somebody had printed out that awful picture and put it on the noticeboard.
+?+ Has it happened again since then?
+> {c} Twice, but I was ready for it. {a} I just switched to my phone and carried on. {s} I've even started to think that a small problem makes people friendlier.
+%3
+? Are people too dependent on technology?
+> {c} In some ways, yes. {o} If the navigation on my phone fails, I can get lost two streets from home. {k} But people have always depended on tools; nobody says we're too dependent on shoes. {s} For me the real question is whether we have a plan for the day when it stops working.
+? What is lost when people stop doing things by hand?
+> {c} A certain kind of understanding, I think. {n} When you repair a chair yourself, you see why it broke, and you look at chairs differently afterwards. {a} There's also the satisfaction: few people feel proud of pressing a button. {k} Having said that, I wouldn't like to wash my clothes in a river just for the experience.
+? How has technology changed the way families communicate?
+> {c} It's made it more frequent but perhaps less deep. {o} My mother and I exchange ten messages a day, mostly pictures of cats, but we used to have one long talk a week. {k} For families who live in different countries, though, video calls have been wonderful. {s} So the answer really depends on how far apart you live.
+? Should there be places where phones are not allowed?
+> {c} Yes, a few. {o} Theatres, hospitals and, I'd say, the dinner table. {n} When one person takes out a phone, everybody else does the same within a minute. {k} I wouldn't make it a law, though; in my experience, a polite sign at the door works better than a fine.
+? Who benefits most from new technology: rich countries or poor ones?
+> {c} Rich countries usually benefit first, because they can pay for it. {k} Yet the biggest change is sometimes in poorer places. {o} In regions without banks, for example, paying by mobile phone has made an enormous difference to small traders. {s} So rich countries get the newest things, but a simple technology can change more lives elsewhere.
+W To be fair = hakkını yemeyelim ; at the worst possible moment = olabilecek en kötü anda ; had no choice but to = … -mekten başka çarem yoktu ; for granted = (take … for granted) kesin varmış gibi görmek ; a blessing in disguise = kötü görünüp iyi çıkan şey ; To my surprise = beni şaşırtan biçimde ; In a way = bir bakıma ; carried on = devam ettim ; Having said that = bunu söyledikten sonra yine de ; made an enormous difference = çok büyük fark yarattı
+i Bir olay anlatılırken üç geçmiş zaman birlikte çalışıyor: hazırlık *had prepared*, o anki durum *was feeling*, olay *froze*. | Three past forms work together in a story: preparation *had prepared*, the situation *was feeling*, the event *froze*.
+
+@@ ie_person | Seni etkileyen biri | Someone who influenced you
+%1 Let's talk about what you do.
+? Do you work, or are you a student?
+> {c} I'm a student; I'm in my third year of nursing. {a} I also work in a bookshop on Saturdays, so I suppose I'm a bit of both.
+? What do you find most interesting about it?
+> {c} The people, without question. {o} In one morning you might look after a farmer, a judge and a child who's afraid of needles. {n} You learn to explain the same thing in three different ways.
+? What would you like to do in the future?
+> {c} I'd like to work in a small town rather than a big hospital. {n} There you get to know whole families, and you can see whether your help made a difference. {k} But first I'd love to spend a year abroad.
+%1 Now let's talk about free time.
+? How do you relax after a busy day?
+> {c} I water my plants, which takes about twenty minutes because I have far too many. {n} It's quiet, it's simple, and nobody asks me any questions.
+? Do you prefer to spend your free time alone or with other people?
+> {c} A bit of both, but I need some time alone first. {n} After a day full of people, an hour on my own makes me much better company.
+? Is there a hobby you would like to take up?
+> {c} Yes, pottery. {n} I spend so much time with screens and papers that I'd love to make something with my hands. {k} The only problem is finding a course that isn't on a Saturday.
+%2 Describe an older person who has influenced you.
+- who this person is
+- how you know them
+- what they are like
+& and explain how they have influenced you.
+# look up to ; down to earth ; lead by example ; shape the way I think
+> {1} I'd like to talk about my neighbour, who's a retired bus driver. He's seventy-six, and everyone in the building simply calls him the captain. {2} I've known him since we moved in, when I was ten. Our lift is always broken, and he used to sit on the bench by the entrance and make us laugh while we caught our breath. Later he taught me how to repair my bicycle, and that turned into a tradition: every spring we take it apart and put it back together. {3} What is he like? Very down to earth. He never talks about himself unless you ask, and he listens with his whole face. He's also the most punctual person I've ever met, which I suppose is what forty years of timetables does to you. {4} As for his influence on me, he doesn't give advice; he leads by example. When our street flooded, he was outside with a broom before anybody had called the council. I remember thinking that I'd been waiting for someone else to do something, and that he hadn't. Since then, whenever I catch myself saying "somebody should", I try to get up and start. I look up to him more than to any famous person, and he's shaped the way I think about being useful. He would be very embarrassed to hear me say that.
+?+ Do other people see this person the same way?
+> {c} I think most of them do. {k} Some people find him a bit strict, because he'll tell you if you park badly. {s} But they're the same people who ring his bell when something breaks.
+%3
+? What can young people learn from older people?
+> {c} Patience, mainly, and a sense of proportion. {n} Someone who has lived through several crises doesn't panic at the first bad headline. {o} When I failed an exam, my grandfather just asked what I was having for dinner, and somehow that helped more than any advice. {s} You learn that most disasters pass.
+? And what can older people learn from the young?
+> {c} Technology is the obvious answer, but I'd say openness. {o} My grandmother had very fixed ideas about what men and women should wear, and her grandchildren have gently changed her mind. {n} Young people question things that older people stopped noticing long ago. {k} It only works, though, if both sides are willing to listen.
+? Do older people receive enough respect in your country?
+> {c} In everyday life, yes, on the whole. {o} People give up their seats on the bus, and at holidays the young visit the old first. {k} But respect isn't only good manners. {n} Many pensions are low, and pavements and buildings aren't designed with older people in mind. {s} So we're polite to them, but we don't always make life easy for them.
+? How will societies change as people live longer?
+> {c} I expect several generations will be working side by side. {n} If you live to ninety, a career of forty years leaves a very long retirement, and someone has to pay for it. {a} Cities will have to change as well, with more benches, lifts and doctors. {k} That sounds expensive, but those things are useful for parents with small children too.
+? Should people be allowed to work for as long as they want?
+> {c} In principle, yes, provided that they can still do the job safely. {o} A seventy-year-old translator may be better than ever, while a pilot has to pass a medical test for good reason. {k} The danger is that some people won't want to work; they'll have to. {s} So I'd support the right to continue, but not the pressure to do so.
+W a bit of both = ikisinden de biraz ; without question = tartışmasız ; down to earth = ayağı yere basan, alçakgönüllü ; leads by example = davranışıyla örnek olur ; look up to = hayranlık ve saygı duymak ; shaped the way I think = düşünme biçimimi etkiledi ; catch myself = kendimi … -erken yakalamak ; a sense of proportion = işi büyütmeme, ölçülü bakma ; on the whole = genel olarak ; side by side = yan yana ; In principle = ilke olarak ; provided that = … şartıyla
+i Üçüncü madde kendine sorulan bir soruyla açılıyor: *What is he like?* Hem kısa bir nefes hem de yeni bölümün başlığı. | The third point opens with a question to yourself: *What is he like?* It gives you a breath and works as a heading.

@@ -1,0 +1,65 @@
+@ toefl-w2 | TOEFL | t-writing | TOEFL Build a Sentence 2 | 360 | bicim=TOEFL iBT 2026
+## Build a Sentence | Build a Sentence
+#G dizi | Move the words to make a correct reply. There may be one word that you do not need. | Kelimeleri sıralayıp doğru karşılığı kurun. Bazılarında bir kelime fazladır.
+? The library was completely full this afternoon.
+= That is why I decided to study at home.
+o That is / why / I / decided / to study / at home
+o+ because
+e That is why + özne + fiil = işte bu yüzden. "because" neden bildirir, burada ise sonuç anlatılıyor.
+n "That is why" introduces a result. "Because" would introduce a reason, so it is not needed.
+? Did you enjoy the documentary?
+= It was one of the best films I have ever seen.
+o It was / one of / the best films / I have / ever / seen
+o+ the best film
+e one of + çoğul isim: one of the best films. En üstünlük + present perfect + ever.
+n "One of" is followed by a plural noun, and a superlative is often used with "I have ever seen".
+? I can't find the article that you recommended.
+= Have you tried searching for it by the author's name?
+o Have you / tried / searching / for it / by / the author's name
+e try + -ing = bir çözümü denemek. search for something = bir şeyi aramak.
+n "Try" + -ing means to test a possible solution, and we "search for" something.
+? Professor Adams has canceled her office hours.
+= I wonder if she will be available tomorrow. / I wonder if tomorrow she will be available.
+o I wonder / if / she / will be / available / tomorrow
+o+ will she
+e Dolaylı soruda düz cümle sırası kullanılır: if she will be (will she be değil).
+n An indirect question keeps normal word order: "if she will be", not "will she be".
+? The new gym is always crowded in the evening.
+= The earlier you go, the fewer people there are.
+o The earlier / you go, / the fewer / people / there are
+o+ the less
+e The + karşılaştırma …, the + karşılaştırma … = ne kadar …, o kadar …. people sayılabilir: fewer.
+n "The earlier …, the fewer …" shows that two things change together. "People" is countable, so we use "fewer".
+? Why did you change your major?
+= I realized that biology was not what interested me most. / I realized that biology was not what most interested me. / I realized that what interested me most was not biology. / I realized that what most interested me was not biology.
+o I realized / that / biology / was not / what / interested me / most
+o+ which
+e what = the thing that: "beni en çok ilgilendiren şey". which önünde bir isim ister.
+n "What" means "the thing that". "Which" would need a noun before it.
+? Was the exam difficult?
+= It was not nearly as hard as I had feared.
+o It was / not nearly / as hard / as / I / had feared
+o+ than
+e not nearly as … as = … kadar olmaktan çok uzak. than yalnız -er / more ile kullanılır.
+n "Not nearly as … as" means "much less … than". "Than" needs a comparative such as "harder".
+? Your bike looks brand new.
+= I had it repaired before the semester started. / Before the semester started I had it repaired.
+o I / had / it / repaired / before / the semester started
+o+ repair
+e have + nesne + V3 = bir işi başkasına yaptırmak: had it repaired = tamir ettirdim.
+n "Have something done" means that somebody else does the work for you.
+d gr_x5_causatives
+? There's a very long line outside the ticket office.
+= The tickets must have gone on sale this morning. / This morning the tickets must have gone on sale.
+o The tickets / must have / gone / on sale / this morning
+o+ must
+e must have + V3 = geçmişle ilgili güçlü tahmin: satışa çıkmış olmalı. go on sale = satışa çıkmak.
+n "Must have" + past participle expresses a logical conclusion about the past.
+d gr_x6_past_modals
+? Who is giving the talk tonight?
+= It is a scientist whose work I have followed for years.
+o It is / a scientist / whose / work / I have followed / for years
+o+ who's
+e whose = -in, -ın (iyelik): çalışmalarını izlediğim bilim insanı. who's = who is.
+n "Whose" shows possession: the scientist's work. "Who's" is short for "who is".
+d gr_x2_relative_clauses

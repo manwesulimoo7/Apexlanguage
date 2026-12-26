@@ -1,0 +1,651 @@
+// Eski 22 parça: metin ve şıklar content.json'da kalır; burada beceri, kanıt, eksik açıklama ve yeni sorular eklenir.
+@= a_morning_routine | gunluk | k | Sabah Rutinim
+W fresh air=temiz hava; brush my teeth=dişlerimi fırçalamak; half past seven=yedi buçuk; get dressed=giyinmek; pack my bag=çantamı hazırlamak
+?1 ayrinti
+k I wake up at seven o'clock every morning.
+?2 sira
+k First, I get out of bed and open the window
+?3 ayrinti
+k walk to the bus stop near my home
+? tfng ayrinti | The writer has bread, cheese and a banana for breakfast.
+= T
+k usually bread with cheese and a banana
+e Metin kahvaltıda genellikle peynirli ekmek ve muz yediğini söylüyor. "Usually" (genellikle) bunun alışkanlık olduğunu gösterir.
+n The text says breakfast is usually bread with cheese and a banana.
+i Kahvaltı hangi paragrafta anlatılıyor? | Which paragraph talks about breakfast?
+? tfng sira | The writer gets dressed before breakfast.
+= F
+x T | Giyinme gerçekten metinde var, ama kahvaltıdan sonra, saat yedi buçukta. | Getting dressed is in the text, but it happens after breakfast, at half past seven.
+k At half past seven, I get dressed and pack my bag.
+e Sıra şöyle: kalk, yıkan, kahvaltı et, sonra yedi buçukta giyin. Cümle sırayı ters çevirmiş.
+n The order is: get up, wash, eat, then get dressed at half past seven. The statement reverses it.
+i "After that" ve saatler sırayı gösterir. | "After that" and the clock times show the order.
+? tfng verilmemis | The writer works in an office.
+= NG
+x T | Çanta hazırlayıp otobüse gitmek işe gittiğini düşündürebilir, ama metin nereye gittiğini söylemiyor. | Packing a bag and taking the bus may suggest work, but the text never says where the writer goes.
+e Metinde işten ya da gidilen yerden söz edilmiyor. Tahmin etmek yetmez; bilgi yoksa cevap Not Given'dır.
+n The text never says where the writer is going. A guess is not enough: no information means Not Given.
+i Metinde "office" ya da "work" geçiyor mu? | Does the text say "office" or "work"?
+
+@= a_yawn | saglik | g | Neden Esneriz?
+% Gallup & Gallup (2007), Yawning as a brain cooling mechanism, Evolutionary Psychology | https://doi.org/10.1177/147470490700500109
+W yawn=esnemek, esneme; cast doubt on=şüphe düşürmek; reliably=güvenilir biçimde; slightly=hafifçe; frequent=sık; contagious=bulaşıcı; trigger=tetiklemek
+?1 ayrinti
+k people believed that yawning brought more oxygen into the body
+?2 neden-sonuc
+k When we are tired, brain temperature rises slightly
+?3 kelime-baglam
+k seeing, or even reading about, a yawn can trigger one
+e "Contagious" bulaşıcı demektir. İki noktadan sonraki açıklama anlamı verir: bir esnemeyi görmek, hatta okumak bile yenisini başlatabilir. Yani esneme kişiden kişiye geçer.
+n "Contagious" means it passes from person to person. The words after the colon explain it: seeing or reading about a yawn can start another one.
+x A | Hastalık için kullanıldığında tehlike akla gelebilir, ama burada konu hastalık değil, esnemenin yayılması. | The word is used for illnesses, but here the topic is how yawning spreads.
+x C | Metnin ilk cümlesi tersini söylüyor: neredeyse herkes esner. | The first sentence says the opposite: almost everyone yawns.
+? tfng kesinlik | Scientists have proved that yawning cools the brain.
+= F
+x T | Metinde soğutma kuramı var, ama "may help" ve "could explain" diye anlatılıyor; kanıtlandığı söylenmiyor. | The cooling theory is there, but with "may" and "could"; it is not presented as proved.
+k scientists still do not fully agree on why we do it // the deep breath of a yawn may bring in cooler air
+e Metin bilim insanlarının hâlâ tam anlaşamadığını söylüyor ve soğutma fikrini "may" ile anlatıyor. "Have proved" (kanıtladı) bununla çelişir.
+n The text says scientists still do not fully agree and uses "may" for the cooling idea. "Have proved" contradicts that.
+i "May", "could" gibi kelimelere bak: bunlar kanıt mı, olasılık mı bildirir? | Look at "may" and "could": do they show proof or possibility?
+? mcq cikarim | What does the text suggest about people who often "catch" yawns?
+* They may be more socially connected than others.
+- They breathe more slowly than others. | Nefes hızı yalnız oksijen kuramında geçiyor ve yavaş nefesten söz edilmiyor. | Breathing speed appears only in the oxygen theory, and slow breathing is not mentioned.
+- They need more sleep than others. | Uykusuzluk soğutma kuramıyla ilgili; bulaşıcı esnemeyle bağlanmıyor. | Sleepiness belongs to the cooling theory, not to contagious yawning.
+- They have warmer brains than others. | Beyin sıcaklığı yorgunlukla ilişkilendiriliyor, sosyal bağla değil. | Brain temperature is linked to tiredness, not to social connection.
+k people who are more socially connected tend to ‘catch’ yawns more easily
+e Metin, sosyal bağları güçlü kişilerin esnemeyi daha kolay "kaptığını" söylüyor. "Tend to" (eğilimindedir) kesinlik değil genel eğilim bildirdiği için şıkta "may be" var.
+n The text says more socially connected people tend to catch yawns more easily. "Tend to" shows a tendency, which is why the answer uses "may be".
+i Son paragrafta "tend to" ile başlayan bilgiyi bul. | Find the information with "tend to" in the last paragraph.
+
+@= a_griffin | mitoloji | g | Griffin ve Fosil
+% Adrienne Mayor, The First Fossil Hunters, Princeton University Press (2000) | https://press.princeton.edu/books/paperback/9780691150130/the-first-fossil-hunters
+% Witton & Hing (2024), Did the horned dinosaur Protoceratops inspire the griffin?, Interdisciplinary Science Reviews | https://doi.org/10.1177/03080188241255543
+W dismissed as=diye geçiştirilmek, ciddiye alınmamak; striking=çarpıcı; beaked=gagalı; exposed=açıkta, görünür; encounter=karşılaşmak; reconstruct=yeniden kurmak, canlandırmak; urge caution=dikkatli olmaya çağırmak; misread=yanlış yorumlamak; inquiry=araştırma
+?1 ayrinti
+k For centuries it was dismissed as pure fantasy.
+e İlk paragrafın son cümlesi: griffin yüzyıllarca "pure fantasy" (tamamen hayal ürünü) sayıldı. "Was dismissed as" bir şeyi ciddiye almamak demektir.
+n The last sentence of paragraph 1 says it was "dismissed as pure fantasy", that is, not taken seriously.
+x C | Dinozor bağlantısı Mayor'un sonradan önerdiği fikirdir; soru ondan öncesini soruyor. | The dinosaur link is Mayor's later idea; the question asks about the time before it.
+?2 ana-fikir
+k may have reconstructed them as a living beast
+x C | Yunanlar griffini anlattı; dinozor icat etmediler. Metindeki Protoceratops gerçek bir fosildir. | The Greeks described griffins; they did not invent dinosaurs. Protoceratops is a real fossil.
+?3 ayrinti
+k the creature appears in art long before some of the supposed encounters
+e Eleştirmenlerin iki itirazı var: griffin fosile tam benzemiyor ve sanatta, sözü edilen karşılaşmaların bir kısmından çok önce görünüyor. Doğru şık ikincisini anlatıyor.
+n Critics make two points: the griffin does not closely match the fossil, and it appears in art before some of the supposed encounters. The answer states the second.
+x A | Kimse fosillerin sahte olduğunu söylemiyor; tartışılan, efsaneyle bağlantıları. | Nobody says the fossils are fake; the debate is about their link to the legend.
+x D | Metin tam tersini söylüyor: bu bölgeler fosil bakımından zengin. | The text says the opposite: these regions are rich in fossils.
+?4 ana-fikir
+k how often do real natural objects, when misread, leave their trace in legend?
+e Yazar griffin kuramı doğru olmasa bile altındaki sorunun değerli kaldığını söylüyor: yanlış yorumlanan doğal nesneler efsanelere ne kadar iz bırakır?
+n The writer says that even if the griffin theory fails, the question behind it stays valuable: how often do misread natural objects shape legends?
+x A | "Whether or not the griffin fits" ifadesi, değerin kanıta bağlı olmadığını gösterir. | "Whether or not the griffin fits" shows the value does not depend on proof.
+? ynng kesinlik | Mayor proved that nomads invented the griffin after seeing dinosaur bones.
+= N
+x Y | Fikir gerçekten Mayor'un, ama metinde "proposed", "suggested" ve "may have" var: bu bir öneri, kanıt değil. | The idea is Mayor's, but the text says "proposed", "suggested" and "may have": a hypothesis, not proof.
+k Mayor suggested that ancient nomads, encountering these remains, may have reconstructed them as a living beast.
+e "May have reconstructed" = "yeniden kurmuş olabilir". Yazar bunu bir varsayım olarak sunuyor. "Proved" kesinlik bildirdiği için metinle çelişir.
+n "May have reconstructed" means it is possible, not certain. "Proved" claims certainty, so it contradicts the passage.
+i Fiillere bak: "suggested", "may have". Bunlar kesin mi? | Look at the verbs "suggested" and "may have". Are they certain?
+d gr_x6_hedging
+? mcq yapi | What is the function of the third paragraph?
+* It presents reasons to be careful about the theory.
+- It gives more evidence in favour of the theory. | İlk cümle kuramın çekici yanını söylüyor, ama "however" ile paragraf eleştiriye dönüyor. | The first sentence notes the theory's appeal, but "however" turns the paragraph to criticism.
+- It describes how the fossils were first discovered. | Fosillerin nasıl bulunduğu metinde anlatılmıyor. | The passage never tells how the fossils were found.
+- It explains why Greek writers visited the desert. | Yunan yazarların çöle gittiği söylenmiyor; yalnızca griffini anlattıkları yazıyor. | The text does not say Greek writers went to the desert, only that they described the griffin.
+k Critics, however, urge caution.
+e "Critics, however, urge caution" paragrafın görevini söyler: kurama karşı dikkatli olmak için nedenler verilir (benzerlik zayıf, tarih uymuyor).
+n "Critics, however, urge caution" tells you the paragraph's job: it gives reasons for doubt (weak match, dates that do not fit).
+i Paragrafın yönünü değiştiren bağlacı bul. | Find the connector that changes the direction of the paragraph.
+
+@= ext_silkroad | tarih | g | İpek Yolu
+% UNESCO Silk Roads Programme, What is the Silk Route? | https://en.unesco.org/silkroad/knowledge-bank/what-silk-route
+W shifting=sürekli değişen; web of routes=yollar ağı; territory=toprak, bölge; stress=vurgulamak; merchant=tüccar; decline=gerilemek, önemini yitirmek; sustained=kesintisiz, süregelen; remain strangers=birbirine yabancı kalmak
+?1 esanlam
+k The Silk Road was never a single road // a shifting web of routes
+e Metin "never a single road" (asla tek bir yol değil) ve "a shifting web of routes" (değişen bir yollar ağı) diyor. "Web of routes" ile şıktaki "network of many routes" aynı anlama gelir: doğru cevap metni başka kelimelerle söyler.
+n The text says "never a single road" and "a shifting web of routes". "Web of routes" and "network of many routes" mean the same thing: the correct option paraphrases the text.
+i İlk cümledeki "never" neyi reddediyor? | What does "never" reject in the first sentence?
+x A | "Road" kelimesi tuzak: metin tam olarak bunu reddediyor, "never a single road". | The word "road" is the trap: the text rejects exactly this with "never a single road".
+x C | "Nor was it used only for silk" cümlesi bunu da reddediyor; cam, baharat ve at da taşınıyordu. | "Nor was it used only for silk" rejects this too; glass, spices and horses also moved along it.
+x D | Deniz yolları metnin sonunda, ağın gerilemesinin nedeni olarak geçiyor. | Sea routes appear at the end, as the reason the network declined.
+?2 ana-fikir
+k historians increasingly stress that ideas travelled just as far
+n Historians stress that ideas travelled just as far as goods: religions, technologies and artistic styles.
+x B | İpekten söz ediliyor ama fiyatından hiç söz edilmiyor. | Silk is mentioned, but its price never is.
+?3 neden-sonuc
+k The network declined as sea routes grew cheaper and safer
+e "As" burada "çünkü / -dikçe" anlamı verir: deniz yolları ucuzlayıp güvenli hâle geldikçe ağ geriledi.
+n "As" introduces the reason here: the network declined because sea routes became cheaper and safer.
+x A | Savaş metinde hiç geçmiyor; akla yatkın görünse de bilgi metinden gelmeli. | Wars are not in the text; the answer must come from the passage, not from general knowledge.
+x D | Çin'in sınır kapattığı söylenmiyor. | The text does not say China closed its borders.
+? tfng ayrinti | Merchants helped religions spread between distant cultures.
+= T
+k carried by the very merchants who carried cloth
+e "Carried by the very merchants who carried cloth": dinleri ve teknolojileri taşıyanlar, kumaşı taşıyan tüccarların ta kendisiydi.
+n Religions were "carried by the very merchants who carried cloth", so merchants did help them spread.
+i Dinleri kim taşıdı? İkinci paragrafın son cümlesine bak. | Who carried the religions? Look at the last sentence of paragraph 2.
+? tfng verilmemis | Horses were the most expensive goods sold along the Silk Road.
+= NG
+x T | Atların taşındığı yazıyor, ama fiyat karşılaştırması yok. "Most expensive" metne sonradan eklenmiş bir bilgi. | Horses are mentioned, but prices are never compared. "Most expensive" is new information.
+k glass, spices, and horses in many directions
+e Metin atların da taşındığını söylüyor, fakat hiçbir malın fiyatını vermiyor. Karşılaştırma metinde olmadığı için cevap Not Given.
+n The text says horses were traded but gives no prices, so the comparison cannot be checked: Not Given.
+i Metinde fiyat karşılaştırması var mı? | Does the text compare any prices?
+
+@= art_x2_coffee_history | tarih | g | Kahvenin Şaşırtıcı Yolculuğu
+% Britannica, History of coffee | https://www.britannica.com/topic/history-of-coffee
+W lively=canlı, hareketli; shrub=çalı; roast=kavurmak; brew=demlemek; establishment=işletme, mekân; suspicion=şüphe, kuşku; enthusiasm=coşku, heves
+?1 amac
+k its energising effect was first noticed by an Ethiopian goat herder
+?2 neden-sonuc
+k fearing that lively conversation might turn into criticism of those in power
+?3 kelime-baglam
+k became places where people gathered to talk, play games, listen to music, and argue about the news
+?4 tutum
+k helped spread the new ideas of the age more effectively than any library could
+?5 ana-fikir
+k It has given them a reason to sit down together.
+? tfng kesinlik | The story of the goat herder is known to be true.
+= F
+x T | Hikâye metinde var, ama "legend" ve "impossible to prove" deniyor. | The story is in the text, but it is called a "legend" that "may be impossible to prove".
+k Whether or not the story is true // may be impossible to prove
+e "Whether or not the story is true" (doğru olsun ya da olmasın) ve "impossible to prove" (kanıtlanması imkânsız) kesin olmadığını söyler.
+n "Whether or not the story is true" and "impossible to prove" both show the story is not known to be true.
+i "Legend" kelimesi ne tür bir hikâye anlatır? | What kind of story is a "legend"?
+? mcq karsilastirma | How were coffee houses in Europe and in the Ottoman world similar?
+* Both became places for discussion and met with some official or public suspicion.
+- Both were closed permanently by the authorities. | Osmanlı'da kapatma girişimleri oldu, ama kalıcı kapatma yok; Avrupa için de söylenmiyor. | There were attempts to close them in the Ottoman world, but no permanent closure is mentioned.
+- Both were used mainly by religious leaders. | Din, Arap Yarımadası'ndaki kullanım anlatılırken geçiyor; kahvehane müşterileri için değil. | Religion is mentioned for the Arabian Peninsula, not for coffee-house customers.
+- Both replaced libraries as centres of learning. | "More effectively than any library" bir karşılaştırma; kütüphanelerin yerini aldığı söylenmiyor. | "More effectively than any library" compares influence; it does not say libraries were replaced.
+k it met a similar mixture of enthusiasm and suspicion // the coffee house soon took on the same role it had played further east
+e "A similar mixture of enthusiasm and suspicion" ve "the same role" iki yeri benzetir: hem sohbet yeri hem kuşkuyla karşılanan mekân.
+n "A similar mixture of enthusiasm and suspicion" and "the same role" link the two places: discussion plus suspicion.
+i Üçüncü paragrafta "similar" ve "same" kelimelerini bul. | Find "similar" and "same" in paragraph 3.
+
+@= art_x2_octopus_intelligence | bilim | g | Ahtapot Ne Kadar Zeki?
+% Hochner (2012), An embodied view of octopus neurobiology, Current Biology | https://doi.org/10.1016/j.cub.2012.09.001
+% Finn, Tregenza & Norman (2009), Defensive tool use in a coconut-carrying octopus, Current Biology | https://doi.org/10.1016/j.cub.2009.10.052
+W lifespan=ömür; nerve cell=sinir hücresi; feat=başarı, ustalık isteyen iş; maze=labirent; shelter=barınak; disguise=kılık değiştirme, gizlenme; texture=doku; puzzling=şaşırtıcı, akıl karıştıran
+?1 ayrinti
+k most of them are not in its brain
+?2 amac
+k a clear example of using tools
+?3 neden-sonuc
+k octopuses appear to be colour-blind
+?4 kelime-baglam
+k an octopus thinks not only with its head but with its whole body
+?5 ana-fikir
+k something that nature has invented more than once
+? tfng ayrinti | An octopus arm can make some simple decisions without the brain.
+= T
+k each of which can taste, touch, and even make simple decisions on its own
+e "On its own" kendi başına demektir: kollar basit kararları beyinden bağımsız verebilir.
+n "On its own" means independently, so an arm can make simple decisions without the brain.
+i "On its own" ne demek? | What does "on its own" mean?
+? tfng verilmemis | Octopuses use coconut shells more often than other tools.
+= NG
+x T | Kabukların alet olarak kullanıldığı doğru, ama başka aletlerle karşılaştırma yok. | Using shells as tools is in the text, but there is no comparison with other tools.
+k Some have been filmed carrying coconut shells across the sea floor
+e Metin yalnız kabuk örneğini veriyor; diğer aletlerden ve kullanım sıklığından söz etmiyor.
+n The text gives only the coconut example and says nothing about other tools or how often they are used.
+i "More often than" için metinde karşılaştırma ara. | Look for a comparison that would support "more often than".
+
+@= art_x2_placebo_effect | saglik | g | Plasebonun Gücü
+% Colloca & Barsky (2020), Placebo and Nocebo Effects, New England Journal of Medicine | https://doi.org/10.1056/NEJMra1907805
+% Kaptchuk et al. (2010), Placebos without deception, PLoS ONE | https://doi.org/10.1371/journal.pone.0015591
+W genuinely=gerçekten; dummy=sahte, göstermelik; perception=algı; tumour=tümör; relieve=hafifletmek; intriguingly=ilginç biçimde; persist=sürmek; nuisance=can sıkıcı şey; underestimate=hafife almak
+?1 kelime-baglam
+k a pill that contains no active medicine at all // feeling genuinely better afterwards
+?2 karsilastirma
+k weakest for measurable physical changes such as the shrinking of a tumour
+?3 cikarim
+k which suggests that conscious belief is not the whole story
+?4 tutum
+k increasingly studied as a genuine biological phenomenon
+?5 ayrinti
+k the powerful influence of the mind upon the body
+? ynng verilmemis | Children respond to placebos more strongly than adults do.
+= NG
+x Y | Metin hiçbir yerde çocuklarla yetişkinleri karşılaştırmıyor. | The text never compares children with adults.
+x N | Etkinin kimde daha zayıf olduğu değil, hangi belirtilerde daha zayıf olduğu yazıyor. | It says for which symptoms the effect is weaker, not for which people.
+k The effect tends to be strongest for symptoms closely tied to perception
+e Metin etkiyi belirtilere göre karşılaştırıyor (ağrı, uyku, tümör), yaşa göre değil. Çocuklardan hiç söz edilmiyor.
+n The text compares symptoms (pain, sleep, tumours), not ages. Children are never mentioned.
+i Metin neyi neyle karşılaştırıyor: belirtileri mi, insanları mı? | What does the text compare: symptoms or people?
+? mcq yapi | Why does the writer describe the "dummy group" in clinical trials?
+* To show that improvement can appear without any active drug
+- To argue that such trials treat patients unfairly | Adalet ya da etik tartışması metinde yok. | The text contains no argument about fairness or ethics.
+- To explain how real drugs are produced | İlacın nasıl üretildiği anlatılmıyor. | How drugs are made is not described.
+- To prove that patients report false results | Metin hastaların yalan söylediğini değil, gerçekten iyileşme bildirdiğini söylüyor. | The text says patients do report improvement, not that they lie.
+k Researchers expect the dummy group to show no improvement, yet these patients often do improve
+e "Expect… yet…" beklentiyle sonucu karşılaştırır: etkin madde almayan grup da iyileşiyor. Örnek, plasebo etkisinin varlığını göstermek için verilmiş.
+n "Expect… yet…" contrasts expectation with result: the group without the drug also improves. The example shows the effect exists.
+i "Yet" bağlacından sonra gelen bilgiye bak. | Look at what follows "yet".
+
+@= art_x2_pyramid_builders | tarih | g | Piramitleri Kim Yaptı?
+% Harvard Magazine, Who Built the Pyramids? (Mark Lehner ve Zahi Hawass'ın kazıları) | https://www.harvardmagazine.com/2003/07/who-built-the-pyramids-html
+W whip=kırbaç; largely=büyük ölçüde; excavation=kazı; labourer=işçi; cemetery=mezarlık; seasonal=mevsimlik; rotate=dönüşümlü çalışmak; motivate=isteklendirmek
+?1 tutum
+k turns out to be largely a myth
+?2 cikarim
+k hardly the treatment one would expect for slaves
+?3 cikarim
+k with broken bones that had been carefully set and allowed to heal
+?4 neden-sonuc
+k During the months when the Nile flooded their fields, farming was impossible
+?5 ana-fikir
+k evidence of a society able to organise, feed, and motivate thousands of people
+? tfng ayrinti | All the people who built the pyramids lived at the site throughout the year.
+= F
+x T | Bütün yıl kalanlar vardı, ama yalnız usta zanaatkârlar. "All" kelimesi cümleyi yanlış yapıyor. | Some people did stay all year, but only the skilled craftsmen. "All" makes the statement false.
+k Skilled craftsmen lived on the site all year round, while teams of workers rotated in and out.
+e Usta zanaatkârlar yıl boyu kalıyordu; işçi ekipleri ise dönüşümlü geliyordu. "All the people" bu ayrımı yok saydığı için yanlış.
+n Skilled craftsmen stayed all year, but teams of workers rotated. "All the people" ignores that difference.
+i "All" gibi kesin kelimeleri metinle karşılaştır. | Check strong words like "all" against the text.
+? tfng verilmemis | The workers were paid in gold.
+= NG
+x T | "Paid workers" yazıyor, ama ne ile ödendikleri söylenmiyor. | The text says "paid workers" but not what they were paid with.
+k built largely by paid workers and seasonal labourers
+e Metin işçilerin ücretli olduğunu söylüyor; altın, ödeme biçimi olarak hiç geçmiyor.
+n The workers were paid, but the text does not say how. Gold is never mentioned.
+i Ödemenin biçimi metinde yazıyor mu? | Does the text say how they were paid?
+
+@= art_x2_northern_lights | uzay | g | Kuzey Işıkları Neden Oluşur?
+% NASA Science, Auroras | https://science.nasa.gov/sun/auroras/
+W glow=ışıldamak; warning=uyarı; constantly=sürekli; stream=akış; particle=parçacık; magnetic field=manyetik alan; slip through=aradan geçmek; cloudless=bulutsuz
+?1 ayrinti
+k Some believed the lights were the spirits of the dead
+?2 ayrinti
+k near the North and South Poles, some particles slip through
+?3 neden-sonuc
+k The colour depends on which gas is struck and how high up it is.
+?4 amac
+k rather like the gas inside a neon sign
+?5 ayrinti
+k a dark, cloudless night, far from city lights
+? tfng ayrinti | Nitrogen usually makes the sky green.
+= F
+x T | Yeşil gerçekten geçiyor, ama oksijenin rengi olarak. | Green is mentioned, but as the colour that oxygen produces.
+k Oxygen usually produces green or red light, while nitrogen can create blue or purple.
+e "While" iki gazı karşılaştırıyor: oksijen yeşil ya da kırmızı, azot mavi ya da mor. Cümle renkleri karıştırmış.
+n "While" compares two gases: oxygen gives green or red, nitrogen blue or purple. The statement mixes them up.
+i "While" ile karşılaştırılan iki gazı bul. | Find the two gases compared with "while".
+? mcq gonderim | In the third paragraph, what does "them" refer to in "they make them glow"?
+* the gases
+- the particles | Parçacıklar "they"dir: çarpan ve ışıtan onlar. | The particles are "they": they do the hitting.
+- the colours | Renkler sonraki cümlede geçiyor; "them" geriye bakar. | Colours come in the next sentence; "them" points backwards.
+- the poles | Kutuplar önceki paragrafta kaldı ve ışıldayan şey değil. | The poles are in the previous paragraph and are not what glows.
+k When the particles hit these gases, they make them glow
+e Parçacıklar gazlara çarpar (they = particles) ve onları (them = these gases) ışıldatır.
+n The particles hit the gases (they = particles) and make them (= these gases) glow.
+i Çarpan ne, çarpılan ne? | What does the hitting, and what is hit?
+
+@= art_x2_why_we_laugh | psikoloji | g | Neden Güleriz?
+% Provine (2004), Laughing, Tickling, and the Evolution of Speech and Self, Current Directions in Psychological Science | https://doi.org/10.1111/j.0963-7214.2004.00311.x
+W plain=sade, sıradan; mainly=esas olarak; far more likely=çok daha olası; roar=kahkahayı basmak; glue=yapıştırıcı; release=salgılamak; suggest=düşündürmek, göstermek
+?1 ayrinti
+k people usually laugh at quite plain comments
+?2 karsilastirma
+k We are far more likely to laugh when we are with others than when we are alone.
+?3 kelime-baglam
+k helping a group feel close and relaxed
+?4 cikarim
+k This suggests that laughter is not something we simply learn, but a deep part of being human
+? tfng kesinlik | Doctors are certain that laughing protects the heart.
+= F
+x T | Kalpten söz ediliyor, ama "some doctors believe", "may" ve "more research is still needed" kesinliği ortadan kaldırıyor. | The heart is mentioned, but "some doctors believe", "may" and "more research is still needed" remove the certainty.
+k may even be good for the heart, although more research is still needed
+e "May even be good" ve "more research is still needed" (daha çok araştırma gerekiyor) doktorların emin olmadığını gösterir.
+n "May even be good" and "more research is still needed" show doctors are not certain.
+i "Certain" ile "may" aynı şeyi mi söylüyor? | Do "certain" and "may" say the same thing?
+? tfng verilmemis | Adults laugh less often than children.
+= NG
+x T | Günlük deneyimden doğru gelebilir, ama metin yetişkinlerle çocukları karşılaştırmıyor. | It may match everyday experience, but the text never compares adults and children.
+k Babies begin to laugh long before they can speak
+e Metin bebeklerin konuşmadan önce güldüğünü söylüyor; yetişkinlerin ne sıklıkta güldüğünü karşılaştırmıyor.
+n The text says babies laugh before they speak. It does not compare how often adults and children laugh.
+i Kendi bildiğini değil, metinde yazanı kullan. | Use what the text says, not what you already know.
+
+@= art_x2_venice_and_sea | doga | g | Denizle Savaşan Şehir
+% UNESCO World Heritage Centre, Venice and its Lagoon | https://whc.unesco.org/en/list/394/
+% Zanchettin et al. (2021), Sea-level rise in Venice, Natural Hazards and Earth System Sciences | https://doi.org/10.5194/nhess-21-2643-2021
+W recognisable=tanınabilir; threaten=tehdit etmek; lagoon=lagün; uneasy=huzursuz, gergin; settle=çökmek, oturmak; tide=gelgit; barrier=set, bariyer; seabed=deniz tabanı; irreplaceable=yeri doldurulamaz
+?1 neden-sonuc
+k the very setting that makes the city so beautiful also threatens its survival
+?2 neden-sonuc
+k The ground beneath the city has slowly sunk // global sea levels have been rising
+?3 ayrinti
+k the barriers rise from the seabed to hold back the water
+?4 tutum
+k it cannot be a permanent answer if the seas keep rising
+?5 cikarim
+k a question that more and more coastal cities will soon have to face
+? tfng neden-sonuc | Industrial water use contributed to the sinking of Venice.
+= T
+k partly because of water once pumped from below for industry
+e "Partly because of water once pumped from below for industry": sanayi için yer altından su çekilmesi çökmenin nedenlerinden biri. "Contributed to" bunu tam karşılar (tek neden demiyor).
+n Water pumped for industry was one cause of the sinking. "Contributed to" fits, because the text says "partly".
+i "Partly because of" kaç neden olduğunu düşündürür? | How many causes does "partly because of" suggest?
+? tfng verilmemis | The barriers were more expensive than the engineers had expected.
+= NG
+x T | Gerçek dünyada bunu duymuş olabilirsin, ama metinde maliyet hiç geçmiyor. | You may have heard this elsewhere, but the text says nothing about cost.
+k engineers have built an enormous system of movable barriers
+e Metin sistemin büyüklüğünü ve işe yaradığını anlatıyor; maliyetinden söz etmiyor.
+n The text describes the system's size and success but never mentions its cost.
+i Metinde para ya da maliyetle ilgili bir kelime var mı? | Is there any word about money or cost?
+
+@= art_x2_living_near_volcanoes | uzay | g | İnsanlar Neden Yanardağların Yakınında Yaşar?
+% U.S. Geological Survey, Volcano Hazards Program | https://www.usgs.gov/programs/VHP
+W foolish=akılsızca; outweigh=ağır basmak; fertile=verimli; slope=yamaç; generate=üretmek; monitor=izlemek; bargain=anlaşma, pazarlık; threat=tehdit
+?1 neden-sonuc
+k the danger of a future eruption is outweighed by advantages that are present every single day
+?2 neden-sonuc
+k the ash and lava it produces are rich in minerals
+?3 kelime-baglam
+k the heat stored beneath the ground is used to generate clean electricity and to warm homes
+?4 ayrinti
+k they can often warn communities before an eruption begins
+?5 kelime-baglam
+k communities accept a rare but serious threat in exchange for benefits
+? tfng ayrinti | Volcanic ash makes the soil fertile immediately after an eruption.
+= F
+x T | Kül gerçekten toprağı verimli yapıyor, ama "over many years": hemen değil. | Ash does make soil fertile, but "over many years", not immediately.
+k Over many years, this material breaks down into some of the most fertile land on the planet.
+e "Over many years" (uzun yıllar içinde) "immediately" (hemen) ile çelişir. Süre bildiren kelimeler T/F sorularının sevdiği tuzaktır.
+n "Over many years" contradicts "immediately". Time expressions are a favourite trap in T/F questions.
+i Metindeki süre ifadesini bul. | Find the time expression in the text.
+? tfng kesinlik | Scientists can always predict volcanic eruptions.
+= F
+x T | Uyarı verebildikleri doğru, ama "often" (çoğu zaman), "always" (her zaman) değil. | They can give warnings, but "often" is not "always".
+k they can often warn communities before an eruption begins
+e Metin "often" diyor; cümledeki "always" bunu genişletiyor. Sıklık zarfları anlamı değiştirir.
+n The text says "often"; the statement says "always". Frequency adverbs change the meaning.
+i "Often" ile "always" arasındaki farka bak. | Look at the difference between "often" and "always".
+
+@= art_x5_lost_languages | dil | g | Bir Dil Sustuğunda
+% UNESCO, World Atlas of Languages | https://en.wal.unesco.org/
+W roughly=aşağı yukarı; vanish=yok olmak; tongue=dil; fluent=akıcı konuşan; elders=yaşlılar, büyükler; at stake=tehlikede, söz konusu; outsider=dışarıdan biri; obstacle=engel
+?1 ayrinti
+k A language is usually considered safe only while children are still learning it at home.
+?2 neden-sonuc
+k much of that knowledge dies too, and it can almost never be fully recovered
+?3 ayrinti
+k Some record their elders // Others create schools where lessons are taught in the local tongue
+?4 tutum
+k a language survives only if its own community chooses to speak it
+?5 tutum
+k not as obstacles to progress but as treasures worth keeping
+? tfng ayrinti | A language can disappear within one generation.
+= T
+k the older tongue can vanish within a single generation
+e "Vanish within a single generation" = "disappear within one generation". Vanish ile disappear, single ile one eşanlamlı.
+n "Vanish within a single generation" means the same as "disappear within one generation".
+i "Vanish" kelimesinin eşanlamlısını ara. | Look for a synonym of "vanish".
+? mcq gonderim | In the last paragraph, what does "it" refer to in "it cannot be done by outsiders alone"?
+* protecting a language
+- speaking a powerful national language | Ulusal dil ilk paragrafta geçiyor; bu cümlenin konusu değil. | The national language is in paragraph 1; it is not the topic of this sentence.
+- treating languages as treasures | Bu fikir paragrafın sonunda geliyor; "it" ise cümlenin başındaki işe bakar. | This idea comes later; "it" points back to the start of the sentence.
+- becoming a fluent speaker | Akıcı konuşan son kişi ikinci paragrafta geçiyor. | Fluent speakers are mentioned in paragraph 2.
+k Protecting a language is difficult and slow work, and it cannot be done by outsiders alone.
+e Cümlenin öznesi "Protecting a language" (bir dili korumak). "It" bu işin yerine geçiyor.
+n The subject is "Protecting a language", and "it" stands for this activity.
+i Aynı cümlenin öznesini bul. | Find the subject of the same sentence.
+
+@= art_x5_honeybee_dance | bilim | g | Arıların Dans Dili
+% The Nobel Prize in Physiology or Medicine 1973 (Karl von Frisch) | https://www.nobelprize.org/prizes/medicine/1973/summary/
+W patch=küme, öbek; hive=kovan; tight=dar, sıkı; signal=bildirmek; remarkable=dikkat çekici; in effect=aslında, etkisi bakımından; assume=varsaymak; unique to=yalnız ...'e özgü
+?1 ayrinti
+k how can it tell the rest of the hive where the food is?
+?2 ayrinti
+k The direction of this 'waggle' tells the other bees which way to fly in relation to the sun
+?3 tutum
+k describing a place that the others cannot see
+?4 ayrinti
+k many people assumed that such behaviour was unique to humans
+?5 ana-fikir
+k intelligence in nature can take forms we never expected
+? tfng ayrinti | A longer dance means that the food is further away.
+= T
+k the longer the dance, the greater the distance
+e Dans uzadıkça mesafe de artıyor. "Greater distance" ile "further away" aynı bilgidir.
+n The longer the dance, the greater the distance: "greater distance" and "further away" say the same thing.
+i "Length" neyi bildiriyor? | What does the "length" signal?
+? tfng kesinlik | Scientists now fully understand how bees read the dance in the dark.
+= F
+x T | Bazı olasılıklar sayılıyor ama "still studying" ve "perhaps" konunun tam çözülmediğini söylüyor. | Some possibilities are given, but "still studying" and "perhaps" show it is not fully understood.
+k Scientists are still studying exactly how the watching bees read the dance in the dark
+e "Still studying" (hâlâ inceliyorlar) ve "whatever the full explanation" tam açıklamanın henüz bilinmediğini gösterir.
+n "Still studying" and "whatever the full explanation" show that the full answer is not yet known.
+i "Still" kelimesi işin bittiğini mi söyler? | Does "still" say the work is finished?
+
+@= art_x5_sourdough | gunluk | g | Ekmek Yapmanın En Eski Yolu
+% Landis et al. (2021), The diversity and function of sourdough starter microbiomes, eLife | https://doi.org/10.7554/eLife.61644
+W yeast=maya; rise=kabarmak; starter=ekşi maya; flour=un; bubble=kabarcıklanmak; dough=hamur; sour=ekşi; patience=sabır; digest=sindirmek
+?1 ayrinti
+k a mixture of flour and water left out in the open air
+?2 neden-sonuc
+k these tiny organisms produce gas, and that gas makes the bread rise
+?3 neden-sonuc
+k many people gave it up when faster methods appeared
+?4 neden-sonuc
+k partly because people enjoy making things slowly with their own hands
+?5 kesinlik
+k Some studies suggest that the long, slow rise makes the bread easier for the body to digest.
+? tfng ayrinti | The starter needs to be fed with flour again and again.
+= T
+k The starter must be fed regularly, almost like a small pet
+e "Must be fed regularly" (düzenli beslenmeli) = "again and again". Beslemenin taze unla yapıldığı ikinci paragrafta yazıyor.
+n "Must be fed regularly" means again and again; paragraph 2 says it is fed with fresh flour.
+i "Regularly" ne demek? | What does "regularly" mean?
+? mcq amac | Why does the writer compare the starter to "a small pet"?
+* To show that it needs regular care
+- To show that it can move by itself | Hareket ettiği söylenmiyor; benzetme bakım üzerinden kuruluyor. | The text does not say it moves; the comparison is about care.
+- To show that it is dangerous for children | Tehlike metinde yok; bakteriler "friendly" diye anlatılıyor. | There is no danger in the text; the bacteria are called "friendly".
+- To show that it should be kept outside | Açık hava yalnız karışımın ilk hazırlanışında geçiyor. | Open air is mentioned only when the mixture is first made.
+k The starter must be fed regularly, almost like a small pet
+e Benzetmenin nedeni aynı cümlede: "must be fed regularly". Evcil hayvan gibi düzenli bakım istiyor.
+n The reason is in the same sentence: "must be fed regularly". Like a pet, it needs regular care.
+i Benzetmeden hemen önceki kelimelere bak. | Look at the words just before the comparison.
+
+@= art_x5_clock_time | tarih | g | Saat Dünyayı Nasıl Değiştirdi?
+% E. P. Thompson (1967), Time, Work-Discipline, and Industrial Capitalism, Past & Present | https://doi.org/10.1093/past/38.1.56
+W rhythm=ritim, düzen; divisible=bölünebilir; merely=yalnızca; convenience=kolaylık; precise=kesin, tam; labour=çalışmak; coordinate=eşgüdüm sağlamak; servant=hizmetkâr; order=düzen
+?1 ayrinti
+k people measured time by the sun, the seasons, and the natural rhythms of the body
+?2 ana-fikir
+k that time was something fixed and divisible, the same for everyone
+?3 neden-sonuc
+k the clock made the modern, tightly organised world possible
+?4 tutum
+k we may have made ourselves its servants, forever rushing
+?5 ana-fikir
+k it also taught us, perhaps too well, to feel that time is always running out
+? tfng sira | People carried clocks in their pockets before clocks appeared in towers.
+= F
+x T | İkisi de metinde var, ama sıra ters: önce kuleler, sonra evler, en son cepler. | Both are in the text, but the order is reversed: towers first, then homes, then pockets.
+k At first, clocks were enormous machines housed in church and town towers // they moved into homes and, eventually, into pockets
+e "At first… eventually…" sırayı verir: önce kulelerde, sonunda ceplerde. Cümle sırayı ters çevirmiş.
+n "At first… eventually…" gives the order: towers first, pockets last. The statement reverses it.
+i "At first" ve "eventually" kelimelerini bul. | Find "at first" and "eventually".
+? ynng tutum | The writer believes that the effects of the clock have been entirely negative.
+= N
+x Y | Son paragrafta eleştiri var, ama yazar aynı yerde "extraordinary order" sağladığını da söylüyor. | The last paragraph is critical, but the writer also credits the clock with "extraordinary order".
+k The clock gave us extraordinary order, but it also taught us
+e Yazar hem kazancı (düzen, tren tarifeleri, eşgüdüm) hem bedeli anlatıyor. "Entirely negative" (tamamen olumsuz) bu dengeyle çelişir.
+n The writer describes both gains and costs, so "entirely negative" contradicts the balanced view.
+i "Entirely" gibi mutlak kelimeler genelde neye işaret eder? | What do absolute words like "entirely" often signal?
+
+@= art_x5_tardigrade | bilim | g | Dünyanın En Dayanıklı Hayvanı
+% Jönsson et al. (2008), Tardigrades survive exposure to space in low Earth orbit, Current Biology | https://doi.org/10.1016/j.cub.2008.06.048
+W moss=yosun; indestructible=yok edilemez; plod=ağır ağır yürümek; stubby=kısa ve kalın; expel=dışarı atmak; endure=dayanmak; withstand=karşı koymak, dayanmak; refrigeration=soğutma; humble=mütevazı
+?1 ayrinti
+k curls into a dry, lifeless-looking ball
+?2 ayrinti
+k when water returns, it slowly comes back to life
+?3 ayrinti
+k exposed to the vacuum and radiation of space itself
+?4 neden-sonuc
+k could one day help us store medicines without refrigeration
+?5 tutum
+k Scientists are fascinated // The humble water bear, it turns out, may have lessons to teach us all.
+? tfng verilmemis | Tardigrades can survive extreme heat while they are active in water.
+= NG
+x T | Isıya dayandıkları doğru, ama metin bunu kurumuş hâlleri için söylüyor. | They survive heat, but the text says this about their dried-out form.
+x F | Suda hareketliyken dayanamadıkları da yazmıyor; o hâl denenmiş mi, metin söylemiyor. | It doesn't say that they die when active either; we aren't told whether that was tested.
+k In this dried-out form, tardigrades have endured tests that sound like science fiction.
+e "In this dried-out form" (bu kurumuş hâldeyken): deneyler kurumuş hayvanlar için anlatılıyor. Suda hareketli hâlleri hakkında bilgi yok.
+n "In this dried-out form": the tests are described for dried-out animals only. Nothing is said about active ones.
+i Testlerden önce gelen koşulu bul. | Find the condition stated before the tests.
+? tfng kesinlik | Medicines are already stored without refrigeration thanks to tardigrades.
+= F
+x T | Bu bir gelecek olasılığı: "could one day". | This is a future possibility: "could one day".
+k could one day help us store medicines without refrigeration
+e "Could one day" (bir gün yapabilir) henüz gerçekleşmediğini söyler; "already" bununla çelişir.
+n "Could one day" says it has not happened yet; "already" contradicts this.
+i "Could one day" hangi zamanı anlatır? | What time does "could one day" describe?
+
+@= art_x5_public_library | toplum | k | Kitap Dolu Bir Odadan Fazlası
+W borrow=ödünç almak; incomplete=eksik; underrated=değeri bilinmeyen; job-seeker=iş arayan; enormously=son derece; lend=ödünç vermek; miss the point=asıl noktayı kaçırmak
+?1 ayrinti
+k a warm, quiet place that anyone may enter without being asked to buy a thing
+?2 ayrinti
+k a job-seeker who needs the internet
+?3 ayrinti
+k Visitors can borrow tools, musical instruments, or even seeds for their gardens.
+?4 kelime-baglam
+k A good library lends opportunity, and that is far harder to count.
+?5 tutum
+k those who measure a library only by the number of books it lends are missing the point
+? ynng tutum | Books are no longer important in modern libraries.
+= N
+x Y | Yazar başka hizmetleri övüyor, ama kitapları önemsizleştirmiyor. | The writer praises other services but does not say books have lost importance.
+k None of this means that books no longer matter; they remain at the heart of what a library is.
+e "None of this means that books no longer matter" cümlesi bu görüşü açıkça reddediyor: kitaplar hâlâ kütüphanenin kalbinde.
+n The writer rejects this directly: "None of this means that books no longer matter".
+i Son paragrafın ilk cümlesini dikkatle oku; olumsuzluk nerede? | Read the first sentence of the last paragraph; where is the negative?
+? ynng verilmemis | Governments should give libraries more money.
+= NG
+x Y | Yazarın kütüphaneleri sevdiği belli, ama devletten ya da bütçeden söz etmiyor. | The writer clearly likes libraries but never mentions governments or budgets.
+k The modern public library has quietly become one of the most useful, and most underrated, spaces in any town.
+e Yazar kütüphanelerin değerinin bilinmediğini söylüyor; daha çok para verilmesi gerektiğini ise söylemiyor.
+n The writer says libraries are underrated but never says governments should give them more money.
+i Yazar para konusunda bir öneride bulunuyor mu? | Does the writer make any suggestion about money?
+
+@= art_x5_circadian | saglik | g | İçimizdeki Saat
+% The Nobel Prize in Physiology or Medicine 2017, Press release | https://www.nobelprize.org/prizes/medicine/2017/press-release/
+W cluster=küme; drift=kaymak, sapmak; rely on=-e dayanmak; reset=yeniden ayarlamak; fall out of agreement=uyumu bozulmak; misery=sıkıntı; harmful=zararlı; dim=kısmak (ışığı)
+?1 ayrinti
+k setting the rhythm of nearly everything our bodies do
+?2 ayrinti
+k the most powerful of which is light
+?3 neden-sonuc
+k Problems arise when our behaviour and our inner clock fall out of agreement.
+?4 neden-sonuc
+k staring at bright screens long after dark, can confuse the system in similar ways
+?5 ayrinti
+k By seeking out daylight in the morning and dimming our screens at night
+? tfng ayrinti | Without outside signals, the inner clock would still match the real day perfectly.
+= F
+x T | Saatin yaklaşık 24 saatlik bir döngüsü var, ama tek başına kalınca yavaş yavaş kayıyor. | The clock runs on roughly twenty-four hours, but alone it drifts.
+k Left entirely alone, this clock would drift slightly out of step with the real day.
+e "Left entirely alone… would drift" = dış sinyal olmasa saat gerçek günden kayardı. "Perfectly" bununla çelişir.
+n Left alone, the clock "would drift slightly out of step", so it would not match perfectly.
+i "Drift out of step" ne anlatır? | What does "drift out of step" describe?
+? mcq amac | What is the main purpose of the last paragraph?
+* To explain the risk and offer practical advice
+- To describe how the inner clock evolved | Evrim yalnız "millions of years" ile anılıyor; nasıl geliştiği anlatılmıyor. | Evolution is only hinted at with "millions of years"; it is not described.
+- To compare people who work at night and by day | Gece çalışanlar bir önceki paragrafta örnek olarak geçiyor. | Night workers appear only as an example in the previous paragraph.
+- To argue that screens should be banned | Yazar yasak değil, kısma öneriyor: "dimming our screens". | The writer suggests dimming screens, not banning them.
+k is not merely unpleasant but harmful // By seeking out daylight in the morning and dimming our screens at night
+e Paragraf önce riski söylüyor (zararlı), sonra "The good news is…" ile ne yapabileceğimizi anlatıyor.
+n The paragraph first states the risk ("harmful") and then, with "The good news is…", gives advice.
+i "The good news is" cümlesinden sonra ne geliyor? | What comes after "The good news is"?
+
+@= art_x5_concrete | teknoloji | g | Modern Dünyayı Kuran Malzeme
+% Seymour et al. (2023), Hot mixing: Mechanistic insights into the durability of ancient Roman concrete, Science Advances | https://doi.org/10.1126/sciadv.add1602
+W pavement=kaldırım; barely=neredeyse hiç; chemical reaction=kimyasal tepkime; pour=dökmek; set=sertleşmek, donmak; durable=dayanıklı; urban=kentsel; release=açığa çıkarmak; contributor=katkıda bulunan etken; crack=çatlak
+?1 karsilastirma
+k it is the most widely used man-made material on Earth
+?2 neden-sonuc
+k it can be poured into almost any shape before it sets
+?3 ayrinti
+k the knowledge of how to make such durable concrete was largely lost for centuries
+?4 neden-sonuc
+k Making cement releases large amounts of carbon dioxide
+?5 ayrinti
+k even concrete that can repair its own cracks
+? tfng ayrinti | Cement and concrete are the same thing.
+= F
+x T | Günlük dilde karıştırılır, ama metinde çimento betonun yalnız bir bileşeni. | People mix them up, but in the text cement is only one ingredient of concrete.
+k When a grey powder called cement is mixed with water, sand, and stones
+e Çimento gri bir tozdur; su, kum ve taşla karışınca beton olur. Biri malzeme, öteki sonuç.
+n Cement is a grey powder; mixed with water, sand and stones it becomes concrete. One is an ingredient, the other the result.
+i Çimento neyle karıştırılıyor ve sonuç ne? | What is cement mixed with, and what is the result?
+? mcq cikarim | What can be inferred about the future of concrete?
+* It will probably still be needed, but in less harmful forms.
+- It will soon be replaced by cut stone. | Metin betonun taşla mümkün olmayan biçimlere izin verdiğini söylüyor. | The text says concrete allows forms that are impossible with cut stone.
+- It will no longer be produced in large quantities. | Tersine, her yıl çok büyük miktarda üretildiği yazıyor. | On the contrary, enormous quantities are produced every year.
+- It will be banned because of climate change. | Zararı azaltmaktan söz ediliyor, yasaktan değil. | The text speaks of reducing harm, not of a ban.
+k The challenge is to keep the benefits of this remarkable material while reducing the harm it does to the planet.
+e "Keep the benefits… while reducing the harm" iki hedefi birden söyler: betondan vazgeçmek değil, zararını azaltmak.
+n "Keep the benefits… while reducing the harm" shows the aim is better concrete, not no concrete.
+i Son cümledeki iki hedefi bul. | Find the two aims in the last sentence.
+
+@= art_x5_storytelling | psikoloji | g | Neden Hikâye Anlatırız?
+% Smith et al. (2017), Cooperation and the evolution of hunter-gatherer storytelling, Nature Communications | https://doi.org/10.1038/s41467-017-02036-8
+W tale=hikâye, masal; universal=evrensel; wander=başıboş dolaşmak; pass on=aktarmak; hold our breath=nefesimizi tutmak; perfectly still=hiç kıpırdamadan; ancestor=ata
+?1 ayrinti
+k Every known human society, from the largest city to the smallest village, tells stories.
+?2 karsilastirma
+k teaches a lesson far more powerfully than a simple warning ever could
+?3 neden-sonuc
+k we see the world through someone else's eyes
+?4 ayrinti
+k but the basic activity has not changed
+? tfng sira | Storytelling began after the invention of writing.
+= F
+x T | Yazı metinde geçiyor, ama "long before writing existed" sırayı tersine çeviriyor. | Writing is mentioned, but "long before writing existed" gives the opposite order.
+k Long before writing existed, people sat around fires and shared tales
+e "Long before writing existed" = yazı ortaya çıkmadan çok önce. Hikâye anlatma yazıdan eskidir.
+n "Long before writing existed" means storytelling is older than writing.
+i "Long before" neyin önce olduğunu söylüyor? | What does "long before" put first?
+? mcq gonderim | In the second paragraph, what does "do it" refer to in "But why do we do it?"
+* tell stories
+- sit around fires | Ateş başında oturmak anlatmanın yapıldığı yer; soru edimin kendisini soruyor. | Sitting around fires is the setting, not the activity being asked about.
+- give simple warnings | Uyarı, hikâyeyle karşılaştırılmak için sonra geliyor. | Warnings come later, as a comparison with stories.
+- live in societies | Metin toplum içinde yaşamanın nedenini sormuyor. | The text does not ask why people live in societies.
+k Storytelling is so old and so universal
+e İlk paragrafın konusu hikâye anlatmak. "Do it" bu işin yerine geçiyor; ardından gelen "stories help us learn" cevabı da bunu doğruluyor.
+n Paragraph 1 is about storytelling, and "do it" replaces it. The answer that follows ("stories help us learn") confirms this.
+i Bir önceki paragraf hangi işi anlatıyordu? | Which activity did the previous paragraph describe?
+
+@= art_x5_invasive_species | doga | g | Yeni Gelen Her Yeri Ele Geçirince
+% IPBES (2023), Invasive Alien Species Assessment | https://unep.org/resources/report/invasive-alien-species-report
+W on purpose=bilerek; survive=hayatta kalmak; held in check=dizginlenmek; predator=avcı hayvan; competitor=rakip; multiply=çoğalmak; crowd out=yerinden etmek; notoriously=kötü ünüyle bilinen biçimde; prevention=önleme
+?1 kelime-baglam
+k they spread out of control, and these are what scientists call invasive species
+?2 neden-sonuc
+k Carried to a new land without any of these, it may multiply with astonishing speed
+?3 ayrinti
+k A single introduced fish can empty a lake
+?4 neden-sonuc
+k Once a species is firmly established, removing it completely is often impossible
+?5 tutum
+k prevention is far cheaper and more effective than cure
+? tfng ayrinti | Most species that are carried to a new place become invasive.
+= F
+x T | Bazıları istilacı olur, ama metne göre çoğu hayatta bile kalamaz. | Some do become invasive, but the text says most fail even to survive.
+k Most such travellers simply fail to survive. A few, however, find their new home so welcoming
+e "Most… fail to survive. A few, however…" miktarı belirler: çoğunluk değil, azınlık istilacı olur. "Most", "a few" gibi miktar kelimelerini kaçırma.
+n "Most… fail to survive. A few, however…" shows only a minority become invasive. Watch quantity words such as "most" and "a few".
+i "Most" ve "a few" hangi sonuçlara bağlı? | Which results go with "most" and "a few"?
+? mcq gonderim | In the second paragraph, what does "these" refer to in "without any of these"?
+* the predators, diseases and competitors
+- the native plants and animals | Yerli türler cümlenin sonunda, zarar görenler olarak geçiyor. | Native species come at the end of the sentence, as those harmed.
+- the invasive species | "Without any of these" zaten istilacı türün yanında getirmediklerini anlatıyor. | The phrase describes what the invasive species has left behind.
+- the new lands | "New land" tekil ve aynı cümlede ayrıca geçiyor. | "New land" is singular and is mentioned separately in the sentence.
+k held in check by the predators, diseases, and competitors it evolved alongside
+e Önceki cümle türü sınırlayan üç etkeni sayıyor: avcılar, hastalıklar, rakipler. "These" bunların hepsini toplar.
+n The previous sentence lists three limits: predators, diseases and competitors. "These" refers to all of them.
+i Bir önceki cümledeki listeyi bul. | Find the list in the previous sentence.

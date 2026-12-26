@@ -1,0 +1,551 @@
+// YÖKDİL Sağlık Bilimleri, ikinci dizi: gerçek sınavın cümle uzunluğuna daha yakın
+
+@@ yokdil-kelime_saglik-03 | YOKDIL | kelime | B2 | saglik | 2026-YÖKDİL/2
+? mcq | Patients who suddenly stop taking the medicine may suffer a ---- of the symptoms within a few days.
+* recurrence
+- reputation | *reputation* “ün, itibar”. | *reputation* is what people think of someone.
+- requirement | *requirement* “gereklilik”. | A *requirement* is something that is needed.
+- resignation | *resignation* “istifa”. | *resignation* means giving up a job.
+- resemblance | *resemblance* “benzerlik”. | *resemblance* means looking alike.
+e İlaç birden kesilirse belirtiler geri gelir: *recurrence*.
+n If the treatment stops, the symptoms come back: *recurrence*.
+? mcq | The kidneys ---- waste products and excess water from the blood and turn them into urine.
+* filter
+- invade | *invade* “istila etmek”; mikroplar için kullanılır. | *invade* is what germs do.
+- inject | *inject* “enjekte etmek”: içeri vermek. | *inject* means to put a liquid in.
+- inherit | *inherit* “miras almak, kalıtımla almak”. | *inherit* means to get from parents.
+- imitate | *imitate* “taklit etmek”. | *imitate* means to copy.
+e *filter … from the blood* = kandan süzmek.
+n *filter … from the blood* = separate it from the blood.
+? mcq | The operation is considered safe, but, as with any surgery, complications may ---- arise.
+* occasionally
+- unanimously | *unanimously* “oybirliğiyle”. | *unanimously* means with everyone agreeing.
+- fluently | *fluently* “akıcı biçimde” (dil için). | *fluently* is used for speaking a language.
+- generously | *generously* “cömertçe”. | *generously* means giving a lot.
+- respectively | *respectively* “sırasıyla”; en az iki öge ister. | *respectively* needs two or more things in order.
+e Güvenli sayılır *ama* bazen sorun çıkar: *occasionally*.
+n Safe, but sometimes there are problems: *occasionally*.
+? mcq | Most people ---- a cold within about ten days without any treatment at all.
+* get over
+- come across | *come across* “rastlamak”. | *come across* means to find by chance.
+- look after | *look after* “bakmak, ilgilenmek”. | *look after* means to take care of.
+- put off | *put off* “ertelemek”. | *put off* means to delay.
+- break into | *break into* “zorla girmek”. | *break into* means to enter by force.
+d ds_b1_phrasal_verbs
+e *get over an illness* = hastalığı atlatmak.
+n *get over an illness* = recover from it.
+? mcq | The surgeon would not have operated if the patient ---- her consent.
+* had not given
+- did not give | *would not have operated* geçmişi anlatır; *had* gerekir. | *would not have operated* needs *had* in the *if* clause.
+- has not given | *If* cümlesi geçmişte gerçekleşmemiş bir durum. | The *if* clause is about an unreal past.
+- would not give | *If* bölümünde *would* olmaz. | *would* isn't used in the *if* clause.
+- were not giving | Süren bir iş anlatılmıyor. | This isn't an action in progress.
+d gr_x2_conditionals
+e *would not have* + üçüncü biçim, *if* + *had (not)* + üçüncü biçim.
+n Third conditional: *would not have operated if … had not given*.
+? mcq | Smokers are far more likely to suffer ---- lung cancer than non-smokers, yet the risk decreases ---- time once they stop.
+* from / with
+- of / by | *suffer of* Türkçe düşünmenin sonucu. | *suffer of* isn't English.
+- by / at | *suffer by* hastalıkla kullanılmaz. | *suffer by* isn't used with illnesses.
+- with / from | İkinci boşluk *with time* olmalı. | The second gap needs *with time*.
+- for / in | *suffer for* “uğruna acı çekmek”. | *suffer for* means to suffer because of a belief.
+d ds_b2_prepositions_verbs
+e *suffer from* + hastalık; *with time* = zamanla.
+n *suffer from* + illness; *with time* = as time passes.
+? mcq | Vitamin D differs from other vitamins ---- the body can produce it itself when the skin is exposed to sunlight.
+* in that
+- so that | Farkın amacı anlatılmıyor. | This isn't the purpose of the difference.
+- in case | Önlem yok. | There's no precaution.
+- as if | Benzetme değil, gerçek. | This is a fact, not an unreal comparison.
+- even if | “Olsa bile” anlamı kurulmaz. | There's no concession.
+e *differ in that* = -mesi bakımından farklıdır.
+n *differ in that* explains what the difference is.
+? mcq | Antibiotics are useless ---- viruses, so they ---- for a common cold.
+* against / should not be prescribed
+- against / should not prescribe | Antibiyotik reçete yazmaz. | Antibiotics don't prescribe anything.
+- towards / must not prescribe | *useless towards* denmez; ayrıca etken. | *towards* is wrong, and the verb is active.
+- to / need not have prescribed | Etken ve geçmişe dönük. | This is active and about the past.
+- for / could not be prescribed | “Yazılamazdı” değil, “yazılmamalı”. | The meaning is *should not*, not *could not*.
+d gr_x2_passive
+e *useless against* + edilgen öğüt: *should not be prescribed*.
+n *useless against*; the advice is passive: *should not be prescribed*.
+
+@@ yokdil-kelime_saglik-04 | YOKDIL | kelime | B2 | saglik | 2026-YÖKDİL/2
+? mcq | Because the disease causes no symptoms at first, regular ---- is the only way to discover it in time.
+* screening
+- shrinking | *shrinking* “küçülme”. | *shrinking* means getting smaller.
+- shortage | *shortage* “kıtlık”. | A *shortage* means there isn't enough.
+- swelling | *swelling* “şişlik”; bir belirtidir. | *swelling* is itself a symptom.
+- starvation | *starvation* “açlıktan ölme”. | *starvation* means dying of hunger.
+e *regular screening* = belirti yokken yapılan düzenli tarama.
+n *screening* = testing people who have no symptoms.
+? mcq | The new treatment does not cure the disease, but it can ---- its progress by several years.
+* delay
+- deny | *deny* “inkâr etmek”. | *deny* means to say something isn't true.
+- dismiss | *dismiss* “işten çıkarmak, önemsememek”. | *dismiss* means to send away or not take seriously.
+- display | *display* “sergilemek”. | *display* means to show.
+- disturb | *disturb … by several years* denmez. | *disturb* doesn't go with a length of time.
+e *delay … by several years* = yıllarca geciktirmek.
+n *delay … by several years* = make it happen years later.
+? mcq | Elderly patients are particularly ---- to infections because their immune system reacts more slowly.
+* vulnerable
+- accessible | *accessible* “ulaşılabilir”. | *accessible* means easy to reach.
+- grateful | *grateful* “minnettar”. | *grateful* means thankful.
+- identical | *identical* “tıpatıp aynı”. | *identical* means exactly the same.
+- comparable | *comparable* “karşılaştırılabilir”. | *comparable* means similar enough to compare.
+e *vulnerable to* = -e karşı savunmasız.
+n *vulnerable to* = easily harmed by.
+? mcq | The drug must be given ----, for even a slightly higher dose can damage the liver.
+* cautiously
+- abundantly | “Bolca” vermek tam tersi olurdu. | Giving plenty would be the opposite.
+- randomly | Rastgele vermek tehlikeli olurdu. | Giving it at random would be dangerous.
+- permanently | *permanently* “kalıcı olarak”; dozla ilgisi yok. | *permanently* isn't about the dose.
+- eventually | *eventually* “sonunda”. | *eventually* means in the end.
+e *for* = çünkü: fazlası zarar verir, öyleyse dikkatle.
+n *for* = because: a little too much is harmful, so give it with care.
+? mcq | Since the vaccine was introduced in the country, the number of cases ---- by more than ninety per cent.
+* has fallen
+- fell | *Since* + geçmişteki başlangıç bugüne uzanır. | *Since* links the past to the present.
+- falls | Genel gerçek değil, bugüne kadarki değişim. | This is a change up to now, not a general fact.
+- had fallen | Geçmişteki bir andan öncesi değil. | There's no later past event.
+- was falling | *since* bugüne kadarı ister. | *since* needs the present perfect.
+d gr_x6_presentperfect_vs_past
+e *Since* + geçmiş zaman, ana cümlede *has fallen*.
+n *Since* + past simple; present perfect in the main clause.
+? mcq | After the operation the patient was advised ---- heavy objects for at least six weeks.
+* not to lift
+- not lifting | *advise someone* arkasından *to* gelir. | *advise someone* is followed by *to*.
+- don't lift | Doğrudan söz değil. | This isn't direct speech.
+- to not lifting | *to* arkasından yalın fiil gelir. | *to* needs the base form.
+- without lifting | “Kaldırmadan öğüt verildi” olurdu. | This would describe how the advice was given.
+d gr_x2_reported_speech
+e *be advised (not) to do* = -mesi (-memesi) öğütlenmek.
+n *be advised (not) to do something*.
+? mcq | It is essential that every patient ---- about the possible side effects before the treatment begins.
+* be informed
+- informs | Hasta bilgi vermez, alır. | The patient receives the information.
+- has informed | Etken: hasta bilgi vermiş olurdu. | This is active.
+- informed | Geçmiş ve etken. | This is past and active.
+- is informing | Etken ve süren iş. | This is active and continuous.
+d gr_x5_subjunctive
+e *It is essential that* + yalın fiil; anlam edilgen: *be informed*.
+n *It is essential that* + base form, here passive: *be informed*.
+? mcq | Of the two hundred volunteers, ---- completed the study; the others left it because of the side effects.
+* fewer than half
+- much | Sayılabilen insanlar için kullanılmaz. | *much* isn't used for people.
+- neither | Yalnız iki kişi için kullanılır. | *neither* is for two.
+- a little | Sayılamayan şeyler için kullanılır. | *a little* is for uncountable things.
+- hardly no one | İki olumsuz bir arada. | This is a double negative.
+d gr_x5_quantifiers
+e Gönüllüler sayılabilir: *fewer than half* = yarısından azı.
+n Volunteers can be counted: *fewer than half*.
+
+@@ yokdil-tamamla_saglik-02 | YOKDIL | tamamla | B2 | saglik | 2026-YÖKDİL/2
+? mcq | Although most snakes try to avoid people, ----.
+* bites are common where farmers work barefoot in the fields
+- so they are hardly ever seen in the middle of a village | *Although* ile *so* birlikte kullanılmaz. | *Although* and *so* can't be combined.
+- they usually disappear before anyone has noticed them | Karşıtlık yok; aynı düşünce. | There's no contrast; it's the same idea.
+- because they feel the movement of the ground | Ana cümle yok. | There's no main clause.
+- which is why very few people have ever seen one | Ana cümle yok. | There's no main clause.
+d gr_x6_contrast_purpose
+e Kaçınırlar *ama* ısırıklar yine de sık.
+n They avoid us, but bites are common all the same.
+? mcq | ----, the heart beats about a hundred thousand times a day.
+* Even if we do nothing but lie in bed
+- As though we were always running a marathon | Gerçek dışı benzetme bir sayıyı açıklamaz. | An unreal comparison doesn't explain a number.
+- Until the blood has returned to the lungs | *Until* bir günlük toplamla bağdaşmaz. | *Until* doesn't fit a daily total.
+- Before doctors were able to measure it | Geniş zamanla çelişir. | This doesn't fit the present tense.
+- Unless it is roughly as big as a fist | Büyüklük bir koşul değil. | Its size isn't a condition.
+e *Even if* = hiçbir şey yapmasak bile.
+n *Even if* = this is true without any effort at all.
+? mcq | Blood pressure should be measured on several different days ----.
+* because a single reading can be misleading
+- so that it always rises during the examination | Ölçümün amacı yükseltmek değil. | The purpose isn't to raise it.
+- although the first instruments were very simple | Aletlerin tarihiyle karşıtlık kurulmaz. | The history of the instruments makes no contrast.
+- unless it is one of the commonest health problems | Yaygın olması bir istisna değil. | Being common isn't an exception.
+- as if every patient had the same blood pressure | Birden çok ölçüm bunun tersini varsayar. | Several readings assume the opposite.
+e Neden: tek ölçüm yanıltabilir.
+n The reason: one reading may not be typical.
+? mcq | The sooner a stroke is treated, ----.
+* the more brain tissue can be saved
+- more brain tissue can be saved | İkinci *the* eksik. | The second *the* is missing.
+- the most brain tissue can be saved | En üstünlük değil, karşılaştırma gerekir. | A comparative is needed, not a superlative.
+- so that more brain tissue can be saved | Ana cümle yok. | There's no main clause.
+- the more can be saved brain tissue | Söz dizimi bozuk. | The word order is wrong.
+d gr_x2_comparatives
+e *The sooner …, the more …*: ne kadar erken, o kadar çok.
+n *The sooner …, the more …*.
+? mcq | Whenever we are frightened, ----.
+* the body releases adrenaline and the heart beats faster
+- we would have run away as fast as we possibly could | Gerçekleşmemiş geçmiş anlatır. | This is about an unreal past.
+- the body had already prepared itself for the danger | Zaman uyumu yok. | The tenses don't match.
+- which makes the heart beat faster than usual | Ana cümle yok. | There's no main clause.
+- unless the danger has already passed | İkinci bir koşul; ana cümle yok. | This is a second condition with no main clause.
+e *Whenever* + geniş zaman, ana cümle de geniş zaman.
+n *Whenever* + present, present in the main clause.
+? mcq | The child recovered completely, ----.
+* much to the surprise of her doctors
+- that surprised all her doctors | Virgülden sonra *that* bütün cümleye bağlanmaz. | *that* can't refer to a whole clause after a comma.
+- what surprised all her doctors | *what* önündeki cümleye bağlanmaz. | *what* doesn't refer back.
+- her doctors were very surprised | İki ana cümle virgülle birleşmez. | A comma can't join two main clauses.
+- as surprising as her doctors | “Doktorları kadar şaşırtıcı” olurdu. | This compares the child with the doctors.
+d gr_x6_advanced_relatives
+e *(much) to the surprise of* = -i şaşırtacak biçimde.
+n *(much) to someone's surprise* comments on the whole sentence.
+? mcq | Some people faint at the sight of blood; ----.
+* others feel nothing at all
+- therefore, blood consists mainly of water | Bayılmanın sonucu değil. | This isn't a result of fainting.
+- likewise, blood can be given to other people | Benzer bir durum değil. | This isn't a similar situation.
+- that is, they have very little blood in their bodies | Açıklama yanlış; aynı anlama gelmez. | This isn't what the first part means.
+- in addition, it is pumped round the body by the heart | Ek bilgi konuyu sürdürmüyor. | This doesn't continue the topic.
+e *Some people …; others …*: iki grup karşılaştırılıyor.
+n *Some people …; others …* contrasts two groups.
+? mcq | It was not until antibiotics became available ----.
+* that many common infections could be cured
+- many common infections could be cured | *that* eksik. | *that* is missing.
+- when many common infections could be cured | Kalıp *that* ister. | The pattern needs *that*.
+- did many common infections could be cured | *did* ile *could* birlikte olmaz. | *did* and *could* can't be combined.
+- which many common infections could be cured | *which* burada özne ya da nesne olamaz. | *which* has no role in this clause.
+d gr_x5_cleft_sentences
+e *It was not until … that …* = ancak … olunca.
+n *It was not until … that …* = only then.
+
+@@ yokdil-tamamla_saglik-03 | YOKDIL | tamamla | B2 | saglik | 2026-YÖKDİL/2
+? mcq | With the possible exception of clean drinking water, ----.
+* nothing has saved as many lives as vaccines
+- vaccines which have saved millions of lives | Ana fiil yok. | There's no main verb.
+- because vaccines have saved millions of lives | Ana cümle yok. | There's no main clause.
+- saving more lives than any vaccine ever has | Çekimli fiil yok. | There's no finite verb.
+- so many lives have been saved that vaccines | Cümle yarım kalıyor. | The sentence is unfinished.
+e “Belki temiz su dışında” + *nothing has … as many … as*: tam bir ana cümle.
+n A full main clause is needed: *nothing has saved as many lives as*.
+? mcq | An injured person should not be moved ----.
+* until help arrives, unless there is immediate danger
+- by the time help had arrived at the scene | Zaman uyumu yok. | The tenses don't match.
+- so that nobody will be able to help them | Amaç anlamsız. | The purpose makes no sense.
+- as soon as the ambulance had already left | Hem zaman hem anlam bozuk. | Both the tense and the meaning are wrong.
+- no matter which of them had been injured | Tek kişiden söz ediliyor. | Only one person is meant.
+e *not … until* = -ene kadar … -me; *unless* istisnayı verir.
+n *not … until*, with *unless* for the exception.
+? mcq | Washing one's hands is such a simple measure ----.
+* that its importance is easily forgotten
+- so that its importance is easily forgotten | *such* arkasından *so that* gelmez. | *such* isn't followed by *so that*.
+- as its importance is easily forgotten | *such … as* isim ister. | *such … as* is followed by a noun.
+- which its importance is easily forgotten | *which* burada boşta kalır. | *which* has no role here.
+- than its importance is easily forgotten | *than* karşılaştırma ister. | *than* needs a comparative.
+d gr_x6_so_such_too_enough
+e *such a* + sıfat + isim + *that*: öyle … ki.
+n *such a* + adjective + noun + *that*.
+? mcq | While a cold usually comes on gradually, ----.
+* flu tends to begin suddenly, with a high temperature
+- but flu begins suddenly, with a high temperature | *While* ile *but* birlikte kullanılmaz. | *While* and *but* can't be combined.
+- it also disappears gradually within about a week | Karşıtlık yok. | There's no contrast.
+- flu, which begins suddenly, with a high temperature | Ana fiil yok. | There's no main verb.
+- neither of them can be treated with antibiotics | Başlangıç hızıyla ilgili bir karşıtlık değil. | This isn't a contrast in how they begin.
+d gr_x6_contrast_purpose
+e *gradually* karşısında *suddenly*: *while* karşıtlık bildirir.
+n *gradually* against *suddenly*: *while* marks a contrast.
+? mcq | The patient might have survived ----.
+* if he had been taken to hospital sooner
+- if he was taken to hospital sooner | Geçmişte gerçekleşmemiş durum *had been* ister. | An unreal past needs *had been*.
+- if he would be taken to hospital sooner | *If* bölümünde *would* olmaz. | *would* isn't used in the *if* clause.
+- unless he had been taken to hospital sooner | Anlam tersine döner. | This reverses the meaning.
+- when he is taken to hospital sooner | Zaman uyumu yok. | The tenses don't match.
+d gr_x6_past_modals
+e *might have survived* + *if* + *had been taken*.
+n *might have survived* + *if … had been taken*.
+? mcq | Having examined the X-ray carefully, ----.
+* the doctor decided that no operation was needed
+- it was decided that no operation was needed | İnceleyen kim, belli değil. | We can't tell who examined it.
+- the patient did not need an operation after all | Filmi inceleyen hasta olurdu. | This would mean the patient examined it.
+- there was no need for an operation after all | *there* bir şey inceleyemez. | *there* can't examine anything.
+- the bone turned out not to be broken after all | Kemik film inceleyemez. | A bone can't examine an X-ray.
+d gr_x5_participle_clauses
+e *Having examined* işini yapan, ana cümlenin öznesi olmalı: *the doctor*.
+n The subject of the main clause must be the person who examined it.
+? mcq | Not only does lack of sleep make us tired, ----.
+* but it also weakens the immune system
+- nor does it weaken the immune system | *nor* anlamı tersine çevirir. | *nor* reverses the meaning.
+- as well as it weakens the immune system | *Not only* bunun yerine *but also* ister. | *Not only* needs *but also*.
+- so it does weaken the immune system | Kalıp tamamlanmıyor. | The pattern isn't completed.
+- and does it weaken also the immune system | İkinci bölüm devrik olmaz. | The second part isn't inverted.
+d gr_x2_inversion
+e *Not only does …, but it also …*: ikinci bölüm düz cümle.
+n *Not only does …, but it also …*: only the first part is inverted.
+? mcq | The researchers followed ten thousand people for twenty years ----.
+* in order to find out how diet affects the heart
+- in spite of finding out how diet affects the heart | Bulmak bir engel değil. | Finding out isn't an obstacle.
+- for fear that diet might affect the heart | Araştırma korkudan yapılmaz. | A study isn't done out of fear.
+- so as not to find out how diet affects the heart | Amaç tersine dönmüş. | The purpose has been reversed.
+- in case they had found out how diet affects the heart | Önlem anlamı yok. | There's no precaution here.
+d gr_x6_contrast_purpose
+e Araştırmanın amacı: *in order to*.
+n The purpose of the study: *in order to*.
+
+@@ yokdil-ceviri_saglik-03 | YOKDIL | ceviri | B2 | saglik | 2026-YÖKDİL/2
+? mcq | People who sleep less than six hours a night are more likely to develop high blood pressure than those who sleep longer.
+* Geceleri altı saatten az uyuyanlarda yüksek tansiyon görülme olasılığı, daha uzun uyuyanlara göre daha yüksektir.
+- Geceleri altı saatten az uyuyanların hepsinde, daha uzun uyuyanların tersine, er geç yüksek tansiyon ortaya çıkar. | *more likely* “hepsinde” olmuş. | *more likely* has become “all of them”.
+- Yüksek tansiyonu olan kişilerin geceleri altı saatten az uyuma olasılığı, tansiyonu normal olanlara göre daha yüksektir. | Neden ile sonuç yer değiştirmiş. | Cause and result have been swapped.
+- Geceleri en az altı saat uyuyanlarda yüksek tansiyon görülme olasılığı, daha az uyuyanlara göre daha yüksektir. | *less than* “en az” olmuş. | *less than* has become “at least”.
+- Geceleri altı saatten az uyumak, yüksek tansiyonun en önemli nedenlerinden biri olarak kabul edilmektedir. | Karşılaştırma, bir neden savına dönmüş. | The comparison has become a claim about a cause.
+d bc_sayi
+e *more likely … than* = olasılığı … göre daha yüksek.
+n *more likely … than* compares two chances.
+? mcq | The drug was withdrawn from the market after it had been found to cause serious liver damage in a small number of patients.
+* Az sayıda hastada ciddi karaciğer hasarına yol açtığı anlaşılınca ilaç piyasadan çekildi.
+- İlacın, piyasadan çekilmesinden sonra az sayıda hastada ciddi karaciğer hasarına yol açtığı anlaşıldı. | Olayların sırası değişmiş. | The order of events has been reversed.
+- Çok sayıda hastada ciddi karaciğer hasarına yol açtığı anlaşılınca ilaç piyasadan çekildi. | *a small number* “çok sayıda” olmuş. | *a small number* has become “many”.
+- Ciddi karaciğer hasarına yol açabileceği düşünülen ilaç, az sayıda hastaya verildikten sonra piyasadan çekildi. | *found* “düşünülen” olmuş. | *found* has become “thought”.
+- İlacın piyasadan çekilmesi, az sayıda hastada ciddi karaciğer hasarına yol açtı. | Hasarın nedeni ilaç değil, çekilmesi olmuş. | The withdrawal has become the cause.
+d gr_x2_perfect_tenses
+e *after it had been found*: önce anlaşıldı, sonra çekildi.
+n *had been found* came first, *was withdrawn* second.
+? mcq | No matter how healthy they feel, people over fifty should have their blood pressure checked at least once a year.
+* Kendilerini ne kadar sağlıklı hissederlerse hissetsinler, elli yaşın üstündekiler yılda en az bir kez tansiyonlarını ölçtürmelidir.
+- Kendilerini ne kadar sağlıklı hissederlerse hissetsinler, elli yaşın üstündekiler yılda en çok bir kez tansiyonlarını ölçtürmelidir. | *at least* “en çok” olmuş. | *at least* has become “at most”.
+- Kendilerini sağlıklı hissetmedikleri zaman, elli yaşın üstündekiler hiç beklemeden tansiyonlarını ölçtürmelidir. | “Ne kadar … olursa olsun” kaybolmuş. | “No matter how” has been lost.
+- Yılda en az bir kez tansiyonlarını ölçtüren, elli yaşın üstündeki kişiler kendilerini daha sağlıklı hisseder. | Öneri, sonuca dönmüş. | The advice has become a result.
+- Kendilerini sağlıklı hissetseler de elli yaşın üstündekilerin çoğu yılda en az bir kez tansiyonunu ölçtürür. | *should* kaybolmuş, *most* eklenmiş. | *should* has been lost and “most” added.
+d gr_x5_causatives
+e *have … checked* = ölçtürmek; *no matter how* = ne kadar … -se -sin.
+n *have … checked* = get someone to check it.
+? mcq | Aşı, hastalığa yakalanmayı her zaman önlemese de hastalığın ağır geçirilme riskini önemli ölçüde azaltır.
+* Although the vaccine does not always prevent infection, it considerably reduces the risk of severe illness.
+- Although the vaccine never prevents infection, it considerably reduces the risk of severe illness. | “Her zaman önlemez” “hiç önlemez” olmuş. | “Not always” has become *never*.
+- Since the vaccine does not always prevent infection, it hardly reduces the risk of severe illness. | Karşıtlık nedene dönmüş, sonuç da ters. | The contrast has become a reason, and the result is reversed.
+- Although the vaccine does not always prevent infection, it slightly reduces the risk of severe illness. | “Önemli ölçüde” küçülmüş. | “Considerably” has become *slightly*.
+- The vaccine not only always prevents infection but also considerably reduces the risk of severe illness. | “-mese de” kaybolmuş. | The contrast has been lost.
+d bc_kapsam
+e “her zaman … -mez” = *does not always*; “önemli ölçüde” = *considerably*.
+n “her zaman … -mez” = *does not always*; “önemli ölçüde” = *considerably*.
+? mcq | Hasta, ameliyattan önce kendisine olası riskler hakkında yeterince bilgi verilmediğini söyledi.
+* The patient said that he had not been given enough information about the possible risks before the operation.
+- The patient said that he had not given enough information about the possible risks before the operation. | Bilgi verilen değil veren olmuş. | The passive has been lost: he would be the one giving it.
+- The patient was told before the operation that there was not enough information about the possible risks. | Söyleyen hasta değil artık. | The patient is no longer the one speaking.
+- The patient said before the operation that he did not want any more information about the possible risks. | “Verilmedi” “istemedi” olmuş. | “Wasn't given” has become “didn't want”.
+- The patient said that he had been given enough information only about the risks of the operation. | Olumsuzluk kaybolmuş. | The negative has been lost.
+d gr_x2_reported_speech
+e “kendisine … verilmediğini” = *he had not been given*.
+n “kendisine … verilmediğini” is passive: *had not been given*.
+? mcq | Uzmanlar, çocukların ekran karşısında geçirdiği sürenin uyku düzenini bozabileceği konusunda uyarıyor.
+* Experts warn that the time children spend in front of screens may disturb their sleep.
+- Experts warn that children who sleep badly may spend more time in front of screens. | Neden ile sonuç yer değiştirmiş. | Cause and result have been swapped.
+- Experts have proved that the time children spend in front of screens disturbs their sleep. | “Uyarıyor” ve “-ebilir” kesinliğe dönmüş. | The warning and *may* have become proof.
+- Experts warn that children should never be allowed to sleep in front of a screen. | Başka bir uyarı. | This is a different warning.
+- Experts warn that the time children spend sleeping may be disturbed by their parents. | Ebeveyn eklenmiş, ekran yok olmuş. | Parents have been added and the screen is gone.
+d bc_kesinlik
+e “-ebileceği” = *may*; “uyarıyor” = *warn that*.
+n “-ebileceği” = *may*; “uyarıyor” = *warn that*.
+
+@@ yokdil-paragraf_saglik-02 | YOKDIL | paragraf | B2 | saglik | 2026-YÖKDİL/2
+% Guy's and St Thomas' NHS: saving people's sight for 65 years | https://guysandstthomas.nhs.uk/news/saving-peoples-sight-65-years
+% Harvard Health: 10,000 steps a day, or fewer? | https://www.health.harvard.edu/blog/10000-steps-a-day-or-fewer-2019071117305
+% WHO: optimal timing of cord clamping | https://www.who.int/tools/elena/interventions/cord-clamping
+% Wolraich ve ark. (1995), JAMA: sugar and behaviour | https://doi.org/10.1001/jama.1995.03530200053037
+% NIH Fogarty Center: a brief history of antivenom | https://fic.nih.gov/News/GlobalHealthMatters/september-october-2022/Pages/antivenom-brief-history.aspx
+? mcq yapi | Which sentence completes the paragraph?
+p During the Second World War the British eye surgeon Harold Ridley treated a pilot whose eyes had been injured by pieces of plastic from the window of his plane. ---- He concluded that a lens made of this material could replace one that had become cloudy with age. In February 1950 he completed the first successful operation of this kind at a London hospital. Today it is the most common eye operation in the world.
+* He noticed that the eyes did not react against the plastic.
+- The pilot had taken part in several battles over the south of England. | Vardığı sonucu hazırlamıyor. | This doesn't lead to his conclusion.
+- Injuries of this kind were extremely painful and took months to heal. | Acı verici olması, merceğe uygunluğunu göstermez. | Pain doesn't show that the material is suitable.
+- Glass had been used in the windows of older planes for many years. | Cam, *this material* ile karışır. | Glass would confuse *this material*.
+- The pilot, however, never flew a plane again after the end of the war. | Pilotun sonraki yaşamı konu değil. | The pilot's later life isn't the topic.
+k He concluded that a lens made of this material could replace one
+e *He concluded that …*: önce sonuca götüren gözlem gelmeli.
+n *He concluded that …* must follow an observation.
+? mcq yapi | Which sentence completes the paragraph?
+p Many people believe that they must walk ten thousand steps a day in order to stay healthy. ---- In 1965 a Japanese company sold a step counter whose name meant “ten thousand steps meter”, and the round number stayed in people's minds. A study of nearly seventeen thousand older women has since found that the benefits begin much earlier: women who took about 4,400 steps a day were already less likely to die than those who took 2,700. Beyond some 7,500 steps there was hardly any further gain.
+* The figure, however, comes not from medicine but from marketing.
+- Walking, after all, costs nothing and can be done almost anywhere. | Sonraki cümle sayının kökenini anlatıyor. | The next sentence is about where the number comes from.
+- Modern telephones can count our steps without our even noticing it. | Telefon, 1965'teki öyküye bağlanmaz. | Phones don't lead to a story from 1965.
+- Doctors therefore recommend swimming to patients with painful knees. | Yüzme konu değil. | Swimming isn't the topic.
+- Ten thousand steps correspond to a distance of seven or eight kilometres. | Uzunluğu, kökenini açıklamaz. | The distance doesn't explain the origin.
+k In 1965 a Japanese company sold a step counter whose name meant
+e Sonraki cümle sayının bir üründen geldiğini anlatıyor: *not from medicine but from marketing*.
+n The next sentence tells how a product made the number famous.
+? mcq yapi | Which sentence completes the paragraph?
+p When a baby is born, it is still connected to its mother by the cord. For much of the twentieth century doctors cut this connection within seconds. ---- During the first minutes after birth, blood continues to flow to the child from the mother's side. This extra blood brings a supply of iron that can last for up to six months. The World Health Organization therefore recommends waiting for at least one minute.
+* Today we know that it is better not to be in such a hurry.
+- The cord is about half a metre long and contains three blood vessels. | Uzunluğu, zamanlamayla ilgili değil. | Its length has nothing to do with the timing.
+- In many countries fathers are now allowed to be present at the birth. | Babalar konu değil. | Fathers aren't the topic.
+- Babies who are born too early need particular care in hospital. | Erken doğum konu değil. | Early births aren't the topic.
+- Iron is also found in red meat, in beans and in green vegetables. | Demirden henüz söz edilmedi; *also* boşta. | Iron hasn't been mentioned yet, so *also* has no meaning.
+k The World Health Organization therefore recommends waiting for at least one minute.
+e “Saniyeler içinde kesiyorlardı” → “acele etmemek daha iyi” → nedeni: akan kan.
+n They used to cut it in seconds; the reason to wait follows the gap.
+? mcq yapi | Which sentence completes the paragraph?
+p Many parents are convinced that sugar makes their children wild. Yet when researchers brought together twenty-three trials in which neither the families nor the scientists knew who had received real sugar, they found no effect on behaviour. ---- In one experiment mothers were told that their sons had just been given a large amount of sugar, although the drink contained none. These mothers described the boys as more restless than other mothers did.
+* The belief may survive because people tend to see what they expect.
+- Too much sugar, of course, can damage the teeth and lead to overweight. | Sağlığa zararı konu değil; deney beklentiyi ölçüyor. | Harm to health isn't the topic; the experiment is about expectations.
+- Sweet drinks are sold in almost every school and at every birthday party. | Nerede satıldığı konu değil. | Where drinks are sold isn't the topic.
+- The scientists therefore advised parents to give their children more sugar. | Etki yok demek “daha çok verin” demek değil. | No effect doesn't mean that more is recommended.
+- Children who do not sleep enough are often restless during the day. | Uyku başka bir neden; deneye bağlanmaz. | Sleep is another cause and doesn't lead to the experiment.
+k These mothers described the boys as more restless than other mothers did.
+e Deney, beklentinin gözlemi değiştirdiğini gösteriyor; boşluk bu düşünceyi vermeli.
+n The experiment shows how expectation changes what we see, so the gap must state this idea.
+? mcq yapi | Which sentence completes the paragraph?
+p The first medicine against snake bites was developed in the 1890s by the French doctor Albert Calmette, and it is still made in much the same way. A horse is given tiny amounts of poison that do it no harm. ---- These are then taken from its blood, cleaned and given to patients. The method has one great weakness: a medicine made against the poison of one kind of snake is often useless against that of another.
+* Its body reacts by producing antibodies.
+- Horses can live for twenty-five to thirty years. | *These* yıllara bağlanamaz. | *These* can't refer to years.
+- Most bites happen while people are working in the fields. | *These … taken from its blood* ısırıklara uymaz. | Bites can't be taken from blood.
+- Snakes use their poison mainly to catch small animals. | *its blood* atın kanı; yılanlar bağ kurmaz. | *its blood* is the horse's; this is about snakes.
+- The poison is collected by pressing on the snake's head. | Atın verdiği tepki eksik kalır. | The horse's reaction would be missing.
+k These are then taken from its blood, cleaned and given to patients.
+e *These* çoğul ve atın kanında: *antibodies*.
+n *These* must be something plural in the horse's blood: *antibodies*.
+
+@@ yokdil-akis_saglik-02 | YOKDIL | akis | B2 | saglik | 2026-YÖKDİL/2
+% Science History Institute: the nurse who brought gloves into the operating room | https://www.sciencehistory.org/stories/magazine/caroline-hampton-the-nurse-who-brought-gloves-into-the-operating-room
+% National Eye Institute: color blindness | https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness
+% Harvard Medicine: sleep melds memories | https://magazine.hms.harvard.edu/articles/sleep-melds-memories
+% Science History Institute: aspirin | https://www.sciencehistory.org/stories/magazine/aspirin-turn-century-miracle-drug
+% Science History Institute: Salk and Sabin | https://www.sciencehistory.org/discover/online-resources/chemistry-in-history/themes/pharmaceuticals/preventing-and-treating-infectious-diseases/salk-and-sabin.aspx
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) Rubber gloves entered the operating room not to protect patients but to protect a nurse. (II) In 1889 Caroline Hampton had to clean her hands with chemicals that were so strong that they damaged her skin. (III) William Halsted, the surgeon for whom she worked, asked a rubber company to make thin gloves for her. (IV) The hospital in Baltimore had opened its doors only a few months before. (V) When a colleague later compared operations with and without gloves, he found that infections had fallen from over seventeen to under two per cent.
+- I | Konuyu veriyor. | It introduces the topic.
+- II | *a nurse* burada tanıtılıyor. | It introduces the nurse from I.
+- III | *her* II'deki hemşire. | *her* is the nurse in II.
+* IV
+- V | Eldivenin hastaya yararını gösteriyor. | It shows how gloves helped patients too.
+e Konu eldivenin öyküsü; hastanenin açılışı değil.
+n The paragraph is about the gloves, not about the opening of the hospital.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) About one man in twelve cannot easily tell red from green. (II) The gene for this condition lies on the X chromosome, of which men have only one. (III) Traffic lights with these colours were first used in London in the nineteenth century. (IV) Women have two, so that a healthy copy usually makes up for a faulty one. (V) This is why the condition is so much rarer among them.
+- I | Konuyu veriyor. | It introduces the topic.
+- II | *this condition* I'e bağlı. | *this condition* refers to I.
+* III
+- IV | *two* II'deki X kromozomu. | *two* means two X chromosomes, from II.
+- V | *This* IV'ün sonucu. | *This* refers to the reason in IV.
+e Konu renk körlüğünün kalıtımı; trafik ışıkları yalnız renk adlarını paylaşıyor.
+n The paragraph explains how colour-blindness is inherited; traffic lights only share the colours.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) Sleep seems to help us keep what we have learnt during the day. (II) In one experiment volunteers practised a task on a screen and were tested again later. (III) Those who were tested on the same day had hardly improved, whereas those who had slept in the meantime did significantly better. (IV) The effect, however, appeared only in people who had slept for at least six hours. (V) It is also recommended that a mattress should be replaced every ten years or so.
+- I | Ana düşünce. | It gives the main idea.
+- II | Kanıtı başlatıyor. | It begins the evidence.
+- III | *Those* II'deki gönüllüler. | *Those* are the volunteers in II.
+- IV | *The effect* III'teki gelişme. | *The effect* is the improvement in III.
+* V
+e Konu uyku ve bellek; yatağın ömrü değil.
+n The paragraph is about sleep and memory, not about mattresses.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) The bark of the willow tree was used against fever and pain thousands of years ago. (II) Willows like to grow beside rivers and lakes. (III) The substance responsible for this effect, however, irritated the stomach badly when it was taken for a long time. (IV) In the 1890s chemists at a German company therefore looked for a form that was easier to bear, and from 1899 it was sold under the name Aspirin. (V) How it actually works remained a mystery until the 1970s.
+- I | Öyküyü başlatıyor. | It begins the story.
+* II
+- III | *this effect* I'e bağlı. | *this effect* refers to I.
+- IV | *therefore* III'teki soruna çözüm. | *therefore* gives the answer to the problem in III.
+- V | *it* IV'teki Aspirin. | *it* is Aspirin from IV.
+e Konu bir ilacın doğuşu; ağacın yetiştiği yer değil.
+n The paragraph is about the origin of a medicine, not about where the tree grows.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) In 1954 almost two million American children took part in the trial of a vaccine against polio. (II) In some areas half of them received the vaccine and the other half an injection that contained no medicine. (III) In others, children who had been vaccinated were compared with children who had not. (IV) Another vaccine, given on a piece of sugar, came into use a few years later. (V) In April 1955 the results were announced: the vaccine was safe and about ninety per cent effective against the severe form of the disease.
+- I | Denemeyi tanıtıyor. | It introduces the trial.
+- II | Yöntemin bir bölümü. | It gives one part of the method.
+- III | *In others* II'deki *In some areas* ile eşleşir. | *In others* pairs with *In some areas* in II.
+* IV
+- V | Denemenin sonucu. | It gives the result of the trial.
+e Yöntem ile sonuç arasına sonraki yılların aşısı giriyor.
+n A later vaccine comes between the method and the result of this trial.
+
+@@ yokdil-cloze_saglik-03 | YOKDIL | cloze | B2 | saglik | 2026-YÖKDİL/2
+P Fever is not an illness but one of the body's defences. When bacteria or viruses enter the body, the brain raises the temperature on purpose, (1) ____ most invaders multiply more slowly in the heat. This explains why we feel cold and begin to shiver when an illness starts: the muscles go on producing heat (2) ____ the new temperature has been reached. A moderate fever does not therefore always (3) ____ to be brought down. The situation is different with very young babies, (4) ____ even a slight fever may be the sign of a serious infection. In any case, people with a fever lose a great deal of water through the skin, so they should be encouraged (5) ____ more than usual.
+% MedlinePlus: Fever | https://medlineplus.gov/fever.html
+? mcq | (1)
+* since
+- unless | Koşul yok; neden veriliyor. | It gives a reason, not a condition.
+- whereas | İki şey karşılaştırılmıyor. | Two things aren't being contrasted.
+- although | Yavaş çoğalma bir engel değil, neden. | Slow growth is a reason, not an obstacle.
+- until | Süre bildirilmiyor. | It doesn't give a time limit.
+e Neden bilerek yükseltir? Çünkü mikroplar sıcakta yavaş çoğalır.
+n *since* = because: germs multiply more slowly in the heat.
+? mcq | (2)
+* until
+- since | “-den beri” ya da “çünkü” olurdu. | This would mean “because” or “from that time on”.
+- during | *during* arkasından isim gelir. | *during* is followed by a noun.
+- whether | İki olasılık yok. | Two possibilities aren't offered.
+- as though | Benzetme yok. | It isn't an unreal comparison.
+e *go on … until* = yeni sıcaklığa ulaşılana kadar.
+n *go on … until* = up to the moment when it is reached.
+? mcq | (3)
+* need
+- refuse | Ateş bir şeyi reddetmez. | A fever can't refuse.
+- hesitate | Ateş duraksamaz. | A fever can't hesitate.
+- pretend | Ateş “-mış gibi” yapmaz. | A fever can't pretend.
+- manage | *manage* “başarmak”; öznesi ateş olamaz. | *manage* means to succeed in doing something.
+e *does not always need to be brought down* = her zaman düşürülmesi gerekmez.
+n *need to be brought down* = require lowering.
+? mcq | (4)
+* in whom
+- in which | Bebekler insan; *whom* gerekir. | Babies are people, so *whom* is needed.
+- of them | İki cümle virgülle birleşmiş olurdu. | This would join two main clauses with a comma.
+- whose | *whose even a slight fever* denmez. | *whose* must come directly before a noun.
+- that | Virgülden sonra kullanılmaz. | *that* can't follow a comma here.
+d gr_x2_relative_clauses
+e *babies, in whom even a slight fever …* = ki onlarda hafif ateş bile.
+n *in whom* = in these babies.
+? mcq | (5)
+* to drink
+- drinking | *encourage someone* arkasından *to* gelir. | *encourage someone* is followed by *to*.
+- drink | *to* eksik. | *to* is missing.
+- to drinking | *to* arkasından yalın fiil gerekir. | The base form is needed after *to*.
+- having drunk | Geçmişte bitmiş iş anlatır. | This would describe a finished action.
+d gr_x2_gerund_infinitive
+e *encourage someone to do*; edilgeni *be encouraged to do*.
+n *be encouraged to do something*.
+
+@@ yokdil-ceviri_saglik-04 | YOKDIL | ceviri | B2 | saglik | 2026-YÖKDİL/2
+% WHO: Breastfeeding | https://www.who.int/health-topics/breastfeeding
+? mcq | It was not until the patient's family arrived that the doctors learned about the allergy.
+* Doktorlar alerjiyi ancak hastanın ailesi gelince öğrendi.
+- Doktorlar alerjiyi hastanın ailesi gelmeden önce öğrenmişti. | *not until* sırası ters çevrilmiş. | The order given by *not until* has been reversed.
+- Hastanın ailesi ancak doktorlar alerjiyi öğrenince geldi. | Olayların yeri değişmiş: önce aile geliyor. | The events have changed places: the family came first.
+- Doktorlar, hastanın ailesi gelmesine karşın alerjiyi öğrenemedi. | Öğrendiler; karşıtlık da yok. | They did learn about it, and there is no contrast.
+- Doktorlar alerjiyi hastanın ailesine ancak onlar gelince söyledi. | *learned* “öğrendi”; söyleyen doktorlar değil. | *learned* means they found out; the doctors didn't tell the family.
+d gr_x5_cleft_sentences
+e *It was not until … that …* = ancak … -ince.
+n *It was not until A that B* means that B happened only after A.
+? mcq | The pain may have been caused by a muscle rather than by the heart.
+* Ağrı, kalpten çok bir kastan kaynaklanmış olabilir.
+- Ağrı, bir kastan çok kalpten kaynaklanmış olabilir. | *rather than* iki yanı karıştırılmış. | The two sides of *rather than* have been swapped.
+- Ağrının kalpten değil, bir kastan kaynaklandığı kesin. | *may have been* olasılık bildirir, kesinlik değil. | *may have been* is a possibility, not a certainty.
+- Ağrı önce bir kasta başlayıp sonra kalbe yayılmış olabilir. | Yayılmadan söz edilmiyor. | Nothing is said about spreading.
+- Ağrı hem bir kastan hem de kalpten kaynaklanmış olabilir. | *rather than* “hem … hem” değil. | *rather than* isn't “both … and”.
+d gr_x6_past_modals
+e *may have been caused* = kaynaklanmış olabilir; *A rather than B* = B'den çok A.
+n *may have been caused* is a guess about the past; *A rather than B* prefers A.
+? mcq | Patients who are told exactly what to expect after an operation tend to recover sooner.
+* Ameliyattan sonra kendilerini neyin beklediği tam olarak anlatılan hastalar genellikle daha çabuk iyileşir.
+- Ameliyattan sonra daha çabuk iyileşen hastalara genellikle kendilerini neyin beklediği tam olarak anlatılır. | Neden ile sonuç yer değiştirmiş. | Cause and effect have changed places.
+- Ameliyattan sonra kendilerini neyin beklediği tam olarak anlatılan hastaların hepsi daha çabuk iyileşir. | *tend to* “genellikle”; “hepsi” değil. | *tend to* means usually, not always.
+- Ameliyattan sonra kendilerini neyin beklediğini doktora tam olarak anlatan hastalar daha çabuk iyileşir. | Anlatan hasta değil; *are told* edilgen. | The patients don't do the telling; *are told* is passive.
+- Hastalara, daha çabuk iyileşmek için ameliyattan sonra tam olarak ne yapmaları gerektiği anlatılır. | *what to expect* “ne yapacakları” değil. | *what to expect* isn't “what to do”.
+d gr_x2_relative_clauses
+e *who are told what to expect* = kendilerini neyin beklediği anlatılan; *tend to* = genellikle.
+n *are told* is passive: somebody informs the patients; *tend to* = usually.
+? mcq | Bebeklerin ilk altı ay yalnızca anne sütüyle beslenmesi önerilmektedir.
+* It is recommended that babies be fed only on breast milk for the first six months.
+- It is required that babies be fed only on breast milk for the first six months. | “Önerilmek” zorunluluk değildir. | A recommendation isn't a requirement.
+- It is recommended that babies be fed on breast milk only after the first six months. | *only* yer değiştirince “altı aydan sonra” olmuş. | With *only* in this place, it means “not before six months”.
+- It is recommended that babies not be fed on breast milk for the first six months. | Anlam tersine dönmüş. | The meaning has been reversed.
+- It is known that babies are fed only on breast milk for the first six months. | Öneri, bir bilgiye dönmüş. | The advice has become a statement of fact.
+d gr_x5_subjunctive
+e “Önerilmektedir” = *it is recommended that* + yalın fiil: *be fed*.
+n *It is recommended that* is followed by the base form: *be fed*.
+? mcq | Bu ilaç, aç karnına alınmadıkça beklenen etkiyi göstermez.
+* This medicine does not have the expected effect unless it is taken on an empty stomach.
+- This medicine does not have the expected effect even if it is taken on an empty stomach. | “-madıkça” *even if* değil. | “-madıkça” isn't *even if*.
+- This medicine should not be taken on an empty stomach, as it has an unexpected effect. | Tam tersi: aç karnına alınmalı. | The opposite is true: it has to be taken on an empty stomach.
+- This medicine does not have the expected effect if it is taken on an empty stomach. | *unless* yerine *if* gelince anlam tersine dönmüş. | With *if* instead of *unless*, the meaning is reversed.
+- This medicine has the expected effect whether or not it is taken on an empty stomach. | Koşul ortadan kalkmış. | The condition has disappeared.
+d gr_x6_conditional_alternatives
+e “Alınmadıkça” = *unless it is taken*.
+n “-madıkça” = *unless*: it works only under this condition.
+? mcq | Ateş düşmüş olsa da hastanın öksürüğü geçene kadar evde kalması gerekiyor.
+* Although the fever has gone down, the patient needs to stay at home until the cough has cleared up.
+- Although the cough has cleared up, the patient needs to stay at home until the fever has gone down. | Ateş ile öksürük yer değiştirmiş. | The fever and the cough have changed places.
+- Since the fever has gone down, the patient does not need to stay at home until the cough has cleared up. | Karşıtlık nedene, gereklilik gereksizliğe dönmüş. | The contrast has become a reason, and the need has disappeared.
+- Although the fever has gone down, the patient has stayed at home because of the cough. | “Gerekiyor” kaybolmuş; olmuş bir olay anlatılıyor. | “Needs to” has been lost; this describes what has happened.
+- If the fever goes down, the patient will be able to go out as soon as the cough has cleared up. | Ateş zaten düşmüş; koşul değil. | The fever has already gone down; it isn't a condition.
+d gr_x6_contrast_purpose
+e “-se de” = *although*; “geçene kadar” = *until … has cleared up*.
+n “-se de” = *although*; “-ene kadar” = *until* + present perfect.

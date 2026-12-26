@@ -1,0 +1,371 @@
+// TOEFL iBT, 21 Ocak 2026 sonrası: Write an Email (7 dakika) ve Write for an Academic Discussion (10 dakika).
+// Eski biçimdeki tümleşik ve bağımsız denemeler "ar" grubunda: sınavda artık yok, akademik alıştırma olarak duruyor.
+
+@@ w_t26_laptop | te | B2 | Email: a broken laptop | E-posta: bozulan bilgisayar | 80 | 7
+q You borrowed a laptop from the university library for one week. On the second day, the screen stopped working. Write an email to Ms. Alvarez at the equipment desk. In your email, do the following:
+q • Describe what happened to the laptop.
+q • Explain why you need a working computer this week.
+q • Ask for a specific solution.
+h Üç maddenin üçünü de karşıla; ton kibar, istek açık olsun. | Cover all three points; be polite and make the request clear.
+1 Neden yazdığını tek cümlede söyle. | Say in one sentence why you are writing.
+1 Ne olduğunu, ne zaman olduğunu ve ne denediğini anlat. | Describe what happened, when, and what you have tried.
+1 Bu haftaki ihtiyacını somut bir işle göster. | Show why you need it this week with a concrete task.
+1 Tek ve açık bir çözüm iste, teşekkür et. | Ask for one clear solution and say thank you.
+S Dear Ms. Alvarez,
+S I am writing about the laptop that I borrowed from your desk on Monday. Yesterday evening, while I was working in the library, the screen suddenly went black. The computer still starts, and I can hear it running, but nothing appears on the screen. I have tried restarting it several times without success.
+S Unfortunately, this has happened at a difficult moment. I have to submit a ten-page research paper on Friday, and I do not own a computer.
+S Would it be possible to exchange the laptop for another one tomorrow morning? I could bring it to your desk as soon as you open. If none is available, I would be grateful if you could tell me where else I might borrow one.
+S Thank you for your help.
+S Best regards,
+S Deniz Kaya
+N Her madde kendi paragrafında; okuyan kişi üçünü de hemen bulur. | Each point has its own paragraph, so the reader finds all three at once.
+N İstek dolaylı ama açık: ne istediği, ne zaman geleceği belli. | The request is indirect but clear: what is wanted and when.
+N "I have tried restarting it" ayrıntısı, sorunu ciddiye aldığını gösterir. | "I have tried restarting it" shows that the writer has already made an effort.
+y I am writing about = … hakkında yazıyorum
+y without success = sonuç alamadan
+y Would it be possible to …? = … mümkün olur mu?
+y I would be grateful if you could … = …yaparsanız minnettar olurum
+y as soon as you open = açar açmaz
+y Best regards, = Saygılarımla,
+x I want you to give me a new laptop. => Would it be possible to exchange the laptop? | **I want you to** Türkçedeki "istiyorum" gibi durur ama görevliye yazarken emir gibi okunur. | **I want you to** sounds like an order when you write to a member of staff.
+x The screen has stopped working yesterday. => The screen stopped working yesterday. | **Yesterday** gibi bitmiş bir zaman varsa present perfect kullanılmaz. | With a finished time such as **yesterday**, use the past simple.
+z Bilgisayara ne olduğunu ve ne zaman olduğunu yazdın mı? | Did you say what happened to the laptop and when?
+z Bu hafta neden bilgisayara ihtiyacın olduğunu somut bir işle açıkladın mı? | Did you give a concrete reason for needing a computer this week?
+z Tek ve açık bir çözüm istedin mi? | Did you ask for one specific solution?
+
+@@ w_t26_groupwork | te | B2 | Email: a group member who is behind | E-posta: geride kalan grup üyesi | 80 | 7
+q You are working on a group project for a history class. One member, Daniel, has missed two meetings and has not sent his part. The presentation is in five days. Write an email to Daniel. In your email, do the following:
+q • Mention the meetings he missed.
+q • Explain how this affects the group.
+q • Suggest a way for him to catch up.
+h Suçlamadan sorunu söyle; arkadaşına yazıyorsun, müdürüne değil. | Raise the problem without blaming him; you are writing to a classmate, not to a manager.
+1 Olumlu ya da meraklı bir açılış yap. | Open in a friendly or concerned way.
+1 Kaçırdığı toplantıları olgu olarak an. | Mention the missed meetings as a fact.
+1 Gruba etkisini tek örnekle göster. | Show the effect on the group with one example.
+1 Günü ve işi belli bir öneri yap. | Suggest something with a day and a task.
+S Hi Daniel,
+S I hope everything is all right. We missed you at our meetings on Monday and Wednesday, and we were a little worried because nobody had heard from you.
+S As you know, we are presenting in five days, and your part on the causes of the strike comes first. Until we have it, Mina and I can't decide how to begin, and we can't practise the whole talk either.
+S I know you have a lot to do at the moment, so here is an idea. If you send me your notes by tomorrow night, even if they are not finished, I can help you turn them into slides on Friday afternoon. Then we could all run through the presentation together on Saturday.
+S Would that work for you? Let me know if something else is wrong.
+S See you soon,
+S Selin
+N "We missed you" suçlamadan gerçeği söyler; "You didn't come" aynı bilgiyi kavgaya çevirir. | "We missed you" states the fact without blame; "You didn't come" would sound like an accusation.
+N Öneri üç adımlı ve tarihli: notlar, slaytlar, prova. | The suggestion has three steps and dates: notes, slides, rehearsal.
+N Kısaltmalar (can't) burada doğru, çünkü yazı arkadaşa. | Contractions (can't) are right here because the reader is a friend.
+y I hope everything is all right. = Umarım her şey yolundadır.
+y nobody had heard from you = senden kimse haber alamamıştı
+y run through = baştan sona gözden geçirmek, prova yapmak
+y Would that work for you? = Sana uyar mı?
+y even if they are not finished = bitmemiş olsa bile
+x Why you didn't come to the meetings? => Why didn't you come to the meetings? | Soruda yardımcı fiil özneden önce gelir: why **didn't you**. | In a question the auxiliary comes before the subject: why **didn't you**.
+x You must send your part until tomorrow. => Could you send your part by tomorrow? | Son tarih **by** ile verilir; **until** bir işin o zamana kadar sürdüğünü söyler. **Must** de arkadaşına sert gelir. | A deadline needs **by**; **until** means that something continues up to that time. **Must** also sounds harsh to a friend.
+z İki toplantıyı suçlamadan andın mı? | Did you mention the two meetings without blaming him?
+z Eksik bölümün gruba ne yaptığını gösterdin mi? | Did you show what the missing part does to the group?
+z Önerinde bir gün ve bir iş var mı? | Does your suggestion include a day and a task?
+
+@@ w_t26_noise | te | C1 | Email: noise before the exams | E-posta: sınav öncesi gürültü | 80 | 7
+q Construction next to your dormitory begins at six every morning, and you have final exams in two weeks. Write an email to the housing office. In your email, do the following:
+q • Describe the situation and how long it has lasted.
+q • Explain how it affects you and other students.
+q • Propose a realistic compromise.
+h Yakınma değil, iki tarafın da kabul edebileceği bir çözüm yaz. | Write not a complaint but a solution that both sides can accept.
+1 Durum ve süre: ne zamandır? (present perfect) | Situation and duration: how long? (present perfect)
+1 Etki: önce kendin, sonra ötekiler; bir örnekle. | Effect: you first, then others, with an example.
+1 Uzlaşma: karşı tarafın ihtiyacını da an. | Compromise: show that you understand the other side.
+1 Cevap beklediğini kibarca belirt. | Say politely that you expect an answer.
+S Dear Housing Office,
+S I live on the second floor of Maple Hall. For the past three weeks, construction work on the building next door has begun at six o'clock every morning, including Saturdays.
+S The noise wakes almost everyone on our side of the building. I have started going to class exhausted, and several of my neighbours now sleep in the library. With final exams only two weeks away, we are worried that our results will suffer.
+S I understand that the work has to be finished before the winter, and I am not asking you to stop it. However, would it be possible to begin at eight during the exam period, or at least to leave the loudest jobs until later in the day? Even two quiet hours would make a real difference.
+S I would appreciate a reply before the exams start.
+S Sincerely,
+S Emre Aydın
+N "I am not asking you to stop it" karşı tarafı rahatlatır ve isteği makul gösterir. | "I am not asking you to stop it" reassures the reader and makes the request look reasonable.
+N İki seçenek sunuluyor: geç başlamak ya da en gürültülü işi ertelemek. | Two options are offered: a later start, or moving the loudest jobs.
+N "For the past three weeks … has begun": süren durum present perfect ister. | "For the past three weeks … has begun": a situation that continues needs the present perfect.
+y for the past three weeks = son üç haftadır
+y our results will suffer = sonuçlarımız olumsuz etkilenecek
+y at least = en azından
+y make a real difference = gerçekten fark yaratmak
+y I would appreciate a reply = Cevap verirseniz memnun olurum
+x Since three weeks the construction begins at six. => For the past three weeks, construction has begun at six. | Süre **for** ile, başlangıç anı **since** ile verilir; "üç haftadır" için present perfect gerekir. | Use **for** with a length of time and **since** with a starting point, and the present perfect for "until now".
+x The noise is effecting students. => The noise is affecting students. | **Affect** fiil (etkilemek), **effect** isimdir (etki). | **Affect** is the verb and **effect** is the noun.
+z Durumun ne zamandır sürdüğünü yazdın mı? | Did you say how long it has lasted?
+z Yalnız kendinden değil, öteki öğrencilerden de söz ettin mi? | Did you mention other students as well as yourself?
+z Önerin inşaatı durdurmadan uygulanabilir mi? | Could your proposal work without stopping the construction?
+
+@@ yz_te_oneri | te | B2 | Email: asking for a reference letter | E-posta: referans mektubu istemek | 80 | 7
+q You are applying for a summer programme abroad, and you need a letter of recommendation. You took Professor Osman's biology course last year and received a good grade. Write an email to Professor Osman. In your email, do the following:
+q • Remind the professor who you are.
+q • Describe the programme you are applying for.
+q • Ask for the letter and mention the deadline.
+h Hocanın seni hatırlamasını kolaylaştır; hayır diyebileceği bir kapı bırak. | Make it easy for the professor to remember you, and leave room to say no.
+1 Kendini tek bir somut anıyla hatırlat. | Remind the professor of yourself with one concrete detail.
+1 Programı bir iki cümlede anlat. | Describe the programme in one or two sentences.
+1 Mektubu iste, son günü söyle. | Ask for the letter and give the deadline.
+1 İşini kolaylaştıracak bir şey öner. | Offer something that makes the task easier.
+S Dear Professor Osman,
+S My name is Ece Demir, and I took your Introduction to Biology course last spring. You may remember my project on the bees in the campus garden, which I presented in the final week.
+S I am applying for a six-week summer programme at a marine research station in Portugal. Students help scientists to record fish populations and attend lectures in the evenings.
+S The application requires a letter of recommendation from a science teacher. Would you be willing to write one for me? The deadline is 15 April, so there are still four weeks left. I have attached my CV and a short description of the programme in case they are useful.
+S I would completely understand if you do not have time this term.
+S Thank you very much for considering my request.
+S Kind regards,
+S Ece Demir
+N Somut proje, hocanın yüzlerce öğrenci arasında onu bulmasını sağlar. | The concrete project helps the professor to pick her out among hundreds of students.
+N "Would you be willing to …?" reddetmeye izin veren, saygılı bir rica. | "Would you be willing to …?" is a respectful request that allows a refusal.
+N Son tarih ve ekler, işi hoca için kolaylaştırıyor. | The deadline and the attachments make the task easier for the professor.
+y You may remember … = … hatırlayabilirsiniz
+y apply for = …e başvurmak
+y Would you be willing to …? = … kabul eder misiniz?
+y in case they are useful = işinize yararsa diye
+y I would completely understand if … = …rsa çok iyi anlarım
+x I want from you a letter. => Could you write a letter for me? | "Sizden bir mektup istiyorum" kelimesi kelimesine çevrilemez; rica **Could you …?** ile kurulur. | This is a word-for-word translation; make the request with **Could you …?**
+x I am applying to a programme in the summer abroad. => I am applying for a summer programme abroad. | Bir programa ya da işe **apply for**; kuruma **apply to** (apply to the university). | You **apply for** a programme or a job, and **apply to** an institution.
+z Hocaya seni hatırlatan somut bir ayrıntı verdin mi? | Did you give a concrete detail that helps the professor to remember you?
+z Son tarihi yazdın mı? | Did you mention the deadline?
+z Hocaya kibarca hayır deme imkânı bıraktın mı? | Did you leave the professor a polite way to say no?
+
+@@ yz_te_etkinlik | te | B1 | Email: a talk that clashes with a class | E-posta: dersle çakışan konferans | 80 | 7
+q The science club is organising a talk by a well-known engineer next Thursday at 2 p.m. You would like to go, but you have a statistics class at the same time. Write an email to your statistics teacher, Dr. Young. In your email, do the following:
+q • Explain why you would like to miss the class.
+q • Say how you will catch up on the work.
+q • Ask a question about the next assignment.
+h İzin istiyorsun: nedenini ve telafini aynı mesajda ver. | You are asking for permission, so give the reason and the solution in the same message.
+1 Hangi ders, hangi gün: baştan söyle. | Say at once which class and which day.
+1 Neden önemli olduğunu bir cümleyle açıkla. | Explain in one sentence why the talk matters to you.
+1 Nasıl telafi edeceğini söyle. | Say how you will catch up.
+1 Ödevle ilgili kısa bir soru sor. | Ask one short question about the assignment.
+S Dear Dr. Young,
+S I am in your Thursday statistics class at two o'clock. Next week the science club has invited an engineer who designs bridges for earthquake areas, and her talk is at the same time as our lesson. Since I hope to study civil engineering, I would really like to hear her. Would it be all right if I missed the class?
+S I will read chapter six before Thursday and copy the notes from my friend Arda. If I still have questions, I will come to your office hour on Friday.
+S I also have a question about the next assignment. Can we work in pairs, or should everyone write their own report?
+S Thank you for your time.
+S Best wishes,
+S Kerem Ak
+N İlk cümle hocaya kimin, hangi dersten yazdığını söylüyor. | The first sentence tells the teacher who is writing and from which class.
+N Telafi üç somut adımla anlatılmış: bölüm, notlar, görüşme saati. | The plan has three concrete steps: the chapter, the notes and the office hour.
+N Soru, cevaplaması kolay bir seçim olarak kurulmuş (A mı, B mi?). | The question is easy to answer because it offers a choice (A or B?).
+y at the same time as = … ile aynı saatte
+y Would it be all right if I …? = … sakıncası olur mu?
+y miss a class = derse girememek
+y office hour = (hocanın) görüşme saati
+y work in pairs = ikişerli çalışmak
+x I can't come to the lesson because of I have a talk. => I can't come to the lesson because I want to go to a talk. | **Because of** ardından isim, **because** ardından cümle gelir. | **Because of** takes a noun; **because** takes a clause.
+x I will make my homework at Friday. => I will do my homework on Friday. | Ödev **do** ile, gün **on** ile söylenir. | We **do** homework, and days take **on**.
+z Hangi gün ve hangi ders olduğunu baştan yazdın mı? | Did you say at the beginning which class and which day?
+z Dersi nasıl telafi edeceğini söyledin mi? | Did you say how you will catch up?
+z Ödevle ilgili gerçek bir soru sordun mu? | Did you ask a real question about the assignment?
+
+@@ w_t26_museums | td | B2 | Discussion: free museums | Tartışma: ücretsiz müzeler | 100 | 10
+q Your professor is teaching a class on cultural policy. Write a post responding to the professor's question. In your response, express and support your opinion, and make a contribution to the discussion in your own words.
+D Dr. Okoro: Many national museums are free, while others charge an entrance fee. Should public museums be free for everyone? Why or why not?
+D Maya: I think they should be free. When there is no ticket, people drop in for half an hour, and that is how habits begin.
+D Tomas: I disagree. Free entry sounds generous, but museums then depend on the government, and their budgets are the first to be cut.
+h Görüşünü ilk cümlede söyle, sonra arkadaşlarının söylemediği bir şey ekle. | Give your view in the first sentence, then add something that your classmates have not said.
+1 Görüş: tek cümle. | Your view: one sentence.
+1 Bir arkadaşa bağlan: katıl ya da itiraz et, ama tekrar etme. | Link to a classmate: agree or object, but do not repeat.
+1 Yeni gerekçe ve somut bir örnek. | A new reason and a concrete example.
+1 Kısa bir sonuç cümlesi. | A short closing sentence.
+S In my view, permanent collections should be free, but special exhibitions can have a price. Tomas is right that museums need a steady income. However, he assumes that a ticket is the only way to earn it. My local museum charges nothing at the door, yet its café and its photography exhibitions pay for a large part of its costs.
+S There is another reason why the main rooms should stay open to everyone. A family of five may be willing to pay for a cinema visit, but not for a place where the children might be bored after ten minutes. If entry is free, parents can take that risk. For this reason, I would rather pay for the extras than for the first step through the door.
+N "Tomas is right that … However, he assumes that …" önce kabul edip sonra varsayımı sorguluyor. | "Tomas is right that … However, he assumes that …" accepts a point and then questions the assumption behind it.
+N Yeni fikir: aile riske girmeden denesin. Maya'nın alışkanlık fikrini tekrarlamıyor, genişletiyor. | The new idea, that families can try without risk, extends Maya's point about habits instead of repeating it.
+N Tez koşullu ve belirli: sürekli koleksiyon ücretsiz, sergi ücretli. | The thesis is specific: free collections, paid exhibitions.
+y a steady income = düzenli gelir
+y he assumes that = … varsayıyor
+y be willing to = …e istekli olmak, razı olmak
+y take that risk = o riski göze almak
+y I would rather … than … = …maktansa …mayı yeğlerim
+x I am agree with Maya. => I agree with Maya. | **Agree** zaten fiildir; önüne *am* gelmez. | **Agree** is already a verb, so it does not need *am*.
+x Museums must be free because of people can visit easily. => Museums should be free because people can then visit easily. | **Because of** + isim, **because** + cümle. Görüş bildirirken **should** daha doğaldır. | **Because of** takes a noun and **because** takes a clause. **Should** is more natural for an opinion.
+z Maya'nın ya da Tomas'ın söylemediği bir gerekçe ekledin mi? | Did you add a reason that neither Maya nor Tomas gave?
+z Gerekçeni gözünde canlanan bir örnekle destekledin mi? | Did you support it with an example that the reader can picture?
+
+@@ w_t26_languages | td | C1 | Discussion: languages and translation software | Tartışma: yabancı dil ve çeviri programları | 100 | 10
+q Your professor is teaching a class on education. Write a post responding to the professor's question. In your response, express and support your opinion, and make a contribution to the discussion in your own words.
+D Dr. Weiss: Translation software is now fast, cheap and surprisingly accurate. Should universities still require students to learn a foreign language?
+D Aisha: Yes. A language changes how you see the world, and software cannot do that for you.
+D Leo: I am not convinced. Those hours could go to statistics or programming, which most graduates will use every week.
+h Yeni bir açı getir: maliyet, eşitlik, araştırma, güven. | Bring a new angle: cost, fairness, research, trust.
+1 Tez: zorunlu olsun mu, olmasın mı, ya da hangi koşulda? | Thesis: yes, no, or under which condition?
+1 Karşı görüşü adil biçimde özetle. | Sum up the other side fairly.
+1 Yeni açını bir durumla anlat. | Present your new angle through a situation.
+1 Sonuç. | Conclusion.
+S I believe that universities should keep the requirement, although not in its present form. Leo's concern is reasonable, since two years of grammar exercises may well be less useful than a course in statistics. What he overlooks is that software only helps when we can judge its output.
+S Imagine a nurse who uses an app to explain a treatment to a patient. If she knows nothing of the patient's language, she cannot notice that the word for "twice" has become "two hours". Someone with even a basic knowledge would at least become suspicious and ask again. For that reason, I would replace the long general course with a shorter one that teaches students to check a translation, ask simple questions and recognise a misunderstanding. That is a skill which no programme can take over.
+N "What he overlooks is that …" vurgulu bir yapı; C1 dil çeşitliliğini gösterir. | "What he overlooks is that …" is an emphatic structure and shows C1 range.
+N Hemşire örneği soyut "güven" fikrini görünür kılıyor. | The nurse makes the abstract idea of trust visible.
+N Tez iki seçenekten birini seçmiyor; üçüncü bir yol öneriyor. | The thesis does not choose one of two options; it proposes a third.
+y keep the requirement = zorunluluğu korumak
+y may well be = pekâlâ … olabilir
+y What he overlooks is that … = Gözden kaçırdığı nokta şu ki …
+y judge its output = ürettiği sonucu değerlendirmek
+y become suspicious = şüphelenmek
+x Learning language is very important nowadays. => Learning a language still matters, even with good software. | **Language** burada sayılır: **a** language. "Very important nowadays" ise hiçbir şey söylemeyen bir giriştir. | **Language** is countable here: **a** language. "Very important nowadays" is an empty opening.
+x Although software is accurate, but it makes mistakes. => Although software is accurate, it makes mistakes. | **Although** ile **but** aynı cümlede kullanılmaz. | **Although** and **but** cannot be used in the same sentence.
+z Leo'nun ya da Aisha'nın görüşünü doğru ve adil aktardın mı? | Did you report Leo's or Aisha's view correctly and fairly?
+z Tartışmaya yeni bir açı (güven, maliyet, eşitlik…) getirdin mi? | Did you bring a new angle (trust, cost, fairness…)?
+
+@@ w_t26_cities | td | C1 | Discussion: restoring old neighbourhoods | Tartışma: eski mahalleleri yenilemek | 100 | 10
+q Your professor is teaching a class on urban history. Write a post responding to the professor's question. In your response, express and support your opinion, and make a contribution to the discussion in your own words.
+D Dr. Lindqvist: When an old neighbourhood is restored, rents often rise and long-time residents move out. Is restoration still worth it?
+D Priya: Without restoration these buildings would simply collapse, so doing nothing is not a neutral choice.
+D Marcus: But a neighbourhood is its people. If they leave, you have saved the walls and lost the place.
+h Koşullu bir tez kur: "worth it only if …" | Build a conditional thesis: "worth it only if …"
+1 Koşullu tez. | A conditional thesis.
+1 İki tarafın haklı olduğu nokta. | What each side gets right.
+1 Koşulu somutlaştıran örnek. | An example that makes the condition concrete.
+1 Sonuç. | Conclusion.
+S Restoration is worth it only if the people who live in a neighbourhood are still able to live there afterwards. Priya is right that empty, collapsing houses help nobody, and Marcus is right that a street without its residents is little more than a film set. The two views seem opposed only because we usually discuss the buildings first and the rents later.
+S Suppose that a city pays for half of the repairs on one condition: the owner may not raise the rent for ten years. The owner receives a better building, the tenants keep their homes, and the city keeps a living street. Such an agreement costs money, but so does building new flats for the families who have been forced to leave. The question, then, is not whether we should restore, but who is allowed to stay.
+N Tez "yalnız … ise" biçiminde; bütün yazı bu koşulu savunuyor. | The thesis has the form "only if …", and the whole post defends that condition.
+N "Suppose that …" kurgusal ama somut bir örnek açar; sayı uydurmak gerekmez. | "Suppose that …" opens an imagined but concrete example, so no statistics have to be invented.
+N Son cümle soruyu yeniden tanımlıyor: katkı tam olarak bu. | The last sentence redefines the question, and that is the contribution.
+y only if = yalnızca … ise
+y little more than = …den pek farkı olmayan
+y on one condition = tek bir koşulla
+y suppose that = diyelim ki
+y be forced to leave = ayrılmak zorunda bırakılmak
+y the question is not whether … but who … = mesele …ıp …mamak değil, kimin …
+x If the city will pay, owners will accept. => If the city pays, owners will accept. | Koşul cümlesinin **if** bölümünde *will* kullanılmaz. | We do not use *will* in the **if** part of a condition.
+x The rents are raised by theirself. => The rents rise. | Kendiliğinden artan şey için **rise**; birinin artırdığı şey için **raise**. | Something **rises** by itself; somebody **raises** something.
+z Tezinde bir koşul var mı? | Does your thesis include a condition?
+z Priya'nın da Marcus'un da haklı yanını andın mı? | Did you mention what both Priya and Marcus get right?
+
+@@ yz_td_ofis | td | B2 | Discussion: working from home | Tartışma: evden çalışmak | 100 | 10
+q Your professor is teaching a class on business. Write a post responding to the professor's question. In your response, express and support your opinion, and make a contribution to the discussion in your own words.
+D Dr. Novak: Some companies want everyone back in the office, while others let people work from home. Imagine that you run a small company. Which rule would you choose, and why?
+D Hana: I would let people choose. Adults know where they work best, and trust makes them loyal.
+D Victor: I would ask everybody to come in. New employees learn by watching others, and that is impossible on a screen.
+h "Ben olsam" sorusu: would ile düşün. | The question is hypothetical, so think with "would".
+1 Seçtiğin kural: açık ve belirli. | Your rule: clear and specific.
+1 Victor ya da Hana'nın bir noktasına değin. | Respond to one point made by Victor or Hana.
+1 Kendi gerekçen ve örneğin. | Your own reason and example.
+1 Olası bir sorunu kabul et. | Admit one possible problem.
+S If I ran a small company, I would ask everyone to come in on the same two days and let them work anywhere on the other three. Victor makes a good point about new employees, but they only learn by watching if somebody is there to be watched. When people choose their own days, a beginner may travel for an hour and find an empty room.
+S With two fixed days, meetings, training and lunch together would all happen when everybody is present. The remaining days would be free for tasks that need silence, such as writing a report. Of course, two days will not suit everyone. An employee with a long journey might still prefer to stay at home. However, a simple rule that is the same for all is easier to accept than a different agreement with each person.
+N Varsayım kalıbı baştan sona korunmuş: If I ran …, I would … | The hypothetical pattern is kept from beginning to end: If I ran …, I would …
+N Yeni katkı: önemli olan kaç gün değil, *aynı* günlerde gelmek. | The new contribution: what matters is not how many days but the *same* days.
+N "Of course … However …" itirazı önceden karşılıyor. | "Of course … However …" answers an objection before it is made.
+y If I ran a company, I would … = Bir şirket yönetseydim …rdım
+y make a good point about = … konusunda haklı bir noktaya değinmek
+y the remaining days = kalan günler
+y suit everyone = herkese uymak
+y be easier to accept = kabul etmesi daha kolay olmak
+x If I would run a company, I let people choose. => If I ran a company, I would let people choose. | **If** bölümünde geçmiş zaman, ana cümlede **would**. | Use the past tense after **if** and **would** in the main clause.
+x It depends to the job. => It depends on the job. | "Bağlı olmak" = **depend on**. | The preposition is **on**: **depend on**.
+z Kuralını açık ve uygulanabilir biçimde söyledin mi? | Did you state a clear rule that could really be used?
+z Would ile kurduğun varsayımı yazının sonuna kadar korudun mu? | Did you keep the hypothetical would to the end?
+
+@@ yz_td_odev | td | B2 | Discussion: grades for participation | Tartışma: derse katılıma not vermek | 100 | 10
+q Your professor is teaching a class on psychology. Write a post responding to the professor's question. In your response, express and support your opinion, and make a contribution to the discussion in your own words.
+D Dr. Farrell: In many courses, part of the grade depends on how often students speak in class. Is this fair?
+D Sofia: I think it is. Discussion is part of learning, and without a grade the same three people would always talk.
+D Ken: It isn't fair to shy students. They may understand everything and still get a lower mark.
+h Tek kelimeyi tartış: "often". Nicelik mi, nitelik mi? | Question one word: "often". Is it about quantity or quality?
+1 Görüşün. | Your view.
+1 Ken'in ya da Sofia'nın noktasını geliştir. | Develop Ken's or Sofia's point.
+1 Daha adil bir ölçüm yolu öner. | Suggest a fairer way to measure participation.
+1 Kapanış. | Closing sentence.
+S I think participation can be graded, but not by counting how often someone speaks. Ken worries about shy students, and I would add that counting also harms the discussion itself. In one of my classes, people repeated each other's ideas simply because every comment was worth a point, and the professor hardly had time to answer.
+S A fairer system would accept different ways of taking part. A student could ask a question, bring an article to class or write a short comment online after the lesson. The teacher would then look at the quality of one good contribution a week instead of the number of raised hands. Quiet students would have a real chance, and talkative ones would have a reason to think before they speak.
+N "I would add that …" arkadaşın fikrini büyütüyor; tekrar etmiyor. | "I would add that …" builds on a classmate's idea instead of repeating it.
+N Kişisel deneyim kısa ve soruya doğrudan bağlı. | The personal experience is short and directly related to the question.
+N Son cümle iki öğrenci tipini de kapsıyor. | The last sentence covers both types of student.
+y I would add that = şunu da eklerim ki
+y be worth a point = bir puan değerinde olmak
+y take part = katılmak
+y instead of = …in yerine
+y have a real chance = gerçek bir şansı olmak
+x Shy students can not speak, so it is not fair for them. => Shy students may find it hard to speak, so it is not fair to them. | "-e haksızlık" = fair **to**. **Cannot** tek kelimedir; burada "zorlanırlar" demek daha doğru. | We say fair **to** somebody. **Cannot** is one word, and "find it hard" is more exact here.
+x I am thinking that it is not fair. => I think it is not fair. | Görüş bildiren **think** şimdiki zamanla kullanılmaz. | **Think** in the sense of "have an opinion" is not used in the continuous.
+z Katılımı ölçmenin başka bir yolunu önerdin mi? | Did you suggest another way of measuring participation?
+z Bir arkadaşının noktasını geliştirdin mi? | Did you develop a classmate's point?
+
+@@ wr_x2_toefl_integrated | ar | B2 | Read, listen and write: open-plan offices | Oku, dinle, yaz: açık ofisler | 150 | 20
+q Read the passage, then listen to the lecture. Summarise the points made in the lecture and explain how they cast doubt on the points made in the passage. You may see the passage while you write.
+R Many companies have replaced small rooms with large open-plan offices, and there are good reasons for this decision.
+R The first reason is communication. When there are no walls, colleagues can talk to each other at any moment, and problems that once needed three emails are solved in a minute.
+R The second reason is cost. An open space holds more people on the same floor, so a company pays less rent for each employee.
+R The third reason is flexibility. Teams change often in modern companies, and in an open office a new team can simply move its desks together.
+D Professor: The passage makes open offices sound ideal, but the evidence tells a different story. Let's start with communication. Researchers at Harvard followed two companies that moved to open offices. The employees wore small devices that recorded their conversations, or rather, when they talked and to whom. After the walls disappeared, face-to-face conversation did not increase. It fell by about seventy percent, and people sent more emails and messages instead. When everyone can see you, you put on your headphones.
+D Professor: Now, cost. Yes, the rent for each person goes down. But a Danish study of more than two thousand office workers found that people in open-plan offices reported sixty-two percent more days of sick leave than people who had an office of their own. A company that saves on rent may be paying for it somewhere else.
+D Professor: And finally, flexibility. In theory, desks can be moved. In practice, they are connected to cables, and people quickly become attached to their corner. Ask anyone who works in such an office when the desks were last moved, and you'll probably hear the same answer: on the first day.
+h Kendi görüşünü yazma; derste söylenen her noktayı okumadaki karşılığıyla eşleştir. | Do not give your own opinion; match each point in the lecture with the point in the passage that it challenges.
+1 Giriş: ders, okumadaki üç gerekçeyi de sorguluyor. | Introduction: the lecture questions all three reasons in the passage.
+1 İletişim: okuma ne diyor, ders hangi kanıtla karşı çıkıyor? | Communication: what does the passage say, and which evidence challenges it?
+1 Maliyet: aynı düzen. | Cost: the same pattern.
+1 Esneklik: aynı düzen. | Flexibility: the same pattern.
+S The passage gives three reasons why open-plan offices are a good idea. The professor, however, casts doubt on each of them.
+S First, the passage claims that people communicate more easily without walls. The professor refers to a study of two companies in which the opposite happened. After they had moved to an open office, employees talked face to face about seventy percent less and sent more emails and messages.
+S Second, according to the passage, open offices save money because the rent per person is lower. The professor accepts this but points out a hidden cost. In a Danish study, people in open-plan offices reported sixty-two percent more sick days than those with their own office, so the company may lose what it has saved.
+S Finally, the passage argues that teams can easily move their desks. The professor replies that this is true only in theory. In practice, desks are connected to cables, people get used to their places, and nothing is moved after the first day.
+N Her paragraf aynı düzende: okuma ne diyor → ders ne diyor → kanıt. | Every paragraph follows the same pattern: the passage says → the professor says → the evidence.
+N Aktarma fiilleri değişiyor: claims, refers to, accepts, points out, argues, replies. | The reporting verbs vary: claims, refers to, accepts, points out, argues, replies.
+N Yazarın kendi görüşü hiç yok. | The writer's own opinion does not appear.
+y cast doubt on = …i şüpheli hâle getirmek
+y refer to a study = bir araştırmaya değinmek
+y the opposite happened = tersi oldu
+y point out a hidden cost = gizli bir maliyete dikkat çekmek
+y true only in theory = yalnız kuramda doğru
+x The professor is against to the passage. => The professor challenges the passage. | "-e karşı olmak" = be against (to yok); burada **challenge** ya da **cast doubt on** daha doğru. | **Against** takes no *to*; **challenge** or **cast doubt on** is better here.
+x According to me, open offices are bad. => The professor argues that open offices do not improve communication. | Bu görevde kendi görüşün istenmez; ayrıca *according to me* denmez, **in my opinion** denir. | Your opinion is not wanted here, and we say **in my opinion**, not *according to me*.
+z Üç noktanın üçünü de hem okumadan hem dersten aktardın mı? | Did you report all three points from both the passage and the lecture?
+z Araştırmalardaki sayıları doğru yazdın mı? | Did you give the figures from the studies correctly?
+z Kendi görüşünü katmaktan kaçındın mı? | Did you avoid adding your own opinion?
+% Bernstein & Turban 2018, Philosophical Transactions of the Royal Society B | https://doi.org/10.1098/rstb.2017.0239
+% Pejtersen et al. 2011, Scandinavian Journal of Work, Environment & Health | https://doi.org/10.5271/sjweh.3167
+
+@@ wr_x2_toefl_independent | ar | C1 | Essay: large or small company | Deneme: büyük şirket mi, küçük şirket mi | 250 | 30
+q Do you agree or disagree with the following statement? It is better to work for a large company than for a small one. Use specific reasons and examples to support your answer.
+h Net bir duruş seç ve iki gerekçeyi derinleştir; üç yüzeysel gerekçeden iyidir. | Take a clear position and develop two reasons in depth; that is better than three thin ones.
+1 Giriş: duruşun ve iki gerekçenin adı. | Introduction: your position and the names of your two reasons.
+1 Birinci gerekçe: ayrıntılı bir örnekle. | First reason, with a detailed example.
+1 İkinci gerekçe: başka türden bir örnekle. | Second reason, with a different kind of example.
+1 Karşı görüşü kabul et ve sınırını göster, sonra bitir. | Admit the opposite view, show its limit, and conclude.
+S Large companies offer famous names and long corridors, and many graduates dream of working in one. For the first years of a career, however, I believe that a small company is the better choice, because beginners learn more there and can see the results of their work.
+S In a small company, nobody can afford to do only one thing. My cousin joined a firm of nine people as a designer. Within six months she had spoken to customers, checked bills and helped to organise a trade fair. A friend who began at the same time in a company with four thousand employees spent those six months preparing one table for a weekly report. He was better paid, but she had discovered which kind of work suited her.
+S The second advantage is that effort becomes visible. When my cousin redesigned the packaging of a product, she watched the sales grow in the following weeks. In a large organisation, a good idea may travel through five offices before anyone tries it, and by then it is hard to say whose idea it was. People who can see what they have changed are more likely to stay motivated.
+S Admittedly, a large company is safer. It can survive a bad year, and it often provides better training courses and insurance. This matters a great deal to someone who has children or a mortgage. For a person of twenty-three, though, a risky year is also a year of rapid learning.
+S For these reasons, I disagree with the statement, at least as far as beginners are concerned. Security is valuable, but it is worth more once you know what you want to be secure in.
+N İki gerekçe, iki farklı örnek; her örnekte karşılaştırma var. | Two reasons and two different examples, each with a comparison.
+N "Admittedly … though …" karşı görüşü ciddiye alıp sınırlıyor. | "Admittedly … though …" takes the opposite view seriously and limits it.
+N Sonuç girişi tekrar etmiyor; koşulu netleştiriyor (at least as far as beginners are concerned). | The conclusion does not repeat the introduction; it makes the condition clear.
+y can afford to = …yi göze alabilmek, …ye gücü yetmek
+y suit somebody = birine uymak
+y be more likely to = …e daha yatkın olmak
+y admittedly = kabul etmek gerekir ki
+y as far as beginners are concerned = yeni başlayanlar söz konusu olduğunda
+x In small companies you can learn more things than the big companies. => You can learn more in a small company than in a large one. | Karşılaştırmada iki yanda aynı yapı durur: **in** … than **in** … | Both sides of a comparison need the same form: **in** … than **in** …
+x I think that small company is better. => I think that a small company is better. | Tekil sayılabilir isim tek başına durmaz: **a** small company. | A singular countable noun cannot stand alone: **a** small company.
+z Duruşun ilk paragrafta belli mi? | Is your position clear in the first paragraph?
+z İki gerekçenin ikisinde de somut bir örnek var mı? | Do both reasons have a concrete example?
+z Karşı görüşe yer verdin mi? | Did you mention the opposite view?
+
+@@ wr_x5_toefl_preference | ar | C1 | Essay: planning free time | Deneme: boş zamanı planlamak | 250 | 30
+q Some people prefer to plan their activities for their free time very carefully. Others choose not to make any plans at all. Which do you prefer, and why?
+h "İkisi de iyi" deme; birini seç ve nedenini yaşanmış ayrıntılarla göster. | Do not say that both are good; choose one and show why with details from life.
+1 Giriş: tercihin. | Introduction: your preference.
+1 Birinci neden ve örnek. | First reason and example.
+1 İkinci neden ve örnek. | Second reason and example.
+1 Öteki tercihin ne zaman daha iyi olduğunu kabul et; bitir. | Admit when the other choice is better, and conclude.
+S On Friday evenings my sister sends me a timetable for Saturday. I read it with admiration and then ignore it. I prefer free time without a plan, because it lets me rest properly and because the days I remember best were never on a list.
+S During the week almost every hour of my life has a name: lecture, bus, library, dinner, sleep. A weekend that is organised in the same way does not feel like a rest, even if the activities are pleasant. When I have nothing to be late for, I stop looking at the clock. I may read forty pages or only two, and either is fine. By Sunday evening I am ready for timetables again.
+S The second reason is that a plan closes doors. Last spring I went out to buy bread and met a neighbour who was carrying two fishing rods. An hour later I was sitting by the river, learning how to tie a knot that I still use. If I had been on my way to a museum with a ticket for eleven o'clock, I would have said hello and walked on.
+S I accept that some pleasures have to be planned. Concerts sell out, and friends with children cannot meet at five minutes' notice. For that reason I keep one or two fixed appointments a month and write them down like everyone else. What I refuse to plan is the space around them.
+S In short, I would rather lose an hour doing nothing than gain an hour by following a list. Free time is only free if something unexpected can still happen in it.
+N Somut bir sahneyle açılıyor; "Nowadays people have free time" gibi boş bir giriş yok. | It opens with a scene, not with an empty sentence such as "Nowadays people have free time".
+N Üçüncü paragrafta gerçekleşmemiş geçmiş (If I had been …, I would have said …) doğal yerinde. | The unreal past (If I had been …, I would have said …) is used where it belongs.
+N "I accept that … What I refuse to plan is …" karşı görüşü içeri alıp tezi keskinleştiriyor. | "I accept that … What I refuse to plan is …" includes the other view and sharpens the thesis.
+y have nothing to be late for = geç kalınacak bir şeyi olmamak
+y at five minutes' notice = beş dakika önceden haberle
+y sell out = biletleri tükenmek
+y I would rather … than … = …maktansa …mayı yeğlerim
+y in short = kısacası
+x I prefer to not plan than to plan. => I prefer not planning to planning. | **Prefer A to B** denir; *than* kullanılmaz. | We say **prefer A to B**, not *than*.
+x When I will have free time, I will go out. => When I have free time, I go out. | **When** cümlesinde gelecek için *will* kullanılmaz. | We do not use *will* after **when** in a time clause.
+z Tercihini açıkça söyledin mi? | Did you state your preference clearly?
+z Örneklerin yaşanmış gibi ayrıntılı mı (yer, zaman, kişi)? | Are your examples detailed (place, time, people)?
+z Öteki tercihin haklı olduğu bir durumu kabul ettin mi? | Did you admit a case in which the other choice is better?

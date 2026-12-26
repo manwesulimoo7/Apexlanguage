@@ -1,0 +1,697 @@
+// Karşılıklı Konuşma: günlük hayatta ve yurt dışında öğrenciyken karşına çıkacak sahneler, A1–B2. Metinler özgün, kişiler kurgudur.
+// @@ kimlik | düzey | Title | Başlık
+// s sahne TR | scene EN · v konuşanın adı | ses (f1 f2 m1 m2)
+// A karşıdakinin sözü · = Türkçesi · B senin sözün için ipucu TR | EN · > örnek söyleyiş (en az iki) · * kilit parçalar: "a/b , c" (her grup için biri yeter)
+// K kalıp = Türkçesi · i not TR | EN
+
+@@ rp_tanisma | A1 | Meeting someone in class | Sınıfta tanışma
+s Dil kursunun ilk günü. Yanındaki boş sandalyenin başında biri duruyor. | It is the first day of your language course. Someone is standing next to the empty chair beside you.
+v Maya | f1
+A Hi! Is this seat free?
+= Merhaba! Bu yer boş mu?
+B Boş olduğunu söyle, oturmasını iste. | Say that it is free and ask her to sit down.
+> Yes, it is. Please sit down.
+> Sure, have a seat.
+* yes/sure/yeah/free , sit/seat
+A Thank you. I'm Maya. What's your name?
+= Teşekkürler. Ben Maya. Senin adın ne?
+B Adını söyle, tanıştığına memnun olduğunu ekle. | Say your name and that you are pleased to meet her.
+> I'm Deniz. Nice to meet you.
+> My name's Deniz. Nice to meet you, Maya.
+* i'm/i am/name's/name is , nice to meet you
+A Nice to meet you too. Where are you from?
+= Ben de memnun oldum. Nerelisin?
+B Ülkeni ve şehrini söyle. | Say your country and your city.
+> I'm from Turkey. I live in Izmir.
+> I'm Turkish. I'm from a city called Izmir.
+* from/turkish/turkey , live/city/from
+A Oh, great! Are you a student?
+= Ne güzel! Öğrenci misin?
+B Öğrenci olup olmadığını söyle. Ne okuduğunu ya da ne iş yaptığını ekle. | Say if you are a student. Add what you study or what your job is.
+> Yes, I am. I study history.
+> No, I'm not. I work in a bank.
+* yes/no , study/work/student
+A That's interesting. I'm a nurse. Is this your first English course?
+= İlginçmiş. Ben hemşireyim. Bu senin ilk İngilizce kursun mu?
+B Evet ya da hayır de. Sonra aynı soruyu ona sor: "Ya sen?" | Say yes or no. Then ask her the same question: "And you?"
+> Yes, it is. What about you?
+> No, it's my second course. And you?
+* yes/no , what about you/how about you/and you
+A It's my first one. I'm a little nervous! Oh, here comes the teacher.
+= Benim ilk kursum. Biraz heyecanlıyım! Aa, öğretmen geliyor.
+K Is this seat free? = Bu yer boş mu? ; Nice to meet you. = Tanıştığıma memnun oldum. ; Where are you from? = Nerelisin? ; What about you? = Ya sen? ; Here comes the teacher. = İşte öğretmen geliyor.
+i *Yes, it is.* ya da *Yes, I am.* gibi kısa cevaplar, yalnız *Yes* demekten daha kibar durur. | Short answers such as *Yes, it is.* and *Yes, I am.* sound more polite than just *Yes*.
+
+@@ rp_kafe | A1 | Ordering in a café | Kafede sipariş
+s Öğle arası. Küçük bir kafedesin ve sıra sana geldi. | It is lunchtime. You are in a small café, and it is your turn at the counter.
+v Sam | m1
+A Hello! What can I get you?
+= Merhaba! Size ne verebilirim?
+B Bir çay ve peynirli sandviç iste. | Ask for a tea and a cheese sandwich.
+> Can I have a tea and a cheese sandwich, please?
+> I'd like a tea and a cheese sandwich, please.
+* can i have/could i have/i'd like/i would like , sandwich , please
+A Of course. Would you like milk in your tea?
+= Tabii. Çayınıza süt ister misiniz?
+B Kibarca hayır de, sütsüz iste. | Say no politely. You want your tea without milk.
+> No, thank you. No milk, please.
+> No, thanks. Just black tea, please.
+* no thank you/no thanks , milk/black
+A OK. Is that to eat here or to take away?
+= Peki. Burada mı yiyeceksiniz, paket mi olsun?
+B Burada yiyeceğini söyle. Wi-Fi şifresini sor. | Say that you will eat here. Ask for the Wi-Fi password.
+> To eat here, please. What's the Wi-Fi password?
+> I'll eat here, thanks. Can I have the Wi-Fi password, please?
+* here , password
+A It's on the wall, next to the door. That's six pounds fifty, please.
+= Duvarda, kapının yanında yazıyor. Altı pound elli, lütfen.
+B Kartla ödeyip ödeyemeyeceğini sor. | Ask if you can pay by card.
+> Can I pay by card?
+> Is it OK if I pay by card?
+* pay , card
+A Yes, just here. Would you like anything else?
+= Evet, buradan. Başka bir şey ister misiniz?
+B Başka bir şey istemediğini söyle, teşekkür et. | Say that you do not want anything else and say thank you.
+> No, that's all, thank you.
+> No, thanks. That's everything.
+* all/everything/nothing else , thank you/thanks
+A Great. Please take a seat. I'll bring it to your table.
+= Harika. Siz oturun, masanıza getiririm.
+K Can I have …, please? = … alabilir miyim? ; to eat here = burada yemek için ; to take away = paket olarak ; pay by card = kartla ödemek ; That's all, thank you. = Hepsi bu, teşekkürler.
+i Türkçede "bir çay" yeter; İngilizcede *please* olmadan istek kaba duyulabilir. | In English, a request can sound rude without *please*, even a very small one.
+
+@@ rp_yol | A1 | Asking for directions | Yol sorma
+s Yeni bir şehirdesin ve tren istasyonunu arıyorsun. Köpeğini gezdiren birini durduruyorsun. | You are in a new city and you are looking for the train station. You stop a woman who is walking her dog.
+v Clare | f1
+B Dikkatini çek ve tren istasyonunun nerede olduğunu sor. | Get her attention and ask where the train station is.
+> Excuse me, where is the train station?
+> Excuse me. How do I get to the train station?
+* excuse me , where is/where's/how do i get , station
+A The station? Go straight on and turn left at the bank.
+= İstasyon mu? Dümdüz git, bankanın oradan sola dön.
+B Doğru anladığından emin olmak için tarifi tekrar et. | Repeat the directions to check that you understand.
+> OK. Straight on, then left at the bank.
+> So I go straight on and turn left at the bank. Is that right?
+* straight , left , bank
+A That's right. The station is opposite the park.
+= Evet, doğru. İstasyon parkın karşısında.
+B Uzak olup olmadığını sor. | Ask if it is far.
+> Is it far from here?
+> Is it a long way?
+* far/long way
+A No, it's about ten minutes on foot.
+= Hayır, yürüyerek on dakika kadar.
+B Süreyi kaçırdın. Tekrar söylemesini rica et. | You did not catch the time. Ask her to say it again.
+> Sorry, can you say that again, please?
+> Sorry, how many minutes?
+* sorry , again/how many/repeat
+A Ten minutes. You can see the big clock from the corner.
+= On dakika. Köşeden büyük saati görebilirsin.
+B Teşekkür et, iyi günler dile. | Thank her and wish her a nice day.
+> Thank you very much. Have a nice day!
+> Thanks for your help. Goodbye!
+* thank you/thanks , day/goodbye/bye
+A You too! Goodbye.
+= Sana da! Hoşça kal.
+K Excuse me = Affedersiniz ; How do I get to …? = …-e nasıl giderim? ; Go straight on. = Dümdüz git. ; Turn left. = Sola dön. ; opposite the park = parkın karşısında ; Can you say that again, please? = Tekrar söyler misiniz?
+i Tarifi tekrar etmek hem anladığını gösterir hem sana düşünecek zaman kazandırır. | Repeating the directions shows that you understood, and it gives you time to think.
+
+@@ rp_pazar | A1 | At the street market | Pazarda alışveriş
+s Cumartesi pazarındasın. Akşama arkadaşların geliyor, meyve alacaksın. | You are at a Saturday market. Friends are coming for dinner, and you want some fruit.
+v Joe | m2
+A Good morning! What would you like?
+= Günaydın! Ne istersiniz?
+B Bir kilo elma iste. | Ask for a kilo of apples.
+> A kilo of apples, please.
+> Can I have a kilo of apples, please?
+* kilo , apples , please
+A Red or green?
+= Kırmızı mı, yeşil mi?
+B Hangisini istediğini söyle, tatlı olup olmadığını sor. | Say which ones you want and ask if they are sweet.
+> The red ones, please. Are they sweet?
+> Green, please. Are the green ones sweet?
+* red/green , sweet
+A Very sweet. Here, try one. Anything else?
+= Çok tatlı. Buyurun, deneyin. Başka?
+B Portakal var mı, kilosu ne kadar, sor. | Ask if they have any oranges and how much they are.
+> Do you have any oranges? How much are they?
+> Have you got any oranges? How much is a kilo?
+* oranges , how much
+A Yes, they're two pounds a kilo.
+= Evet, kilosu iki pound.
+B Yarım kilo iste. | Ask for half a kilo.
+> Half a kilo, please.
+> OK, I'll take half a kilo.
+* half a kilo/half
+A Here you are. That's four pounds, please.
+= Buyurun. Dört pound, lütfen.
+B Parayı uzat ve poşet iste. | Give him the money and ask for a bag.
+> Here you are. Can I have a bag, please?
+> Here's the money. Do you have a bag?
+* here , bag
+A Of course. Have a good weekend!
+= Tabii. İyi hafta sonları!
+K a kilo of apples = bir kilo elma ; half a kilo = yarım kilo ; How much are they? = Bunlar ne kadar? ; Do you have any …? = … var mı? ; Here you are. = Buyurun.
+i Tek şey için *How much is it?*, birden çok şey için *How much are they?* diye sorulur. | Ask *How much is it?* about one thing and *How much are they?* about more than one.
+
+@@ rp_bilet | A1 | Buying a bus ticket | Otobüs bileti almak
+s Otogardasın, bugün havaalanına gideceksin. Gişedeki görevli sana bakıyor. | You are at the bus station, and you are going to the airport today. The woman at the ticket office looks at you.
+v Helen | f2
+A Good afternoon. Where are you going?
+= İyi günler. Nereye gidiyorsunuz?
+B Havaalanına bir bilet iste. | Ask for a ticket to the airport.
+> One ticket to the airport, please.
+> Can I have a ticket to the airport, please?
+* ticket , airport
+A Single or return?
+= Tek yön mü, gidiş dönüş mü?
+B Yalnız gideceksin, dönmeyeceksin. Buna göre cevap ver. | You only want to go there. You are not coming back.
+> Single, please.
+> Just a single, please.
+* single
+A OK. The next bus is at quarter past three.
+= Peki. Bir sonraki otobüs üçü çeyrek geçe.
+B Otobüsün nereden kalktığını sor. | Ask where the bus leaves from.
+> Where does it leave from?
+> Which stop does it leave from?
+* where/which , leave
+A From stop number five, outside the main door.
+= Beş numaralı duraktan, ana kapının önünden.
+B Yolculuğun ne kadar sürdüğünü sor. | Ask how long the journey takes.
+> How long does it take?
+> How long is the journey?
+* how long
+A About forty minutes. Do you have any big bags?
+= Kırk dakika kadar. Büyük çantanız var mı?
+B Bir bavulun olduğunu söyle, para ödeyip ödemeyeceğini sor. | Say that you have one suitcase and ask if you have to pay for it.
+> Yes, I have one suitcase. Do I have to pay for it?
+> I have one big suitcase. Is it free?
+* suitcase/bag , pay/free
+A No, it's free. Here's your ticket. Have a good trip!
+= Hayır, ücretsiz. Buyurun, biletiniz. İyi yolculuklar!
+K a single = tek yön bilet ; a return = gidiş dönüş bilet ; Where does it leave from? = Nereden kalkıyor? ; How long does it take? = Ne kadar sürüyor? ; quarter past three = üçü çeyrek geçe
+i *How long does it take?* süreyi, *What time does it leave?* kalkış saatini sorar. | *How long does it take?* asks about the length of the journey; *What time does it leave?* asks about the clock.
+
+@@ rp_eczane | A2 | At the pharmacy | Eczanede
+s İki gündür boğazın ağrıyor. Köşedeki eczaneye giriyorsun. | You have had a sore throat for two days. You go into the pharmacy on the corner.
+v Olivia | f1
+A Hello. Can I help you?
+= Merhaba. Yardımcı olabilir miyim?
+B Boğazının ağrıdığını ve iki gün önce başladığını söyle. | Say that you have a sore throat and that it started two days ago.
+> I've got a sore throat. It started two days ago.
+> I've had a sore throat for two days.
+* sore throat , two days
+A I'm sorry to hear that. Do you have a temperature?
+= Geçmiş olsun. Ateşiniz var mı?
+B Ateşin olmadığını, ama başının da ağrıdığını söyle. | Say that you do not have a temperature, but you have a headache too.
+> No, I don't, but I've got a headache too.
+> No, but my head hurts as well.
+* no , head/headache
+A Are you allergic to any medicine?
+= Herhangi bir ilaca alerjiniz var mı?
+B Bildiğin kadarıyla olmadığını söyle. | Say no, as far as you know.
+> No, not that I know of.
+> No, I don't think so.
+* no/not
+A OK. Try these tablets. They'll help with the pain.
+= Peki. Bu tabletleri deneyin. Ağrıya iyi gelir.
+B Ne sıklıkla alman gerektiğini sor. | Ask how often you should take them.
+> How often should I take them?
+> How many times a day do I take them?
+* how often/how many times , take
+A One tablet three times a day, after food.
+= Günde üç kez birer tablet, yemekten sonra.
+B İyileşmezsen ne yapman gerektiğini sor. | Ask what you should do if you do not feel better.
+> What should I do if I don't feel better?
+> And if it doesn't get better, should I see a doctor?
+* if , better
+A If it's still bad in three days, see a doctor. And drink plenty of water.
+= Üç gün sonra hâlâ kötüyse doktora görünün. Bir de bol su için.
+B Teşekkür et, ücretini sor. | Thank her and ask how much it is.
+> Thank you. How much is that?
+> Thanks for your help. How much are they?
+* thank you/thanks , how much
+A Four pounds twenty, please. Get well soon!
+= Dört pound yirmi, lütfen. Geçmiş olsun!
+K I've got a sore throat. = Boğazım ağrıyor. ; have a temperature = ateşi olmak ; allergic to = …-e alerjisi olan ; How often should I take them? = Ne sıklıkla almalıyım? ; Get well soon! = Geçmiş olsun!
+i *for two days* süreyi, *two days ago* başlangıcı söyler: *I've had it for two days*, ama *it started two days ago*. | *For two days* gives the length of time; *two days ago* gives the starting point: *I've had it for two days*, but *It started two days ago*.
+
+@@ rp_randevu | A2 | Making an appointment by phone | Telefonla randevu almak
+s Dişin sızlıyor. Randevu almak için diş kliniğini arıyorsun. | You have toothache. You phone a dental clinic to make an appointment.
+v Daniel | m1
+A Good morning, Park Street Dental Clinic. How can I help you?
+= Günaydın, Park Street Diş Kliniği. Nasıl yardımcı olabilirim?
+B Randevu almak istediğini söyle. | Say that you would like to make an appointment.
+> Good morning. I'd like to make an appointment, please.
+> Hello. Can I make an appointment with the dentist, please?
+* appointment , i'd like/i would like/can i/could i
+A Certainly. Can you come on Tuesday at nine?
+= Elbette. Salı günü dokuzda gelebilir misiniz?
+B O saatte dersin olduğunu söyle, daha geç bir saat iste. | You have a class at that time. Ask for something later.
+> I'm afraid I have a class then. Is there anything later?
+> Sorry, I can't come at nine. Do you have anything in the afternoon?
+* class/can't/cannot , later/afternoon
+A Let me see. I have half past three on the same day.
+= Bir bakayım. Aynı gün üç buçuk var.
+B Bu saatin sana uyduğunu söyle. | Say that this time is good for you.
+> That's perfect, thank you.
+> Yes, half past three is fine for me.
+* perfect/fine/great/good
+A What's your name, please?
+= Adınızı alabilir miyim?
+B Adını ve soyadını söyle, soyadını harf harf kodla. | Give your full name and spell your surname.
+> It's Deniz Kaya. That's K, A, Y, A.
+> My name's Deniz Kaya. My surname is K, A, Y, A.
+* it's/name's/name is/i'm
+A Thank you. And can I have a phone number, please?
+= Teşekkürler. Bir de telefon numaranızı alabilir miyim?
+B Numaranı söyle. Sonra kliniğin tam olarak nerede olduğunu sor. | Give your number. Then ask where exactly the clinic is.
+> It's oh double seven double oh, nine hundred, one two three. Where exactly are you?
+> My number is oh double seven double oh, nine hundred, one two three. Could you tell me the address?
+* number/it's , where/address
+A We're next to the post office, on the first floor. See you on Tuesday!
+= Postanenin yanında, birinci kattayız. Salı günü görüşmek üzere!
+K make an appointment = randevu almak ; Is there anything later? = Daha geç bir saat var mı? ; half past three = üç buçuk ; That's fine for me. = Bana uyar. ; double seven = iki tane yedi (77)
+i Telefon numarasında sıfıra genellikle *oh*, yan yana iki aynı rakama *double* denir. | In phone numbers, zero is usually *oh*, and two equal numbers together are *double*.
+
+@@ rp_otel | A2 | A problem at the hotel | Otelde bir sorun
+s Otele yeni yerleştin. Oda soğuk, havlu da yok. Resepsiyona iniyorsun. | You have just arrived at a hotel. The room is cold, and there are no towels. You go down to reception.
+v Nadia | f2
+A Good evening. Is everything all right with your room?
+= İyi akşamlar. Odanızda her şey yolunda mı?
+B Kibarca sorunu söyle: ısıtma çalışmıyor. | Tell her the problem politely: the heating is not working.
+> I'm afraid there's a problem. The heating isn't working.
+> Not really. The heating in my room doesn't work.
+* heating , isn't working/not working/doesn't work/problem
+A Oh, I'm sorry about that. Which room are you in?
+= Çok özür dilerim. Hangi odadasınız?
+B Oda numaranı söyle (214), havlu da olmadığını ekle. | Give your room number (214) and say that there are no towels either.
+> I'm in room two one four. There aren't any towels either.
+> Room two fourteen. And there are no towels.
+* room , towels
+A I'll send someone up with towels right away. The heating may take an hour.
+= Hemen biriyle havlu gönderiyorum. Isıtma bir saat sürebilir.
+B Başka bir odaya geçip geçemeyeceğini sor. | Ask if you can move to a different room.
+> Could I move to a different room, please?
+> Is it possible to change rooms?
+* move/change/different/another , room/rooms
+A Let me check. Yes, there's a room on the fourth floor, but it's a little smaller.
+= Bir bakayım. Evet, dördüncü katta bir oda var ama biraz daha küçük.
+B Sorun olmadığını söyle. Fiyatın aynı olup olmadığını sor. | Say that this is no problem. Ask if the price is the same.
+> That's no problem. Is the price the same?
+> That's fine. Do I have to pay more?
+* no problem/fine/ok , price/pay
+A It's the same price, and breakfast is free.
+= Fiyatı aynı, kahvaltı da bizden.
+B Teşekkür et, kahvaltının saat kaçta olduğunu sor. | Thank her and ask what time breakfast is.
+> That's very kind of you. What time is breakfast?
+> Thank you very much. When is breakfast?
+* thank you/thanks/kind , breakfast
+A From seven to ten, next to the lobby. Here's your new key.
+= Yediden ona kadar, lobinin yanında. Buyurun, yeni anahtarınız.
+K I'm afraid there's a problem. = Maalesef bir sorun var. ; The heating isn't working. = Isıtma çalışmıyor. ; right away = hemen ; Is it possible to …? = … mümkün mü? ; That's very kind of you. = Çok naziksiniz.
+i *I'm afraid* burada "korkuyorum" demek değildir; kötü haberi yumuşatan "maalesef"tir. | Here *I'm afraid* has nothing to do with fear. It softens bad news.
+
+@@ rp_plan | A2 | Making plans with a friend | Arkadaşınla plan yapmak
+s Cuma öğleden sonra. Arkadaşın Leo seni arıyor. | It is Friday afternoon. Your friend Leo calls you.
+v Leo | m2
+A Hi! Are you doing anything tomorrow?
+= Selam! Yarın bir işin var mı?
+B Sabah çalıştığını, öğleden sonra boş olduğunu söyle. | Say that you are working in the morning but free in the afternoon.
+> I'm working in the morning, but I'm free in the afternoon.
+> I've got work in the morning, but the afternoon is fine.
+* working/work , afternoon
+A Great! Shall we go to the beach?
+= Süper! Sahile gidelim mi?
+B Yağmur yağacağını söyle, onun yerine sinemayı öner. | It is going to rain. Suggest the cinema instead.
+> It's going to rain. How about going to the cinema?
+> I think it'll rain. Why don't we go to the cinema?
+* rain , cinema/movies , how about/why don't we/let's/shall we
+A Good idea. What would you like to see?
+= İyi fikir. Ne izlemek istersin?
+B Ne tür film sevdiğini söyle, ama seçimi ona bırak. | Say what kind of film you like, but let him choose.
+> I like comedies, but I don't mind. You choose.
+> Something funny, maybe. It's up to you.
+* like/something , you choose/up to you/don't mind
+A OK, there's a comedy at five. Where shall we meet?
+= Tamam, beşte bir komedi var. Nerede buluşalım?
+B Yer ve saat öner: sinemanın önü, beşe çeyrek kala. | Suggest a place and a time: in front of the cinema, at quarter to five.
+> Let's meet in front of the cinema at quarter to five.
+> How about quarter to five, in front of the cinema?
+* let's/how about/shall we , front/outside , quarter to five
+A Perfect. Shall I buy the tickets?
+= Harika. Biletleri ben alayım mı?
+B Teşekkür et, patlamış mısırı senin alacağını söyle. | Say thank you and say that you will buy the popcorn.
+> Thanks! Then I'll buy the popcorn.
+> That would be great. The popcorn's on me.
+* popcorn , i'll/on me/i will
+A It's a deal! See you tomorrow.
+= Anlaştık! Yarın görüşürüz.
+K Shall we go …? = … gidelim mi? ; How about going …? = … gitmeye ne dersin? ; Why don't we …? = Neden … -miyoruz? ; It's up to you. = Sana kalmış. ; I don't mind. = Benim için fark etmez. ; … is on me. = … benden.
+i *How about* sonrasında fiil *-ing* alır (*How about going?*), *Why don't we* sonrasında yalın kalır (*Why don't we go?*). | After *How about* the verb takes *-ing* (*How about going?*); after *Why don't we* it stays plain (*Why don't we go?*).
+
+@@ rp_oda | A2 | Looking at a room to rent | Kiralık oda bakmak
+s Erasmus dönemin için kalacak oda arıyorsun. Ev sahibi kapıyı açıyor. | You are looking for a room for your Erasmus semester. The landlady opens the door.
+v Susan | f1
+A Come in! This is the room. What do you think?
+= Buyurun! Oda bu. Nasıl buldunuz?
+B Beğendiğini söyle, kirasını sor. | Say that you like it and ask about the rent.
+> It's lovely. How much is the rent?
+> I really like it. How much is it a month?
+* like/lovely/nice/great , rent/how much
+A It's four hundred and fifty euros a month.
+= Aylığı dört yüz elli euro.
+B Faturaların dâhil olup olmadığını sor. | Ask if the bills are included.
+> Are the bills included?
+> Does that include the bills?
+* bills , included/include
+A Water and internet are included, but electricity isn't.
+= Su ve internet dâhil, elektrik değil.
+B Mutfağı kaç kişinin paylaştığını sor. | Ask how many people share the kitchen.
+> How many people share the kitchen?
+> How many people will I share the kitchen with?
+* how many , kitchen
+A Just two other students. They're very friendly.
+= Yalnızca iki öğrenci daha. Çok sıcakkanlılar.
+B Depozito olup olmadığını ve ne kadar olduğunu sor. | Ask if there is a deposit and how much it is.
+> Do I have to pay a deposit? How much is it?
+> Is there a deposit? How much is it?
+* deposit , how much
+A Yes, one month's rent. You get it back when you leave.
+= Evet, bir aylık kira kadar. Çıkarken geri alırsınız.
+B Ne zaman taşınabileceğini sor. | Ask when you can move in.
+> When can I move in?
+> Is it possible to move in at the beginning of September?
+* move in
+A Any time after the first of September. Would you like to think about it?
+= Bir Eylül'den sonra ne zaman isterseniz. Biraz düşünmek ister misiniz?
+B Yarın haber vereceğini söyle, teşekkür et. | Say that you will let her know tomorrow and thank her.
+> Yes, please. I'll let you know tomorrow. Thank you for showing me the room.
+> Yes, can I call you tomorrow? Thanks for your time.
+* tomorrow , thank you/thanks
+A Of course. It was nice to meet you.
+= Tabii. Tanıştığımıza memnun oldum.
+K Are the bills included? = Faturalar dâhil mi? ; pay a deposit = depozito ödemek ; move in = taşınmak, yerleşmek ; share the kitchen = mutfağı paylaşmak ; I'll let you know. = Size haber veririm.
+i Odayı görmeden ve sözleşmeyi okumadan para gönderme. Kibar yolu: *I'd like to see the contract first, please.* | Do not send money before you have seen the room and read the contract. A polite way to say it: *I'd like to see the contract first, please.*
+
+@@ rp_is | B1 | An interview for a part-time job | Yarı zamanlı iş görüşmesi
+s Kampüsteki kitapçı hafta sonları için birini arıyor. Müdürle görüşüyorsun. | The campus bookshop needs someone at weekends. You are talking to the manager.
+v Rachel | f2
+A Thanks for coming in. So, tell me a little about yourself.
+= Geldiğiniz için teşekkürler. Biraz kendinizden bahsedin.
+B Ne okuduğunu söyle, kitaplarla ilgini ekle. | Say what you study and why you are interested in books.
+> I'm a second-year history student, and I've always loved reading. I'm usually the one who recommends books to my friends.
+> I'm studying history at the university. I read a lot, so I feel at home in a bookshop.
+* student/studying/study , books/reading/read
+A Good. Have you ever worked in a shop before?
+= Güzel. Daha önce bir mağazada çalıştınız mı?
+B Mağazada çalışmadın, ama geçen yaz bir kafede çalıştın. Orada ne öğrendiğini de söyle. | You have not worked in a shop, but you worked in a café last summer. Say what you learned there.
+> Not in a shop, but I worked in a café last summer. I learned to stay calm with customers when it was busy.
+> No, I haven't, but I've worked in a café, so I'm used to dealing with customers.
+* café/cafe , customers/learned/learnt
+A That's useful. How would you deal with an angry customer?
+= Bu işe yarar. Öfkeli bir müşteriyle nasıl baş ederdiniz?
+B Önce dinleyip özür dileyeceğini, çözemezsen ondan yardım isteyeceğini söyle. | You would listen first and apologise. If you could not solve the problem, you would ask for help.
+> First I'd listen carefully and apologise. If I couldn't solve the problem, I'd ask you for help.
+> I'd stay polite and let the customer explain. Then I'd try to find a solution or call you.
+* listen/explain , apologise/sorry/polite/calm , help/solution/call you
+A Good answer. Which days could you work?
+= Güzel cevap. Hangi günler çalışabilirsiniz?
+B Cumartesi ve pazarın uygun olduğunu, sınav haftalarında daha az çalışmak istediğini söyle. | You are free on Saturdays and Sundays, but you would like to work less during exam weeks.
+> I'm available on Saturdays and Sundays, but I'd need fewer hours during exam weeks.
+> Weekends are fine. The only thing is that I'd like to work less when I have exams.
+* saturdays/sundays/weekends/saturday , exam/exams
+A That's no problem. Is there anything you'd like to ask me?
+= Sorun değil. Sormak istediğiniz bir şey var mı?
+B Eğitim verilip verilmediğini ya da ne zaman haber alacağını sor. | Ask if there is any training, or when you will hear from her.
+> Yes. Would I get any training in the first week?
+> Yes, could you tell me when I'll hear from you?
+* training/hear from you/train
+A Good question. We train everyone for two days, and I'll call you by Thursday.
+= İyi soru. Herkese iki gün eğitim veriyoruz, perşembeye kadar da sizi arayacağım.
+K I'm used to dealing with customers. = Müşterilerle ilgilenmeye alışkınım. ; I'm available on Saturdays. = Cumartesileri uygunum. ; The only thing is that … = Tek mesele şu ki … ; feel at home = kendini evinde gibi hissetmek ; hear from you = sizden haber almak
+i Deneyimin yoksa "hayır" deyip bırakma; *Not in a shop, but …* ile en yakın deneyimine geç. | If you do not have the experience, do not stop at "no". Move to the nearest thing you have done: *Not in a shop, but …*
+
+@@ rp_iade | B1 | Returning something to a shop | Ürün iadesi
+s Geçen hafta aldığın kulaklığın sol tarafı ses vermiyor. Fişinle mağazaya dönüyorsun. | The left side of the headphones you bought last week has gone silent. You go back to the shop with your receipt.
+v Tom | m1
+A Hi there. How can I help?
+= Merhaba. Nasıl yardımcı olabilirim?
+B Ne zaman ne aldığını ve sorunun ne olduğunu anlat. | Say what you bought, when you bought it and what the problem is.
+> I bought these headphones here last week, but the left side has stopped working.
+> I'd like to return these headphones. I got them last week, and there's no sound on the left.
+* headphones , last week , stopped working/doesn't work/no sound/isn't working
+A I see. Did you drop them, or did they get wet?
+= Anlıyorum. Düşürdünüz mü, ya da ıslandı mı?
+B İkisinin de olmadığını söyle, dikkatli kullandığını ekle. | Say that neither of those things happened and that you have been careful with them.
+> No, neither. I've been very careful with them.
+> No, nothing like that. I've only used them at home.
+* no/neither , careful/only used/at home
+A All right. Do you have the receipt?
+= Peki. Fişiniz var mı?
+B Fişi uzat, paranı geri almak istediğini söyle. | Hand over the receipt and say that you would like your money back.
+> Yes, here it is. I'd like a refund, please.
+> Here you are. Could I have my money back, please?
+* here , refund/money back
+A We normally offer an exchange first. Would you like a new pair?
+= Genelde önce değişim öneriyoruz. Yenisini ister misiniz?
+B Kibarca reddet: aynı şeyin yine olmasından endişelisin. | Politely say no. You are worried that the same thing will happen again.
+> Thank you, but I'd rather have a refund. I'm worried that the same thing will happen again.
+> I'd prefer my money back, if that's possible. I don't really trust this model any more.
+* rather/prefer , refund/money back
+A I understand. The money will go back to your card in three to five days.
+= Anlıyorum. Para üç ile beş gün içinde kartınıza geçer.
+B Tamam de, bunu gösteren yazılı bir belge iste. | Say that this is fine and ask for something in writing.
+> That's fine. Could I have something in writing, please?
+> OK. Could you give me a receipt for the refund?
+* writing/receipt , could/can
+A Of course. Here's your copy. I'm sorry about the trouble.
+= Tabii. Bu sizin nüshanız. Rahatsızlık için üzgünüm.
+K stop working = bozulmak, çalışmaz olmak ; get a refund = para iadesi almak ; an exchange = değişim ; I'd rather have a refund. = Para iadesini tercih ederim. ; something in writing = yazılı bir belge
+i Şikâyetin üç adımı var: olay (*I bought … last week*), sorun (*it has stopped working*), istek (*I'd like a refund, please*). | A complaint has three steps: the facts (*I bought … last week*), the problem (*it has stopped working*) and the request (*I'd like a refund, please*).
+
+@@ rp_ofis | B1 | At the international office | Uluslararası ofiste
+s Erasmus dönemin başlıyor. Üniversitenin uluslararası ofisinde kaydolacaksın ama bir belgen eksik. | Your Erasmus semester is starting. You need to register at the international office, but one document is missing.
+v Marta | f1
+A Welcome! Have you got your documents with you?
+= Hoş geldin! Belgelerin yanında mı?
+B Çoğunun yanında olduğunu, sigorta belgesinin henüz gelmediğini söyle. | You have most of them, but your insurance document has not arrived yet.
+> I've got most of them, but my insurance document hasn't arrived yet.
+> Yes, except for the insurance document. I'm still waiting for it.
+* insurance , hasn't arrived/waiting/not arrived/except
+A OK. When did you ask for it?
+= Tamam. Ne zaman istemiştin?
+B İki hafta önce başvurduğunu, dün yeniden yazdığını söyle. | You applied two weeks ago, and you wrote to them again yesterday.
+> I applied for it two weeks ago, and I wrote to them again yesterday.
+> Two weeks ago. I also sent them another email yesterday.
+* two weeks ago , yesterday
+A I see. You can register today, but we'll need it by the end of the month.
+= Anladım. Bugün kaydolabilirsin ama belge ay sonuna kadar bize lazım.
+B Zamanında gelmezse ne olacağını sor. | Ask what will happen if it does not arrive in time.
+> What will happen if it doesn't arrive in time?
+> What should I do if it isn't here by then?
+* what , if , time/by then
+A Just email me before the deadline, and I'll give you an extra week.
+= Son tarihten önce bana yazman yeterli, sana bir hafta daha veririm.
+B Teşekkür et, öğrenci kartını ne zaman alabileceğini sor. | Thank her and ask when you can get your student card.
+> That's great, thanks. When can I get my student card?
+> Thank you. Could you tell me when my student card will be ready?
+* thank you/thanks , when , student card
+A It'll be ready tomorrow after two. Do you need anything else?
+= Yarın ikiden sonra hazır olur. Başka bir şeye ihtiyacın var mı?
+B Dil kursu olup olmadığını ve nasıl kaydolacağını sor. | Ask if there is a language course and how you can sign up for it.
+> Yes, do you know if there's a language course? How can I sign up for it?
+> Yes, I'd like to take a language course. Where do I sign up?
+* course , sign up/register/join
+A There's one that starts on Monday. I'll send you the link.
+= Pazartesi başlayan bir tane var. Sana bağlantısını gönderirim.
+K except for = … dışında ; by the end of the month = en geç ay sonunda ; in time = zamanında ; before the deadline = son tarihten önce ; sign up for = …-e kaydolmak
+i *by Friday* "en geç cuma", *until Friday* "cumaya kadar sürekli" demektir: *send it by Friday*, ama *the office is open until Friday*. | *By Friday* means no later than Friday; *until Friday* means all the time up to Friday: *Send it by Friday*, but *The office is open until Friday*.
+
+@@ rp_gurultu | B1 | Talking to a flatmate about noise | Ev arkadaşınla gürültüyü konuşmak
+s Ev arkadaşın Alex gece geç saate kadar yüksek sesle oyun oynuyor. Yarın sınavın var. | Your flatmate Alex plays computer games loudly until late at night. You have an exam tomorrow.
+v Alex | m2
+B Konuşmak için bir dakikası olup olmadığını sor. | Ask if he has a minute to talk.
+> Hi, Alex. Have you got a minute? I'd like to talk to you about something.
+> Alex, is now a good time to talk?
+* minute/good time/talk
+A Sure, come in. What's up?
+= Tabii, gel. Ne oldu?
+B Sorunu suçlamadan anlat: oyunun sesini duyuyorsun ve uyuyamıyorsun. | Describe the problem without blaming him: you can hear the game, and you cannot sleep.
+> It's about the noise at night. I can hear the game through the wall, and I find it hard to sleep.
+> I haven't been sleeping well, because I can hear your game through the wall.
+* noise/hear , sleep/sleeping
+A Oh, really? I thought the walls were thicker. Why didn't you tell me before?
+= Ciddi misin? Duvarları daha kalın sanıyordum. Neden daha önce söylemedin?
+B Mesele yapmak istemediğini, ama yarın sınavın olduğunu söyle. | You did not want to make a fuss, but you have an exam tomorrow.
+> I didn't want to make a fuss, but I've got an exam tomorrow morning.
+> I hoped it would stop, but I have an exam tomorrow, and I really need to sleep.
+* exam , tomorrow
+A Fair enough. But that's the only time my friends are online.
+= Haklısın. Ama arkadaşlarım yalnız o saatte çevrim içi oluyor.
+B Anladığını söyle, bir çözüm öner: on birden sonra kulaklık. | Say that you understand and suggest a solution: headphones after eleven.
+> I understand. Could you use headphones after eleven?
+> OK, so how about using headphones after eleven o'clock?
+* headphones , eleven
+A Yeah, that would work. And tell me if you can still hear me.
+= Olur, bu işe yarar. Hâlâ duyuyorsan da söyle.
+B Teşekkür et. Senin onu rahatsız eden bir huyun var mı, sor. | Thank him and ask if you ever do anything that bothers him.
+> Thanks, I really appreciate it. Is there anything I do that bothers you?
+> That's very kind. And please tell me if I ever do anything annoying.
+* thank you/thanks/appreciate/kind , anything
+A Well, now that you ask, your alarm rings five times every morning!
+= Madem sordun, söyleyeyim: alarmın her sabah beş kez çalıyor!
+K Have you got a minute? = Bir dakikan var mı? ; I find it hard to sleep. = Uyumakta zorlanıyorum. ; make a fuss = mesele yapmak ; Fair enough. = Haklısın, tamam. ; I really appreciate it. = Gerçekten minnettarım.
+i *You are too loud* yerine *I can hear the game* de. Özne "ben" olunca cümle suçlama gibi durmaz. | Say *I can hear the game*, not *You are too loud*. When the subject is "I", the sentence does not sound like blame.
+
+@@ rp_aktarma | B1 | A missed connection | Kaçan aktarma
+s İlk uçağın geç kaldı ve Lizbon aktarmanı kaçırdın. Havayolunun masasındasın. | Your first flight was late, and you have missed your connection to Lisbon. You are at the airline's desk.
+v Elena | f2
+A Hello. How can I help you?
+= Merhaba. Nasıl yardımcı olabilirim?
+B İlk uçağın geciktiğini, bu yüzden aktarmayı kaçırdığını anlat. | Explain that your first flight was delayed and that you have missed your connection.
+> My first flight was delayed, so I've missed my connection to Lisbon.
+> I've just missed my flight to Lisbon because the first one was late.
+* delayed/late , missed
+A I'm sorry about that. May I see your boarding pass?
+= Bunun için üzgünüm. Biniş kartınızı görebilir miyim?
+B Kartı uzat, bir sonraki uçağın ne zaman olduğunu sor. | Hand it over and ask when the next flight is.
+> Here you are. When is the next flight?
+> Of course. What time does the next flight leave?
+* next flight/next one , when/what time
+A The next one is tomorrow morning at seven. Tonight's flights are full.
+= Bir sonraki yarın sabah yedide. Bu akşamki uçuşlar dolu.
+B O hâlde havayolunun otel parasını ödeyip ödemeyeceğini sor. | Ask if, in that case, the airline will pay for a hotel.
+> In that case, will the airline pay for a hotel?
+> Does that mean you'll give me a hotel room?
+* hotel
+A Yes, we'll give you a room and a meal voucher.
+= Evet, size bir oda ve yemek kuponu vereceğiz.
+B Bavulunu sor: burada mı alacaksın, doğrudan Lizbon'a mı gidecek? | Ask about your suitcase: do you collect it here, or will it go straight to Lisbon?
+> What about my suitcase? Do I have to collect it here?
+> And will my suitcase go straight to Lisbon?
+* suitcase/bag/luggage , collect/straight/here
+A It'll go straight to Lisbon. Do you need anything from it tonight?
+= Doğrudan Lizbon'a gidecek. Bu gece içinden bir şeye ihtiyacınız var mı?
+B İlacının bavulda olduğunu söyle, almanın mümkün olup olmadığını sor. | Say that your medicine is in it and ask if it is possible to get it.
+> Yes, my medicine is in it. Would it be possible to get it?
+> Yes, I do. My medicine's in there. Could I get it, please?
+* medicine , possible/could i/can i/get it
+A Of course. Please wait here, and I'll call the baggage office.
+= Tabii. Lütfen burada bekleyin, bagaj bürosunu arıyorum.
+K miss a connection = aktarmayı kaçırmak ; be delayed = gecikmek ; In that case, … = O hâlde … ; a meal voucher = yemek kuponu ; Would it be possible to …? = … mümkün olur mu?
+i Kullandığın ilacı el bagajında taşı. Kibarca ısrar etmek için: *I understand, but I really need it tonight.* | Keep medicine you need in your hand luggage. To insist politely: *I understand, but I really need it tonight.*
+
+@@ rp_ek_sure | B2 | Asking a professor for an extension | Hocadan ek süre istemek
+s Dönem ödevini üç gün sonra teslim etmen gerekiyor ama ana kaynağın daha yeni geldi. Hocanın görüşme saatindesin. | Your term paper is due in three days, but your main source has only just arrived. You are at your professor's office hour.
+v Professor Hall | m1
+A Come in, have a seat. What can I do for you?
+= Buyurun, oturun. Sizin için ne yapabilirim?
+B Teşekkür et, ek süre isteğini dolaylı ve kibar biçimde söyle. | Thank him and ask for more time in a polite, indirect way.
+> Thank you for seeing me. I was wondering if it would be possible to have a short extension for the term paper.
+> Thank you. I wanted to ask whether I could hand in the paper a few days late.
+* wondering/wanted to ask/possible , extension/late/more time
+A I see. The deadline has been on the syllabus since September. What's the problem?
+= Anlıyorum. Teslim tarihi eylülden beri ders programında yazıyor. Sorun nedir?
+B Hak ver, sonra açıkla: ana kaynağı iki hafta önce istedin, dün geldi. | Accept his point, then explain: you requested your main source two weeks ago, and it came yesterday.
+> I understand that. The main book I need was on loan. I requested it two weeks ago, and it only arrived yesterday.
+> You're right, and I should have started earlier. The problem is that my main source only became available yesterday.
+* book/source , arrived/available/yesterday
+A Couldn't you have used something else in the meantime?
+= Bu arada başka bir kaynak kullanamaz mıydınız?
+B Yaptıklarını göster: giriş ve iki bölüm hazır, ama asıl savın bu kitaba dayanıyor. | Show what you have done: the introduction and two sections are ready, but your main argument depends on this book.
+> I have, actually. The introduction and two sections are finished, but my main argument depends on that book.
+> I did use other sources for the first two sections. It's the main argument that really needs this one.
+* introduction/sections/finished/other sources , argument/depends/needs
+A All right. How much time are you asking for?
+= Peki. Ne kadar süre istiyorsunuz?
+B Net bir süre söyle (dört gün), karşılığında yarın bir taslak göndermeyi öner. | Name a definite time (four days) and offer to send a draft tomorrow in return.
+> Four days would be enough. I could send you what I've written so far tomorrow, if that would help.
+> If I could have four more days, I'd be happy to send you a draft tomorrow.
+* four days/four more days , draft/written so far/send
+A That sounds reasonable. But I can't do this twice.
+= Makul görünüyor. Ama bunu ikinci kez yapamam.
+B Anladığını söyle, teşekkür et, yeni tarihi e-postayla doğrulayacağını ekle. | Say that you understand, thank him and say that you will confirm the new date by email.
+> I completely understand, and I'm very grateful. I'll send you an email today to confirm the new date.
+> Of course, it won't happen again. Thank you. I'll confirm the new date by email.
+* understand/of course/won't happen , thank you/thanks/grateful , email/confirm
+A Good. Four days, then, and not a minute more.
+= Güzel. O hâlde dört gün, bir dakika fazlası yok.
+K I was wondering if … = Acaba … diye soracaktım ; a short extension = kısa bir ek süre ; on loan = ödünç verilmiş ; what I've written so far = şimdiye kadar yazdıklarım ; I'm very grateful. = Çok minnettarım.
+i Kibar istekte zaman bir adım geri gider: *I was wondering if …*, *I wanted to ask …* Geçmişi değil, mesafeyi anlatır. | In polite requests the tense moves one step back: *I was wondering if …*, *I wanted to ask …* It shows distance, not the past.
+
+@@ rp_grup | B2 | Disagreeing in a group project | Grup ödevinde fikir ayrılığı
+s Sunuma dört gün kaldı. Grup arkadaşın Jonas konuyu baştan değiştirmek istiyor, sen istemiyorsun. | The presentation is in four days. Jonas, who is in your group, wants to change the topic completely. You do not.
+v Jonas | m2
+A I've been thinking. Our topic's boring. Let's do something on space travel instead.
+= Düşünüyordum da, konumuz sıkıcı. Onun yerine uzay yolculuğu üzerine bir şey yapalım.
+B Fikri ciddiye aldığını göster, sonra çekinceni söyle: yalnız dört gün var. | Show that you take the idea seriously, then give your concern: there are only four days left.
+> I can see why that's tempting, but we've only got four days left.
+> It's a fun idea. My worry is that we'd have to start again with four days to go.
+* see why/idea/interesting/tempting , four days
+A Sure, but nobody remembers a safe presentation.
+= Doğru ama garantici bir sunumu kimse hatırlamaz.
+B Bir yanıyla hak ver, ama sorunun konu değil giriş olduğunu savun. | Partly agree, but argue that the problem is the opening, not the topic.
+> You've got a point about being memorable. But I don't think the topic's the problem; it's the way we open.
+> I agree that it shouldn't be boring. What if the problem is our introduction rather than the topic?
+* point/agree/true , open/opening/introduction/start
+A What do you mean by that?
+= Bununla ne demek istiyorsun?
+B Somut bir öneri getir: rakamlarla değil, gerçek bir öyküyle başlamak. | Make a concrete suggestion: start with a true story instead of figures.
+> At the moment we start with a page of figures. Suppose we started with a true story and brought the figures in later.
+> Instead of opening with statistics, we could open with one person's story.
+* story , instead/start/started/open/suppose
+A Hmm, that might work. But who's going to find a story by tomorrow?
+= Hmm, olabilir. Ama yarına kadar kim öykü bulacak?
+B İşi üstlen, karşılığında slaytları sadeleştirmesini iste. | Offer to do it, and ask him to make the slides simpler in return.
+> Leave that to me. In return, could you cut the text on the slides?
+> I'll find one tonight if you make the slides simpler. Does that sound fair?
+* leave that to me/i'll/i can , slides
+A OK, fair enough. But if the story's boring, we're going to Mars.
+= Peki, anlaştık. Ama öykü sıkıcıysa Mars'a gidiyoruz.
+B Şakayla kabul et, yarın akşam birlikte bakmayı öner. | Accept with a joke and suggest looking at it together tomorrow evening.
+> It's a deal. Shall we look at it together tomorrow evening?
+> All right, I'll pack my spacesuit. Let's meet tomorrow evening and decide.
+* deal/all right/ok , tomorrow
+A Tomorrow evening it is. I'll bring the coffee.
+= Yarın akşam, tamam. Kahveler benden.
+K You've got a point. = Haklı olduğun bir yan var. ; My worry is that … = Endişem şu ki … ; Suppose we started with … = Diyelim ki … ile başladık ; Leave that to me. = Onu bana bırak. ; In return, … = Karşılığında …
+i Karşı çıkmadan önce bir kapı arala: *I can see why …, but …* ya da *You've got a point about …, but …* | Open a door before you disagree: *I can see why …, but …* or *You've got a point about …, but …*
+
+@@ rp_fatura | B2 | Questioning a bill | Faturaya itiraz
+s Telefon faturan bu ay iki katı geldi. Müşteri hizmetlerini arıyorsun. | Your phone bill is twice as high as usual this month. You call customer services.
+v Grace | f1
+A Customer services, Grace speaking. How can I help?
+= Müşteri hizmetleri, ben Grace. Nasıl yardımcı olabilirim?
+B Son faturan için aradığını, her zamankinin iki katı olduğunu söyle. | Say that you are calling about your latest bill and that it is twice as high as usual.
+> I'm calling about my latest bill. It's twice as high as usual, and I can't see why.
+> Hello. I've got a question about my bill. It's double what I normally pay.
+* bill , twice/double
+A Let me have a look. It says you used data abroad for three days.
+= Hemen bakıyorum. Üç gün yurt dışında veri kullanmışsınız görünüyor.
+B Yurt dışına hiç çıkmadığını kesin ama kibar biçimde söyle. | Say firmly but politely that you have not been abroad.
+> There must be a mistake. I haven't left the country this year.
+> That can't be right, I'm afraid. I haven't been abroad at all.
+* mistake/can't be right/cannot be right , haven't/have not/not been
+A Do you live near a border, by any chance? Phones sometimes switch to a foreign network.
+= Acaba sınıra yakın bir yerde mi oturuyorsunuz? Telefonlar bazen yabancı şebekeye geçebiliyor.
+B Evet, sınıra yakınsın. Ama kimsenin seni uyarmadığını belirt. | Yes, you do. But point out that nobody warned you.
+> I do, actually, but I would have expected a warning message. Nobody told me this could happen.
+> Yes, just a few kilometres away. Even so, I should have been warned before I was charged.
+* yes/i do/actually , warning/warned/told
+A I take your point. I can offer you half of the extra cost back.
+= Haklısınız. Fazla tutarın yarısını iade edebilirim.
+B Teklife teşekkür et, neden tamamını istediğini açıkla. | Thank her for the offer, but explain why you want the full amount back.
+> I appreciate the offer, but since I never left the country, I think the whole amount should be refunded.
+> Thank you, but I don't think half is fair. I didn't choose to use a foreign network.
+* appreciate/thank you/thanks , whole/full/all/half
+A I understand. I'll need to ask my supervisor. Can I call you back this afternoon?
+= Anlıyorum. Yöneticime sormam gerek. Öğleden sonra sizi arayabilir miyim?
+B Kabul et, başvuru numarası iste, bunun tekrarını nasıl önleyeceğini sor. | Agree, ask for a reference number and ask how you can stop this from happening again.
+> That's fine. Could I have a reference number? And how can I stop this from happening again?
+> Yes, please do. Can you give me a reference number, and tell me which setting I should change?
+* reference , again/stop/setting
+A Of course. I'll send you both by text message now.
+= Elbette. İkisini de şimdi mesajla gönderiyorum.
+K twice as high as usual = her zamankinin iki katı ; There must be a mistake. = Bir yanlışlık olmalı. ; Even so, … = Öyle olsa bile … ; I take your point. = Ne demek istediğinizi anlıyorum. ; a reference number = başvuru numarası ; by any chance = acaba, bir ihtimal
+i *There must be a mistake* kesindir ama kimseyi suçlamaz; *You made a mistake* karşındakini suçlar. | *There must be a mistake* is firm but blames nobody; *You made a mistake* blames the listener.

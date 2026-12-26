@@ -1,0 +1,357 @@
+// Kelime dosyaları 2: neden ve sonuç. Cümlelerin hepsi bu uygulama için yazıldı.
+@= neden | 2 | Cause and effect | Neden ve sonuç | Bir olayı ötekine bağlayan kelimeler. Paragrafın mantığını çoğu zaman bunlar taşır. | Words that tie one event to another. They often carry the logic of a paragraph.
+
+@@ neden-1 | B1
+## cause | B1 | n, v | neden; yol açmak
+a Bir şeyi doğuran şey; fiil olarak da o şeye yol açmak. Çoğunlukla kötü sonuçlarla kullanılır: *cause damage*, *cause problems*. | The thing that makes something happen; as a verb, to make it happen. It mostly goes with bad results: *cause damage*, *cause problems*.
+y cause (n, v) = neden; yol açmak ; causal (adj) = nedensel ; causation (n) = nedensellik
+c fiil + cause | verb + cause | find the cause = nedeni bulmak ; investigate the cause = nedeni araştırmak ; identify the cause of = … nedenini belirlemek
+c cause + isim | cause + noun | cause damage = zarar vermek ; cause delays = gecikmelere yol açmak ; cause concern = endişe yaratmak
+c sıfat + cause | adjective + cause | the main cause of = … asıl nedeni ; the underlying cause = altta yatan neden
+w reason | *Cause* bir olayı doğuran şeydir ve *of* alır. *Reason* bir kararın gerekçesidir ve *for* alır. | A *cause* produces an event and takes *of*. A *reason* explains a decision and takes *for*.
+!! the cause for the fire => the cause of the fire | *Cause* bir olaya *of* ile bağlanır. *For* yalnız *cause for concern* gibi kalıplarda gelir. | *Cause* links to an event with *of*. *For* appears only in set phrases such as *cause for concern*.
+s Engineers found that a single loose bolt had caused the whole machine to stop. | Mühendisler, bütün makinenin tek bir gevşek cıvata yüzünden durduğunu buldu.
+N Romanda *cause* "dava, uğruna savaşılan amaç" olabilir: *He died for the cause*. Makalede ise "neden"dir. | In a novel, a *cause* can be an aim people fight for: *He died for the cause*. In an article it is what makes something happen.
+? mcq karisan | The ____ of the explosion was a gas leak in the basement.
+* cause
+- reason | *Reason* bir kararın gerekçesidir ve *for* alır: *the reason for leaving*. | A *reason* explains a decision and takes *for*: *the reason for leaving*.
+- result | *Result* sonradan gelir; gaz kaçağı ise patlamadan önce vardı. | A *result* comes afterwards; the gas leak was there before the explosion.
+- excuse | *Excuse* bir hatayı bağışlatmak için öne sürülen bahanedir. | An *excuse* is what people offer for a mistake.
+e Bir olayı doğuran şey *cause*'dur ve *of* alır: *the cause of the explosion*.
+n What produces an event is its *cause*, followed by *of*: *the cause of the explosion*.
+? dizi kullanim | Sis, birçok uçuşun gecikmesine yol açtı.
+= The fog / caused / many flights / to be / delayed.
++ that ; be
+e Kalıp *cause* + nesne + *to* + fiildir: *caused many flights to be delayed*. *Cause*'dan sonra *that* cümlesi gelmez.
+n The pattern is *cause* + object + *to* + verb: *caused many flights to be delayed*. A *that* clause cannot follow *cause*.
+? mcq neden-sonuc | "Ice cream sales and swimming accidents rise in the same months, but neither causes the other." What does the writer mean?
+* The two go up together for some other reason.
+- Eating ice cream makes swimming more dangerous. | Yazar *neither causes the other* diyerek bunu açıkça reddediyor. | *Neither causes the other* clearly rules this out.
+- Accidents at the beach make people buy ice cream. | Bu da reddediliyor: ikisi de ötekinin nedeni değil. | This is ruled out too: neither one causes the other.
+- The two are never seen in the same month. | Cümle tam tersini söylüyor: *in the same months*. | The sentence says the opposite: *in the same months*.
+e Birlikte artmak, birinin ötekine yol açtığı anlamına gelmez. Burada ortak etken büyük olasılıkla sıcak havadır.
+n Rising together does not mean that one causes the other. Here the shared factor is probably hot weather.
+
+## lead to | B1 | v | yol açmak, … ile sonuçlanmak
+a Bir şeyin zamanla başka bir şeyi doğurması. *Cause*'dan yumuşaktır: arada başka adımlar olabilir. Sonuç iyi de olabilir, kötü de. | When one thing brings about another over time. It is softer than *cause*: there may be steps in between, and the result may be good or bad.
+y lead (v) = götürmek; yönetmek ; leading (adj) = önde gelen ; misleading (adj) = yanıltıcı
+c lead to + sonuç | lead to + result | lead to confusion = karışıklığa yol açmak ; lead to a discovery = bir keşfe götürmek ; lead to an increase in = … artmasına yol açmak
+c zarf + lead to | adverb + lead to | eventually lead to = sonunda … ile bitmek ; inevitably lead to = kaçınılmaz olarak … yol açmak
+c lead + kişi | lead + person | lead us to believe = bizi … inanmaya götürmek ; lead scientists to conclude = bilim insanlarını … sonucuna götürmek
+w result in | İkisi de sonuca gider. *Result in* doğrudan çıkan sonuç için, *lead to* arada adımlar olan süreç için daha doğaldır. | Both point to an outcome. *Result in* suits a direct outcome; *lead to* suits a process with steps in between.
+!! Working late can lead to make mistakes => Working late can lead to making mistakes | Buradaki *to* edattır; arkasından isim ya da *-ing* gelir. | This *to* is a preposition, so a noun or *-ing* follows.
+s Sleeping too little often leads to mistakes that people do not even notice. | Az uyumak çoğu zaman insanların farkına bile varmadığı hatalara yol açar.
+N Romanda *lead to* çoğu zaman gerçekten bir yere çıkmaktır: *The path led to the river*. Makalede aynı kalıp bir sonuca çıkar. | In a novel, *lead to* is often a real road: *The path led to the river*. In an article the same phrase arrives at a result.
+? mcq esdizim | A spelling mistake in the address ____ to a delay of three weeks.
+* led
+- resulted | *Result* ile *in* kullanılır: *resulted in a delay*. | *Result* takes *in*: *resulted in a delay*.
+- caused | *Cause* edat almaz: *caused a delay*. | *Cause* takes no preposition: *caused a delay*.
+- brought | *Bring* ile kalıp *bring about*'tur: *brought about a delay*. | The phrase with *bring* is *bring about*: *brought about a delay*.
+e Dördü de "yol açtı" gibi görünür; ayıran şey arkasındaki edattır. *To* alan yalnız *lead*'dir ve geçmişi *led* diye yazılır.
+n All four seem to mean "caused"; the preposition separates them. Only *lead* takes *to*, and its past form is spelled *led*.
+? fill kullanim | Halving the price led to ____ (sell) every ticket in two days.
+= selling
+x sell | Buradaki *to* mastar eki değil, edattır; arkasından *-ing* gelir. | This *to* is a preposition, not part of an infinitive, so *-ing* follows.
+x sold | Edattan sonra çekimli fiil gelmez. | A past verb cannot follow a preposition.
+e *Lead to* + isim ya da *-ing*. *Look forward to*, *object to* ve *be used to* da böyledir.
+n *Lead to* + noun or *-ing*. *Look forward to*, *object to* and *be used to* work the same way.
+? mcq neden-sonuc | "Heavy rain led to a landslide, which in turn led to the closure of the only road." What closed the road directly?
+* the landslide
+- the heavy rain | Yağmur zincirin ilk halkası; yolu kapatan ise heyelan. | The rain is the first link in the chain; the landslide closed the road.
+- the state of the road | Yolun durumundan söz edilmiyor. | Nothing is said about the state of the road.
+- the lack of other roads | *Only road* yolun önemini anlatıyor, kapanma nedenini değil. | *Only road* tells us why it matters, not why it closed.
+e *In turn* zincirin bir sonraki halkasını gösterir: yağmur heyelana, heyelan da yolun kapanmasına yol açmış.
+n *In turn* points to the next link in the chain: the rain brought the landslide, and the landslide closed the road.
+
+## result | B1 | n, v | sonuç; sonuçlanmak
+a Bir olaydan ya da deneyden çıkan şey. Bilimsel metinde *results* çoğuldur ve ölçülen verileri anlatır. | What comes out of an event or an experiment. In science, *results* is plural and means the measured data.
+y result (n, v) = sonuç; sonuçlanmak ; resulting (adj) = bundan doğan
+c result + edat | result + preposition | result in = … ile sonuçlanmak ; result from = …-den kaynaklanmak ; as a result of = … sonucunda
+c fiil + results | verb + results | achieve results = sonuç elde etmek ; publish the results = sonuçları yayımlamak ; interpret the results = sonuçları yorumlamak
+c sıfat + results | adjective + results | promising results = umut veren sonuçlar ; mixed results = karışık sonuçlar
+w outcome | *Outcome* bir sürecin nasıl bittiğidir ve genelde tektir: *the outcome of the talks*. *Results* ölçülmüş verilerdir. | An *outcome* is how a process ended, and there is usually one: *the outcome of the talks*. *Results* are measured data.
+!! The storm resulted to a power cut => The storm resulted in a power cut | *Result* ile *in* kullanılır. *To* alan fiil *lead*'dir. | *Result* takes *in*. The verb that takes *to* is *lead*.
+s The new timetable resulted in shorter queues at every station on the line. | Yeni tarife, hattaki bütün istasyonlarda kuyrukların kısalmasıyla sonuçlandı.
+? mcq kullanim | Most of these injuries result ____ poor lighting on the stairs.
+* from
+- in | *Result in* sonuca götürür: "yaralanmalar kötü ışık doğurur" demek olurdu. | *Result in* points to the outcome: the injuries would produce the poor lighting.
+- to | *Result* hiçbir zaman *to* almaz; *to* alan *lead*'dir. | *Result* never takes *to*; *lead* does.
+- with | Türkçedeki "ile sonuçlanmak" yüzünden akla gelir, ama İngilizcede *with* kullanılmaz. | Turkish suggests it, but English does not use *with* here.
+e *Result from* geriye, nedene bakar; *result in* ileriye, sonuca bakar. Kötü ışık burada nedendir.
+n *Result from* looks back to the cause; *result in* looks forward to the outcome. Poor lighting is the cause here.
+? fill sozcuk | The river burst its banks, and the ____ (result) flood cut the village off for a week.
+= resulting / resultant
+x result | *Flood* isminin önünde bir sıfat gerekir. | You need an adjective before the noun *flood*.
+x resulted | *Result* nesne almadığı için *resulted* sıfat olamaz. | *Result* takes no object, so *resulted* cannot describe a noun.
+e *The resulting flood* "bunun sonucunda oluşan sel" demektir. Tek kelimeyle bir önceki olaya bağlar.
+n *The resulting flood* is the flood that this produced. One word links it to the event before.
+? hata kullanim | [A small error] in the software [resulted to] [the loss] of [two years of photographs].
+= 2 | resulted in
+e Sonuca giden yol *result in*'dir. *Lead to* ile karıştığı için *resulted to* yazılır.
+n The way to the outcome is *result in*. *Resulted to* comes from mixing it up with *lead to*.
+
+@@ neden-2 | B1
+## affect | B1 | v | etkilemek
+a Bir şeyde değişiklik yaratmak. Değişikliğin iyi mi kötü mü olduğunu kendisi söylemez. | To produce a change in something. By itself it does not say whether the change is good or bad.
+y affect (v) = etkilemek ; affected (adj) = etkilenmiş ; unaffected (adj) = etkilenmemiş
+c zarf + affect | adverb + affect | directly affect = doğrudan etkilemek ; adversely affect = olumsuz etkilemek ; barely affect = neredeyse hiç etkilememek
+c affect + isim | affect + noun | affect the outcome = sonucu etkilemek ; affect our health = sağlığımızı etkilemek
+c sıfat olarak | as an adjective | the worst affected areas = en çok etkilenen bölgeler ; those affected by = …-den etkilenenler
+w effect | *Affect* fiildir, *effect* isimdir: *Noise affects sleep* ama *the effect of noise on sleep*. | *Affect* is the verb, *effect* the noun: *Noise affects sleep*, but *the effect of noise on sleep*.
+!! Noise affects on our sleep => Noise affects our sleep | *Affect* edat almaz. *On* isimle gelir: *has an effect on*. | *Affect* takes no preposition. *On* belongs to the noun: *has an effect on*.
+s Loud music in a restaurant can affect how quickly people eat and drink. | Bir restoranda çalan yüksek müzik, insanların ne kadar hızlı yiyip içtiğini etkileyebilir.
+N Romanda *deeply affected* "çok duygulanmış", *an affected manner* ise "yapmacık bir tavır" demektir. Makalede *affected areas* yalnızca "etkilenen bölgeler"dir. | In a novel, *deeply affected* means moved, and *an affected manner* is a false one. In an article, *affected areas* are simply the places where something changed.
+? mcq karisan | Researchers asked how the colour of a plate might ____ the amount that people eat.
+* affect
+- effect | *Might*'tan sonra fiil gerekir; *effect* isimdir. | After *might* you need a verb; *effect* is a noun.
+- infect | *Infect* hastalık bulaştırmaktır. | To *infect* someone is to pass on a disease.
+- impress | *Impress* "hayran bırakmak"tır ve nesnesi insandır. | You *impress* people, not amounts.
+e "Etkilemek" fiili *affect*'tir. *Effect* ancak isim olarak gelebilirdi: *might have an effect on*.
+n The verb is *affect*. *Effect* could only come in as a noun: *might have an effect on*.
+? hata kullanim | [The price of fuel] [affects on] [almost everything] that we [buy].
+= 2 | affects
+e "Üzerinde etkisi var" diye düşününce *on* eklenir. Fiil olan *affect* doğrudan nesne alır.
+n Thinking of *an effect on* makes people add *on*. The verb *affect* takes its object directly.
+? mcq sozcuk | The flood damaged the lower town, but the houses on the hill were completely ____.
+* unaffected
+- affected | *But* karşıtlık kuruyor; tepedeki evlere bir şey olmamış olmalı. | *But* sets up a contrast, so nothing happened to the houses on the hill.
+- ineffective | "Etkisiz, işe yaramaz" demektir; bir ilaç ya da önlem için söylenir. | It means "not working" and describes a medicine or a measure.
+- affectionate | "Sevecen" demektir ve insanlar için kullanılır. | It means "loving" and describes people.
+e *Unaffected* "etkilenmemiş" demektir. *But* ile *completely* birlikte bunu gösteriyor.
+n *Unaffected* means "not changed or harmed". *But* and *completely* together point to it.
+
+## effect | B1 | n | etki
+a Bir nedenin yarattığı değişiklik. Temel kalıbı *have an effect on*'dur: "üzerinde etkisi olmak". | The change that a cause produces. The key pattern is *have an effect on*.
+y effect (n) = etki ; effective (adj) = etkili, işe yarayan ; ineffective (adj) = etkisiz ; effectively (adv) = etkili biçimde; fiilen
+c fiil + effect | verb + effect | have an effect on = … üzerinde etkisi olmak ; take effect = etkisini göstermek; yürürlüğe girmek ; reduce the effect of = … etkisini azaltmak
+c sıfat + effect | adjective + effect | a lasting effect = kalıcı bir etki ; a side effect = yan etki ; the opposite effect = ters etki
+c kalıplar | set phrases | cause and effect = neden ve sonuç ; in effect = fiilen, aslında
+w efficient | Sıfatı *effective* "işe yarayan" demektir. *Efficient* ise az zaman ve az kaynakla işe yarayandır. | The adjective *effective* means "it works". *Efficient* means it works with little time or waste.
+!! have a good affect on => have a good effect on | *A good*'dan sonra isim gerekir; isim olan *effect*'tir. | After *a good* you need a noun, and the noun is *effect*.
+s The ban had the opposite effect: more people bought the book than ever before. | Yasak ters etki yaptı: kitabı her zamankinden daha çok kişi satın aldı.
+N Romanda *his personal effects* "kişisel eşyaları" demektir. Makalede *effects* "etkiler"dir. | In a novel, *his personal effects* are his belongings. In an article, *effects* are the changes that something produces.
+? fill kullanim | Reading aloud seems to have a positive effect ____ young children's vocabulary.
+= on / upon
+x to | Türkçedeki "-e etki etmek" yüzünden akla gelir; *effect* ile *on* kullanılır. | Turkish suggests it, but *effect* goes with *on*.
+x in | *In effect* "fiilen" demektir; "üzerinde etki" için *on* gerekir. | *In effect* means "in reality"; for influence you need *on*.
+x for | *Effect* etkilenen şeye *on* ile bağlanır. | *Effect* links to the thing it changes with *on*.
+e *Have an effect on* hazır bir kalıptır. *Impact* ve *influence* isimleri de *on* alır.
+n *Have an effect on* is a fixed pattern. The nouns *impact* and *influence* also take *on*.
+? mcq karisan | The old heater still works, but it is not very ____: it burns twice as much gas as a new one.
+* efficient
+- effective | Isıtıcı işini yapıyor (*still works*), yani etkili. Sorun boşa giden gaz. | The heater does its job (*still works*), so it is effective. The problem is the wasted gas.
+- sufficient | "Yeterli miktarda" demektir; bir ısıtıcıyı böyle tanımlamayız. | It means "enough in amount" and does not describe a heater.
+- affected | "Etkilenmiş" demektir; ısıtıcıyı değiştiren bir şeyden söz edilmiyor. | It means "changed by something"; nothing has changed the heater.
+e Çok kaynak harcayan şey, işe yarasa bile *efficient* değildir. İki noktadan sonrası boşa giden gazı anlatıyor.
+n Something that wastes resources is not *efficient*, even if it works. What follows the colon is about waste.
+? mcq kelime-baglam | "With both bridges closed, the town was in effect an island." What does this mean?
+* The town was practically cut off.
+- The town had always stood on an island. | Köprülerin kapanması yeni bir durum yaratmış; önceden öyle değilmiş. | The closed bridges created the situation; it was not like that before.
+- The closure had no effect on the town. | *In effect* "etkisiz" değil, "fiilen" demektir. | *In effect* does not mean "no effect"; it means "in practice".
+- The bridges led from the town to an island. | Adaya giden bir köprü yok; kasaba adaya benzetiliyor. | There is no island to reach; the town is compared to one.
+e *In effect* "resmen öyle olmasa da fiilen" demektir. Kasaba ada değil, ama ulaşım açısından öyle kalmış.
+n *In effect* means "not officially, but in practice". The town is not an island, but it has become as hard to reach as one.
+
+## due to | B1 | prep | … nedeniyle
+a Bir şeyin nedenini gösteren edat. Arkasından cümle değil isim gelir. Duyuruların ve raporların kelimesidir. | A preposition that gives the cause. A noun follows it, not a clause. It belongs to notices and reports.
+y due to (prep) = nedeniyle ; due (adj) = beklenen; süresi gelen ; duly (adv) = gerektiği gibi
+c due to + isim | due to + noun | due to illness = hastalık nedeniyle ; due to heavy traffic = yoğun trafik nedeniyle ; due to a lack of = … eksikliği nedeniyle
+c zarf + due to | adverb + due to | largely due to = büyük ölçüde … nedeniyle ; partly due to = kısmen … nedeniyle
+c due tek başına | due on its own | be due to start = başlaması planlanmış olmak ; the due date = son teslim tarihi
+w because | *Because* cümle alır: *because it rained*. *Due to* isim alır: *due to the rain*. | *Because* takes a clause: *because it rained*. *Due to* takes a noun: *due to the rain*.
+!! due to it was raining => due to the rain | Arkasından özne ve fiil geliyorsa *because* gerekir. | If a subject and a verb follow, use *because*.
+s The museum will stay closed until May due to repairs to the roof. | Müze, çatı onarımı nedeniyle mayısa kadar kapalı kalacak.
+? mcq kullanim | The match was cancelled ____ the pitch was under water.
+* because
+- due to | *Due to*'dan sonra isim gelir: *due to the flooded pitch*. Burada özne ve fiil var. | *Due to* needs a noun: *due to the flooded pitch*. Here there is a subject and a verb.
+- because of | *Because of* da isim alır. | *Because of* takes a noun too.
+- therefore | *Therefore* sonucu gösterir; sahanın su altında olması ise nedendir. | *Therefore* introduces a result, but the flooded pitch is the cause.
+e Boşluktan sonra özne ve fiil varsa *because, since, as* gelir; isim varsa *due to, because of, owing to*. Bağlaç sorusunda ilk bakılacak yer burasıdır.
+n If a subject and verb follow the gap, choose *because, since, as*; if a noun follows, *due to, because of, owing to*. Look here first in any linker question.
+? dizi kullanim | Gecikme kısmen kötü hava nedeniyle oldu.
+= The delay / was partly / due to / bad / weather.
++ because ; was partial
+e *Due to* isim alır: *bad weather*. *Because* seçilseydi yanında *of* gerekirdi. *Partly* nedenlerden yalnız biri olduğunu söyler.
+n *Due to* takes a noun: *bad weather*. *Because* would need *of*. *Partly* says that this is only one of the causes.
+? mcq kelime-baglam | "The report is due on Friday." What does the writer say?
+* Friday is the deadline.
+- Friday caused the report. | *Due to* neden gösterir; *due* tek başına "süresi gelen" demektir. | *Due to* shows a cause, but *due* alone means "expected by then".
+- The report is about Friday. | Konusu değil, ne zaman teslim edileceği söyleniyor. | The sentence gives the time for handing it in, not the topic.
+- The report will be late on Friday. | Gecikme söylenmiyor; o gün teslim edilmesi bekleniyor. | Nothing is said about being late; it is expected that day.
+e *Due* tek başına "süresi gelen, beklenen" demektir: *due date* "son teslim tarihi". *Due to* ise "nedeniyle"dir.
+n Alone, *due* means "expected at a certain time", as in *due date*. *Due to* means "because of".
+
+@@ neden-3 | B2
+## contribute | B2 | v | katkıda bulunmak; etkenlerinden biri olmak
+a Bir sonucu tek başına değil, başka etkenlerle birlikte doğurmak. Akademik metinde sonuç kötü de olabilir: *contribute to air pollution*. | To help produce a result together with other factors. In academic texts the result may be bad: *contribute to air pollution*.
+y contribute (v) = katkıda bulunmak ; contribution (n) = katkı ; contributor (n) = katkıda bulunan; etken ; contributory (adj) = etken olan
+c contribute to + isim | contribute to + noun | contribute to the debate = tartışmaya katkıda bulunmak ; contribute to the success of = … başarısında payı olmak ; contribute to climate change = iklim değişikliğinin etkenlerinden olmak
+c isim kalıpları | noun patterns | make a contribution to = … katkıda bulunmak ; a major contributor to = … büyük etkenlerinden biri ; a contributing factor = etkenlerden biri
+w cause | *Cause* "nedeni budur" der. *Contribute to* "nedenlerinden biri budur" der. Yanlış şıklar bu farkı sık sık siler. | *Cause* says "this is why". *Contribute to* says "this is one of the reasons". Wrong options often blur the two.
+!! contribute for the project => contribute to the project | *Contribute* ile *to* kullanılır ve bu *to* edattır: *contribute to improving*. | *Contribute* takes *to*, and this *to* is a preposition: *contribute to improving*.
+s Poor design contributed to the accident, but tiredness and fog also played a part. | Kazada kötü tasarımın payı vardı, ama yorgunluk ve sis de etkili oldu.
+? mcq neden-sonuc | "Lack of sleep contributes to weight gain." Which sentence says the same?
+* Lack of sleep is one cause of weight gain.
+- Lack of sleep is the only cause of weight gain. | *Contribute* "etkenlerden biri" demektir; *only* bunu tek nedene çevirir. | *Contribute* means "be one of the factors"; *only* changes that.
+- People who gain weight begin to sleep less. | Yön ters: uykusuzluk sonuç değil, etken. | The direction is reversed: lack of sleep is the factor, not the result.
+- Lack of sleep makes it easier to lose weight. | "Katkı" kelimesi olumlu gelebilir, ama sonuç kilo almaktır. | "Contribute" may sound positive, but the result here is weight gain.
+e *Contribute to* tek neden değil, nedenlerden biri demektir. Anlamı koruyan cümlede *one cause* var.
+n *Contribute to* means "be one of the causes". The sentence that keeps the meaning says *one cause*.
+? fill sozcuk | Her most important ____ (contribute) to astronomy was a simple way of counting stars.
+= contribution
+x contributor | *Contributor* katkıda bulunan kişidir; burada katkının kendisi anlatılıyor. | A *contributor* is a person; here we need the thing she gave.
+x contributing | *Most important*'tan sonra isim gerekir. | After *most important* you need a noun.
+e *Make a contribution to* "…-e katkıda bulunmak"tır; isim de fiil gibi *to* alır.
+n You *make a contribution to* something; the noun takes *to*, just like the verb.
+? hata kullanim | [Several factors] [contributed for] [the decline] of [the fishing village].
+= 2 | contributed to
+e *Contribute* her zaman *to* alır. Türkçedeki "için katkı" *for* yazdırabilir.
+n *Contribute* always takes *to*. The idea of giving *for* a cause can mislead you.
+
+## consequence | B2 | n | sonuç (çoğu zaman istenmeyen)
+a Bir eylemin ardından gelen sonuç. *Result*'tan farkı, çoğu zaman istenmeyen ya da hesaba katılmamış olmasıdır. | What follows from an action. Unlike *result*, it is often unwanted or unplanned.
+y consequence (n) = sonuç ; consequent (adj) = bunun sonucu olan ; consequently (adv) = bu nedenle
+c sıfat + consequence | adjective + consequence | serious consequences = ciddi sonuçlar ; unintended consequences = istenmeden doğan sonuçlar ; long-term consequences = uzun vadeli sonuçlar
+c fiil + consequence | verb + consequence | face the consequences = sonuçlarına katlanmak ; have consequences for = … için sonuçları olmak ; consider the consequences = sonuçlarını düşünmek
+c kalıp | set phrase | as a consequence of = … sonucunda
+w sequence | *Sequence* "sıra, dizi" demektir: bir şeyin ötekinden sonra gelmesi. *Consequence* olayın sonucudur. | A *sequence* is an order: one thing after another. A *consequence* is what an event brings about.
+!! Consequently of the strike => As a consequence of the strike | *Consequently* tek başına durur: *Consequently, the trains stopped*. Ardından *of* gelmez. | *Consequently* stands alone: *Consequently, the trains stopped*. It never takes *of*.
+s Building the dam had an unexpected consequence: salmon could no longer reach the upper river. | Barajın beklenmedik bir sonucu oldu: somonlar artık nehrin yukarısına ulaşamıyordu.
+N Eski romanlarda *a man of consequence* "önemli, nüfuzlu bir adam" demektir. Makalede *consequence* "sonuç"tur. | In older novels, *a man of consequence* is an important man. In an article, a *consequence* is a result.
+? mcq esdizim | The law was meant to help tenants, but one of its ____ consequences was that fewer flats were offered for rent.
+* unintended
+- intended | *But* amaçla sonucun çeliştiğini gösteriyor; bu, istenen sonuç olamaz. | *But* shows that the result went against the aim, so it was not intended.
+- well-deserved | "Hak edilmiş" demektir; burada kimsenin hak ettiği bir şey anlatılmıyor. | It means "earned", and nobody here has earned the result.
+- imaginary | Sonuç gerçekten yaşanmış: *fewer flats were offered*. | The result really happened: *fewer flats were offered*.
+e *Unintended consequences* "istenmeden doğan sonuçlar"dır. İpucu *was meant to … but* yapısında.
+n *Unintended consequences* are results nobody planned. The clue is *was meant to … but*.
+? fill sozcuk | The snow blocked both roads; ____ (consequence), the exam was moved to the following week.
+= consequently / as a consequence / in consequence
+x consequent | *Consequent* sıfattır; iki cümleyi bağlamak için zarf gerekir. | *Consequent* is an adjective; joining two sentences needs an adverb.
+x consequence | İsim tek başına cümle bağlamaz: ya *consequently* ya *as a consequence*. | A bare noun cannot link sentences: use *consequently* or *as a consequence*.
+e *Consequently* "bu nedenle" demektir; *therefore* ve *as a result* ile aynı işi yapar.
+n *Consequently* means "for this reason" and does the same job as *therefore* and *as a result*.
+? mcq karisan | The detective tried to work out the exact ____ of events on the night of the robbery.
+* sequence
+- consequence | "Sonuç" demektir; dedektif olayların hangi sırayla olduğunu arıyor. | It means "result", but the detective wants to know the order.
+- frequency | "Sıklık" demektir; olaylar tek gecede, birer kez olmuş. | It means "how often", but this happened once, in one night.
+- essence | "Öz" demektir ve tarihi, saati olan bir şey için *exact* ile kullanılmaz. | It means "the most basic part" and does not go with *exact* and a time.
+e *The sequence of events* "olayların sırası"dır. Başına *con-* gelince anlam "ardından gelen sonuç" olur.
+n *The sequence of events* is the order in which things happened. With *con-*, the meaning becomes "what follows as a result".
+
+## trigger | B2 | v, n | tetiklemek; tetikleyen şey
+a Zaten hazır olan bir şeyi başlatmak. Tetikleyen çoğu zaman küçük, sonuç büyüktür. | To start something that was ready to happen. The trigger is often small and the result large.
+y trigger (v) = tetiklemek ; trigger (n) = tetik; tetikleyen şey
+c trigger + isim | trigger + noun | trigger an alarm = alarmı çalıştırmak ; trigger an allergic reaction = alerjik tepkiyi başlatmak ; trigger a debate = tartışma başlatmak ; trigger a crisis = krizi tetiklemek
+c isim ve edilgen | noun and passive | a common trigger for = … sık görülen tetikleyicisi ; triggered by = … ile tetiklenen
+w launch | *Launch* bilerek başlatmaktır: *launch a campaign*. *Trigger* çoğu zaman istemeden olur. | To *launch* something is to start it on purpose: *launch a campaign*. To *trigger* it is often unplanned.
+!! The news triggered to a panic => The news triggered a panic | *Trigger* doğrudan nesne alır; *to* gelmez. | *Trigger* takes a direct object, with no *to*.
+s Even a short trip abroad can trigger a lifelong interest in languages. | Kısa bir yurt dışı gezisi bile ömür boyu sürecek bir dil merakını başlatabilir.
+N Polisiye romanda *pull the trigger* "tetiği çekmek"tir. Makalede başlatılan şey bir süreçtir: *trigger an earthquake*. | In a crime novel someone *pulls the trigger* of a gun. In an article it is a process that is set off: *trigger an earthquake*.
+? mcq neden-sonuc | "The forest was already dry after two summers without rain; a single spark triggered the fire." What was the role of the spark?
+* It set off something that was ready to happen.
+- It was the only reason why the whole forest burned. | Orman zaten kuruydu; bu koşul da nedenin parçası. | The forest was already dry, and that was part of the cause.
+- It dried the forest over two whole summers. | Ormanı kurutan kıvılcım değil, yağmursuz geçen iki yaz. | Two rainless summers dried the forest, not the spark.
+- It helped people to notice the fire in time. | Böyle bir bilgi yok; *trigger* "başlatmak" demektir. | Nothing says so; to *trigger* is to start.
+e Altta yatan neden kuraklık, tetikleyen kıvılcımdır. *Trigger* hazır olan bir şeyi başlatan son adımı anlatır.
+n The drought is the underlying cause and the spark is the trigger. A *trigger* is the last step that sets things off.
+? dizi kullanim | Bazı alerjileri belirli yiyecekler tetikler.
+= Some allergies / are / triggered / by / certain foods.
++ from ; triggering
+e Edilgen yapıda tetikleyen şey *by* ile gelir: *triggered by certain foods*.
+n In the passive, the thing that sets it off comes with *by*: *triggered by certain foods*.
+? mcq esdizim | One careless remark on television was enough to ____ a debate that lasted all summer.
+* trigger
+- press | *Press* düğme içindir: *press a button*. | You *press* a button, not a debate.
+- catch | *Catch* ile *fire* gelir: *catch fire*. Tartışma böyle başlatılmaz. | *Catch* goes with *fire*: *catch fire*. It does not start a debate.
+- conclude | Tartışma bu sözle bitmemiş, başlamış: *lasted all summer*. | The remark did not end the debate; it *lasted all summer*.
+e *Trigger a debate* "tartışma başlatmak" demektir. *Spark a debate* de aynı anlama gelir.
+n To *trigger a debate* is to start one. *Spark a debate* means the same.
+
+@@ neden-4 | C1
+## account for | C1 | v | açıklamak; (oranını) oluşturmak
+a Yanında yüzde ya da miktar varsa "oluşturmak", özne bir etken ya da kuramsa "açıklamak" demektir. | With a percentage or an amount it means "make up"; with a factor or a theory as the subject it means "explain".
+y account for (v) = açıklamak; oluşturmak ; accountable (adj) = hesap vermek zorunda olan ; accountability (n) = hesap verebilirlik ; unaccounted for (adj) = açıklanamayan, kayıp
+c account for + isim | account for + noun | account for a third of = … üçte birini oluşturmak ; account for most of = … çoğunu oluşturmak ; account for the difference = farkı açıklamak
+c zarf + account for | adverb + account for | partly account for = kısmen açıklamak ; fully account for = tam olarak açıklamak
+c kalıp | set phrase | take into account = hesaba katmak
+w explain | *Explain* bir insana yapılır: *explain it to me*. *Account for* dinleyici almaz; öznesi çoğunlukla bir etkendir. | You *explain* something to a person. *Account for* takes no listener, and its subject is usually a factor.
+!! Women account the majority of readers => Women account for the majority of readers | *For* olmadan *account* bu anlama gelmez. Grafik anlatırken sık unutulur. | Without *for*, *account* does not have this meaning. It is often forgotten when describing charts.
+s Tourism accounts for almost half of the island's income, so one bad summer is felt everywhere. | Turizm adanın gelirinin neredeyse yarısını oluşturuyor; bu yüzden kötü geçen tek bir yaz her yerde hissediliyor.
+N Eski romanlarda *account for oneself* "nerede olduğunun hesabını vermek" demektir. Makalede hesap veren insan değil, sayılardır. | In older novels, to *account for yourself* is to explain where you have been. In an article, it is the numbers that account for things.
+? mcq kelime-baglam | "Domestic flights account for 18 per cent of the airport's traffic." What does *account for* mean here?
+* make up
+- explain | Yanında yüzde varsa anlam "açıklamak" değil, "oluşturmak"tır. | With a percentage it does not mean "explain".
+- calculate | *Account* "hesap" kelimesini çağrıştırıyor, ama uçuşlar hesap yapmaz. | *Account* may remind you of sums, but flights do not calculate.
+- pay for | Paradan değil, trafikteki paydan söz ediliyor. | The sentence is about a share of the traffic, not about money.
+e Özne + *account for* + yüzde: "oluşturmak". IELTS Task 1'de *make up* ve *represent* ile dönüşümlü kullanabilirsin.
+n Subject + *account for* + percentage means "make up". In IELTS Task 1 you can vary it with *make up* and *represent*.
+? mcq cikarim | "Genes only partly account for differences in height." What follows from this?
+* Something other than genes plays a role too.
+- Genes have nothing at all to do with a person's height. | *Partly* "kısmen" demektir, "hiç" değil. | *Partly* means "to some degree", not "not at all".
+- A person's height is fully decided before birth. | Genler her şeyi açıklasaydı bu söylenebilirdi; *only partly* bunu reddediyor. | That would follow if genes explained everything; *only partly* rejects it.
+- Tall and short people have exactly the same genes. | Cümle genlerin etkisini kabul ediyor. | The sentence accepts that genes make a difference.
+e *Only partly* kapıyı açık bırakır: genler farkın bir kısmını açıklıyor, gerisi için başka etkenler gerekir.
+n *Only partly* leaves room for more: genes explain some of the difference, and other factors must explain the rest.
+? hata kullanim | [People under 25] [account] [more than half] of [the city's cyclists].
+= 2 | account for
+e "Yarısından fazlasını oluşturuyor" *account for more than half of* olur.
+n To say that a group makes up a share, write *account for more than half of*.
+
+## attribute | C1 | v, n | (bir nedene) bağlamak; nitelik
+a Bir sonucu belirli bir nedene bağlamak. Kimin bağladığına dikkat et: yazar çoğu zaman başkasının açıklamasını aktarır. | To say that something is the result of a particular cause. Notice who says it: the author is often reporting someone else's explanation.
+y attribute (v, n) = bağlamak; nitelik ; attribution (n) = bağlama, dayandırma ; attributable (adj) = …-e bağlanabilir
+c fiil olarak | as a verb | attribute the success to = başarıyı …-e bağlamak ; be attributed to = …-e bağlanmak ; widely attributed to = yaygın olarak …-e bağlanan
+c eser ve söz için | for works and sayings | a painting attributed to = …-e ait olduğu düşünülen tablo ; a saying attributed to = …-e mal edilen söz
+w contribute | *Attribute A to B*: önce sonuç, sonra neden. *B contributes to A*: yön terstir, özne nedendir. | *Attribute A to B*: first the result, then the cause. *B contributes to A* runs the other way, with the cause as the subject.
+!! They attribute the good weather to the harvest => They attribute the good harvest to the weather | Önce sonuç, sonra neden yazılır: iyi hasadı havaya bağlıyorlar. | The result comes first, then the cause: the weather explains the harvest.
+s The teacher attributes her students' progress to daily reading rather than to any special talent. | Öğretmen, öğrencilerinin ilerlemesini özel bir yeteneğe değil, her gün okumalarına bağlıyor.
+? mcq neden-sonuc | "The drop in road deaths has been attributed to lower speed limits." According to this sentence, which is the cause?
+* lower speed limits
+- the drop in road deaths | Bu, sonuç: *attribute* kalıbında önce sonuç gelir. | This is the result: with *attribute*, the result comes first.
+- the condition of the roads | Yolların durumundan söz edilmiyor. | The condition of the roads is not mentioned.
+- more careful drivers | Akla yatkın, ama cümlede yok. | It sounds likely, but the sentence does not say it.
+e *X has been attributed to Y*: X sonuç, Y nedendir. Edilgen yapı bu açıklamayı kimin yaptığını söylemez.
+n *X has been attributed to Y*: X is the result and Y the cause. The passive does not tell us who gives this explanation.
+? dizi kullanim | Tablo uzun süre ünlü bir ressama mal edildi.
+= The painting / was long / attributed / to / a famous artist.
++ from ; attributing
+e "…-e ait olduğu düşünülmek" *be attributed to* ile söylenir. *Long* burada "uzun süre" demektir ve yardımcı fiilden sonra gelir.
+n To say who is thought to have made something, use *be attributed to*. Here *long* means "for a long time" and follows the auxiliary.
+? mcq karisan | Patience is an essential ____ of a good teacher.
+* attribute
+- contribution | "Katkı" demektir; sabır öğretmenin katkısı değil, özelliğidir. | It means something you give; patience is something a teacher has.
+- tribute | "Saygı, övgü" demektir: *pay tribute to*. | It means praise or respect: *pay tribute to*.
+- attempt | "Girişim" demektir; bir insanın özelliği olamaz. | It means a try, not a quality of a person.
+e *Attribute* isim olarak "nitelik" demektir. İsimde vurgu ilk hecede, fiilde ikinci hecededir.
+n As a noun, *attribute* means a quality. The noun is stressed on the first syllable and the verb on the second.
+
+## hinder | C1 | v | zorlaştırmak, yavaşlatmak
+a Bir şeyi zorlaştırmak ya da yavaşlatmak. Tamamen durdurmak değildir. | To make something slower or more difficult, without stopping it completely.
+y hinder (v) = zorlaştırmak ; hindrance (n) = engel, köstek ; unhindered (adj) = engellenmeden
+c hinder + isim | hinder + noun | hinder progress = ilerlemeyi yavaşlatmak ; hinder development = gelişmeyi zorlaştırmak ; hinder the search for = … aramayı zorlaştırmak
+c zarf ve edilgen | adverb and passive | seriously hinder = ciddi biçimde zorlaştırmak ; hindered by = … yüzünden zorlaşan
+c isim olarak | as a noun | more of a hindrance than a help = yardımdan çok köstek
+w prevent | *Prevent* tamamen engeller: *prevent people from entering*. *Hinder* yalnız zorlaştırır. | To *prevent* something is to stop it completely: *prevent people from entering*. To *hinder* it is only to make it harder.
+!! Fog prevented the plane to land => Fog prevented the plane from landing | *Prevent* ve *stop* ile kalıp nesne + *from* + *-ing*'dir. | With *prevent* and *stop*, the pattern is object + *from* + *-ing*.
+s Thick mud hindered the rescue teams, although all of them reached the village by evening. | Kalın çamur kurtarma ekiplerini yavaşlattı, ama hepsi akşama kadar köye ulaştı.
+? mcq karisan | The high walls slowed the attackers down for weeks, but in the end they did not ____ them from entering the city.
+* prevent
+- avoid | *Avoid* "uzak durmak"tır ve kişi + *from* almaz. | To *avoid* is to keep away; it does not take a person + *from*.
+- refuse | *Refuse* "reddetmek"tir; duvar bir şeyi reddetmez. | To *refuse* is to say no; walls cannot do that.
+- deny | *Deny* ile kalıp farklıdır: *deny them entry*. | *Deny* has a different pattern: *deny them entry*.
+e Duvarlar saldırganları *hinder* etti, ama *prevent* edemedi. Tamamen engellemenin kalıbı *prevent … from … -ing*'dir.
+n The walls *hindered* the attackers but did not *prevent* them from getting in. The pattern is *prevent … from … -ing*.
+? fill sozcuk | On the narrow path, our heavy bags were more of a ____ (hinder) than a help.
+= hindrance
+x hinder | *A*'dan sonra isim gerekir; *hinder* fiildir. | After *a* you need a noun; *hinder* is a verb.
+x hindering | *A help* bir isimdir; karşısında da isim olmalı. | *A help* is a noun, so its opposite must be a noun too.
+e İsmi *hindrance*'tır; *hinder*'daki *e* düşer. *More of a hindrance than a help* hazır bir kalıptır.
+n The noun is *hindrance*, without the *e* of *hinder*. *More of a hindrance than a help* is a fixed phrase.
+? mcq kelime-baglam | "Poor light hindered the painters, who finished two days late." What happened?
+* They worked more slowly but did the job.
+- They were not able to finish the job at all. | *Finished* işin bittiğini söylüyor; *hinder* durdurmak değildir. | *Finished* tells us the job was done; to *hinder* is not to stop.
+- They finished early in spite of the light. | *Two days late* tam tersini söylüyor. | *Two days late* says the opposite.
+- They decided to work only in the dark. | Böyle bir karardan söz edilmiyor. | Nothing is said about such a decision.
+e *Hinder* işi zorlaştırır, durdurmaz. Boyacılar geç de olsa bitirmiş.
+n To *hinder* is to make work harder, not to stop it. The painters finished, though late.

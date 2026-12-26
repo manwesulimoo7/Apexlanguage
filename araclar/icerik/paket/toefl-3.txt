@@ -1,0 +1,160 @@
+// TOEFL iBT 2026, ikinci dizi: akademik metin, en uygun cevap, cümle kurma
+
+@@ toefl-akademik-05 | TOEFL | akademik | B2 | genel | TOEFL iBT 2026
+h When the Soil Blew Away | When the Soil Blew Away
+% Encyclopedia of the Great Plains (University of Nebraska): Dust Bowl | https://plainshumanities.unl.edu/encyclopedia/doc/egp.pe.022.html
+% PBS American Experience: The Drought | https://www.pbs.org/wgbh/americanexperience/features/dustbowl-drought
+P During and after the First World War, farmers on the southern Great Plains plowed up enormous areas of grassland in order to grow wheat. Prices were high, and the rain seemed reliable. Few of the newcomers gave much thought to the native grasses that they were removing, although it was the roots of these plants that had held the light soil in place.
+P In 1931 the rain stopped. With neither wheat nor grass to protect it, the dry earth began to move. Clouds of dust, which people called "black blizzards," turned day into night and buried fences, machines, and crops. After an especially severe storm on April 14, 1935, a reporter wrote of the "Dust Bowl," and the name stuck.
+P Drought had struck the Plains before, and it would do so again. What made the 1930s different was the condition of the land. The government therefore did not simply wait for rain. It showed farmers how to plow along the curves of the hills instead of straight up and down, how to leave strips of grass between the fields, and how to plant rows of trees as a barrier against the wind. Many hesitated, and some changed their methods only because they were paid a dollar an acre to do so. When normal rain returned toward the end of the decade, it fell on land that was better able to hold it.
+W plowed up=(toprağı) sürdüler; grassland=otlak, çayır; reliable=güvenilir; roots=kökler; blizzard=kar fırtınası; severe=şiddetli; drought=kuraklık; strip=şerit; barrier=engel; hesitate=duraksamak; acre=dönümün dört katı kadar alan
+? mcq ayrinti | According to paragraph 1, why were the native grasses important?
+* They kept the soil from being carried away.
+- They were used to feed the farmers' animals. | Hayvan yeminden söz edilmiyor. | The passage says nothing about feeding animals.
+- They could be sold at a higher price than wheat. | Yüksek olan buğdayın fiyatı. | It was the price of wheat that was high.
+- They showed the farmers where rain was likely. | Yağmur ile otlar arasında böyle bir bağ kurulmuyor. | The passage doesn't connect the grasses with predicting rain.
+k it was the roots of these plants that had held the light soil in place
+e **Held the soil in place** = toprağı yerinde tutuyordu. Doğru şık aynı şeyi tersinden söylüyor: savrulmasını önlüyordu.
+n **Held the soil in place** and "kept it from being carried away" say the same thing in two ways.
+d bc_esanlam
+? mcq kelime-baglam | The word "stuck" in the passage is closest in meaning to
+* remained in use
+- caused trouble | **Get stuck** "takılıp kalmak"; ad için böyle bir anlam yok. | **Get stuck** can mean trouble, but a name can't get stuck.
+- sounded strange | Adın tuhaf bulunduğu söylenmiyor. | Nothing says that the name sounded strange.
+- was soon forgotten | Tam tersi: ad bugün de kullanılıyor. | This is the opposite: the name is still used today.
+k a reporter wrote of the "Dust Bowl," and the name stuck
+e **Stick** "yapışmak" demektir; bir ad yapışırsa artık herkes onu kullanır.
+n **Stick** means to stay attached; a name that sticks is one that people go on using.
+i Metin bugün bu bölgeyi nasıl anıyor? | What do we call the region today?
+? mcq amac | Why does the author say that drought had struck the Plains before?
+* To show that the lack of rain alone does not explain the disaster
+- To argue that the farmers should have moved to another region | Taşınmaktan söz edilmiyor. | Moving away is not discussed.
+- To suggest that the climate of the Plains has been getting drier | Kuruyan bir iklim değil, ara ara gelen kuraklık anlatılıyor. | The passage describes droughts that come and go, not a trend.
+- To explain why the government was not surprised by the storms | Hükümetin şaşırıp şaşırmadığı söylenmiyor. | The passage doesn't say whether the government was surprised.
+k What made the 1930s different was the condition of the land.
+e Kuraklık daha önce de oldu ama böyle bir felaket olmadı. Demek ki farkı yaratan başka bir şey: toprağın durumu.
+n There had been droughts without such a disaster, so something else made the difference: the condition of the land.
+d bc_neden
+? mcq verilmemis | Which of the following is NOT mentioned as a way of protecting the soil?
+* Leaving a field empty for a year
+- Planting rows of trees | **Rows of trees as a barrier against the wind**: üçüncü paragraf. | **Rows of trees as a barrier against the wind**: paragraph 3.
+- Plowing along the curves of the hills | **Plow along the curves of the hills**: üçüncü paragraf. | **Plow along the curves of the hills**: paragraph 3.
+- Keeping strips of grass between the fields | **Leave strips of grass between the fields**: üçüncü paragraf. | **Leave strips of grass between the fields**: paragraph 3.
+k how to leave strips of grass between the fields, and how to plant rows of trees
+e Metinde üç yöntem sayılıyor; tarlayı bir yıl boş bırakmak bunların arasında yok. Gerçek hayatta işe yarayabilir, ama soru metni soruyor.
+n The passage lists three methods, and leaving a field empty isn't one of them. It may be a good idea in real life, but the question is about the text.
+? mcq cikarim | What can be inferred about some of the farmers in paragraph 3?
+* They were not convinced that the new methods were worth the effort.
+- They had already used these methods in other parts of the country. | Daha önce kullandıkları söylenmiyor. | Nothing says that they had used them before.
+- They could not afford the trees that the government wanted to plant. | Ağaçların maliyetinden söz edilmiyor. | The cost of the trees isn't mentioned.
+- They earned more from the payments than they had from growing wheat. | Ödeme ile buğday geliri karşılaştırılmıyor. | The payments are not compared with income from wheat.
+k some changed their methods only because they were paid a dollar an acre to do so
+e **Only because they were paid**: para olmasaydı değiştirmeyeceklerdi. Demek ki yöntemin kendisi onları ikna etmemişti.
+n **Only because they were paid** means that they wouldn't have done it otherwise. The methods themselves hadn't convinced them.
+d bc_cikarim
+
+@@ toefl-cevap-04 | TOEFL | cevap | B2 | genel | TOEFL iBT 2026
+h Rica, öneri ve haber: konuşan ne istiyor? | Requests, suggestions and news: what does the speaker want?
+? mcq konusan |
+a f1 | Do you mind if I open the window?
+* Not at all. It's stuffy in here.
+- Yes, please. That would be great. | **Do you mind …?** "sakıncası var mı?" diye sorar; **Yes** "evet, var" demektir. | **Do you mind …?** asks whether it is a problem, so **Yes** would mean that it is.
+- I've changed my mind about it. | **Mind** isim olarak alınmış: "fikrimi değiştirdim". | This takes **mind** as a noun: "I've changed my mind".
+- The window is next to the door. | Pencerenin yeri sorulmuyor. | Nobody asked where the window is.
+e **Do you mind if …?** sorusunda izin vermek için olumsuz cevap gerekir: **Not at all** = "Hiç sakıncası yok."
+n To give permission after **Do you mind if …?** you need a negative answer: **Not at all**.
+? mcq konusan |
+a m2 | Professor Lee's office hours have been moved to Wednesday.
+* Oh no. I have lab all day on Wednesdays.
+- It usually takes her about an hour. | **Office hours** "görüşme saatleri"; süre sorulmuyor. | **Office hours** are the times when you can visit; nobody asked how long something takes.
+- I didn't know she had moved to a new office. | Taşınan ofis değil, görüşme saati. | It is the hours that have moved, not the office.
+- You can move it next to the desk. | **Move** bir eşyayı itmek sanılmış. | This takes **move** as pushing an object.
+e Haber: görüşme saati çarşambaya alınmış. Doğal karşılık bunun kendisi için ne anlama geldiğini söylüyor: o gün laboratuvarı var.
+n The news is a change of time. The natural reply says what it means for the listener: she has lab that day.
+? mcq konusan |
+a f1 | How did your interview go?
+* Better than I expected, actually.
+- I went there by bus. | **Go** "gitmek" anlamında alınmış; sorulan nasıl geçtiği. | This takes **go** as travelling; the question is whether it went well.
+- It's on Monday at ten. | Görüşme bitmiş; soru geçmişe ait. | The interview is over; the question is in the past.
+- They're going to view the apartment. | **View** ile **interview** yalnız ses olarak benziyor. | **View** and **interview** only sound alike.
+e **How did it go?** = "Nasıl geçti?" Cevap bir değerlendirme olmalı.
+n **How did it go?** asks for a judgment: was it a success?
+? mcq konusan |
+a m1 | I've been meaning to ask you about your study group.
+* Sure. We still have room for one more.
+- It means a number of people who study together. | **Mean** "anlamına gelmek" sanılmış; burada "niyet etmek". | This takes **mean** as "have a meaning"; here it is "intend".
+- Sorry, I didn't mean to wake you. | Yine **mean**, ama özür gerektiren bir şey yok. | The word **mean** returns, but there is nothing to apologize for.
+- I asked them the same thing. | Kime ne sorduğu belirsiz; soruyu karşılamıyor. | It doesn't answer the speaker, who is asking you.
+e **I've been meaning to …** = "ne zamandır … -mek istiyordum". Konuşan gruba katılmak istiyor olabilir; karşılık bunu anlayıp yer olduğunu söylüyor.
+n **I've been meaning to …** means "I've wanted to do this for a while". The reply understands the hidden request: is there room for me?
+? mcq konusan |
+a f1 | You look like you haven't slept in days.
+* I had two papers due this morning.
+- Really? People say I look like my father. | **Look like** "benzemek" sanılmış. | This takes **look like** as "resemble".
+- I'll wake you up at seven, then. | Uyumayan, konuşmayı dinleyen kişi; uyandırılmak istenmiyor. | The listener is the tired one; nobody has asked to be woken up.
+- It took me three days to get here. | **Days** yineleniyor, ama konu yol değil. | It repeats **days**, but the topic isn't a journey.
+e Bu bir soru değil, ama bir açıklama bekliyor: "Neden bu kadar yorgunsun?" Bu sabah teslim edilen iki ödev her şeyi açıklıyor.
+n It isn't a question, but it invites an explanation. Two papers due this morning explain the tiredness.
+? mcq konusan |
+a m2 | The printer's out of paper again.
+* There's a new pack in the cabinet.
+- My paper is due on Friday. | **Paper** ödev anlamında alınmış. | This takes **paper** as an essay.
+- I'll read it as soon as it comes out. | **Out of** ile **come out** (yayımlanmak) karışmış. | This mixes up **out of** and **come out** ("be published").
+- No, it was printed in 1995. | Basım tarihi sorulmuyor. | Nobody asked when something was printed.
+e **Be out of** = tükenmek. Konuşan bir sorun bildiriyor; doğru karşılık çözümü gösteriyor.
+n **Be out of** something means to have none left. The speaker reports a problem, and the reply gives the solution.
+? mcq konusan |
+a m1 | Why don't we ask for an extension?
+* It's worth a try. She can only say no.
+- Because my apartment is too small for that. | **Extension** "ek bina" sanılmış; **Why don't we …?** da neden sormuyor. | This takes **extension** as an extra room, and **Why don't we …?** doesn't ask for a reason.
+- My extension is four five one two. | **Extension** dahili telefon numarası sanılmış. | This takes **extension** as a phone number.
+- I'm sorry, but I don't know why. | **Why don't we …?** bir öneridir; neden sormaz. | **Why don't we …?** is a suggestion, not a question about a reason.
+e **Why don't we …?** = "… -sek ya!" **Extension** burada ödev için ek süre. Karşılık öneriyi olumlu buluyor.
+n **Why don't we …?** makes a suggestion, and **extension** here means extra time for an assignment. The reply accepts the idea.
+? mcq konusan |
+a f1 | I just found out that registration closes tonight!
+* You'd better hurry, then.
+- Yes, the library is very close. | **Closes** ile **close** (yakın) karışmış. | This mixes up **closes** and the adjective **close**.
+- I like your clothes, too. | **Closes** ile **clothes** benzer duyulur. | **Closes** and **clothes** sound alike.
+- No, I haven't found it yet. | **Found out** "öğrendi"; kayıp bir şey yok. | **Found out** means "learned"; nothing has been lost.
+e **Find out** = öğrenmek. Konuşan paniklemiş, çünkü süre bu gece doluyor. **You'd better hurry** (acele etsen iyi olur) duruma uygun bir öğüt.
+n **Find out** means "learn a fact". The speaker is worried about the deadline, and **You'd better hurry** is useful advice.
+d ds_b1_phrasal_verbs
+
+@@ toefl-dizi-05 | TOEFL | dizi | B2 | genel | TOEFL iBT 2026
+h Dolaylı soru, geçmiş zamanın öncesi ve süre bildiren kelimeler | Indirect questions, the past before the past, and time words
+? dizi yapi | What did the librarian want to know?
+= She asked / me / if / I had / a student ID.
++ did I have
+e "Do you have …?" cümlenin içine girince soru sırası kaybolur: **if I had**. "did I have" bu yüzden boşta kalır.
+n When "Do you have …?" goes inside another sentence, it loses its question order: **if I had**.
+d gr_x2_reported_speech
+? dizi yapi | Did you get to the concert on time?
+= No, / by the time / we arrived, / the first band / had / finished.
++ has
+e **By the time** + geçmiş zaman: ondan önce bitmiş olan **had** alır. **Has** bugüne bağlanır, burada uymaz.
+n After **by the time** + past simple, the earlier event takes **had**. **Has** would connect it with the present.
+d gr_x6_past_perfect
+? dizi yapi | You swim really well!
+= I used to / swim / every day / when / I was / in high school.
++ swimming
+e **I used to** + yalın fiil = eskiden … -erdim. **I'm used to swimming** ise "yüzmeye alışkınım" demektir.
+n **I used to** + base form is a past habit. **I'm used to swimming** has another meaning: I'm accustomed to it.
+d gr_x6_used_to
+? dizi yapi | Should I take the bus or the train?
+= The train / is / faster, / but it / costs / twice as much.
++ twice more
+e İki katı demek için **twice as much (as)** kullanılır; "twice more" kurulmaz.
+n To say "two times the price", use **twice as much (as)**, not "twice more".
+d gr_x2_comparatives
+? dizi yapi | Why is everyone standing outside?
+= The fire alarm / went off / while / we were / taking / a test.
++ during
+e **While** arkasından cümle gelir (we were taking); **during** arkasından isim gelir (during a test).
+n **While** is followed by a clause (we were taking); **during** is followed by a noun (during a test).
+? dizi yapi | When can we use the gym again?
+= The repairs / should be / finished / by / the end / of the week.
++ until
+e **By** = en geç o zamana kadar biter. **Until** = o ana kadar sürer. Bir işin son tarihi için **by** gerekir.
+n **By** gives the latest time at which something is finished; **until** says how long something goes on.
+d gr_x2_passive

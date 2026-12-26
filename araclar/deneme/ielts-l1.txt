@@ -1,0 +1,359 @@
+@ ielts-l1 | IELTS | listening | IELTS Listening 1 | 2400 | bicim=IELTS Academic 2026
+## Part 1 | Hiring bicycles
+~ R=m1 C=f1
+R: Good morning, Riverside Bike Hire. Tom speaking. How can I help you?
+C: Oh, hello. I'd like to hire some bicycles for next weekend, if you still have any.
+R: Let me check. Is that for Saturday or Sunday?
+C: Saturday the fourteenth. Just for the day.
+R: That's fine. Can I take your name, please?
+C: Yes, it's Helen Marsh. That's M, A, R, S, H.
+R: Thank you. And a phone number, in case there's a problem?
+C: It's oh seven seven one, four five nine, two two eight six.
+R: Two two eight six. Great. How many of you are there?
+C: There are four of us. Two adults and two children.
+R: And how old are the children? We need to give them bikes of the right size.
+C: My son's eleven, and my daughter's seven.
+R: Right. Your son can probably take a small adult bike, but your daughter will need a children's one. Have you hired from us before?
+C: No, it's our first time. How much does it cost?
+R: Adult bikes are eighteen pounds a day, and children's bikes are twelve. That includes a helmet and a lock.
+C: So helmets are free. Good. My husband has a bad back, actually. Do you have anything that would be easier for him?
+R: We do have electric bikes. They're twenty-eight pounds a day instead of eighteen, but they make the hills much easier.
+C: Yes, I think he'd like that. Let's take one of those for him.
+R: No problem. Now, where are you planning to go?
+C: We thought we'd ride along the canal to the old windmill.
+R: Ah, I'm afraid part of the canal path is closed this month. They're repairing a bridge. I'd recommend the forest route instead. It's about sixteen kilometres there and back, and it's nearly all flat.
+C: That sounds perfect. Is there anywhere to eat on the way?
+R: There's a farm that sells home-made soup and sandwiches, about halfway. It's called Hill Farm. But they only take cash, so make sure you bring some.
+C: That's useful to know. What time do you open?
+R: We open at half past eight on Saturdays, but if you want an electric bike, please come at nine, because we need to show you how it works.
+C: Nine o'clock, then. And when do we have to bring them back?
+R: By six in the evening. If you're late, there's an extra charge of five pounds for each half hour.
+C: We'll be back long before that. Do I pay now?
+R: You only pay a deposit now. It's twenty pounds, and you'll get it back when you return the bikes. You'll also need to bring some identification on the day, a passport or a driving licence.
+C: My driving licence will do, then. Thank you very much.
+#G fill | Complete the booking form. Write ONE WORD AND/OR A NUMBER for each answer. | Formu doldurun. Her yanıt bir sözcük ve/veya bir sayı.
+? Customer's name: Helen ____
+= Marsh
+e Soyadını harf harf söylüyor: M, A, R, S, H.
+n She spells her surname letter by letter: M, A, R, S, H.
+k That's M, A, R, S, H.
+t ayrinti
+? Phone number: 0771 459 ____
+= 2286 / two two eight six
+e Numaranın son bölümü "two two eight six". Görevli de yineleyip doğruluyor.
+n The last part of the number is "two two eight six", and the man repeats it to check.
+k Two two eight six.
+t ayrinti
+? Age of daughter: ____
+= 7 / seven
+e Oğlu on bir, kızı yedi yaşında. İki sayı da söyleniyor; soru kızını istiyor.
+n Her son is eleven and her daughter is seven. Both numbers are heard, but the question is about the daughter.
+k my daughter's seven
+t ayrinti
+? Price of an electric bike: £ ____ a day
+= 28 / twenty-eight / twenty eight
+e Elektrikli bisiklet günde 28 pound. 18 pound sıradan yetişkin bisikletinin fiyatı.
+n An electric bike costs £28 a day. £18 is the price of an ordinary adult bike.
+k They're twenty-eight pounds a day instead of eighteen
+t ayrinti
+? The canal path is closed because a ____ is being repaired.
+= bridge
+e Kanal yolunun bir bölümü kapalı, çünkü köprü onarılıyor.
+n Part of the canal path is closed because a bridge is being repaired.
+k They're repairing a bridge.
+t neden-sonuc
+? Recommended route: the ____
+= forest / forest route
+e Kanal yolu kapalı olduğu için görevli orman yolunu öneriyor. "Instead" önerinin değiştiğini haber veriyor.
+n Because the canal path is closed, the man recommends the forest route. "Instead" signals the change.
+k I'd recommend the forest route instead.
+t ayrinti
+? Length of the route: ____ km
+= 16 / sixteen
+e Yol gidiş dönüş yaklaşık on altı kilometre.
+n The route is about sixteen kilometres there and back.
+k It's about sixteen kilometres there and back
+t ayrinti
+? Hill Farm accepts only ____.
+= cash
+e Hill Farm yalnızca nakit alıyor; bu yüzden yanlarında para bulundurmaları söyleniyor.
+n Hill Farm only takes cash, so they are told to bring some.
+k they only take cash
+t ayrinti
+? Time to arrive: ____
+= 9 / 9:00 / nine / 9.00 / 9 o'clock / nine o'clock / 9 am / 9am
+e Dükkân sekiz buçukta açılıyor ama elektrikli bisiklet isteyenler dokuzda gelmeli, çünkü kullanımı gösterilecek.
+n The shop opens at half past eight, but customers who want an electric bike must come at nine to be shown how it works.
+k if you want an electric bike, please come at nine
+t ayrinti
+? Identification to bring: driving ____
+= licence / license
+e Kimlik olarak pasaport ya da ehliyet isteniyor; kadın ehliyetini getireceğini söylüyor.
+n A passport or a driving licence is needed, and the woman says that she will bring her driving licence.
+k My driving licence will do, then.
+t ayrinti
+## Part 2 | Ashcombe House
+~ G=m2
+G: Good afternoon, everybody, and welcome to Ashcombe House. My name's Peter, and before you explore on your own I'd like to tell you a little about the house and how to find your way around.
+G: The house was built in 1782 for a family who had made their fortune in the wool trade. They lost most of it a hundred years later, and during the First World War the building was used as a hospital. After that it stood empty for almost thirty years. It was bought by the town in 1951, and most people expected it to become a hotel. Instead, thanks to a campaign by a local teacher, it opened as a museum, and that is what it has been ever since.
+G: The museum has changed a great deal in the last two years. We used to keep our objects in glass cases with long labels, and to be honest visitors found it rather dull. Now you can pick up many of the things you see, and actors in costume will be happy to answer your questions. The one room where I must ask you not to touch anything is the library, because the books are extremely delicate.
+G: If you have children with you, do visit the kitchen. There's a bread-making activity every hour, and it's by far the most popular thing we do. You don't need to book, but please note that it isn't suitable for children under five, since the ovens are real and very hot.
+G: Now, let me explain where everything is. We're standing in the entrance hall. If you go through the door on my left, you'll come to the shop, and just behind the shop there's the café. The stairs in front of me lead to the first floor, where you'll find the bedrooms at the front of the house and the costume collection at the back. If you turn right from here, you'll reach the kitchen, and from the kitchen a door takes you out to the walled garden. The old stables are at the far end of the garden, and that's where today's special exhibition is, about the history of toys. Finally, the toilets are downstairs, next to the cloakroom, where you can leave your coats and bags.
+G: One last thing. The house closes at five, but the garden stays open until sunset, so you're welcome to enjoy it for as long as you like. I hope you have a wonderful afternoon.
+#G mcq | Choose the correct letter, A, B or C. | Doğru seçeneği bulun.
+! During the First World War, Ashcombe House was used as
+- a school. | Okuldan söz edilmiyor; yalnız müzenin açılması için uğraşan bir öğretmen var. | No school is mentioned; there is only a teacher who campaigned for the museum.
+* a hospital.
+- a hotel. | Otel, 1951'de insanların beklediği şeydi; hiç gerçekleşmedi. | A hotel is what people expected in 1951, but it never happened.
+e Ev Birinci Dünya Savaşı sırasında hastane olarak kullanıldı.
+n During the First World War the house was used as a hospital.
+k during the First World War the building was used as a hospital
+t ayrinti
+! The house became a museum because of
+* a local teacher.
+- the wool trade. | Yün ticareti, evi yaptıran ailenin parasını nasıl kazandığını açıklıyor. | The wool trade explains how the first owners had made their money.
+- the original family. | Aile servetini çok önce yitirmişti; 1951'de binayı alan kent oldu. | The family had lost its fortune long before; in 1951 it was the town that bought the house.
+e Bina, yerel bir öğretmenin başlattığı kampanya sayesinde müze oldu.
+n The house opened as a museum thanks to a campaign by a local teacher.
+k thanks to a campaign by a local teacher, it opened as a museum
+t neden-sonuc
+! What is new about the museum?
+- The labels are longer. | Uzun etiketler eskiden vardı ve ziyaretçileri sıkıyordu. | Long labels were used in the past, and visitors found them dull.
+* Visitors may touch many of the objects.
+- More objects are now kept in glass cases. | Cam dolaplar da eski düzenden; şimdi nesnelere dokunulabiliyor. | Glass cases also belong to the past; now objects can be touched.
+e Artık görülen nesnelerin çoğu ele alınabiliyor. Uzun etiketler ve cam dolaplar eski düzene ait.
+n Visitors can now pick up many of the things that they see. Long labels and glass cases belong to the old arrangement.
+k Now you can pick up many of the things you see
+t ayrinti
+! In which room must visitors not touch anything?
+- the kitchen | Mutfakta ekmek yapılıyor: orada dokunmak etkinliğin parçası. | Bread is made in the kitchen, so touching things is part of the activity.
+- the bedrooms | Yatak odaları için böyle bir uyarı yapılmıyor. | No such warning is given about the bedrooms.
+* the library
+e Kitaplar çok narin olduğu için dokunulmaması istenen tek oda kütüphane.
+n The library is the one room where nothing may be touched, because the books are extremely delicate.
+k The one room where I must ask you not to touch anything is the library
+t ayrinti
+! The bread-making activity is not suitable for
+* children under five.
+- large groups. | Topluluğun büyüklüğünden söz edilmiyor. | The size of a group is not mentioned.
+- visitors who have not booked. | Rehber yer ayırtmanın gerekmediğini söylüyor. | The guide says that there is no need to book.
+e Fırınlar gerçek ve çok sıcak olduğundan etkinlik beş yaşın altındakilere uygun değil.
+n The ovens are real and very hot, so the activity is not suitable for children under five.
+k it isn't suitable for children under five
+t ayrinti
+#G match | Where can visitors find the following? Choose the correct place, A–G. | Ziyaretçiler bunları nerede bulur? A–G arasından seçin.
+/ behind the shop
+/ in the entrance hall
+/ on the first floor, at the front
+/ on the first floor, at the back
+/ through the kitchen
+/ in the old stables
+/ downstairs
+? the café
+= A
+e Kafe dükkânın hemen arkasında.
+n The café is just behind the shop.
+k just behind the shop there's the café
+t ayrinti
+? the costume collection
+= D
+e Birinci katta yatak odaları önde, giysi koleksiyonu arkada.
+n On the first floor the bedrooms are at the front and the costume collection is at the back.
+k the bedrooms at the front of the house and the costume collection at the back
+t ayrinti
+? the toy exhibition
+= F
+e Oyuncakların tarihini anlatan özel sergi, bahçenin ucundaki eski ahırlarda.
+n The special exhibition on the history of toys is in the old stables at the far end of the garden.
+k that's where today's special exhibition is, about the history of toys
+t ayrinti
+? the way to the walled garden
+= E
+e Duvarlı bahçeye mutfaktaki kapıdan çıkılıyor.
+n A door in the kitchen leads out to the walled garden.
+k from the kitchen a door takes you out to the walled garden
+t ayrinti
+? the toilets
+= G
+e Tuvaletler aşağı katta, vestiyerin yanında.
+n The toilets are downstairs, next to the cloakroom.
+k the toilets are downstairs, next to the cloakroom
+t ayrinti
+## Part 3 | A project on food waste
+~ T=m1 M=f1 D=m2
+T: Come in, Maya, Daniel. So, how is the project on food waste coming along?
+M: Quite well, I think. We've finished collecting the data from the university canteen.
+D: Yes, we weighed what people left on their plates every lunchtime for two weeks.
+T: And did anything surprise you?
+M: I expected people to waste vegetables more than anything else. But in fact it was bread. Nearly a third of it was thrown away.
+D: I wasn't so surprised by that, because it's free. People take two pieces without thinking about it.
+T: That's an interesting point. What about the size of the plates? I remember you wanted to test that.
+D: We did. In the second week the canteen used smaller plates, and waste fell by nearly a quarter.
+M: Although we should be careful. The second week was also just before the exams, and there were fewer students around.
+T: Exactly, Maya. You need to mention that in your report. How did you allow for it?
+M: We divided the waste by the number of meals sold, so it's an average for each person.
+T: Good. That's the right way to do it. Now, you were also going to interview some students.
+D: We'd planned thirty interviews, but we only managed nineteen. People were always in a hurry.
+T: Nineteen is enough for a project of this size, as long as you don't claim too much. What did they tell you?
+M: Most of them said they felt guilty about wasting food. But when we asked why it happened, they blamed the portions, not themselves.
+D: One girl said something clever, I thought. She said that you can always ask for more, but you can't ask for less. I'd like to use that as our title.
+M: I'm not sure about that. I think a title should tell the reader what the study is about.
+T: You could do both. Use the quotation, and then add a clear subtitle.
+D: Oh, that's a good solution.
+T: Now, let's talk about what still has to be done. Who's writing which part?
+M: I'll write the introduction, because I've done most of the reading.
+D: And I'm doing the graphs, since I've got the software for it.
+T: What about the section on method?
+M: We've already written that together.
+T: Fine. And the conclusion?
+D: Could we do that after we've talked to you again? We'd like your opinion on the results first.
+T: Of course. Send me the graphs by Thursday, and we'll meet on Monday. One more thing. The canteen manager has asked to see your results. I suggest you prepare a single page for her, in plain language. She won't have time to read the whole report.
+M: I can do that. My summer job was writing leaflets, so I'm used to it.
+T: Excellent. Then I'll see you both on Monday.
+#G mcq | Choose the correct letter, A, B or C. | Doğru seçeneği bulun.
+! What did the students find people wasted most?
+- vegetables | Sebze Maya'nın beklediği yanıttı; "But in fact" bunu düzeltiyor. | Vegetables were what Maya had expected; "But in fact" corrects this.
+- meat | Etten hiç söz edilmiyor. | Meat is not mentioned.
+* bread
+e Maya sebze bekliyordu, ama en çok atılan ekmek oldu.
+n Maya had expected vegetables, but it was bread that people threw away most.
+k But in fact it was bread.
+t ayrinti
+! Daniel thinks this happens because the food
+* does not cost anything.
+- does not taste good. | Ekmeğin tadından söz eden yok. | Nobody mentions the taste of the bread.
+- is served in large portions. | Porsiyonları suçlayanlar görüşülen öğrenciler; bu Daniel'in ekmek için verdiği neden değil. | It was the students interviewed who blamed the portions; this is not Daniel's explanation for the bread.
+e Daniel şaşırmıyor, çünkü ekmek bedava: insanlar düşünmeden iki dilim alıyor.
+n Daniel is not surprised, because the bread is free and people take two pieces without thinking.
+k because it's free
+t neden-sonuc
+! Why does Maya say they should be careful about the results of the second week?
+- The plates were not all the same size. | O hafta bütün tabaklar küçüktü; denenen şey zaten buydu. | All the plates were smaller that week; that was the thing being tested.
+* There were fewer students in the canteen.
+- Some of the data was lost. | Veri kaybından söz edilmiyor. | No lost data is mentioned.
+e İkinci hafta sınavlardan hemen önceydi ve ortalıkta daha az öğrenci vardı. Azalmanın nedeni yalnız tabaklar olmayabilir.
+n The second week came just before the exams, when there were fewer students. The smaller plates may not be the only reason for the fall.
+k there were fewer students around
+t neden-sonuc
+! How many students did they interview?
+- nine | "Nine" ile "nineteen" karıştırılmasın: vurgu ve son hece farklı. | Do not confuse "nine" with "nineteen": listen for the second syllable.
+* nineteen
+- thirty | Otuz, planlanan sayıydı. | Thirty was the number that they had planned.
+e Otuz görüşme planlamışlar ama yalnız on dokuzunu yapabilmişler.
+n They had planned thirty interviews but managed only nineteen.
+k we only managed nineteen
+t ayrinti
+! What do they decide about the title of the report?
+- to use only the quotation | Bu Daniel'in ilk önerisiydi; Maya karşı çıktı. | This was Daniel's first idea, and Maya did not like it.
+* to use a quotation and a subtitle
+- to ask the canteen manager for an idea | Yemekhane yöneticisi yalnız sonuçları görmek istiyor, başlıkla ilgisi yok. | The canteen manager only wants to see the results; she has nothing to do with the title.
+e Hoca ikisini birleştirmeyi öneriyor: önce alıntı, sonra açık bir alt başlık. Daniel de kabul ediyor.
+n The tutor suggests doing both, a quotation followed by a clear subtitle, and Daniel agrees.
+k Use the quotation, and then add a clear subtitle.
+t ayrinti
+#G match | Who will do each of the following tasks? Choose from the list, A–D. | Bu işleri kim yapacak? Listeden seçin.
+/ Maya
+/ Daniel
+/ already done by both
+/ to be done after the next meeting
+? write the introduction
+= A
+e Okumaların çoğunu yaptığı için girişi Maya yazacak.
+n Maya will write the introduction, because she has done most of the reading.
+k I'll write the introduction, because I've done most of the reading.
+t ayrinti
+? prepare the graphs
+= B
+e Grafikleri Daniel hazırlıyor; gerekli program onda.
+n Daniel is preparing the graphs, since he has the software.
+k And I'm doing the graphs, since I've got the software for it.
+t ayrinti
+? describe the method
+= C
+e Yöntem bölümü bitmiş: birlikte yazmışlar.
+n The section on method is finished: they have already written it together.
+k We've already written that together.
+t ayrinti
+? write the conclusion
+= D
+e Sonuç bölümünü, hocayla yeniden konuştuktan sonra yazmak istiyorlar.
+n They want to write the conclusion after they have talked to the tutor again.
+k Could we do that after we've talked to you again?
+t ayrinti
+? write a page for the canteen manager
+= A
+e Yöneticiye gidecek tek sayfalık özeti Maya üstleniyor: yazın broşür yazmış, bu işe alışık.
+n Maya offers to write the page for the manager, because she wrote leaflets in her summer job.
+k I can do that. My summer job was writing leaflets, so I'm used to it.
+t ayrinti
+## Part 4 | Keeping things cold
+~ L=f1
+L: Good morning. In today's lecture I want to look at something that most of us have never thought about: how people kept things cold before the refrigerator was invented.
+L: The simplest method, of course, was to use ice that nature provided. In ancient Persia, more than two thousand years ago, engineers built tall, cone-shaped buildings in the desert called yakhchals. The word means ice pit. The walls were up to two metres thick at the base and were made of a special mixture of sand, clay, egg whites, goat hair and ash, which kept out both heat and water. In winter, water was led into shallow pools beside the building and froze overnight. The ice was then cut and stored inside, and it lasted right through the summer.
+L: In other places, ice became a business. The best-known example is Frederic Tudor of Boston. In 1806, at the age of twenty-two, he bought a ship, filled it with ice from a frozen lake and sent it to the Caribbean. His neighbours thought he was mad, and at first it looked as though they were right, because most of the ice melted and he lost a great deal of money. But Tudor kept experimenting. He discovered that sawdust, which the timber industry was glad to give away, was an excellent way to keep the ice from melting. By the 1830s he was sending ice as far as India, a voyage of four months, and more than half of it arrived safely.
+L: The effects of this trade were enormous. For the first time, fresh meat and fish could be transported over long distances. Doctors used ice to bring down fevers. And people in hot countries developed a taste for cold drinks which they've never lost.
+L: What finally ended the trade was not a single invention but a problem with quality. As cities grew, the lakes and rivers from which the ice was taken became polluted, and in the 1890s several outbreaks of disease were traced to dirty ice. By then machines that could produce ice had been available for some time, but they were large, noisy and expensive. Fear of illness gave people a reason to pay for them.
+L: The household refrigerator came later still. The first models, in the 1910s, cost more than a car. They also used gases that were poisonous if they leaked, and there were several fatal accidents. In 1928 chemists developed a new gas which was neither poisonous nor likely to catch fire, and by the middle of the century a refrigerator could be found in most American kitchens. Unfortunately, we now know that this gas damages the ozone layer, which protects us from the sun's radiation, and it was banned by international agreement in the 1980s.
+L: So, what can we learn from this history? I'd suggest two things. The first is that people don't adopt a new technology simply because it is better; they often wait until the old one frightens them. The second is that old ideas may be worth a second look. In several hot countries, architects are now studying the yakhchal in order to design buildings that stay cool without using any electricity at all.
+#G fill | Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer. | Notları tamamlayın. Her yanıt bir sözcük ve/veya bir sayı.
+? Persian ice houses had walls up to ____ metres thick.
+= 2 / two
+e Yahçalların duvarı tabanda iki metre kalınlığa ulaşıyordu.
+n The walls were up to two metres thick at the base.
+k The walls were up to two metres thick at the base
+t ayrinti
+? The walls were made of sand, clay, egg whites, goat ____ and ash.
+= hair
+e Karışımda kum, kil, yumurta akı, keçi kılı ve kül vardı.
+n The mixture consisted of sand, clay, egg whites, goat hair and ash.
+k sand, clay, egg whites, goat hair and ash
+t ayrinti
+? Water froze overnight in shallow ____.
+= pools / pool
+e Kışın su sığ havuzlara alınıyor ve gece boyunca donuyordu.
+n In winter, water was led into shallow pools and froze overnight.
+k water was led into shallow pools beside the building and froze overnight
+t ayrinti
+? Frederic Tudor sent his first ship to the ____ in 1806.
+= Caribbean
+e Tudor ilk gemisini buzla doldurup Karayipler'e gönderdi. Hindistan'a yolculuklar sonradan, 1830'larda başladı.
+n Tudor filled his first ship with ice and sent it to the Caribbean. The voyages to India came later, in the 1830s.
+k filled it with ice from a frozen lake and sent it to the Caribbean
+t ayrinti
+? He used ____ to stop the ice from melting.
+= sawdust
+e Tudor, kereste sanayisinin bedava verdiği talaşın buzu erimekten koruduğunu keşfetti.
+n Tudor discovered that sawdust, which the timber industry gave away, kept the ice from melting.
+k He discovered that sawdust, which the timber industry was glad to give away, was an excellent way to keep the ice from melting.
+t neden-sonuc
+? Doctors used ice to treat ____.
+= fevers / fever
+e Doktorlar buzu ateş düşürmek için kullanıyordu: bring down a fever = ateşi düşürmek.
+n Doctors used ice to bring down fevers, that is, to lower a patient's temperature.
+k Doctors used ice to bring down fevers.
+t ayrinti
+? In the 1890s, people became ill because the ice was ____.
+= dirty / polluted
+e 1890'larda çıkan birkaç salgının kaynağının kirli buz olduğu anlaşıldı.
+n In the 1890s, several outbreaks of disease were traced to dirty ice.
+k several outbreaks of disease were traced to dirty ice
+t neden-sonuc
+? The first household refrigerators cost more than a ____.
+= car
+e İlk buzdolapları bir otomobilden pahalıydı.
+n The first household refrigerators cost more than a car.
+k cost more than a car
+t karsilastirma
+d gr_x2_comparatives
+? The gas developed in 1928 was later found to damage the ____ layer.
+= ozone
+e 1928'de bulunan gaz zehirli değildi ama ozon tabakasına zarar verdiği sonradan anlaşıldı.
+n The gas developed in 1928 was not poisonous, but it was later found to damage the ozone layer.
+k this gas damages the ozone layer
+t neden-sonuc
+? Architects now study old ice houses in order to design buildings that need no ____.
+= electricity
+e Mimarlar yahçalı, elektrik kullanmadan serin kalan binalar tasarlamak için inceliyor.
+n Architects study the yakhchal in order to design buildings that stay cool without electricity.
+k buildings that stay cool without using any electricity at all
+t amac

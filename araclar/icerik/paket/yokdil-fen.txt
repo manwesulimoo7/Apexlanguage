@@ -1,0 +1,593 @@
+// YÖKDİL Fen Bilimleri
+
+@@ yokdil-kelime_fen-01 | YOKDIL | kelime | B2 | fen | 2026-YÖKDİL/2
+h Kelime ve yapı soruları karışık gelir: önce boşluğun kelime mi dil bilgisi mi sorduğuna karar ver. | Vocabulary and grammar are mixed: first decide what the gap is testing.
+? mcq | The ---- of plastic waste in the deep ocean has surprised even experienced marine biologists.
+* accumulation
+- evaporation | Plastik buharlaşmaz. | Plastic doesn't evaporate.
+- reproduction | Çöp çoğalan bir canlı değil. | Waste isn't a living thing that reproduces.
+- calculation | Hesaplanması şaşırtıcı bir olay değil. | Calculating it wouldn't surprise biologists.
+- departure | Atık bir yere gitmiyor, birikiyor. | The waste isn't leaving; it is piling up.
+e *accumulation of waste* = atığın birikmesi.
+n *accumulation* = more and more of it collecting in one place.
+? mcq | Catalysts ---- chemical reactions without being used up in the process.
+* speed up
+- give off | *give off* ısı ya da gaz “yaymak”. | *give off* is used for heat, light or gas.
+- run out | *run out* nesne almaz: “tükenmek”. | *run out* doesn't take an object here.
+- take after | *take after* bir yakınına benzemek. | *take after* means to resemble a relative.
+- look into | *look into* “araştırmak”; öznesi insan olur. | *look into* means to investigate.
+e Katalizörün tanımı: tepkimeyi hızlandırır ama tükenmez.
+n That is the definition of a catalyst: it *speeds up* a reaction.
+? mcq | The measurements were ---- to within a thousandth of a millimetre.
+* accurate
+- frequent | *to within* sıklık değil doğruluk payı bildirir. | *to within* gives a margin of error, not a frequency.
+- adequate | *adequate to within* denmez. | *adequate* isn't used with *to within*.
+- soluble | *soluble* “çözünür”. | *soluble* means able to dissolve.
+- voluntary | *voluntary* “gönüllü”. | *voluntary* means done by choice.
+e *accurate to within* + miktar: “… payla doğru”.
+n *accurate to within* + amount shows how small the error is.
+? mcq | Water expands when it freezes, ---- is why ice floats.
+* which
+- that | Virgülden sonra bütün cümleye gönderme *that* ile yapılmaz. | *that* can't refer to a whole clause after a comma.
+- what | *what* önündeki cümleye bağlanmaz. | *what* doesn't refer back.
+- where | Yer bildirilmiyor. | No place is meant.
+- it | İki ana cümle virgülle birleşmiş olurdu. | This would join two main clauses with a comma.
+d gr_x6_advanced_relatives
+e *which* burada bütün cümlenin yerini tutuyor: “ki bu yüzden buz yüzer”.
+n *which* refers to the whole first clause.
+? mcq | Unless a satellite ---- its orbit from time to time, it will eventually fall back into the atmosphere.
+* corrects
+- will correct | *Unless* cümlesinde *will* kullanılmaz. | *will* isn't used after *unless*.
+- corrected | Ana cümlede *will* var; geçmiş uymaz. | The main clause has *will*, so the past doesn't fit.
+- had corrected | Gerçek dışı geçmiş anlatılmıyor. | This isn't an unreal past.
+- correcting | Çekimli fiil gerekiyor. | A finite verb is needed.
+d g_conditionals
+e *Unless* + geniş zaman, *will* + fiil.
+n *Unless* + present, *will* + verb.
+? mcq | Steel consists mainly ---- iron, with small amounts of carbon added ---- greater strength.
+* of / for
+- from / to | *consist from* Türkçe “-den oluşmak” etkisi; doğrusu *of*. | *consist from* is a common mistake; the verb takes *of*.
+- in / by | *consist in* başka anlamda: “-de yatmak”. | *consist in* has a different meaning.
+- with / at | *consist with* yoktur. | *consist with* doesn't exist.
+- on / of | *consist on* yoktur. | *consist on* doesn't exist.
+d ds_b2_prepositions_verbs
+e *consist of* = -den oluşmak; amaç için *for*.
+n *consist of*; *for* gives the purpose.
+? mcq | The samples are thought ---- by bacteria from the researchers' own hands.
+* to have been contaminated
+- to contaminate | Numuneler kirletmez, kirlenir. | The samples don't contaminate; they are contaminated.
+- having contaminated | *are thought* arkasından *to* ister. | *are thought* must be followed by *to*.
+- to be contaminating | Hem etken hem de şu an. | This is active and in the present.
+- contaminated | *to have been* eksik. | *to have been* is missing.
+d gr_x6_passive_reporting
+e Geçmişte ve edilgen: *are thought to have been contaminated*.
+n Past and passive: *to have been contaminated*.
+? mcq | The two metals behave ---- at room temperature, but they react quite differently when they are heated.
+* similarly
+- violently | *but … differently* karşıtını istiyor. | *but … differently* asks for the opposite.
+- separately | “Ayrı ayrı davranmak” karşıtlığı kurmaz. | *separately* isn't the opposite of *differently*.
+- accidentally | Metaller kazara davranmaz. | Metals don't behave by accident.
+- rarely | “Nadiren davranmak” anlamsız. | *behave rarely* makes no sense.
+e *but … quite differently*: öncesinde benzerlik olmalı.
+n *but … differently* needs *similarly* before it.
+
+@@ yokdil-kelime_fen-02 | YOKDIL | kelime | B2 | fen | 2026-YÖKDİL/2
+? mcq | Engineers are looking for ways to ---- the energy produced on windy days for use on calm ones.
+* store
+- waste | Sonradan kullanmak için israf edilmez. | You don't waste what you want to use later.
+- spill | *spill* sıvı dökmek. | *spill* is for liquids.
+- imitate | Enerji taklit edilmez. | Energy can't be imitated.
+- deny | *deny* “yadsımak”. | *deny* means to say that something isn't true.
+e *for use on calm ones*: rüzgârsız günde kullanmak için depolamak.
+n *for use on calm ones* means that it must be kept: *store*.
+? mcq | A strong ---- between two variables does not prove that one of them causes the other.
+* correlation
+- distinction | *distinction between* fark demektir; nedenle ilgisi kurulmaz. | A *distinction* is a difference.
+- conflict | Değişkenler çatışmaz. | Variables aren't in conflict.
+- border | Ülkeler ve bölgeler için. | *border* is for countries and regions.
+- agreement | Kişiler ya da ölçümler arasında uyum için. | *agreement* is for people or measurements.
+d bc_neden
+e Birlikte değişmek nedensellik kanıtı değildir: *correlation* ≠ *cause*.
+n Changing together doesn't prove cause: *correlation*.
+? mcq | Because the reaction gives off a great deal of heat, it must be carried out under strictly ---- conditions.
+* controlled
+- abandoned | *abandoned* “terk edilmiş”. | *abandoned* means left empty.
+- imaginary | Deney hayali koşullarda yapılmaz. | An experiment needs real conditions.
+- flexible | *strictly* ile *flexible* çelişir. | *strictly* contradicts *flexible*.
+- inherited | *inherited* “kalıtımla geçen”. | *inherited* means received from parents.
+e *strictly controlled conditions* yerleşik bir kullanım: sıkı denetimli koşullar.
+n *strictly controlled conditions* is a fixed expression.
+? mcq | ---- the space telescope was launched in 1990, it has made more than a million observations.
+* Since
+- When | *has made* ile bitmiş bir an kullanılmaz. | A finished moment doesn't go with *has made*.
+- Until | “Fırlatılana kadar gözlem yapmış” olurdu. | It would mean that it worked before its launch.
+- While | *was launched* tek bir an; süren bir iş değil. | *was launched* is a single moment.
+- Unless | Koşul yok. | There's no condition.
+d gr_x6_presentperfect_vs_past
+e *Since* + geçmiş, *has* + V3: o günden bugüne.
+n *Since* + past, present perfect in the main clause.
+? mcq | The lighter an aircraft is, ---- fuel it needs.
+* the less
+- less | İkinci yarıda da *the* gerekir. | The second half also needs *the*.
+- the least | Kalıp karşılaştırma biçimi ister. | The pattern takes a comparative.
+- the fewer | *fuel* sayılamaz. | *fuel* is uncountable.
+- the lower | *the lower fuel* denmez. | *lower* isn't used with *fuel* like this.
+d gr_x6_emphatic_structures
+e *The lighter …, the less fuel …*
+n *The lighter …, the less fuel …*
+? mcq | Had the engineers ---- the effect of the wind, the bridge would not have collapsed.
+* taken into account
+- took into account | *Had* arkasından V3 gelir. | *Had* is followed by a past participle.
+- take into account | Yalın fiil olmaz. | The base form isn't possible.
+- been taken into account | Hesaba katılan rüzgâr, mühendisler değil. | The wind is taken into account, not the engineers.
+- to take into account | *Had … to* zorunluluk anlamı verirdi. | *Had … to* would mean obligation.
+d gr_x6_conditional_inversion
+e *Had + özne + V3* = *If … had*. *take into account* = hesaba katmak.
+n *Had + subject + past participle* = *If … had*.
+? mcq | Some frogs survive the winter by ---- themselves to freeze almost solid.
+* allowing
+- letting | *let* arkasından *to* gelmez. | *let* isn't followed by *to*.
+- making | *make* arkasından *to* gelmez. | *make* isn't followed by *to*.
+- preventing | *prevent* *from + -ing* ister; anlam da ters. | *prevent* takes *from*, and the meaning is the opposite.
+- avoiding | *avoid* *-ing* ister. | *avoid* takes *-ing*.
+d gr_x2_gerund_infinitive
+e Şıklardan yalnız *allow*, *nesne + to + fiil* alır.
+n Only *allow* takes *object + to + verb* here.
+? mcq | Radio waves can travel through empty space, ---- sound needs a medium such as air or water.
+* whereas
+- so that | Amaç yok. | There's no purpose.
+- unless | Koşul yok. | There's no condition.
+- as if | Benzetme yok. | It isn't an unreal comparison.
+- in case | Önlem yok. | No precaution is meant.
+d gr_x6_contrast_purpose
+e İki dalga türü karşılaştırılıyor: *whereas* = oysa.
+n Two kinds of wave are contrasted: *whereas*.
+
+@@ yokdil-cloze_fen-01 | YOKDIL | cloze | B2 | fen | 2026-YÖKDİL/2
+P Graphene is a sheet of carbon only one atom thick. Physicists had long doubted that such a material could exist on its own, (1) ____ in 2004 Andre Geim and Konstantin Novoselov produced it with the help of ordinary sticky tape. They kept (2) ____ thinner and thinner layers from a piece of graphite, the material in pencils, until only a single layer was left. Graphene is extremely strong, almost transparent and an excellent (3) ____ of electricity. The two men (4) ____ the Nobel Prize in Physics only six years later. Turning the discovery (5) ____ everyday products, however, has proved slower than many people had expected.
+% The Nobel Prize in Physics 2010: press release | https://www.nobelprize.org/prizes/physics/2010/press-release/
+? mcq | (1)
+* but
+- unless | Koşul yok. | There's no condition.
+- so that | Kuşkunun amacı bu buluş değil. | The discovery wasn't the purpose of the doubt.
+- whether | İki olasılık sunulmuyor. | Two possibilities aren't offered.
+- as if | Benzetme yok. | It isn't an unreal comparison.
+e Kuşku duyuluyordu *ama* yaptılar: karşıtlık.
+n They doubted it, *but* it was done.
+? mcq | (2)
+* peeling
+- to peel | *keep* bu anlamda *-ing* alır. | *keep* takes *-ing* in this sense.
+- peeled | *kept peeled* “soyulmuş tuttular” olurdu. | *kept peeled* would mean something else.
+- peel | *keep* arkasından yalın fiil gelmez. | *keep* isn't followed by the base form.
+- being peeled | Soyan onlar; edilgen olmaz. | They did the peeling, so it isn't passive.
+e *keep doing* = durmadan yapmak.
+n *keep doing something* = do it again and again.
+? mcq | (3)
+* conductor
+- opponent | *opponent* “rakip, karşı çıkan”. | An *opponent* is a person who is against something.
+- obstacle | Elektriğe engel olması övgü olmazdı. | An *obstacle* would be a disadvantage.
+- container | Elektrik kapta taşınmaz. | Electricity isn't kept in a container.
+- customer | *customer* “müşteri”. | A *customer* buys things.
+e *conductor of electricity* = elektrik iletkeni.
+n A *conductor of electricity* lets current pass.
+? mcq | (4)
+* were awarded
+- awarded | Ödülü veren onlar değil. | They didn't give the prize.
+- have awarded | Hem etken hem zaman yanlış. | It's active, and the tense is wrong.
+- were awarding | Etken ve süren iş. | It's active and continuous.
+- would award | Etken; ayrıca gerçekleşmiş bir olay. | It's active, and the event really happened.
+e Ödülü aldılar: edilgen *were awarded*.
+n They received the prize: passive *were awarded*.
+? mcq | (5)
+* into
+- from | *turn from* “-den dönüştürmek” yönünü verir. | *from* would name the starting point.
+- of | *turn of* denmez. | *turn* isn't used with *of* like this.
+- against | *turn against* “-e düşman olmak”. | *turn against* means to become hostile.
+- by | *turn … by* dönüşüm bildirmez. | *by* doesn't express a change.
+e *turn A into B* = A'yı B'ye dönüştürmek.
+n *turn A into B*.
+
+@@ yokdil-cloze_fen-02 | YOKDIL | cloze | B2 | fen | 2026-YÖKDİL/2
+P In 1985 three British scientists reported that the ozone layer over Antarctica was becoming thinner every spring. The main cause was a group of gases (1) ____ in refrigerators and spray cans. Ozone absorbs harmful ultraviolet radiation, so its loss would have (2) ____ the risk of skin cancer all over the world. Governments acted with unusual speed. Under the Montreal Protocol of 1987 they agreed (3) ____ out the production of these gases step by step. Such gases remain in the atmosphere for decades, (4) ____ the layer is recovering only slowly. If present policies continue, scientists expect that the hole over Antarctica (5) ____ by about 2066.
+% UN Environment Programme: Ozone layer recovery is on track (2023) | https://www.unep.org/en/news-and-stories/press-release/ozone-layer-recovery-track-helping-avoid-global-warming-05degc
+? mcq | (1)
+* used
+- using | Gazlar kullanmaz, kullanılır. | The gases are used; they don't use.
+- were used | Cümlede ikinci ana fiil olurdu. | This would be a second main verb.
+- which used | Etken; *which were used* gerekirdi. | It would have to be *which were used*.
+- to use | Amaç bildirmez. | This doesn't express a purpose here.
+e *gases which were used in* kısalınca *gases used in*.
+n *gases which were used in* is shortened to *gases used in*.
+? mcq | (2)
+* increased
+- increasing | *would have* arkasından V3 gelir. | *would have* takes a past participle.
+- increase | Yalın fiil olmaz. | The base form isn't possible.
+- been increased | *loss* riski artırır; edilgen değil. | The loss increases the risk, so it's active.
+- to increase | *would have to* zorunluluk olurdu. | *would have to* would express obligation.
+e *would have increased* = artırırdı (olmadı, çünkü önlem alındı).
+n *would have increased*: it didn't happen, because governments acted.
+? mcq | (3)
+* to phase
+- phasing | *agree* arkasından *to* gelir. | *agree* is followed by *to*.
+- phase | *to* eksik. | *to* is missing.
+- phased | *agreed phased* denmez. | *agreed phased* isn't possible.
+- having phased | *agree* bu biçimi almaz. | *agree* doesn't take this form.
+e *agree to do*; *phase out* = aşama aşama kaldırmak.
+n *agree to do something*; *phase out* = remove step by step.
+? mcq | (4)
+* so
+- although | Yavaş iyileşme beklenen sonuç, karşıtlık değil. | The slow recovery is a result, not a contrast.
+- because | Neden ile sonuç yer değiştirirdi. | This would swap cause and effect.
+- unless | Koşul yok. | There's no condition.
+- until | Zaman sınırı bildirilmiyor. | No time limit is given.
+e Gazlar uzun kalıyor → bu yüzden (*so*) iyileşme yavaş.
+n The gases stay for decades, *so* recovery is slow.
+? mcq | (5)
+* will have closed
+- has closed | *by about 2066* gelecekte. | *by about 2066* is in the future.
+- had closed | Geçmişten önceyi anlatır. | This refers to an earlier past.
+- closed | Geçmiş zaman gelecekle uyuşmaz. | The past doesn't fit a future date.
+- would close | *expect* (şimdi) ile *will* gerekir. | After the present *expect* we need *will*.
+e *by* + gelecek nokta: *will have + V3*.
+n *by* + a future point → *will have closed*.
+
+@@ yokdil-tamamla_fen-01 | YOKDIL | tamamla | B2 | fen | 2026-YÖKDİL/2
+? mcq | Although lithium batteries have become much cheaper, ----.
+* they are still too heavy for long-distance aircraft
+- they are now used in almost every mobile phone | Ucuzlamanın doğal sonucu; karşıtlık yok. | That's a natural result of the lower price, not a contrast.
+- so more and more electric cars are being sold | *Although* ile *so* birlikte kullanılmaz. | *Although* and *so* can't be combined.
+- because lithium is found in only a few countries | Ana cümle yok. | There's no main clause.
+- that they lose some of their power in cold weather | *that* ile ana cümle kurulmaz. | A main clause can't begin with *that* here.
+e Ucuzladılar *ama* hâlâ ağırlar (*still*): karşıtlık.
+n They're cheaper, but still too heavy: a contrast.
+? mcq | ----, the light we see from distant galaxies left them billions of years ago.
+* Because light travels at a limited speed
+- Unless light travels at a limited speed | Koşul değil, bilinen bir gerçek. | It's a known fact, not a condition.
+- So that light travels at a limited speed | Amaç bildirir; ışığın amacı olmaz. | This would express a purpose.
+- Light travels at a limited speed | İki ana cümle virgülle birleşemez. | A comma can't join two main clauses.
+- In order to travel at a limited speed | Özne ışık değil, anlam bozuk. | This makes no sense as a purpose.
+e Sınırlı hız, ışığın geç ulaşmasının nedeni.
+n The limited speed is the reason why the light is so old.
+? mcq | Bats find their way in the dark by sending out sounds ----.
+* and listening to the echoes
+- and they listened to the echoes | Geniş zaman bozuluyor. | The tense changes without a reason.
+- which listening to the echoes | *which* arkasından çekimli fiil gerekir. | *which* needs a finite verb.
+- but to listen to the echoes | *by* + *-ing* eşliği bozuluyor. | It breaks the parallel with *sending*.
+- so as listening to the echoes | *so as* arkasından *to* gelir. | *so as* is followed by *to*.
+e *by sending … and listening …*: paralel yapı.
+n *by sending … and listening …*: parallel forms.
+? mcq | If all the ice on Greenland melted, ----.
+* sea level would rise by about seven metres
+- sea level will rise by about seven metres | *If* + geçmiş, sonuçta *would* ister. | *If* + past needs *would* in the result.
+- sea level had risen by about seven metres | Sonuç cümlesinde *would* yok. | *would* is missing.
+- unless sea level rose by about seven metres | Ana cümle yok. | There's no main clause.
+- sea level rises by about seven metres | *melted* ile geniş zaman uyuşmaz. | The present doesn't match *melted*.
+e İkinci tip koşul: *If … melted, … would rise*.
+n Second conditional: *If … melted, … would rise*.
+? mcq | The first computers filled whole rooms, ----.
+* while those of today fit into a pocket
+- which those of today fit into a pocket | *which* görevsiz. | *which* has no role.
+- so that those of today fit into a pocket | İlk bilgisayarların amacı bu değildi. | That wasn't the purpose of the first computers.
+- despite those of today fit into a pocket | *despite* arkasından cümle gelmez. | *despite* can't take a clause.
+- as if those of today fit into a pocket | Benzetme anlam vermez. | The comparison makes no sense.
+e Eski ile bugün karşılaştırılıyor: *while* = oysa.
+n Past and present are contrasted: *while*.
+? mcq | What makes diamond so hard ----.
+* is the way its atoms are arranged
+- which its atoms are arranged in | Ana fiil yok. | There's no main verb.
+- are the arrangement of its atoms | Özne tekil: *is*. | The subject takes *is*.
+- because its atoms are arranged closely | *What …* özne; fiil bekliyor. | *What …* is a subject and needs a verb.
+- to be arranged in a special way | Çekimli fiil yok. | There's no finite verb.
+e *What makes … is …*: bütün *What* cümlesi özne.
+n *What makes … is …*
+? mcq | It was not until microscopes had been invented ----.
+* that anyone suspected the existence of bacteria
+- did anyone suspect the existence of bacteria | Devrik yapı *Not until* cümle başındaysa gelir. | Inversion follows *Not until* at the beginning.
+- when nobody suspected the existence of bacteria | Kalıp *that* ister; olumsuz da ikilenir. | The pattern needs *that*, and the negative is doubled.
+- and the existence of bacteria was suspected | *and* kalıbı tamamlamaz. | *and* doesn't complete the pattern.
+- so the existence of bacteria had been known | *so* kalıba girmez. | *so* doesn't belong in this pattern.
+e *It was not until … that …*
+n *It was not until … that …*
+? mcq | The rover had been expected to work for ninety days, ----.
+* yet it went on sending data for fourteen years
+- however it went on sending data for fourteen years | *however* iki cümleyi virgülle bağlayamaz. | *however* can't join clauses with a comma.
+- so it stopped sending data after fourteen years | Beklenenin sonucu değil, tersi. | This isn't a result of the expectation.
+- that it went on sending data for fourteen years | *that* virgülden sonra gelmez. | *that* can't follow the comma.
+- in spite of it sent data for fourteen years | *in spite of* arkasından cümle gelmez. | *in spite of* can't take a clause.
+e Beklenti 90 gün, gerçek 14 yıl: *yet*.
+n Ninety days were expected, but it lasted fourteen years: *yet*.
+
+@@ yokdil-ceviri_fen-01 | YOKDIL | ceviri | B2 | fen | 2026-YÖKDİL/2
+? mcq | Most of the heat that the oceans have absorbed since 1970 is stored in their upper seven hundred metres.
+* Okyanusların 1970'ten bu yana soğurduğu ısının büyük bölümü, üstteki yedi yüz metrelik tabakada depolanmaktadır.
+- Okyanusların üstteki yedi yüz metrelik tabakası, 1970'ten bu yana ısının tamamını soğurmuştur. | *Most of* “tamamı” olmuş. | *Most of* has become “all of”.
+- Okyanuslar 1970'e kadar soğurdukları ısının büyük bölümünü üstteki tabakada depolamıştır. | *since* “-den bu yana”; “-e kadar” değil. | *since* doesn't mean “until”.
+- Okyanusların 1970'ten bu yana soğurduğu ısı, yedi yüz metrenin altındaki tabakada depolanmaktadır. | *upper* “alt” olmuş. | *upper* has become “lower”.
+- 1970'ten bu yana okyanusların büyük bölümünde üstteki yedi yüz metre ısınmaktadır. | *Most of* ısıya değil okyanuslara bağlanmış. | *Most of* belongs to the heat, not the oceans.
+e *Most of the heat that …* özne; *is stored* = depolanmaktadır.
+n *Most of the heat that …* is the subject of *is stored*.
+? mcq | The samples should be kept below zero so that the proteins in them do not break down.
+* Numuneler, içlerindeki proteinlerin parçalanmaması için sıfırın altında tutulmalıdır.
+- Numuneler sıfırın altında tutulursa içlerindeki proteinler parçalanır. | Amaç, tersine bir sonuca dönmüş. | The purpose has become the opposite result.
+- Numuneler sıfırın altında tutulduğu için içlerindeki proteinler parçalanmamıştır. | Öneri, olmuş bir olaya dönmüş. | Advice has become a past event.
+- Numunelerdeki proteinler parçalandığında sıcaklık sıfırın altına düşürülmelidir. | Zaman sırası değişmiş. | The order of events has changed.
+- Numuneler, içlerindeki proteinler parçalanana kadar sıfırın altında tutulmalıdır. | *so that … not* “-ene kadar” değil. | *so that … not* isn't “until”.
+e *so that … do not* = -maması için; *should be kept* = tutulmalıdır.
+n *so that … do not* gives a negative purpose.
+? mcq | Contrary to what was once believed, atoms are not the smallest particles of matter.
+* Bir zamanlar inanılanın aksine, atomlar maddenin en küçük parçacıkları değildir.
+- Bir zamanlar inanıldığı gibi, atomlar maddenin en küçük parçacıkları değildir. | *Contrary to* “gibi” olmuş. | *Contrary to* has become “as”.
+- Atomların maddenin en küçük parçacıkları olduğuna hâlâ inanılmaktadır. | *once* geçmişte kalmış inanç. | *once* shows that the belief is past.
+- Bir zamanlar atomların maddenin en küçük parçacıkları olmadığına inanılıyordu. | Eski inanç tersine çevrilmiş. | The old belief has been reversed.
+- Maddenin en küçük parçacıklarının atomlar olduğu bir zamanlar kanıtlanmıştı. | *believed* “kanıtlanmıştı” olmuş. | *believed* has become “proved”.
+e *Contrary to what was once believed* = bir zamanlar inanılanın aksine.
+n *Contrary to what was once believed* sets the old belief against the fact.
+? mcq | Depreme dayanıklı bir bina, sarsıntıya karşı koymaktan çok onunla birlikte hareket edecek biçimde tasarlanır.
+* An earthquake-resistant building is designed to move with the shaking rather than to resist it.
+- An earthquake-resistant building is designed to resist the shaking rather than to move with it. | İki öge yer değiştirmiş. | The two parts have been swapped.
+- An earthquake-resistant building is designed both to resist the shaking and to move with it. | “-den çok” ikisini eşit tutmaz. | “-den çok” means *rather than*, not *both*.
+- Buildings that move with the shaking are not regarded as earthquake-resistant. | Anlam tersine dönmüş. | The meaning has been reversed.
+- An earthquake-resistant building will move only if the shaking is very strong. | Koşul uydurulmuş. | An invented condition has been added.
+e “A'dan çok B” = *B rather than A*.
+n “A'dan çok B” = *B rather than A*.
+? mcq | Deney sonuçları, kuramın öngördüğü değerlerle birebir örtüşmemektedir.
+* The results of the experiment do not match exactly the values predicted by the theory.
+- The results of the experiment do not match the values predicted by the theory at all. | “birebir değil” ile “hiç” aynı değil. | *Not exactly* isn't *not at all*.
+- The results of the experiment match exactly the values predicted by the theory. | Olumsuzluk düşmüş. | The negative has been lost.
+- The values predicted by the theory were changed to match the results. | Değiştirme uydurulmuş. | The change is invented.
+- The theory did not predict that the experiment would give any results. | Öngörülen değerler var. | There are predicted values.
+e “birebir” = *exactly*; olumsuzluk yalnız tam örtüşmeyi reddediyor.
+n The negative applies only to *exactly*.
+? mcq | Rüzgâr türbinlerinin kuşlar için oluşturduğu tehlike, yerleri dikkatle seçilerek önemli ölçüde azaltılabilir.
+* The danger that wind turbines pose to birds can be reduced considerably by choosing their locations carefully.
+- The danger that wind turbines pose to birds has been reduced considerably by choosing their locations carefully. | “azaltılabilir” olasılık; “azaltıldı” değil. | “azaltılabilir” is a possibility, not a result.
+- The danger that wind turbines pose to birds can be removed completely by choosing their locations carefully. | “önemli ölçüde” ile “tamamen” farklı. | *Considerably* isn't *completely*.
+- Birds can reduce the danger posed by wind turbines by choosing their routes carefully. | Seçen kuşlar değil. | It isn't the birds that choose.
+- Wind turbines should be placed carefully because birds pose a danger to them. | Tehlikenin yönü tersine dönmüş. | The danger now goes the wrong way.
+e “-ilebilir” = *can be*; “önemli ölçüde” = *considerably*; “seçilerek” = *by choosing*.
+n *can be*, *considerably* and *by choosing* all match the Turkish.
+
+@@ yokdil-ceviri_fen-02 | YOKDIL | ceviri | B2 | fen | 2026-YÖKDİL/2
+? mcq | Although the reaction is harmless in small amounts, it can become dangerous when carried out on an industrial scale.
+* Tepkime küçük miktarlarda zararsız olsa da sanayi ölçeğinde yapıldığında tehlikeli hâle gelebilir.
+- Tepkime küçük miktarlarda zararsız olduğu için sanayi ölçeğinde güvenle yapılabilir. | Karşıtlık nedene, tehlike güvene dönmüş. | The contrast has become a reason, and danger safety.
+- Tepkime sanayi ölçeğinde yapıldığında küçük miktarlar bile tehlikeli hâle gelir. | *can* düşmüş, “küçük miktarlar” yanlış yere bağlanmış. | *can* is missing, and “small amounts” is in the wrong place.
+- Tepkime küçük miktarlarda da sanayi ölçeğinde de tehlikeli hâle gelebilir. | *harmless in small amounts* yok sayılmış. | *harmless in small amounts* has been ignored.
+- Tepkime yalnızca sanayi ölçeğinde yapıldığında zararsız olabilir. | Anlam tersine dönmüş. | The meaning has been reversed.
+e *Although … harmless …, it can become dangerous when …*: karşıtlık + olasılık + koşul.
+n Keep the contrast, the possibility (*can*) and the condition (*when*).
+? mcq | It was a mistake in a laboratory, not years of planning, that led to the discovery of the first synthetic dye.
+* İlk yapay boyanın bulunmasını sağlayan, yıllar süren bir planlama değil, laboratuvardaki bir hataydı.
+- İlk yapay boya, yıllar süren planlamaya karşın laboratuvardaki bir hata yüzünden bulunamadı. | Boya bulunmuş; hata engel değil neden. | The dye was discovered; the mistake was the cause.
+- İlk yapay boyayı bulmak için laboratuvarda yıllarca hata yapıldı. | *not years of planning* yanlış anlaşılmış. | *not years of planning* has been misread.
+- İlk yapay boyanın bulunması, laboratuvardaki yıllar süren planlamanın sonucuydu. | Asıl neden yok sayılmış. | The real cause has been ignored.
+- Laboratuvardaki hatalar, yapay boyalar bulunduktan sonra yıllarca sürdü. | Zaman ve ilişki uydurulmuş. | The time and the relation are invented.
+e *It was X, not Y, that led to Z* = Z'yi sağlayan Y değil X'ti.
+n The cleft sentence stresses the mistake as the cause.
+? mcq | By the time the signal reaches the Earth, it will have been travelling for more than four years.
+* Sinyal Dünya'ya ulaştığında dört yıldan uzun süredir yol alıyor olacak.
+- Sinyal Dünya'ya ulaştıktan sonra dört yıldan uzun süre yol almaya devam edecek. | Süre ulaşmadan önceye ait. | The four years come before the arrival.
+- Sinyal Dünya'ya dört yıldan uzun süre önce ulaşmıştı. | Gelecek geçmişe dönmüş. | The future has become the past.
+- Sinyalin Dünya'ya ulaşması için en çok dört yıl gerekiyor. | *more than* “en çok” olmuş. | *more than* has become “at most”.
+- Sinyal Dünya'ya ulaşmak için dört yıldan uzun süredir yol alıyor. | Bu şu anı anlatır; metin ulaşma anını. | This describes now, not the moment of arrival.
+e *By the time …, will have been travelling for* = ulaştığında … süredir yol alıyor olacak.
+n The future perfect continuous measures the time up to the arrival.
+? mcq | Kutup bölgelerindeki buz örtüsünün incelmesi, yalnızca o bölgeleri değil bütün gezegeni etkilemektedir.
+* The thinning of the ice cover in the polar regions affects not only those regions but the whole planet.
+- The thinning of the ice cover affects only the polar regions, not the whole planet. | “yalnızca … değil” kapsamı genişletir. | The Turkish widens the scope; this narrows it.
+- The whole planet is responsible for the thinning of the ice cover in the polar regions. | Etkileyen ile etkilenen değişmiş. | Cause and effect have been swapped.
+- The thinning of the ice cover in the polar regions may affect the whole planet one day. | Etki şu an sürüyor. | The effect is present, not a future possibility.
+- Not only the ice cover but the whole planet is affected by the polar regions. | *not only* yanlış ögeye bağlanmış. | *Not only* is attached to the wrong part.
+e “yalnızca A'yı değil B'yi” = *not only A but B*.
+n “yalnızca A'yı değil B'yi” = *not only A but B*.
+? mcq | Yeni alaşım hem çelikten hafif hem de ondan daha dayanıklı olduğu için uçak yapımında kullanılabilir.
+* Since the new alloy is both lighter and stronger than steel, it can be used in building aircraft.
+- Although the new alloy is lighter than steel, it is not strong enough for building aircraft. | Neden karşıtlığa dönmüş, dayanıklılık yok olmuş. | The reason has become a contrast, and the strength is denied.
+- The new alloy must be used in building aircraft because steel is neither light nor strong. | Çelik hakkında böyle bir yargı yok; *must* da fazla güçlü. | The Turkish doesn't judge steel like this, and *must* is too strong.
+- If the new alloy were lighter and stronger than steel, it could be used in building aircraft. | Gerçek bir durum varsayıma çevrilmiş. | A fact has become an unreal condition.
+- Since the new alloy is as light and as strong as steel, it can be used in building aircraft. | Üstünlük eşitliğe dönmüş. | “Lighter and stronger” has become “as light and strong as”.
+e “hem … hem de … olduğu için” = *Since … both … and …*; karşılaştırma *-er than*.
+n *Since … both lighter and stronger than …*
+? mcq | Veriler dikkatle incelenmeden bu sonuca varılmamalıydı.
+* This conclusion should not have been reached without examining the data carefully.
+- This conclusion could not be reached without examining the data carefully. | “varılamazdı” değil “varılmamalıydı”. | It's criticism, not impossibility.
+- The data should not have been examined before reaching this conclusion. | Olumsuzluk yanlış fiile geçmiş. | The negative has moved to the wrong verb.
+- This conclusion was not reached because the data had been examined carefully. | Gerçekte sonuca varılmış. | In fact the conclusion was reached.
+- This conclusion must not be reached until the data have been examined carefully. | Geçmişe dönük eleştiri kurala çevrilmiş. | Criticism of the past has become a rule.
+e “-mamalıydı” = *should not have + V3*: yapıldı ama yanlıştı.
+n *should not have been reached*: it was, and that was wrong.
+
+@@ yokdil-paragraf_fen-01 | YOKDIL | paragraf | B2 | fen | 2026-YÖKDİL/2
+? mcq yapi | Which sentence completes the paragraph?
+p Lightning always comes before thunder, although both are produced at the same moment. ---- Light reaches us almost at once, whereas sound needs about three seconds for every kilometre. By counting the seconds between the two, we can therefore estimate how far away a storm is.
+* The reason is that they travel at very different speeds.
+- Lightning is most common in the afternoons of summer. | Yaz öğleden sonraları, hız farkını açıklamaz. | The time of day doesn't explain the delay.
+- Thunder is caused by the sudden expansion of hot air. | Doğru ama gecikmeyi açıklamıyor. | True, but it doesn't explain the delay.
+- Many people, however, are more afraid of thunder. | Korku konu değil. | Fear isn't the topic.
+- Tall buildings are protected by metal rods. | Korunma konu değil. | Protection isn't the topic.
+k Light reaches us almost at once, whereas sound needs about three seconds
+e İlk cümledeki çelişkinin nedeni, sonraki cümlede verilen iki hız.
+n The next sentence gives the two speeds, so the gap must announce that reason.
+? mcq yapi | Which sentence completes the paragraph?
+p The surface of a lotus leaf is always clean, even in a muddy pond. Under the microscope it turns out to be covered with tiny bumps of wax. ---- As the drops roll away, they pick up the dirt. Manufacturers have copied this structure in paints that wash themselves in the rain.
+* Water cannot spread over them and forms round drops instead.
+- The leaves can grow to a width of more than half a metre. | *the drops* boşta kalır. | *the drops* would refer to nothing.
+- The plant has been regarded as holy in many cultures. | Yapının işleyişini açıklamıyor. | This doesn't explain how the surface works.
+- Such bumps can also be found on the wings of some insects. | Sonraki cümle lotus yaprağındaki damlaları anlatıyor. | The next sentence is about the drops on the leaf.
+- Mud contains many of the minerals that the plant needs. | Kirin nasıl gittiğine hazırlamıyor. | This doesn't lead to the drops rolling away.
+k As the drops roll away, they pick up the dirt.
+e *the drops*: damlalardan ilk kez boşlukta söz edilmeli.
+n *the drops* must be introduced in the missing sentence.
+? mcq yapi | Which sentence completes the paragraph?
+p Counting the animals in a large forest seems impossible, yet biologists have a simple trick. They catch a number of animals, mark them and let them go. ---- If one animal in ten carries a mark, the whole population must be about ten times as large as the number marked.
+* Some time later, they catch a second group and look for the marks.
+- The marks are chosen so that they do not disturb the animals. | Hesabın ikinci adımı eksik kalır. | The second step of the method would be missing.
+- Large animals are usually counted from the air. | Başka bir yönteme atlıyor. | This jumps to another method.
+- Catching the animals, however, is not always easy. | Oranın nereden geldiğini açıklamaz. | It doesn't explain where the proportion comes from.
+- The number of animals in most forests is falling. | Yöntemle ilgili değil. | It isn't about the method.
+k If one animal in ten carries a mark
+e “Onda biri işaretliyse” demek için ikinci bir yakalama gerekir.
+n *one animal in ten carries a mark* needs a second catch.
+? mcq yapi | Which sentence completes the paragraph?
+p Electric cars are often described as cars without emissions. ---- Making the battery alone releases a considerable amount of carbon dioxide, and the electricity may come from a coal-fired power station. Even so, most studies conclude that over its whole life an electric car does less harm to the climate than a petrol car.
+* This is true only as long as we look at the car itself.
+- For this reason they are becoming more popular every year. | Sonraki cümleler bir itiraz sunuyor. | The next sentences raise an objection.
+- Their engines are much quieter than those of petrol cars. | Ses konu değil. | Noise isn't the topic.
+- They were already on sale at the end of the nineteenth century. | Tarih konu değil. | History isn't the topic.
+- Petrol, by contrast, has become more and more expensive. | Fiyat konu değil. | Price isn't the topic.
+k Making the battery alone releases a considerable amount of carbon dioxide
+e İddia → sınırlama (*only as long as*) → pil ve elektrik üretimi.
+n The claim is limited: the battery and the power station also count.
+? mcq yapi | Which sentence completes the paragraph?
+p Ordinary concrete cracks sooner or later, and water that enters the cracks destroys the steel inside. Microbiologists in the Netherlands have therefore mixed the spores of a harmless bacterium into the concrete. ---- When a crack opens and water comes in, they wake up, feed and produce limestone, which closes the gap.
+* As long as the concrete is dry, the spores simply sleep.
+- Steel is also used in the construction of ships. | Çeliğin öteki kullanımı konu değil. | Other uses of steel aren't the topic.
+- Bacteria are among the oldest living things on the Earth. | Yaşları işleyişi açıklamaz. | Their age doesn't explain how this works.
+- Limestone has been used for building since ancient times. | Kireçtaşına sonraki cümlede geçiliyor. | Limestone only appears in the next sentence.
+- Repairing bridges costs a great deal of money every year. | *they wake up* boşta kalır. | *they wake up* would refer to nothing.
+k they wake up, feed and produce limestone
+e *wake up* öncesinde uyku olmalı: kuru betonda sporlar uyur.
+n *wake up* tells you that something was asleep before.
+
+@@ yokdil-akis_fen-01 | YOKDIL | akis | B2 | fen | 2026-YÖKDİL/2
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) Seeds can wait for a very long time before they begin to grow. (II) In the 1960s, archaeologists in Israel found date stones that were about two thousand years old. (III) Dates are rich in sugar and have been eaten in the Middle East since ancient times. (IV) In 2005 one of the stones was planted, more out of curiosity than hope. (V) A few weeks later a green shoot appeared, and the tree that grew from it was named Methuselah.
+- I | Ana düşünce. | It gives the main idea.
+- II | Örneği başlatıyor. | It begins the example.
+* III
+- IV | *one of the stones* II'ye bağlı. | *one of the stones* refers back to II.
+- V | Öyküyü tamamlıyor. | It completes the story.
+e Konu tohumların bekleme süresi; hurmanın besin değeri değil.
+n The paragraph is about how long seeds can wait, not about dates as food.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) Ships carry thousands of tons of seawater in their tanks to keep themselves steady. (II) When this water is pumped out in a distant harbour, the creatures living in it are released as well. (III) Some of them multiply quickly because they have no natural enemies there. (IV) International rules now require ships to clean the water before they let it go. (V) The largest container ships are about four hundred metres long.
+- I | Konuyu veriyor. | It introduces the topic.
+- II | *this water* I'e bağlı. | *this water* depends on I.
+- III | *Some of them* II'deki canlılar. | *them* are the creatures in II.
+- IV | Sorunun çözümü. | It gives the solution.
+* V
+e Konu gemilerin taşıdığı su ve canlılar; geminin boyu değil.
+n The paragraph is about the water and its creatures, not the size of ships.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) The feet of a gecko are covered with millions of tiny hairs. (II) Geckos lay two eggs at a time, usually under the bark of a tree. (III) Each hair divides into hundreds of even finer tips, which come extremely close to the wall. (IV) At that distance, the weak forces between molecules become strong enough to hold the animal. (V) Engineers have used the same principle to make a tape that sticks without glue.
+- I | Konuyu veriyor. | It introduces the topic.
+* II
+- III | *Each hair* I'e bağlı. | *Each hair* depends on I.
+- IV | *At that distance* III'e bağlı. | *At that distance* depends on III.
+- V | İlkenin kullanımı. | It shows a use of the principle.
+e Paragraf tutunmayı açıklıyor; üreme başka bir konu.
+n The paragraph explains how geckos stick to walls, not how they breed.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) The far side of the Moon is never visible from the Earth. (II) This is because the Moon turns on its axis in exactly the same time as it takes to travel round our planet. (III) People saw the hidden side for the first time in 1959, when a Soviet probe sent back photographs. (IV) The word “month” is related to the word “moon” in many languages. (V) To everyone's surprise, it looked quite different, with many craters but hardly any of the dark plains.
+- I | Konuyu veriyor. | It introduces the topic.
+- II | *This* I'i açıklıyor. | *This* explains I.
+- III | Görülmesinin öyküsü. | It tells how the side was first seen.
+* IV
+- V | *it* III'teki gizli yüz. | *it* is the hidden side in III.
+e Konu Ay'ın arka yüzü; kelime kökeni değil.
+n The paragraph is about the far side of the Moon, not the history of a word.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) Most of the ocean floor has never been mapped in detail. (II) Whales can communicate over distances of several hundred kilometres. (III) Radar, which has given us excellent maps of Mars and Venus, cannot pass through seawater. (IV) Ships therefore have to measure the depth with sound, line by line. (V) At the present speed, the work would take one ship several hundred years.
+- I | Konuyu veriyor. | It introduces the topic.
+* II
+- III | Nedenini açıklıyor. | It explains the reason.
+- IV | *therefore* III'ün sonucu. | *therefore* gives the result of III.
+- V | *the work* IV'teki ölçüm. | *the work* is the measuring in IV.
+e Konu deniz tabanının haritası; balinaların sesi yalnız “deniz” ortaklığı.
+n The paragraph is about mapping the ocean floor; whales only share the setting.
+
+@@ yokdil-okuma_fen-01 | YOKDIL | okuma | B2 | fen | 2026-YÖKDİL/2
+P Tardigrades, or water bears, are less than a millimetre long and live almost everywhere: in moss, in hot springs, under polar ice. Their fame rests on what they do when conditions become impossible. If their pond dries up, they pull in their eight legs, lose nearly all the water in their bodies and turn into a tiny barrel in which life processes practically stop. In this state they can survive for years. In September 2007 a European satellite carried some of these barrels into orbit, where they were exposed for ten days to the vacuum of space and, in some cases, to the full radiation of the Sun. Back on Earth they were given water. Most of those that had faced only the vacuum woke up and laid eggs that developed normally. Of those that had also been exposed to all the Sun's radiation, only a few survived. Even so, no other animal had ever come through such an experience. How they repair the damage is what interests researchers, since the answer might one day help to preserve vaccines or human tissue without refrigeration.
+W moss=yosun; springs=kaynaklar; rests on=dayanır; barrel=fıçı; orbit=yörünge; exposed=maruz bırakılmış; vacuum=boşluk; radiation=ışınım; tissue=doku; refrigeration=soğutma
+% European Space Agency: Tiny animals survive exposure to space (2008) | https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space
+? mcq ayrinti | What happens when a tardigrade's pond dries up?
+* Its body almost completely stops working.
+- It moves to a wetter place. | Kaçmıyor, fıçı biçimini alıyor. | It doesn't move away; it turns into a barrel.
+- It lays its eggs and dies. | Yumurtalar deneyin sonunda geçiyor. | The eggs belong to the end of the experiment.
+- It grows additional legs. | Bacaklarını içeri çekiyor. | It pulls in its legs.
+- It drinks the water that is left. | Suyunu kaybediyor. | It loses its water.
+k in which life processes practically stop
+e *practically stop* = neredeyse durur.
+n *practically stop* = almost completely stop.
+? mcq karsilastirma | According to the passage, the animals that were exposed to all the Sun's radiation
+* were less likely to survive than the others
+- survived as well as those exposed only to the vacuum | *only a few survived* deniyor. | The passage says *only a few survived*.
+- were all killed within the first ten days | Birkaçı hayatta kalmış. | A few of them survived.
+- laid more eggs than the animals on Earth | Yumurta sayısı karşılaştırılmıyor. | The number of eggs isn't compared.
+- had not been dried before the journey | Hepsi fıçı biçimindeydi. | They all travelled as barrels.
+k only a few survived
+e Yalnız boşluğa maruz kalanların *çoğu*, ışınıma da maruz kalanların *birkaçı* hayatta kalmış.
+n *Most* of the vacuum group survived, but *only a few* of the radiation group.
+? mcq amac | Why are researchers interested in how tardigrades repair themselves?
+* The method might be useful in medicine.
+- They want to send the animals to other planets. | Böyle bir plan geçmiyor. | No such plan is mentioned.
+- They hope to stop the animals from spreading. | Yayılma sorun değil. | Their spread isn't a problem.
+- They need a new way of producing fresh water. | Su üretimi konu değil. | Producing water isn't mentioned.
+- They want to make refrigerators more efficient. | Amaç soğutmaya gerek kalmaması. | The aim is to do *without* refrigeration.
+k might one day help to preserve vaccines or human tissue without refrigeration
+e Aşıları ve dokuyu soğutmadan saklamak: tıpta kullanım.
+n Vaccines and human tissue are medical uses.
+
+@@ yokdil-okuma_fen-02 | YOKDIL | okuma | B2 | fen | 2026-YÖKDİL/2
+P For 130 years the kilogram was an object. A small cylinder of platinum and iridium, kept under three glass covers in a vault near Paris, weighed one kilogram not because anyone had measured it but because it had been declared to do so. Copies were sent to other countries. When the copies were compared with the original, however, a disturbing fact came to light: over a century their masses had drifted apart by about fifty micrograms, roughly the weight of an eyelash. Nobody could say whether the copies had become heavier or the original lighter, and, strictly speaking, the second possibility was absurd, since the cylinder was the kilogram by definition. If it had lost weight, then everything else in the universe had become heavier. On 20 May 2019 the problem was solved by retiring the object. The kilogram is now defined by the Planck constant, a number of nature that is the same everywhere and does not need to be locked up. Nothing changed in the shops. That was precisely the point.
+W cylinder=silindir; platinum=platin; iridium=iridyum; vault=kasa odası; declared=ilan edilmiş; masses=kütleler; drifted apart=birbirinden uzaklaşmış; eyelash=kirpik; strictly speaking=tam olarak söylenirse; absurd=saçma; retiring=emekliye ayırmak; constant=değişmez, sabit
+% NIST: Historic Vote Ties Kilogram and Other Units to Natural Constants (2018) | https://www.nist.gov/news-events/news/2018/11/historic-vote-ties-kilogram-and-other-units-natural-constants
+? mcq neden-sonuc | Before 2019 the cylinder in Paris weighed exactly one kilogram because
+* it had been chosen as the definition
+- it had been measured with the best instruments | *not because anyone had measured it* deniyor. | The passage says *not because anyone had measured it*.
+- it was made of the heaviest known metals | Malzemesi neden olarak verilmiyor. | The material isn't given as the reason.
+- its copies all had the same mass | Kopyaların kütlesi zamanla farklılaşmış. | The copies had drifted apart.
+- it had never been taken out of its glass covers | Karşılaştırma için çıkarılmış olmalı; neden de bu değil. | That isn't the reason, and it was compared with copies.
+k because it had been declared to do so
+e Tanım gereği: “bir kilogramdır” diye ilan edilmiş.
+n It was one kilogram by definition.
+? mcq esanlam | “If it had lost weight, then everything else in the universe had become heavier.” The writer says this in order to
+* show how strange the old definition was
+- describe a discovery made in Paris | Evrenin ağırlaştığı keşfedilmedi. | Nobody discovered that the universe had become heavier.
+- explain why the copies had become dirty | Kirlenmeden söz edilmiyor. | Dirt isn't mentioned.
+- warn readers about a danger to the Earth | Tehlike uyarısı yok. | It isn't a warning.
+- prove that the original had not changed | Değişip değişmediği bilinmiyor. | Nobody could say whether it had changed.
+k the second possibility was absurd, since the cylinder was the kilogram by definition
+e Ölçü ile nesne aynıysa saçma sonuç çıkar; eski tanımın kusuru bu.
+n If the object *is* the unit, absurd conclusions follow.
+? mcq cikarim | “That was precisely the point.” What was the point?
+* to improve the definition without disturbing daily life
+- to make goods in the shops cheaper | Fiyattan söz edilmiyor. | Prices aren't mentioned.
+- to keep the cylinder in a safer place | Silindir artık tanım değil. | The cylinder is no longer needed as a definition.
+- to replace the kilogram with another unit | Birim aynı, tanımı değişti. | The unit is the same; only its definition changed.
+- to show that scientists had been wrong for years | Amaç bu değil. | That wasn't the aim.
+k Nothing changed in the shops.
+e Dükkânda hiçbir şeyin değişmemesi başarının ölçüsü.
+n Success meant that nobody would notice the change.
+
+@@ yokdil-okuma_fen-03 | YOKDIL | okuma | B2 | fen | 2026-YÖKDİL/2
+P When a great whale dies, its body may sink to a depth where hardly anything grows. For the animals that live there, it is as if a year's food had arrived at once, or rather several centuries' worth. Sharks, hagfish and crabs come first and can take months or years to remove the flesh. Next, worms and shellfish settle in the mud around the body, which has been enriched by what the first guests have dropped. The last stage is the strangest. Bacteria inside the bones break down the fat and give off sulphides, and these feed other bacteria, on which mussels and snails can live. No sunlight is involved at any point. This stage may last for decades. Some of the species found on such “whale falls” have been seen nowhere else, among them a worm that has no mouth and dissolves bone with acid. Biologists believe that before the age of whaling there were many more of these islands of life, and that the creatures depending on them may have been able to travel from one to the next.
+W sink=batmak; hagfish=balçık balığı; flesh=et; shellfish=kabuklu deniz canlıları; enriched=zenginleşmiş; sulphides=sülfürler; mussels=midyeler; snails=salyangozlar; dissolves=eritir; acid=asit; whaling=balina avcılığı
+% Natural History Museum: What happens when whales die? | https://www.nhm.ac.uk/discover/what-happens-when-whales-die.html
+? mcq sira | Which animals benefit from the whale first?
+* those that eat its flesh
+- those that live on bacteria | Bunlar son evrede. | They belong to the last stage.
+- those that settle in the mud | İkinci evrede geliyorlar. | They come in the second stage.
+- those that dissolve its bones | Kemikler en sona kalıyor. | The bones come last.
+- those that need sunlight | Hiçbir evrede güneş ışığı yok. | No sunlight is involved.
+k Sharks, hagfish and crabs come first and can take months or years to remove the flesh.
+e *come first … remove the flesh*: önce et yiyenler.
+n *come first … remove the flesh*.
+? mcq ayrinti | What is remarkable about the last stage?
+* It is based on chemicals in the bones instead of light.
+- It is over within a few months. | On yıllarca sürebiliyor. | It may last for decades.
+- It takes place near the surface. | Derinde geçiyor. | It happens at great depth.
+- It involves the largest animals. | Bakteriler, midyeler, salyangozlar. | It involves bacteria, mussels and snails.
+- It cannot be studied by biologists. | Bulunan türlerden söz ediliyor. | Biologists have found species there.
+k Bacteria inside the bones break down the fat and give off sulphides // No sunlight is involved at any point.
+e Besin zinciri ışıkla değil, kemiklerden çıkan sülfürlerle başlıyor.
+n The food chain begins with sulphides from the bones, not with light.
+? mcq cikarim | It can be inferred from the last sentence that whaling
+* may have made life harder for some deep-sea species
+- brought new species of worms to the ocean floor | Tersine, adacıklar azalmış. | On the contrary, there are fewer whale falls.
+- had no effect on animals other than whales | Onlara bağlı canlılar da etkilenmiş olabilir. | Creatures that depend on whales may also have suffered.
+- was carried out mainly at great depths | Avcılık yüzeyde yapılır; metin de bunu demiyor. | The passage doesn't say this.
+- helped sea creatures to travel long distances | Azalan adacıklar yolculuğu zorlaştırır. | Fewer whale falls would make travelling harder.
+k before the age of whaling there were many more of these islands of life
+e Balina azaldı → adacık azaldı → onlara bağlı türler zorlandı.
+n Fewer whales mean fewer whale falls, and so fewer places for these species.

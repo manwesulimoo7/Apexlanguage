@@ -1,0 +1,264 @@
+@@ dl_b1_kurs | B1 | egitim | en-GB | Joining a cookery course | Yemek kursuna kayıt | IELTS | konusma
+S Secretary=f1; Marco=m1
+W runs for=(o kadar) sürer; apron=mutfak önlüğü; included=dahil; flour=un; ring=telefon etmek
+y Kayıt formunu doldur: her boşluğa bir kelime ve/veya bir sayı. | Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.
+D Secretary: Good morning, Riverside Cookery School. How can I help?
+D Marco: Hello. I saw your website, and I'd like to join one of the evening courses.
+D Secretary: Lovely. We've got three this autumn: Italian cooking, vegetarian food and baking.
+D Marco: Well, I'm Italian, so I probably don't need the first one! I was thinking about baking, actually. I've never made bread in my life.
+D Secretary: Then that's the one for you. Can I take your name, please?
+D Marco: Marco Bellini. That's B, E, double L, I, N, I.
+D Secretary: Thank you. And a phone number?
+D Marco: Oh seven double nine, three four six, eight one two.
+D Secretary: Great. Now, the course runs for eight weeks. The first class was going to be on the seventh of October, but they're painting the kitchen that week, so we're starting on the fourteenth.
+D Marco: The fourteenth of October. That's fine. And is it seven o'clock, as it says on the website?
+D Secretary: Ah, no, sorry, that's last year's time. We start at half past six now, because people wanted to get home earlier.
+D Marco: I finish work at six, so I'll just make it. How much is it?
+D Secretary: It's a hundred and sixty pounds, but if you pay before the end of September, it's only a hundred and twenty.
+D Marco: I'll pay today, then! Is there anything I need to bring?
+D Secretary: The flour and everything else is included. Just bring an apron, and a box to take your bread home in.
+D Marco: Perfect. One more thing. My sister might come too, but she can't eat eggs. Is that a problem?
+D Secretary: Not for the bread classes, but two of the eight weeks are about cakes. Ask her to ring us, and we'll see what we can do.
+? fill ayrinti | Course: ____
+= baking
+x italian | İtalyan mutfağı da sayılır ama Marco *I probably don't need the first one* der. | Italian cooking is on the list, but Marco says he doesn't need it.
+k I was thinking about baking, actually.
+e Üç kurs sayılır; seçim *actually* ile gelir. Liste duyunca hemen yazma, kararı bekle.
+n Three courses are listed first. The choice comes later, with *actually*. Wait for the decision.
+? fill sayi-ad | Surname: ____
+= Bellini
+k That's B, E, double L, I, N, I.
+e *Double L* aynı harfin iki kez yazılacağını söyler: B-E-L-L-I-N-I.
+n *Double L* means you write the letter twice: B-E-L-L-I-N-I.
+? fill sayi-ad | Phone: 0799 346 ____
+= 812 / eight one two
+k Oh seven double nine, three four six, eight one two.
+e Telefonda sıfır *oh* diye okunur, *double nine* ise 99'dur.
+n In phone numbers zero is often *oh*, and *double nine* is 99.
+? fill sayi-ad | First class: ____ October
+= 14 / 14th / fourteenth / fourteen
+x 7 | *Was going to be* eski planı anlatır; mutfak boyandığı için ertelendi. | *Was going to be* gives the old plan. The kitchen is being painted that week.
+x 7th | *Was going to be* eski planı anlatır; mutfak boyandığı için ertelendi. | *Was going to be* gives the old plan. The kitchen is being painted that week.
+x seventh | *Was going to be* eski planı anlatır; mutfak boyandığı için ertelendi. | *Was going to be* gives the old plan. The kitchen is being painted that week.
+k they're painting the kitchen that week, so we're starting on the fourteenth
+e *Was going to be … but … so we're starting on …*: önce iptal edilen, sonra geçerli tarih.
+n *Was going to be … but … so we're starting on …*: first the old date, then the real one.
+? fill sayi-ad | Time: ____ p.m.
+= 6.30 / 6:30 / half past six / six thirty / 18.30 / 18:30
+x 7 | Yedi, geçen yılın saatidir. | Seven is last year's time.
+x 7.00 | Yedi, geçen yılın saatidir. | Seven is last year's time.
+x 7:00 | Yedi, geçen yılın saatidir. | Seven is last year's time.
+x 6 | Altı, Marco'nun işten çıkış saatidir. | Six is when Marco finishes work.
+k We start at half past six now
+e Marco siteden okuduğu saati sorar, görevli düzeltir. *Now* yeni bilgiyi işaret eder.
+n Marco asks about the time on the website, and the secretary corrects it. *Now* signals the new information.
+? fill sayi-ad | Price before the end of September: £ ____
+= 120 / a hundred and twenty / one hundred and twenty
+x 160 | 160 sterlin normal fiyattır; eylül sonundan önce ödeyene 120'dir. | £160 is the normal price; it's £120 if you pay early.
+k if you pay before the end of September, it's only a hundred and twenty
+e İki fiyat var. Formda hangi koşulun yazdığına bak: *before the end of September*.
+n There are two prices. Check which condition the form gives: *before the end of September*.
+? fill ayrinti | Bring: a box and an ____
+= apron
+x flour | Un kursa dahildir. | Flour is included.
+k Just bring an apron, and a box to take your bread home in.
+e Boşluktan önceki *an* ipucudur: cevap ünlü sesle başlar. *Flour* dahildir, getirilmez.
+n The word *an* is a clue: the answer starts with a vowel sound. Flour is included.
+? mcq cikarim | What does the secretary say about Marco's sister?
+* She should phone the school.
+- She can't join the course. | Kapı kapatılmaz; yalnız iki haftada sorun olabilir. | The secretary doesn't say no; only two weeks may be a problem.
+- She can join without a problem. | Ekmek haftalarında sorun yok ama iki hafta pasta yapılacak. | It's fine for bread, but two weeks are about cakes.
+k Ask her to ring us, and we'll see what we can do.
+e *We'll see what we can do* ne evet ne hayırdır: önce konuşup çözüm arayacaklar.
+n *We'll see what we can do* is neither yes nor no: they want to talk to her first.
+
+@@ dl_b1_ada | B1 | doga | en-GB | A day on Skellin Island | Skellin Adası'nda bir gün | IELTS | duyuru
+S Ruth=f1
+W warden=ada görevlisi; landing stage=iskele; divides=ikiye ayrılır; hide=kuş gözleme kulübesi; sheepfold=ağıl; seal=fok
+G {"ad":"Skellin Island","o":[["deniz",0,0,100,6,""],["deniz",0,64,100,8,"Sea"],["deniz",0,0,5,72,""],["deniz",95,0,5,72,""],["iskele",47,56,7,12,"Landing stage"],["yol",49,40,3,16,""],["yol",22,36,68,3,""],["yol",22,17,3,22,""],["yol",22,16,20,3,""],["bina",43,41,15,8,""],["bina",42,14,17,8,"Lighthouse"],["deniz",30,24,13,8,"Pond"],["kum",86,28,9,20,""],["bina",72,51,14,8,""],["bina",78,10,13,8,""],["bina",8,23,11,9,""]],"n":[["A",50.5,10],["B",13.5,27.5],["C",49,28],["D",90.5,38],["E",50.5,45],["F",79,55],["G",84.5,14]]}
+O A ; B ; C ; D ; E ; F ; G
+y Haritadaki harfi seç. İki harf fazladır. | Choose the letter on the map. There are two extra letters.
+D Ruth: Good morning, everyone, and welcome to Skellin Island. My name's Ruth, and I'm the warden here. Before you go off and explore, let me tell you where everything is.
+D Ruth: You're standing at the landing stage, in the south of the island. Follow the path north, and the first building you come to is the old schoolhouse. It closed in 1962, and it's now our visitor centre.
+D Ruth: That white house over there on your right is private, by the way. A farmer still lives there.
+D Ruth: Behind the visitor centre the path divides. If you go right, you'll come to Seal Beach, on the east coast. In summer there are often thirty or forty seals there. You can watch them from behind the fence, but please don't go down onto the sand. When people get too close, the mothers leave their babies.
+D Ruth: If you go left, the path takes you north to the lighthouse. About halfway along, you'll see a small pond on your right. The bird hide is on the far side of the pond. It's quiet there, so take your time.
+D Ruth: Opposite the pond, on your left, there's an old stone sheepfold. That's the best place for a picnic, because it's out of the wind.
+D Ruth: The lighthouse itself is open, but I'm afraid the stairs are being repaired, so you can't go up to the top this month. The toilets are in the little hut between the lighthouse and the sea.
+D Ruth: Please keep away from the old boathouse in the north-east. The roof isn't safe.
+D Ruth: There's no shop on the island, so I hope you've all brought water with you. And don't be late for the boat. It leaves at half past three, and there isn't another one until tomorrow!
+? sec ayrinti | Visitor centre
+= 5
+x 6 | Sağdaki beyaz ev özeldir; içinde bir çiftçi yaşar. | The white house on the right is private.
+k the first building you come to is the old schoolhouse
+e İskeleden kuzeye yürüyünce ilk bina eski okuldur; şimdi ziyaretçi merkezi.
+n Walking north from the landing stage, the first building is the old schoolhouse, now the visitor centre.
+? sec ayrinti | Seal Beach
+= 4
+k If you go right, you'll come to Seal Beach, on the east coast.
+e Yol ayrımında sağa. Kuzeye bakarken sağ doğudur; *on the east coast* da bunu doğrular.
+n Go right where the path divides. Facing north, right is east, and Ruth adds *on the east coast*.
+? sec ayrinti | Bird hide
+= 3
+x 2 | Göletin karşısında, yolun solunda ağıl vardır. | On the left of the path, opposite the pond, is the sheepfold.
+k The bird hide is on the far side of the pond.
+e *On the far side* = öteki yakasında; yoldan bakınca göletin arkasında kalan taraf.
+n *On the far side* means on the other side of the pond from the path.
+? sec ayrinti | Picnic area
+= 2
+k Opposite the pond, on your left, there's an old stone sheepfold.
+e Ruth yeri *picnic area* demeden anlatır: *That's the best place for a picnic*.
+n Ruth doesn't say *picnic area*. She says the sheepfold is *the best place for a picnic*.
+? sec ayrinti | Toilets
+= 1
+x 7 | Kuzeydoğudaki eski kayıkhane kapalıdır. | The building in the north-east is the unsafe boathouse.
+k The toilets are in the little hut between the lighthouse and the sea.
+e Deniz fenerinin deniz tarafındaki küçük kulübe.
+n The little hut is on the side of the lighthouse that faces the sea.
+? mcq neden-sonuc | Why can't visitors go onto the sand at Seal Beach?
+* The mothers might leave their babies.
+- The seals might attack people who get close. | Tehlike insanlara değil yavrularadır. | The danger is to the baby seals, not to people.
+- The fence is being repaired. | Onarılan, fenerin merdivenidir. | It is the lighthouse stairs that are being repaired.
+k When people get too close, the mothers leave their babies.
+e Kural bir cümlede, nedeni bir sonrakinde söylenir.
+n The rule comes in one sentence, and the reason comes in the next.
+? mcq ayrinti | What is closed to visitors this month?
+* The top of the lighthouse
+- The visitor centre
+- The lighthouse and its toilets | *The lighthouse itself is open*: yalnız yukarı çıkılmaz. | The lighthouse is open; you just can't go up.
+k the stairs are being repaired, so you can't go up to the top this month
+e *Itself is open, but …*: bina açık, merdivenler onarımda.
+n *The lighthouse itself is open, but …*: only the stairs are closed.
+? fill sayi-ad | The boat leaves at ____ p.m.
+= 3.30 / 3:30 / half past three / three thirty / 15.30 / 15:30
+k It leaves at half past three, and there isn't another one until tomorrow!
+e *There isn't another one until tomorrow*: kaçıran geceyi adada geçirir.
+n If you miss it, there is no other boat until the next day.
+
+@@ dl_b1_komsu | B1 | toplum | en-US | The neighbors upstairs | Üst kattaki komşular | TOEFL | konusma
+S Tess=f1; Jon=m1
+W upstairs=üst kat; hardly=neredeyse hiç; landlord=ev sahibi; note=not; mention=sözünü etmek; complain=şikâyet etmek; carpet=halı
+D Tess: You look tired, Jon. Are you OK?
+D Jon: I hardly slept. The people upstairs were moving furniture around until one in the morning.
+D Tess: Again? That's the third time this month!
+D Jon: I know. I'm thinking of writing them a note and leaving it on their door.
+D Tess: Hmm. I'm not sure that's a good idea. A note can sound much angrier than you mean it to. My roommate did that last year, and the neighbor didn't speak to us for months.
+D Jon: So what should I do? Call the landlord?
+D Tess: Not yet. Have you ever actually met them?
+D Jon: No. They only moved in five weeks ago. I've just seen them on the stairs once or twice.
+D Tess: Then maybe they don't even know you can hear them. These old floors are really thin. Why don't you go up and say hello first?
+D Jon: What, just knock on the door and complain?
+D Tess: No, introduce yourself! Take some cookies. Then you can mention the noise in a friendly way.
+D Jon: I'd feel a bit silly on my own, to be honest.
+D Tess: OK, I'll come with you. How about tomorrow after dinner?
+D Jon: All right. But if it happens again next week, I'm calling the landlord.
+D Tess: That's fair. And tell them carpets are on sale at the store on Main Street!
+? mcq ana-fikir | What are Tess and Jon mainly talking about?
+* How to deal with noisy neighbors
+- How to find a quieter apartment
+- What to buy for new neighbors | Kurabiye yalnızca çözümün bir parçasıdır. | The cookies are only one part of the plan.
+k So what should I do?
+e Konuşmanın tamamı bir soruna çözüm arar: not mu, ev sahibi mi, tanışma mı?
+n The whole conversation looks for a solution: a note, the landlord or a visit.
+? mcq neden-sonuc | Why does Tess think a note is a bad idea?
+* It might seem unfriendly.
+- The neighbors might not read it.
+- It takes too long to write.
+k A note can sound much angrier than you mean it to.
+e *Sound angrier than you mean it to* = niyet ettiğinden daha kızgın gelmek. Kendi başından geçen örneği de verir.
+n A note can seem angrier than the writer intends. Tess gives an example from her own life.
+? mcq cikarim | What does Tess suggest about the neighbors?
+* They may not realize they are noisy.
+- They are making noise on purpose.
+- They want to meet Jon.
+k Then maybe they don't even know you can hear them.
+e *Maybe* tahmin bildirir: ince döşeme yüzünden duyulduklarını bilmiyor olabilirler.
+n *Maybe* shows she is guessing: the floors are thin, so perhaps they don't know.
+? mcq konusan | What does Jon mean when he says, "What, just knock on the door and complain?"
+* He doesn't like the idea.
+- He wants Tess to repeat her words.
+- He is ready to go right now.
+k What, just knock on the door and complain?
+e Soru biçiminde ama bilgi istemez; öneriyi tuhaf bulduğunu gösterir. *What, just …?* şaşkınlık kalıbıdır.
+n It is a question, but he isn't asking for information. *What, just …?* shows he finds the idea strange.
+? mcq ayrinti | What are they going to do tomorrow?
+* Visit the neighbors together
+- Call the landlord | Ev sahibini aramak, sorun sürerse yapılacak iştir. | That is Jon's plan only if the noise continues.
+- Go to the store to buy a carpet | Halı, Tess'in şakasıdır. | The carpet is Tess's joke at the end.
+k OK, I'll come with you. How about tomorrow after dinner?
+e *How about …?* öneri, *All right* kabuldür.
+n *How about …?* is the suggestion, and *All right* accepts it.
+? mcq konusan | Why does Tess mention the carpets?
+* As a joke about the noise
+- To help Jon save some money
+- To change the subject | Konu değişmez: halı sesi azaltır. | It's the same subject: a carpet makes a floor quieter.
+k And tell them carpets are on sale at the store on Main Street!
+e Halı ayak sesini azaltır; Tess ciddi bir alışveriş önerisi yapmıyor, gülümsetiyor.
+n A carpet makes footsteps quieter. She isn't giving shopping advice; she is making Jon smile.
+
+@@ dl_b1_yil | B1 | toplum | en-GB | A year without new clothes | Yeni giysi almadan bir yıl | IELTS | radyo
+S Host=m2; Priya=f1
+W guest=konuk; repair shop=tamirci dükkânı; bottom=(ayakkabıda) taban; frightens=korkutur; tried on=üstünde denedi
+D Host: My guest today is Priya Nair, who decided on the first of January last year not to buy any new clothes for twelve months. Priya, welcome. What gave you the idea?
+D Priya: Well, I was moving house, and I had eleven boxes of clothes. Eleven! And I still said, "I've got nothing to wear" almost every morning.
+D Host: So was it about saving money?
+D Priya: People always ask me that. I did save quite a lot, but honestly, I was just tired of choosing. Too many clothes make mornings harder, not easier.
+D Host: What was the most difficult part?
+D Priya: Not the clothes themselves, funnily enough. It was Saturdays. My friends and I always used to go shopping on Saturdays, so I had to find something else to do.
+D Host: And did you?
+D Priya: Yes. In the end two of them started coming swimming with me instead. We still go every week.
+D Host: Did you ever break your own rule?
+D Priya: Once. In October the bottom came off my only pair of work shoes, and the man in the repair shop just laughed at them. So I bought a new pair. I don't feel bad about it.
+D Host: And what happened on the first of January this year? Did you run to the shops?
+D Priya: I did go in! I tried on a jacket, looked at the price, and came out with nothing. I just didn't want it enough.
+D Host: So what would you say to a listener who wants to try this?
+D Priya: Don't start with a year. A year sounds good, but it frightens people. Try one month, and put the clothes you never wear in a box. If you don't open the box, you know what to do with it.
+? mcq neden-sonuc | What was Priya's main reason for starting?
+* She was tired of deciding what to wear.
+- She wanted to save money. | Para biriktirdiğini kabul eder ama asıl neden *honestly, I was just …* ile gelir. | She did save money, but *honestly* introduces the real reason.
+- She didn't have space in her new house.
+k honestly, I was just tired of choosing
+e *I did … , but honestly …*: önce beklenen cevabı kabul eder, sonra gerçek nedeni söyler.
+n *I did save quite a lot, but honestly …*: she accepts the expected answer, then gives the real one.
+? mcq ayrinti | What did Priya find most difficult?
+* Finding something new to do on Saturdays
+- Wearing the same few clothes day after day | *Not the clothes themselves* diyerek bunu eler. | She rules this out: *not the clothes themselves*.
+- Telling her friends about her plan
+k My friends and I always used to go shopping on Saturdays, so I had to find something else to do.
+e *Used to* eskiden süren alışkanlığı anlatır; alışkanlık bitince boşluk doğar.
+n *Used to* describes an old habit. When it stopped, she had an empty Saturday.
+? mcq ayrinti | What did Priya buy during the year?
+* Shoes for work
+- A jacket | Ceketi yıl bittikten sonra denedi ve almadı. | She tried on a jacket after the year ended, but didn't buy it.
+- Clothes for swimming
+k So I bought a new pair.
+e Ayakkabının altı çıkmış, tamirci de onaramamıştı.
+n The bottom had come off her work shoes, and they couldn't be repaired.
+? mcq cikarim | Why did the man in the repair shop laugh?
+* The shoes were in very bad condition.
+- He thought that her plan was a silly idea.
+- The shoes were very cheap.
+k the man in the repair shop just laughed at them
+e *Laughed at **them***: gülünen Priya değil, ayakkabılardır; onarılamayacak hâldedirler.
+n He laughed at *them*, the shoes. They were too bad to repair.
+? mcq ayrinti | What did she do on the first of January this year?
+* She went to a shop but bought nothing.
+- She bought a jacket.
+- She went swimming with her friends.
+k I tried on a jacket, looked at the price, and came out with nothing.
+e *Came out with nothing* = eli boş çıktı.
+n *Came out with nothing* means she left the shop without buying anything.
+? mcq tutum | What does Priya think about trying it for a whole year?
+* It's too much for a beginner.
+- It's the only way that works.
+- It's a waste of time.
+k A year sounds good, but it frightens people. Try one month
+e Bir yılı kötülemez; yeni başlayan için fazla bulur ve bir ay önerir.
+n She doesn't say a year is bad. She thinks it frightens people and suggests a month.
+? mcq kelime-baglam | "You know what to do with it." What does Priya mean?
+* You can give those clothes away.
+- You should open the box and check. | Kutuyu hiç açmadıysan içindekilere ihtiyacın yok demektir. | If you never opened the box, you don't need what is in it.
+- You need a bigger box.
+k If you don't open the box, you know what to do with it.
+e Söylenmeyen kısmı dinleyen tamamlar: bir ay aramadığın giysiyi elden çıkarabilirsin.
+n She leaves the last step to the listener: if you didn't need the clothes for a month, you can let them go.

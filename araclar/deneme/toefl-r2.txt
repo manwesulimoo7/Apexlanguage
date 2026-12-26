@@ -1,0 +1,266 @@
+@ toefl-r2 | TOEFL | t-reading | TOEFL Reading 2 | 1800 | bicim=TOEFL iBT 2026
+## Words | Complete the Words
+#G harf | Fill in the missing letters in the paragraph. | Paragraftaki eksik harfleri tamamlayın. | Tides
+. In most parts of the world, the sea rises and falls twice a day. These movements are caused mainly by the Moon, whose gravity pulls the water on the side of the Earth that faces it. The Sun also has an effect, but it is weaker because the Sun is so much farther away. When the two pull in the same direction, the tides are unusually high. Sailors have used this knowledge for centuries to choose the best time to leave a harbor, and today engineers use the moving water to produce electricity.
+h movements | hareketler | acts of moving
+h caused | neden olunan (are caused: neden olunur) | made to happen
+h by | tarafından | shows who or what does something
+h whose | ki onun (iyelik bildiren ilgi zamiri) | belonging to which
+h pulls | çeker | moves something towards itself
+h water | su | the liquid in seas and rivers
+h the | belirli tanımlık | definite article
+h of | -ın, -in | belonging to
+h that | ki o, -en, -an | which
+h it | onu | the Moon
+#G harf | Fill in the missing letters in the paragraph. | Paragraftaki eksik harfleri tamamlayın. | Monarch butterflies
+. Every fall, millions of monarch butterflies leave Canada and the northern United States. They fly as far as four thousand kilometers to a small area of forest in the mountains of central Mexico. There they rest on the trees in such numbers that the branches sometimes bend. What puzzles scientists is that no butterfly makes the whole trip twice. The insects that reach Canada again the next summer are the grandchildren or great-grandchildren of those that left, yet they find the way without ever having seen it.
+h fly | uçar | move through the air
+h far | uzak (as far as: -e kadar) | at a great distance
+h four | dört | the number 4
+h kilometers | kilometre | units of a thousand meters
+h small | küçük | not large
+h of | -ın, -in | belonging to, containing
+h in | içinde, -de | inside a place
+h mountains | dağlar | very high hills
+h central | orta, merkezî | in the middle
+h there | orada | in that place
+#G harf | Fill in the missing letters in the paragraph. | Paragraftaki eksik harfleri tamamlayın. | The first alphabet
+. Most of the world's alphabets can be traced back to a single place and time. Around four thousand years ago, workers in Egypt who spoke a Semitic language began to use simplified Egyptian pictures to write down the sounds of their own words. The picture of an ox, for example, came to stand for the first sound of the word for that animal. As the signs were copied by one people after another, the head of the ox was slowly turned upside down, and it can still be seen in our letter A.
+h four | dört | the number 4
+h years | yıllar | periods of twelve months
+h workers | işçiler | people who work
+h who | -en, -an (kişi) | used for people
+h language | dil | a system of words
+h to | -mek, -mak (began to use) | used before a verb
+h simplified | basitleştirilmiş | made simpler
+h pictures | resimler | drawings
+h write | yazmak | put words on a surface
+h the | belirli tanımlık | definite article
+## Notice | Read a notice. | kisa
+. Laundry Room Changes in Whitman Hall
+. Starting Monday, February 3, the washing machines and dryers in Whitman Hall will no longer accept coins. Please download the CleanUp app, create an account, and add money to it before you go downstairs, as there is no phone signal in the basement. A wash costs $1.75. Drying is free until the end of the month.
+. Clothes that are left in a machine for more than thirty minutes after it has stopped may be moved to the blue table by the next person. The building staff are not responsible for lost items.
+#G mcq | Read a notice. | Metni okuyup soruları cevaplayın.
+? Why are residents told to add money to the app before they go downstairs?
+* Their phones will not work there.
+- The price will go up at the end of the month. | Ay sonunda biten şey ücretsiz kurutma; ön ödeme uyarısının nedeni bu değil. | What ends with the month is free drying; this is not the reason for the advice.
+- The machines accept coins only on Mondays. | Makineler 3 Şubat'tan sonra hiç bozuk para almıyor. | From February 3 the machines will not accept coins at all.
+- The staff are not allowed to help them. | Personel yalnız kayıp eşya için anılıyor. | The staff are mentioned only in connection with lost items.
+e Bodrumda telefon çekmiyor, para orada yüklenemez.
+n There is no phone signal in the basement, so money cannot be added there.
+k as there is no phone signal in the basement
+t neden-sonuc
+? What does the notice say about clothes that are left in the machines?
+* Another resident may take them out.
+- They will be given away after a month. | Bağışlamaktan ya da bir aylık süreden söz edilmiyor. | Nothing is said about giving clothes away.
+- The staff will dry them for free. | Ücretsiz olan kurutma makinesi; bu işi personel yapmıyor. | It is the dryers that are free; the staff do not do the drying.
+- They must be collected from the front desk. | Giysiler mavi masaya konuyor, danışmaya değil. | They are put on the blue table, not taken to a desk.
+e Otuz dakikadan sonra sıradaki kişi giysileri mavi masaya koyabilir.
+n After thirty minutes the next person may move them to the blue table.
+k may be moved to the blue table by the next person
+t esanlam
+## Email | Read an email. | kisa
+. Subject: Your application for the Lisbon program
+. Dear Karim,
+. Thank you for applying to spend the spring semester in Lisbon. Your grades and your letter are both excellent, and I am pleased to tell you that the committee would like to offer you a place.
+. Before we can confirm it, however, we need one more document. The language certificate you sent us was issued three years ago, and the university in Lisbon accepts only certificates that are less than two years old. The Language Center on campus offers a short test every Thursday afternoon. It is free for our students, and the results are available the next day.
+. Please send us the new certificate by October 20. If we have not received it by then, we will have to offer your place to the next student on the list.
+. Best wishes,
+. Dana Whitfield, Study Abroad Office
+#G mcq | Read an email. | Metni okuyup soruları cevaplayın.
+? What is the main purpose of the email?
+* To ask for something that is needed to confirm a place
+- To tell a student that an application has failed | Tam tersi: komite yer vermek istiyor. | The opposite is true: the committee would like to offer him a place.
+- To advertise the courses at the Language Center | Dil merkezi yalnız belgenin nereden alınacağını göstermek için anılıyor. | The center is mentioned only as the place to get the document.
+- To invite a student to the next meeting of the committee | Toplantı daveti yok. | There is no invitation to a meeting.
+e Yer hazır ama onay için yeni bir dil belgesi gerekiyor.
+n A place is ready, but one more document is needed before it can be confirmed.
+k Before we can confirm it, however, we need one more document.
+t amac
+? What is the problem with the certificate that Karim sent?
+* It was issued too long ago.
+- It shows that his level is too low. | Düzeyiyle ilgili bir sorun yazılmıyor. | Nothing is said about his level.
+- It was signed by the wrong person. | İmzadan söz edilmiyor. | A signature is not mentioned.
+- It has not arrived at the office yet. | Belge ulaşmış; sorun tarihi. | It has arrived; the problem is its date.
+e Belge üç yıllık; Lizbon'daki üniversite iki yıldan yeni olanları kabul ediyor.
+n It is three years old, and Lisbon accepts only certificates that are less than two years old.
+k was issued three years ago // accepts only certificates that are less than two years old
+t esanlam
+? What can be inferred about the program?
+* More students would like to go than there are places.
+- Students have to pay for the test at the Language Center. | Sınav bu üniversitenin öğrencilerine ücretsiz. | The test is free for the university's students.
+- It begins on October 20. | 20 Ekim belgenin son günü; program bahar döneminde. | October 20 is the deadline; the program is in the spring.
+- It accepts only students of Portuguese. | Bölüm şartı yazmıyor. | No major is required.
+e "the next student on the list": bekleyen başkaları var, demek ki istek yerlerden fazla.
+n "The next student on the list" shows that others are waiting for a place.
+k we will have to offer your place to the next student on the list
+t cikarim
+d bc_cikarim
+## Messages | Read a text message chain. | kisa
+. Priyanka, 4:02: Did anyone pick up a gray laptop charger after the study group?
+. Ben, 4:05: There was one under the window. I gave it to the woman at the front desk.
+. Priyanka, 4:06: You're a lifesaver! My battery is at 6 percent. Is she still there?
+. Ben, 4:08: The desk closes at 5, so you'd better hurry.
+. Priyanka, 4:09: I'm on the bus and won't be back before 5:30. Could you possibly…?
+. Ben, 4:10: Already on my way. I'll leave it with Marta. She's on your floor, right?
+. Priyanka, 4:11: She is. Next coffee's on me!
+#G mcq | Read a text message chain. | Metni okuyup soruları cevaplayın.
+? Why does Priyanka not collect the charger herself?
+* She will arrive after the desk has closed.
+- She does not know where the front desk is. | Yeri bilmediğine dair bir şey yok. | Nothing suggests that she does not know the place.
+- She has already bought a new one. | Pili bitmek üzere; yeni şarj aleti almamış. | Her battery is almost empty; she has not bought one.
+- She has to study with her group until 5:30. | Çalışma grubu bitmiş; o saatte otobüsten dönüyor. | The study group is over; she is on a bus.
+e Danışma beşte kapanıyor, o ise beş buçuktan önce dönemiyor.
+n The desk closes at five, and she will not be back before half past five.
+k The desk closes at 5 // won't be back before 5:30
+t cikarim
+? What does Ben mean when he writes "Already on my way"?
+* He is going to get the charger for Priyanka.
+- He is waiting for Priyanka at the bus stop. | Buluşmaktan söz etmiyor; şarj aletini Marta'ya bırakacak. | He does not plan to meet her; he will leave the charger with Marta.
+- He has left the campus for the day. | Tersine, danışmaya gidiyor. | On the contrary, he is going to the front desk.
+- He is about to join another study group. | Başka gruptan söz edilmiyor. | No other group is mentioned.
+e Priyanka cümlesini bitirmeden ne isteyeceğini anlıyor: şarj aletini alıp Marta'ya bırakacak.
+n He understands the request before she finishes it: he will collect the charger and leave it with Marta.
+k Could you possibly…? // I'll leave it with Marta.
+t cikarim
+d bc_cikarim
+## Flyer | Read a flyer. | kisa
+. End-of-Year Furniture Swap
+. Moving out? Moving in? Bring the desk you no longer need and take home the lamp you do! The swap takes place in the parking lot behind the Student Center on Saturday, May 17, from 10 a.m. to 3 p.m. If it rains, it will be held in the gym on the same day.
+. How it works: For every item you bring, you receive a ticket that can be exchanged for any other item. No money changes hands. Nothing to bring? Volunteer for two hours and earn two tickets.
+. Please note: We cannot accept mattresses, refrigerators, or anything that two people cannot carry. Everything must be clean and in working order. Items that are left at the end of the day will be donated to a local shelter.
+#G mcq | Read a flyer. | Metni okuyup soruları cevaplayın.
+? What will happen if it rains on May 17?
+* The event will be held indoors.
+- The event will be moved to Sunday. | Yalnız yer değişiyor: "on the same day". | Only the place changes: "on the same day".
+- The event will finish earlier than planned. | Saat değişikliğinden söz edilmiyor. | No change of time is mentioned.
+- The event will be canceled. | İptal yok, spor salonuna alınıyor. | It is not canceled but moved to the gym.
+e Yağmurda etkinlik aynı gün spor salonunda yapılacak.
+n If it rains, the swap will take place in the gym on the same day.
+k If it rains, it will be held in the gym on the same day.
+t esanlam
+? How can a student who has nothing to exchange get an item?
+* By helping at the event
+- By paying a small amount of money | "No money changes hands": para kullanılmıyor. | "No money changes hands."
+- By arriving after three o'clock | Üçten sonra kalan eşya barınağa gidiyor. | What is left at the end goes to a shelter.
+- By borrowing a ticket from a friend | Biletin ödünç alınmasından söz edilmiyor. | Borrowing tickets is not mentioned.
+e İki saat gönüllü çalışan iki bilet kazanıyor.
+n Two hours of volunteering earn two tickets.
+k Volunteer for two hours and earn two tickets.
+t esanlam
+? Which of the following could be brought to the swap?
+* A clean bookcase that one person can lift
+- A small refrigerator that works well | Buzdolabı büyüklüğüne bakılmadan reddediliyor. | Refrigerators are not accepted, whatever their size.
+- A nearly new mattress | Yatak kabul edilmiyor. | Mattresses are not accepted.
+- A chair with a broken leg | Her şey sağlam olmalı. | Everything must be in working order.
+e Temiz, sağlam ve taşınabilir olan tek seçenek kitaplık.
+n The bookcase is the only item that is clean, in working order, and easy to carry.
+k We cannot accept mattresses, refrigerators, or anything that two people cannot carry. // Everything must be clean and in working order.
+t ayrinti
+## Academic 1 | The Calendar in the Wood
+. Every year a tree adds a ring of new wood beneath its bark. In wet years the ring is wide; in dry years it is narrow. Because all the trees in a region experience the same weather, they share the same pattern of wide and narrow rings, and a long pattern never repeats itself exactly. In the early twentieth century the astronomer Andrew Douglass realized that such patterns could serve as a calendar. By matching the outer rings of an old beam with the inner rings of a living tree, he could extend his record further and further into the past.
+. His greatest difficulty was a gap. Douglass had built up one sequence that led from the present back to about 1300, and another, taken from beams in ancient ruins, that covered more than five hundred years but was not connected to any known date. In June 1929 a charred piece of wood was dug up in Show Low, Arizona. Its rings overlapped with both sequences. Almost at once, about forty ruins in the Southwest, whose age had been a matter of guesswork, had exact dates.
+. The method does more than date buildings. Since the rings record rainfall, they show that a severe drought in the late thirteenth century coincided with the departure of the people who had built the great cliff houses of Mesa Verde. Whether the drought was the only reason for their departure is another question.
+#G mcq | Read an academic passage. | Akademik metni okuyup soruları cevaplayın.
+? According to the passage, why do trees in the same region have similar rings?
+* They are affected by the same weather.
+- They were planted in the same year. | Ne zaman dikildikleri değil, aynı havayı yaşamaları önemli. | What matters is the shared weather, not the year of planting.
+- They belong to the same species. | Türden söz edilmiyor. | Species are not mentioned.
+- They receive the same amount of sunlight. | Metin güneşten değil, yağışlı ve kurak yıllardan söz ediyor. | The passage speaks of wet and dry years, not of sunlight.
+e Yağışlı yılda halka geniş, kurak yılda dar: aynı bölgedeki ağaçlar aynı deseni taşır.
+n Wet years give wide rings and dry years narrow ones, so trees in one region share a pattern.
+k Because all the trees in a region experience the same weather
+t neden-sonuc
+d bc_neden
+? The word "charred" in the passage is closest in meaning to
+* burned.
+- carved. | Oyulmuş: "carve" ağaca biçim vermektir. | "Carved" means cut into a shape.
+- painted. | Boyadan söz edilmiyor. | Paint is not mentioned.
+- frozen. | Arizona'daki kazıda donma anlatılmıyor. | Nothing is said about ice.
+e char = yakıp kömürleştirmek. Kömürleşen odun çürümez, halkaları okunur kalır.
+n To char is to burn something until it turns black.
+k a charred piece of wood
+t kelime-baglam
+d bc_kelime
+? What was the problem with the second sequence that Douglass had built?
+* It could not be linked to a known year.
+- It covered too short a period. | Beş yüz yıldan uzundu. | It covered more than five hundred years.
+- It was based on living trees and not on old beams. | Yıkıntılardaki kirişlerden alınmıştı. | It was taken from beams in ruins.
+- It contained several mistakes. | Yanlıştan söz edilmiyor; eksik olan bağlantı. | Mistakes are not mentioned; the link was missing.
+e Kaç yıl sürdüğü biliniyordu ama hangi yılda başlayıp bittiği bilinmiyordu.
+n Its length was known, but not the dates at which it began and ended.
+k was not connected to any known date
+t esanlam
+? What can be inferred about archaeologists before June 1929?
+* They could only estimate the age of many ruins.
+- They did not know about the ruins in the Southwest. | Yıkıntılar biliniyordu; bilinmeyen yaşlarıydı. | The ruins were known; their age was not.
+- They did not believe that tree rings could be useful. | Yönteme inanmadıkları söylenmiyor. | The passage does not say that they doubted the method.
+- They thought that Show Low was older than it was. | Show Low için böyle bir tahminden söz edilmiyor. | No such belief about Show Low is mentioned.
+e "a matter of guesswork": yaşları tahminden ibaretti.
+n "A matter of guesswork" means that the ages were only estimates.
+k whose age had been a matter of guesswork
+t cikarim
+d bc_cikarim
+? Why does the author mention Mesa Verde?
+* To show that tree rings also provide information about climate
+- To prove that drought was the only cause of the departure | Son cümle bunu özellikle açık bırakıyor. | The last sentence deliberately leaves this open.
+- To give an example of a ruin that cannot be dated | Tersine, tarih veriliyor: on üçüncü yüzyıl sonu. | On the contrary, a date is given: the late thirteenth century.
+- To describe where Douglass found his first beam | Kirişin bulunduğu yer Show Low. | The beam was found in Show Low.
+e Paragraf "The method does more than date buildings" diye açılıyor; Mesa Verde bunun örneği.
+n The paragraph opens with "The method does more than date buildings", and Mesa Verde is the example.
+k The method does more than date buildings. // the rings record rainfall
+t amac
+## Academic 2 | The Face That Said Nothing
+. In the early days of cinema, the Russian director Lev Kuleshov is said to have carried out a simple experiment. He took a shot of an actor whose face showed no particular emotion and combined it with different scenes, among them a bowl of soup and a dead child. Audiences reportedly praised the actor's skill. They admired the hunger with which he looked at the soup and the grief with which he looked at the child. In fact, they had seen exactly the same face every time. Meaning, Kuleshov concluded, lies less in the individual shots than in the way they are put together.
+. The story is told in almost every introduction to film studies. Yet the original footage has been lost, and later attempts to repeat the experiment have produced conflicting results. In 2016 a group of researchers in Denmark and Sweden tried again. They showed 36 people a series of short film sequences in which neutral faces were combined with scenes that were intended to suggest six different emotions, and asked what the person in the film was feeling. For each emotion, viewers chose the answer that matched the scene more often than any other.
+. The effect, the researchers concluded cautiously, does seem to exist in some form. If so, it helps to explain why film actors are often told to do less rather than more. The audience will do the rest.
+#G mcq | Read an academic passage. | Akademik metni okuyup soruları cevaplayın.
+? What is the passage mainly about?
+* How a scene influences the way we read a face
+- Why early film actors received little praise | Seyirci oyuncuyu övmüştü. | The audience praised the actor.
+- How a lost film was discovered and restored | Film kayıp; bulunduğu söylenmiyor. | The film is lost and has not been found.
+- Why neutral faces are difficult to act | Oyunculuğun zorluğu anlatılmıyor. | The difficulty of acting is not discussed.
+e Aynı yüz, yanındaki sahneye göre aç ya da üzgün görünüyor; bütün metin bunun üzerine.
+n The same face looks hungry or sad according to the scene beside it, and the whole passage is about this.
+k Meaning, Kuleshov concluded, lies less in the individual shots than in the way they are put together.
+t ana-fikir
+d bc_anafikir
+? Why did the first audiences admire the actor?
+* They thought that his expression had changed.
+- They recognized him from other films. | Tanındığından söz edilmiyor. | Nothing is said about other films.
+- They knew how the film had been made. | Bilselerdi aynı yüzü gördüklerini de bilirlerdi. | If they had known, they would have realized that the face was the same.
+- They were deeply touched by the death of the child. | Hayran oldukları şey oyuncunun bakışındaki "acı", çocuğun ölümü değil. | What they admired was the "grief" in the actor's look.
+e Yüzünde açlık ve acı gördüklerini sandılar; oysa her seferinde aynı çekimdi.
+n They thought that they saw hunger and grief, although the shot was the same every time.
+k they had seen exactly the same face every time
+t cikarim
+? The word "intended" in the passage is closest in meaning to
+* meant.
+- failed. | "fail to" = başaramamak; anlam tersine döner. | "Failed" would reverse the meaning.
+- pretended. | "pretend" = -mış gibi yapmak. | "Pretend" means to act as if something were true.
+- used. | "used to suggest" kullanılan amacı değil aracı bildirir; "intended" niyeti anlatır. | "Used" describes a tool, while "intended" describes a purpose.
+e intended to suggest = düşündürmesi amaçlanan. "be meant to" aynı anlama gelir.
+n "Intended to" and "meant to" both express a purpose.
+k scenes that were intended to suggest six different emotions
+t kelime-baglam
+d bc_kelime
+? What does the passage suggest about the results of earlier attempts to repeat the experiment?
+* They did not all agree with one another.
+- They were never published. | Yayımlanmadıkları söylenmiyor. | The passage does not say that they were not published.
+- They proved that the effect was only a legend. | Kesin bir sonuç vermediler; çelişiyorlardı. | They proved nothing; they were conflicting.
+- They were based on Kuleshov's original film. | Özgün film kayıp. | The original film has been lost.
+e conflicting = birbiriyle çelişen.
+n "Conflicting" results are results that do not agree.
+k later attempts to repeat the experiment have produced conflicting results
+t esanlam
+d bc_esanlam
+? What does the author mean by "The audience will do the rest"?
+* Viewers will add the emotion themselves.
+- Viewers will decide whether the film is a success. | Gişe başarısından söz edilmiyor. | The success of a film is not the subject.
+- Viewers prefer actors who have not been trained. | Eğitim söz konusu değil. | Training is not mentioned.
+- Viewers should not know how a film is edited. | Böyle bir öneri yok. | No such advice is given.
+e Oyuncu az gösterir; gerisini, yani duyguyu, seyirci sahneden çıkarıp tamamlar.
+n The actor shows little, and the audience supplies the feeling from the scene.
+k film actors are often told to do less rather than more
+t cikarim
+d bc_cikarim

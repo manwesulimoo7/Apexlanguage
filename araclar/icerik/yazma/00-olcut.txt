@@ -1,0 +1,75 @@
+// Ölçütler: her grubun resmî ölçüt adları ve kendini denetleme soruları.
+// @= grup | sınav | Ad (en) | Ad (tr)      ## ölçüt (en) | ölçüt (tr)      z soru tr | en
+
+@= i1 | IELTS | IELTS Writing Task 1 | IELTS Yazma, 1. Görev
+## Task achievement | Görevi karşılama
+z Bütün sayıları sıralamak yerine ana özellikleri seçtin mi? | Did you select the main features instead of listing every number?
+z Anlattıkların görseldeki bilgiyle birebir uyuşuyor mu? | Does everything you say match the visual?
+## Coherence and cohesion | Akış ve bağlantı
+z Giriş, genel görünüm ve ayrıntılar ayrı paragraflarda mı? | Are the introduction, the overview and the details in separate paragraphs?
+z Her paragrafın tek bir konusu var mı? | Does each paragraph deal with one thing?
+## Lexical resource | Kelime kullanımı
+z Değişimi ya da aşamaları anlatmak için en az üç ayrı söz kullandın mı? | Did you use at least three different expressions for change or for the order of stages?
+z Sorudaki cümleyi olduğu gibi kopyalamadan yeniden kurdun mu? | Did you rewrite the sentence in the task instead of copying it?
+## Grammatical range and accuracy | Dil bilgisi: çeşit ve doğruluk
+z Geçmiş yıllar için geçmiş zaman, süreç için edilgen kullandın mı? | Did you use the past tense for past years, or the passive for a process?
+z Karşılaştırma cümlelerinde than, as … as, whereas doğru yerde mi? | Are than, as … as and whereas in the right place?
+
+@= i2 | IELTS | IELTS Writing Task 2 | IELTS Yazma, 2. Görev
+## Task response | Soruya karşılık verme
+z Sorunun her parçasına cevap verdin mi? | Did you answer every part of the question?
+z Görüşün girişte ve sonuçta aynı mı? | Is your view the same in the introduction and the conclusion?
+z Her ana fikri bir örnek ya da sonuçla geliştirdin mi? | Did you develop each main idea with an example or a result?
+## Coherence and cohesion | Akış ve bağlantı
+z Her gövde paragrafı tek bir ana fikirle mi başlıyor? | Does each body paragraph begin with one main idea?
+z Bağlaçların cümleler arasındaki gerçek ilişkiyi gösteriyor mu? | Do your linking words show a real relation between the sentences?
+## Lexical resource | Kelime kullanımı
+z Sorudaki anahtar kelimeleri en az iki kez başka sözlerle söyledin mi? | Did you paraphrase the key words of the question at least twice?
+z Emin olmadığın süslü bir kelime yerine bildiğin doğru kelimeyi seçtin mi? | Did you choose words you know instead of impressive ones you are unsure of?
+## Grammatical range and accuracy | Dil bilgisi: çeşit ve doğruluk
+z En az iki cümlede yan cümle (although, which, if) kullandın mı? | Did you use a subordinate clause (although, which, if) in at least two sentences?
+z Özne ile fiil uyumunu ve artikelleri (a, the) bir kez daha okudun mu? | Did you reread your text for subject–verb agreement and articles?
+
+@= te | TOEFL | TOEFL iBT: Write an Email | TOEFL iBT: E-posta
+## Purposeful communication | Amaca uygunluk
+z Verilen üç maddenin üçünü de karşıladın mı? | Did you cover all three points?
+z Okuyan kişi senden ne istediğini ilk okuyuşta anlar mı? | Would the reader understand at once what you want?
+## Social conventions and tone | Hitap ve ton
+z Hitap, kapanış ve ton bu kişiyle ilişkine uyuyor mu? | Do the greeting, the closing and the tone suit your relationship with this person?
+z İsteğini kibar bir kalıpla mı söyledin? | Did you make your request politely?
+## Language accuracy | Dilin doğruluğu
+z Farklı yapıda en az üç cümle kurdun mu? | Did you use at least three different sentence patterns?
+z Yazım, büyük harf ve noktalamayı son bir kez okudun mu? | Did you check spelling, capitals and punctuation?
+
+@= td | TOEFL | TOEFL iBT: Write for an Academic Discussion | TOEFL iBT: Akademik Tartışma
+## Contribution to the discussion | Tartışmaya katkı
+z Profesörün sorusuna kendi görüşünle cevap verdin mi? | Did you answer the professor's question with your own view?
+z Arkadaşlarının söylemediği yeni bir gerekçe ya da örnek ekledin mi? | Did you add a reason or an example that your classmates had not given?
+## Elaboration | Geliştirme
+z Gerekçeni somut bir örnekle açıkladın mı? | Did you explain your reason with a concrete example?
+z Adını andığın arkadaşının sözünü doğru aktardın mı? | If you mentioned a classmate, did you report their idea correctly?
+## Language variety and accuracy | Dil: çeşit ve doğruluk
+z En az bir cümlede karşıtlık ya da koşul kurdun mu? | Did you use a contrast or a condition in at least one sentence?
+z Bitirmeden önce fiil zamanlarını denetledin mi? | Did you check the verb tenses before finishing?
+
+@= ge | GENEL | General English | Genel İngilizce
+## Task | Görev
+z İstenen her bilgiyi verdin mi? | Did you give all the information that was asked for?
+z Okuyan kişiye uygun bir dil kullandın mı? | Is the language right for your reader?
+## Flow | Akış
+z Cümlelerin sırası doğal mı; bağlaçlarla bağladın mı? | Are your sentences in a natural order and linked?
+## Words | Kelimeler
+z Aynı kelimeyi üst üste kullanmaktan kaçındın mı? | Did you avoid repeating the same word?
+## Accuracy | Doğruluk
+z Her cümlede özne ve fiil var mı, zamanlar tutarlı mı? | Does every sentence have a subject and a verb, and are the tenses consistent?
+
+@= ar | TOEFL | Archive: academic practice | Arşiv: akademik pratik
+## Content | İçerik
+z Görevin istediği her noktaya değindin mi? | Did you cover every point that the task asks for?
+z Her noktayı bir ayrıntı ya da örnekle açıkladın mı? | Did you explain each point with a detail or an example?
+## Organisation | Kuruluş
+z Her paragrafın tek bir işi var mı? | Does each paragraph have one job?
+z Paragrafların başındaki sözler okura yol gösteriyor mu? | Do the opening words of your paragraphs guide the reader?
+## Language | Dil
+z Aktarma fiillerini ya da bağlaçları çeşitlendirdin mi? | Did you vary your reporting verbs or linking words?
+z Fiil zamanlarını ve artikelleri (a, the) son bir kez okudun mu? | Did you check tenses and articles (a, the) one last time?

@@ -1,0 +1,704 @@
+// B1 okuma parçaları
+
+@@ o_b1_aqueduct | B1 | tarih | g | How Water Walked to Rome | Su Roma'ya Nasıl Yürüdü? | IELTS,TOEFL
+P Ancient Rome had a problem that every growing city has: too many people and not enough clean water. For more than four hundred years the Romans drank from the river Tiber and from wells. In 312 BC they tried something new. They built a channel that brought water from springs in the hills. By the third century AD there were eleven of these aqueducts, and the longest was more than ninety kilometres long.
+P When we hear the word aqueduct, we imagine tall stone arches. In fact most of the system was invisible. The channels ran underground, where the water stayed cool and enemies could not easily find it. Builders used arches only when they had to cross a valley, because arches were slow and expensive to build.
+P The real secret was the slope. The Romans had no pumps for this work, so the water had to flow downhill all the way. If the channel was too steep, the fast water damaged the walls. If it was too flat, the water stopped. The aqueduct that served Nîmes, in the south of France, is about fifty kilometres long, but from one end to the other it falls only about twelve and a half metres. The engineers measured this with simple wooden tools.
+P In the city the water went first to large tanks and from there to fountains, public baths and the houses of the rich. Ordinary people carried it home from the fountains, for free. Some citizens were less honest. A water officer called Frontinus complained that people were making secret holes in the pipes to steal water for their shops and gardens.
+P Parts of the system never stopped working. Tourists who throw a coin into the Trevi Fountain today are looking at water that still follows the path of an aqueduct built in 19 BC.
+W wells=kuyular; channel=kanal; springs=kaynaklar; arches=kemerler; valley=vadi; slope=eğim; pumps=pompalar; steep=dik; flat=düz; tanks=depolar; fountains=çeşmeler; steal=çalmak
+% UNESCO World Heritage Centre: Pont du Gard | https://whc.unesco.org/en/list/344/
+% Encyclopaedia Britannica: Aqueduct | https://www.britannica.com/technology/aqueduct-engineering
+? mcq ana-fikir | What surprises most people about Roman aqueducts?
+* You couldn't see most of them.
+- They were built by the French. | Nîmes Fransa'da ama kanalı yapanlar Romalılar. | Nîmes is in France, but the Romans built it.
+- They were made of wood. | Tahta olan ölçüm aletleri. | It was the measuring tools that were wooden.
+- They stopped working in Roman times. | Bir bölümü bugün bile çalışıyor. | Some parts still work today.
+k In fact most of the system was invisible.
+e *In fact* beklentiyi düzeltiyor: sistemin çoğu yer altındaydı.
+n *In fact* corrects the picture we have: most of it was underground.
+? mcq neden-sonuc | Why did the Romans build arches only in some places?
+* They cost a lot of time and money.
+- They let the water get warm. | Suyun serin kalması yer altı kanalıyla ilgili. | Cool water is a reason for underground channels.
+- Enemies used them as bridges. | Düşmanların köprü olarak kullandığı yazmıyor. | The text doesn't say this.
+- They fell down easily. | Dayanıksız oldukları söylenmiyor. | It doesn't say that they were weak.
+k because arches were slow and expensive to build
+e Yavaş ve pahalıydı; yalnız vadilerde kullanıldı.
+n They were *slow and expensive to build*.
+? tfng ayrinti | The Romans used pumps to move the water through the channels.
+= F
+k The Romans had no pumps for this work, so the water had to flow downhill all the way.
+e Pompa yoktu, su eğimle aktı.
+n They had no pumps, so the water flowed downhill.
+? mcq cikarim | Why does the writer give the numbers for Nîmes (50 km and 12.5 m)?
+* to show how exact the engineers had to be
+- to show that it was the longest aqueduct | En uzunu Roma'da, doksan kilometreden fazla. | The longest one was over ninety kilometres.
+- to explain why it was expensive | Maliyetten kemerlerde söz ediliyor. | Cost is mentioned with the arches.
+- to show that the water was too slow | Yavaş olduğu söylenmiyor. | It doesn't say that the water was too slow.
+k it falls only about twelve and a half metres. The engineers measured this with simple wooden tools.
+e Elli kilometrede on iki buçuk metre: çok ince bir hesap, üstelik basit aletlerle.
+n A drop of 12.5 metres over 50 kilometres needs very exact work, and they had only simple tools.
+? tfng esanlam | Poor people had to pay for water from the fountains.
+= F
+k Ordinary people carried it home from the fountains, for free.
+e *for free* = ücretsiz.
+n *for free* means that they didn't pay.
+? mcq gonderim | “water that still follows the path of an aqueduct” — what does this tell us?
+* A Roman route is still used.
+- The Trevi Fountain was built in 19 BC. | MÖ 19'da yapılan şey kanal. | It's the aqueduct that was built in 19 BC.
+- The water is dirty now. | Temizliğinden söz edilmiyor. | The text doesn't talk about how clean it is.
+- Tourists damage the aqueduct. | Yalnız para atıyorlar. | They only throw coins.
+k Parts of the system never stopped working.
+e Kanalın yolu bugün de kullanılıyor.
+n The old route still brings the water.
+? par yapi | Which paragraph explains how the water kept moving?
+= C
+k The real secret was the slope.
+e Üçüncü paragraf (C) eğimi anlatıyor.
+n Paragraph C is about the slope.
+
+@@ o_b1_crowd_looks | B1 | psikoloji | g | Why Are They All Looking Up? | Neden Herkes Yukarı Bakıyor? | TOEFL
+P On two winter afternoons in the late 1960s, a man stopped on a busy pavement in New York, looked up at a window on the sixth floor and stood still for one minute. Nothing was happening at the window. The man was working for the psychologist Stanley Milgram, who was filming the street from above.
+P Milgram wanted to know how many people would copy the man. The answer was: quite a lot. About four people in ten looked up as they passed. Very few, only four per cent, actually stopped.
+P Then he changed the size of the group. When fifteen of his helpers stood together and looked up, eighty-six per cent of the passers-by looked up too. This time forty per cent stopped and joined them. The crowd, in other words, was growing by itself, and nobody in it knew what they were looking at.
+P It is easy to laugh at these people, but copying others is often a clever thing to do. If everyone in a station suddenly starts running, it may not be wise to wait for an explanation. Other people are a quick source of information. We use them when we choose a restaurant, a film or a queue at the airport.
+P The problem starts when everyone is copying and nobody is checking. A long queue tells us that a café is popular. It does not tell us that the coffee is good, because the people in it may have joined for the same reason as we did. Milgram's street is a useful picture to remember the next time a video has ten million views.
+W pavement=kaldırım; stood still=kıpırdamadan durdu; copy=taklit etmek; passers-by=yoldan geçenler; by itself=kendiliğinden; wise=akıllıca; source=kaynak; queue=kuyruk; joined=katıldı; checking=kontrol eden; views=görüntülenme
+% Milgram, Bickman and Berkowitz (1969), Journal of Personality and Social Psychology | https://doi.org/10.1037/h0028070
+? mcq ayrinti | What was at the window?
+* nothing special
+- a camera | Milgram yukarıdan çekim yapıyordu ama insanların gördüğü bir şey yoktu. | Milgram was filming from above, but there was nothing to see.
+- another helper | Yardımcılar kaldırımda. | The helpers were on the pavement.
+- a sign | Tabeladan söz edilmiyor. | There's no sign in the text.
+k Nothing was happening at the window.
+e Pencerede hiçbir şey olmuyordu.
+n Nothing was happening there.
+? fill karsilastirma | When one man looked up, ____ per cent of people stopped. (rakamla)
+= 4
+x 40 | Kırk, on beş kişilik grubun sonucu. | Forty is the result for the group of fifteen.
+x 86 | Seksen altı, on beş kişiyle yukarı bakanlar. | Eighty-six is how many looked up with the group.
+k Very few, only four per cent, actually stopped.
+e Tek kişiyle duranlar yüzde dört.
+n With one man, only four per cent stopped.
+? tfng karsilastirma | A larger group had a stronger effect.
+= T
+k When fifteen of his helpers stood together and looked up, eighty-six per cent of the passers-by looked up too.
+e Bir kişiyle yaklaşık yüzde 40, on beş kişiyle yüzde 86.
+n About four in ten looked up with one man, and 86 per cent with fifteen.
+? mcq amac | Why does the writer mention people running in a station?
+* to show that copying can be useful
+- to show that crowds are dangerous | Yazar burada taklidi savunuyor. | Here the writer is defending copying.
+- to describe another experiment | Bu bir deney değil, örnek. | It's an example, not an experiment.
+- to explain why people were late | Geç kalmaktan söz edilmiyor. | Nobody is late in the text.
+k copying others is often a clever thing to do
+e Örnek, taklit etmenin bazen akıllıca olduğunu gösteriyor.
+n The example supports the idea that copying is often clever.
+? tfng verilmemis | Milgram repeated the experiment in other cities.
+= NG
+x T | Yalnız New York'tan söz ediliyor. | The text only talks about New York.
+x F | Başka yerde yapmadığını söyleyen bir cümle yok. | No sentence says that he didn't.
+k a man stopped on a busy pavement in New York
+e Başka şehirler hakkında bilgi yok.
+n The text says nothing about other cities.
+? mcq tutum | What is the writer's advice?
+* Think about why something is popular.
+- Never follow other people. | Yazar taklidin çoğu zaman akıllıca olduğunu söylüyor. | The writer says that copying is often clever.
+- Choose cafés with long queues. | Uzun kuyruk kahvenin iyi olduğunu göstermez. | A long queue doesn't prove that the coffee is good.
+- Do not watch online videos. | Böyle bir yasak yok. | The writer doesn't say this.
+k The problem starts when everyone is copying and nobody is checking.
+e Sorun, kimse kontrol etmeyince başlıyor.
+n The problem starts when nobody checks.
+? mcq gonderim | “the people in it may have joined for the same reason” — *it* =
+* the queue
+- the café | İçine katılınan şey kuyruk. | People join a queue.
+- the video | Video son cümlede. | The video comes in the last sentence.
+- the coffee | Kahveye katılınmaz. | You can't join coffee.
+k A long queue tells us that a café is popular. It does not tell us that the coffee is good, because the people in it may have joined for the same reason as we did.
+e *the people in it* = kuyruktaki insanlar.
+n *the people in it* = the people in the queue.
+
+@@ o_b1_garbage_patch | B1 | doga | g | The Island That Isn't There | Aslında Olmayan Ada | IELTS,TOEFL
+P Somewhere between Hawaii and California, the story goes, there is an island of plastic. It is so big that you can see it from space, and you could walk across it. The story appears in newspapers, in school projects and on millions of screens. There is only one thing wrong with it. The island does not exist.
+P The problem behind the story is real. The oceans have large circles of moving water, called gyres. Like water in a bath, they slowly pull floating things towards the middle. One of these areas, in the North Pacific, is known as the Great Pacific Garbage Patch, and it contains an enormous amount of plastic.
+P But if you sailed through it, you might not notice anything unusual. Most of the pieces are smaller than a grain of rice, and many of them float below the surface. Scientists who work there compare it to a thin soup with a few large objects in it, such as fishing nets, bottles and boxes. You cannot see it from space, and you certainly cannot walk on it.
+P Does the difference matter? It does. If the plastic were an island, we could simply send ships and take it away. Tiny pieces are much harder to collect, because the nets that catch them also catch small sea animals. A cleaner beach, on the other hand, really helps. So does anything that stops plastic from reaching the sea in the first place.
+P The island is a good picture and a bad description. It has made people care, and that is worth something. But a wrong picture of a problem often leads to a wrong solution.
+W exist=var olmak; gyres=okyanus girdapları; towards=doğru, yönünde; contains=içerir; grain of rice=pirinç tanesi; surface=yüzey; compare=benzetmek; fishing nets=balık ağları; tiny=minicik; collect=toplamak; in the first place=en baştan; care=önemsemek; solution=çözüm
+% NOAA Marine Debris Program: Garbage Patches | https://marinedebris.noaa.gov/discover-marine-debris/garbage-patches
+? mcq ana-fikir | What is the writer's main point?
+* A false picture makes the problem harder to solve.
+- There is no plastic in the Pacific. | Sorun gerçek; olmayan yalnız ada. | The problem is real; only the island isn't.
+- Ships should take the island away. | Ada olmadığı için bu işe yaramaz. | That can't work because there's no island.
+- Newspapers always tell lies. | Fazla geniş; yazar böyle bir şey demiyor. | That's too general.
+k But a wrong picture of a problem often leads to a wrong solution.
+e Son cümle ana fikri söylüyor: yanlış resim yanlış çözüme götürür.
+n The last sentence gives it: a wrong picture leads to a wrong solution.
+? mcq ayrinti | What is most of the plastic like?
+* very small pieces
+- large boxes | Büyük nesneler az: *a few large objects*. | There are only *a few large objects*.
+- fishing nets | Ağlar az sayıdaki büyük nesneden. | Nets are among the few large objects.
+- whole bottles | Şişeler de örnek olarak verilen büyük nesneler. | Bottles are examples of the large objects.
+k Most of the pieces are smaller than a grain of rice
+e Pirinç tanesinden küçük.
+n Smaller than a grain of rice.
+? tfng esanlam | It is easy to see the garbage patch from a boat.
+= F
+k if you sailed through it, you might not notice anything unusual
+e İçinden geçerken bile fark etmeyebilirsin.
+n You might not notice anything even if you sailed through it.
+? mcq neden-sonuc | Why is it difficult to collect the plastic?
+* The nets would catch animals too.
+- The ships are too small. | Gemilerin boyundan söz edilmiyor. | The size of the ships isn't mentioned.
+- The plastic is too heavy. | Parçalar minik ve yüzüyor. | The pieces are tiny and float.
+- Nobody knows where it is. | Yeri biliniyor: Kuzey Pasifik. | We know where it is.
+k because the nets that catch them also catch small sea animals
+e Ağlar küçük deniz canlılarını da yakalıyor.
+n The nets also catch small sea animals.
+? tfng ayrinti | The writer thinks the story of the island has had a good effect too.
+= T
+k It has made people care, and that is worth something.
+e “İnsanların önemsemesini sağladı ve bu değerli.”
+n It has made people care, *and that is worth something*.
+? mcq kelime-baglam | “in the first place” means
+* before it happens
+- in the best position | Burada sıralama ya da yarışma yok. | This isn't about a competition.
+- on the beach | Yer değil, zaman anlamında. | It's about time, not a place.
+- for the first time | “İlk kez” değil, “en baştan”. | It means from the beginning, not for the first time.
+k anything that stops plastic from reaching the sea in the first place
+e Plastiğin denize hiç ulaşmaması: en baştan.
+n It means stopping the plastic before it gets to the sea.
+? mcq yapi | How does the text begin?
+* with a story that turns out to be false
+- with the results of a study | İlk paragrafta araştırma yok. | There's no study in paragraph 1.
+- with a question to the reader | Soru dördüncü paragrafta. | The question comes in paragraph 4.
+- with a description of the writer's trip | Yazar bir yolculuk anlatmıyor. | The writer doesn't describe a trip.
+k There is only one thing wrong with it. The island does not exist.
+e Önce herkesin bildiği hikâye, sonra “bir tek sorun var: ada yok”.
+n First the well-known story, and then: *The island does not exist*.
+
+@@ o_b1_chess_machine | B1 | teknoloji | g | The Machine That Played Chess | Satranç Oynayan Makine | TOEFL,YDS
+P In 1770 an engineer called Wolfgang von Kempelen showed the empress of Austria his new machine. It was a large wooden box with a chessboard on top, and behind it sat the figure of a man in Turkish clothes. Before the game Kempelen opened the doors of the box one by one. The audience saw wheels and cylinders, and he held a candle behind them so that light came through. Then he closed the doors, turned a key, and the wooden man moved a piece.
+P The machine, soon known as the Turk, was a sensation. It travelled through Europe and later to America, and it won most of its games. Benjamin Franklin played against it in Paris. In 1809 it beat Napoleon, who tried to cheat. According to the stories, the machine knocked the pieces off the board.
+P People argued about it for eighty years. Some believed that a machine could think. Others were sure that there was a trick, but they could not agree on what it was. A child? A soldier who had lost his legs? Magnets?
+P The second group was right. A strong chess player was sitting inside the box all the time. The seat moved on rails, so when one door was open, the player slid behind the part that the audience could not see. He worked by candlelight and moved the wooden arm from inside. It was hot, dark and full of smoke, and good players were not easy to find.
+P The Turk burned in a fire in Philadelphia in 1854. It was a trick, but it asked a serious question many years before the first computer: if something behaves as if it can think, how do we know that it can't? In 1997, when a real computer defeated the world chess champion, people asked the same question again. And they looked, just for a moment, for the man in the box.
+W empress=imparatoriçe; chessboard=satranç tahtası; figure=heykel, figür; audience=izleyiciler; wheels=çarklar; candle=mum; sensation=büyük olay; cheat=hile yapmak; trick=hile, numara; magnets=mıknatıslar; rails=raylar; slid=kaydı; behaves=davranır; defeated=yendi
+% Encyclopaedia Britannica / Wikipedia: Mechanical Turk | https://en.wikipedia.org/wiki/Mechanical_Turk
+? mcq amac | Why did Kempelen open the doors?
+* to make people believe that nobody was inside
+- to repair the wheels | Tamirden söz edilmiyor. | Repairs aren't mentioned.
+- to let the player breathe | İçerideki kişi gizleniyordu. | The player was a secret.
+- to put the candle inside | Mumu arkadan tutuyordu, amaç ışığın geçtiğini göstermekti. | He held the candle behind it to show that light came through.
+k he held a candle behind them so that light came through
+e Işığın geçmesi kutunun boş göründüğünü kanıtlıyordu.
+n Light coming through made the box look empty.
+? mcq ayrinti | How did the player stay hidden?
+* The seat could move.
+- The player was a child. | Bu, insanların yanlış tahminlerinden biri. | That was one of the wrong guesses.
+- The box was completely dark. | Karanlıktı ama gizlenmesini sağlayan raylı koltuktu. | It was dark, but the seat on rails was the trick.
+- There were magnets. | Mıknatıs da yanlış tahminlerden. | Magnets were another guess.
+k The seat moved on rails, so when one door was open, the player slid behind the part that the audience could not see.
+e Koltuk ray üzerinde kayıyordu.
+n The seat moved on rails.
+? tfng ayrinti | The Turk never lost a game.
+= F
+k it won most of its games
+e *most* “çoğu”, hepsi değil.
+n *most of its games* isn't all of them.
+? tfng kesinlik | It is certain that the machine knocked the pieces off the board.
+= F
+x T | *According to the stories* bunun kesin olmadığını gösteriyor. | *According to the stories* shows that it isn't certain.
+k According to the stories, the machine knocked the pieces off the board.
+e *According to the stories* = anlatılanlara göre. Yazar kesin konuşmuyor.
+n *According to the stories* shows that the writer isn't sure.
+? mcq gonderim | “The second group was right.” Who are they?
+* the people who thought there was a trick
+- the people who believed that machines think | Bu birinci grup. | That's the first group.
+- the soldiers | Askerler yalnız bir tahmin. | A soldier was only one of the guesses.
+- the people who played against it | Oyuncular bir grup olarak ayrılmıyor. | The players aren't one of the two groups.
+k Others were sure that there was a trick, but they could not agree on what it was.
+e *Some … Others*: ikinci grup hile olduğunu düşünenler.
+n *Some … Others …*: the second group is *Others*.
+? mcq cikarim | What does the last sentence suggest?
+* People find it hard to believe that a machine can win.
+- The computer in 1997 had a person inside. | Yazar *a real computer* diyor. | The writer calls it *a real computer*.
+- The Turk was found again. | Yangında yandı. | It burned in a fire.
+- Chess is not popular any more. | Böyle bir bilgi yok. | Nothing says so.
+k And they looked, just for a moment, for the man in the box.
+e Bir an kutudaki adamı aradılar: inanmakta zorlandılar.
+n They looked for “the man in the box” because it was hard to believe.
+? mcq sira | Which happened first?
+* The empress saw the machine.
+- Napoleon played against it. | 1809. | That was in 1809.
+- It travelled to America. | Avrupa turundan sonra. | That was after the tour of Europe.
+- It burned in a fire. | 1854. | That was in 1854.
+k In 1770 an engineer called Wolfgang von Kempelen showed the empress of Austria his new machine.
+e 1770: en erken tarih.
+n 1770 is the earliest date.
+
+@@ o_b1_moon_face | B1 | uzay | g | The Side We Never See | Hiç Görmediğimiz Yüz | TOEFL
+P Look at the Moon tonight and you will see the same dark marks that Julius Caesar saw. They have been called a face, a rabbit and an old man carrying wood. Whatever people see, they all see the same side. From the Earth nobody has ever seen the other one.
+P Does this mean that the Moon does not turn? It is a common idea, but it is wrong. The Moon does turn, but very slowly. It takes about twenty-seven days to turn once, and it takes the same time to travel once around the Earth. Try it yourself. Walk around a chair and keep your face towards it. When you get back to where you started, you have also turned around once.
+P It has not always been like this. Billions of years ago the Moon turned faster, and it was closer to us. The Earth's gravity pulled on it and slowed it down, a little more every year, until the two movements took the same time. The same thing has happened to most of the large moons in our solar system.
+P People often call the far side “the dark side”. That is another mistake. When we see a thin new Moon, the far side is enjoying a sunny day that lasts about two weeks.
+P The first pictures of it came in October 1959 from a Soviet spacecraft, Luna 3. They were not very clear, but they were a surprise. The near side has large dark areas, which are fields of old lava. The far side has almost none. Its ground is higher and covered with craters. Scientists have several ideas about the reason, but they have not agreed on one yet.
+W marks=izler; turn=dönmek; common=yaygın; towards=doğru, yönünde; gravity=kütle çekimi; pulled on=çekti; slowed it down=yavaşlattı; lasts=sürer; spacecraft=uzay aracı; near side=yakın yüz; lava=lav; craters=kraterler; agreed=uzlaştı
+% NASA: Moon Facts (Tidal Locking) | https://science.nasa.gov/moon/tidal-locking/
+% NASA: Luna 3 | https://science.nasa.gov/mission/luna-3/
+? tfng ayrinti | The Moon does not turn.
+= F
+k The Moon does turn, but very slowly.
+e Yazar bu yaygın düşünceyi düzeltiyor: döner, ama yavaş.
+n The writer corrects this common idea: it does turn, slowly.
+? mcq amac | Why does the writer ask you to walk around a chair?
+* to show how the two movements fit together
+- to show how far the Moon is | Uzaklık değil, dönüş anlatılıyor. | It's about turning, not distance.
+- to give you some exercise | Yazarın amacı açıklamak. | The purpose is to explain.
+- to show how heavy the Earth is | Ağırlıktan söz edilmiyor. | Weight isn't mentioned.
+k When you get back to where you started, you have also turned around once.
+e Sandalyenin çevresini dolaşırken kendi etrafında da bir kez dönüyorsun, Ay gibi.
+n You go round the chair and turn once at the same time, like the Moon.
+? mcq neden-sonuc | What slowed the Moon down?
+* the Earth's gravity
+- the Sun | Güneş bununla ilgili geçmiyor. | The Sun isn't mentioned here.
+- old lava | Lav, yüzeydeki koyu alanlar. | Lava makes the dark areas.
+- a spacecraft | Uzay aracı fotoğraf çekti. | The spacecraft took pictures.
+k The Earth's gravity pulled on it and slowed it down
+e Dünya'nın kütle çekimi.
+n The Earth's gravity pulled on it.
+? tfng ayrinti | The far side of the Moon never gets any sunlight.
+= F
+k the far side is enjoying a sunny day that lasts about two weeks
+e “Karanlık yüz” yanlış bir ad; orada da iki hafta süren gündüz var.
+n “The dark side” is a mistake: it has a day that lasts about two weeks.
+? mcq karsilastirma | How is the far side different?
+* It has almost no dark areas.
+- It has no craters. | Tersine, kraterlerle kaplı. | It's covered with craters.
+- Its ground is lower. | Zemini daha yüksek. | Its ground is higher.
+- It is made of ice. | Buzdan söz edilmiyor. | Ice isn't mentioned.
+k The near side has large dark areas, which are fields of old lava. The far side has almost none.
+e *almost none* = neredeyse hiç koyu alan yok.
+n *almost none* refers to the dark areas.
+? tfng kesinlik | Scientists know why the two sides are different.
+= F
+k Scientists have several ideas about the reason, but they have not agreed on one yet.
+e Birkaç fikir var, uzlaşma yok.
+n They have several ideas but haven't agreed.
+? mcq kelime-baglam | *common* in paragraph 2 means that the idea is
+* shared by many people
+- simple and cheap | *common* “sıradan” da demek ama burada kaç kişinin düşündüğü anlatılıyor. | Here it's about how many people think so.
+- useful | Fikir yanlış, yararlı değil. | The idea is wrong, not useful.
+- very old | Yaşından söz edilmiyor. | Its age isn't mentioned.
+k It is a common idea, but it is wrong.
+e *a common idea* = yaygın bir düşünce.
+n *a common idea* = many people think so.
+
+@@ o_b1_vasa | B1 | tarih | g | The Ship That Sailed for Twenty Minutes | Yirmi Dakika Yüzen Gemi | IELTS,YDS
+P On a calm Sunday in August 1628 thousands of people came to the harbour of Stockholm to watch the first journey of a new warship, the Vasa. She had taken more than two years to build. She carried sixty-four guns, and hundreds of painted statues showed the power of the Swedish king.
+P The ship left the harbour slowly. A light wind filled the sails and she leaned to one side, then came back. A second, slightly stronger wind arrived. This time water poured in through the open gun doors. The Vasa had travelled about 1,300 metres when she sank, in front of her audience. Around thirty people died.
+P The king was away at war, and he wanted a name. Who was guilty? The captain, the builders and the officers were all questioned. The builders said that they had followed the king's own measurements. In fact there had been a warning. Before the journey thirty sailors had run from one side of the deck to the other to test the ship. She rolled so badly that the test was stopped after three runs. An important admiral had watched it. He said nothing, and nobody told the king. In the end nobody was punished.
+P The reason for the accident is clear today. The upper part of the ship was too heavy and there was not enough weight at the bottom.
+P The Vasa lay in the cold, dark water for 333 years. In 1961 she was lifted out, and people were amazed. The worm that eats wooden ships cannot live in the Baltic Sea, because the water is not salty enough. More than ninety-five per cent of the ship is original. The greatest failure of the Swedish navy is now the most visited museum in Scandinavia.
+W calm=sakin; harbour=liman; warship=savaş gemisi; guns=toplar; statues=heykeller; sails=yelkenler; leaned=yana yattı; sank=battı; guilty=suçlu; measurements=ölçüler; warning=uyarı; deck=güverte; rolled=yalpaladı; admiral=amiral; worm=kurt; failure=başarısızlık; navy=donanma
+% Vasa Museum, Stockholm | https://www.vasamuseet.se/en/explore/vasa-history
+? mcq neden-sonuc | Why did the ship sink so easily?
+* She was too heavy at the top.
+- The wind was a storm. | Hava sakindi, rüzgâr hafifti. | It was a calm day with a light wind.
+- She had too few guns. | Topların azlığı değil, ağırlığın yeri sorun. | It was about where the weight was, not a lack of guns.
+- The builders used old wood. | Eski tahtadan söz edilmiyor. | Old wood isn't mentioned.
+k The upper part of the ship was too heavy and there was not enough weight at the bottom.
+e Üstü ağır, altı hafifti.
+n Too much weight at the top and not enough at the bottom.
+? mcq ayrinti | How did the water get in?
+* through the openings for the guns
+- through a hole in the bottom | Dipte delikten söz edilmiyor. | There's no hole in the text.
+- over the top of the ship | Suyun üstten girdiği yazmıyor. | The text doesn't say this.
+- through the captain's door | *gun doors* top kapakları. | *gun doors* are for the guns.
+k This time water poured in through the open gun doors.
+e *gun doors*: topların kapakları.
+n Through the open *gun doors*.
+? mcq cikarim | What do we learn about the admiral?
+* He knew that the ship was dangerous.
+- He was the captain. | Kaptan ayrı bir kişi. | The captain is a different person.
+- He told the king. | Kimse krala söylemedi. | Nobody told the king.
+- He was punished. | Kimse cezalandırılmadı. | Nobody was punished.
+k An important admiral had watched it. He said nothing, and nobody told the king.
+e Denemeyi izledi, gemi çok yalpaladı ama sustu.
+n He watched the test and saw the problem, but said nothing.
+? mcq sira | Put these in order: (1) the ship sank (2) sailors ran across the deck (3) the captain was questioned
+* 2, 1, 3
+- 1, 2, 3 | Deneme yolculuktan önceydi: *Before the journey*. | The test was *before the journey*.
+- 2, 3, 1 | Sorgu batıştan sonra. | The questions came after the ship sank.
+- 3, 2, 1 | Sorgu en son. | The questions came last.
+k Before the journey thirty sailors had run from one side of the deck to the other to test the ship.
+e *had run*: önce deneme, sonra batış, sonra sorgu.
+n *had run* shows that the test came first.
+? tfng ayrinti | One person went to prison because of the accident.
+= F
+k In the end nobody was punished.
+e Kimse cezalandırılmadı.
+n Nobody was punished.
+? mcq neden-sonuc | Why is the ship in such good condition?
+* A wood-eating worm can't live in that sea.
+- It was lifted out quickly. | 333 yıl suda kaldı. | It stayed in the water for 333 years.
+- The water is very salty. | Tersine, yeterince tuzlu değil. | The water isn't salty enough.
+- It was built again in 1961. | Yüzde 95'ten fazlası özgün. | More than 95% is original.
+k The worm that eats wooden ships cannot live in the Baltic Sea, because the water is not salty enough.
+e Baltık'ın suyu az tuzlu, kurt yaşayamıyor.
+n The worm can't live there because the water isn't salty enough.
+? tfng esanlam | The disaster became a success for tourism.
+= T
+k The greatest failure of the Swedish navy is now the most visited museum in Scandinavia.
+e *the most visited museum*: başarısızlık bugün bir turizm başarısı.
+n The failure is now *the most visited museum in Scandinavia*.
+
+@@ o_b1_nightingale | B1 | saglik | g | The Nurse Who Loved Numbers | Sayıları Seven Hemşire | YOKDIL,IELTS
+P Florence Nightingale is remembered as “the lady with the lamp”, the nurse who walked among sick soldiers at night. It is a nice picture. It leaves out the thing that she was really good at: mathematics.
+P In 1854 she went to the military hospital in Scutari, today a part of Istanbul, to look after British soldiers from the Crimean War. The building was dirty and crowded, and the water was bad. Nightingale began to write down everything: how many men died, when and of what. The numbers were shocking. Most of the soldiers did not die of their wounds. They died of diseases that spread through the hospital.
+P Back in London she wanted to change the way army hospitals worked. She knew that politicians would never read long tables, so she drew them. Her most famous diagram looks like a flower. Each part is one month, and the size of the blue area shows the deaths that could have been prevented. One look is enough. Blue is almost everywhere, until the hospital is cleaned.
+P The diagram did its job. The army improved its hospitals, and in 1858 Nightingale became the first woman to join the society of British statisticians. She did not invent pictures of numbers, but she was one of the first people to use them to win an argument.
+P She was ill for much of her later life and rarely left her room, but reports, letters and tables continued to come out of it. Perhaps we should remember her with a pencil, not a lamp.
+W lamp=lamba; leaves out=dışarıda bırakır; military=askerî; crowded=kalabalık; shocking=sarsıcı; wounds=yaralar; diseases=hastalıklar; spread=yayıldı; tables=tablolar; diagram=çizim, grafik; prevented=önlenebilir; improved=iyileştirdi; society=topluluk, dernek; rarely=nadiren
+% Royal Statistical Society: Florence Nightingale | https://rss.org.uk/news-publication/news-publications/2020/general-news/florence-nightingale-pioneer-statistician/
+% Encyclopaedia Britannica: Florence Nightingale | https://www.britannica.com/biography/Florence-Nightingale
+? mcq ana-fikir | What does the writer want us to understand?
+* Nightingale's skill with numbers was very important.
+- Nightingale was not really a nurse. | Hemşireydi; yazar yalnız resmin eksik olduğunu söylüyor. | She was a nurse; the picture is just incomplete.
+- Pictures are always better than tables. | Fazla genel; politikacılar için geçerliydi. | That's too general.
+- Hospitals in Istanbul were bad. | Yalnız bir ayrıntı. | That's only a detail.
+k It leaves out the thing that she was really good at: mathematics.
+e İlk paragraf eksik olanı söylüyor, son cümle de kalemi öneriyor.
+n The first paragraph says what's missing, and the last sentence agrees.
+? mcq ayrinti | What killed most of the soldiers?
+* illnesses in the hospital
+- their wounds | Metin bunu açıkça reddediyor. | The text clearly says no.
+- cold weather | Havadan söz edilmiyor. | The weather isn't mentioned.
+- the journey to Istanbul | Yolculuktan söz edilmiyor. | The journey isn't mentioned.
+k They died of diseases that spread through the hospital.
+e Hastanede yayılan hastalıklar.
+n Diseases that spread through the hospital.
+? mcq neden-sonuc | Why did she draw diagrams?
+* Politicians wouldn't read tables.
+- She had no numbers. | Bütün sayıları tutmuştu. | She had written down all the numbers.
+- She wanted to be an artist. | Böyle bir istek yok. | The text doesn't say this.
+- The army asked for flowers. | Çizim çiçeğe benziyor, ordu istemedi. | The diagram looks like a flower; nobody asked for one.
+k She knew that politicians would never read long tables, so she drew them.
+e *so she drew them*: uzun tabloları okumayacaklarını biliyordu.
+n She knew they wouldn't read long tables.
+? mcq kelime-baglam | “deaths that could have been prevented” are deaths that
+* didn't have to happen
+- nobody knew about | Sayılar tutulmuştu. | She had counted them.
+- happened in battle | Bunlar hastalıktan ölümler. | These are deaths from disease.
+- were not real | Gerçek ölümler. | They were real.
+k the size of the blue area shows the deaths that could have been prevented
+e *could have been prevented* = önlenebilirdi ama önlenmedi.
+n *could have been prevented*: it was possible to stop them.
+? tfng ayrinti | Nightingale was the first person who drew pictures of numbers.
+= F
+k She did not invent pictures of numbers
+e İcat etmedi; tartışma kazanmak için ilk kullananlardan biriydi.
+n She didn't invent them; she was one of the first to use them to win an argument.
+? tfng verilmemis | The king of England gave her a prize for the diagram.
+= NG
+x T | 1858'de bir derneğe üye oldu; ödülden söz yok. | She joined a society in 1858; no prize is mentioned.
+x F | Ödül almadığını söyleyen bir cümle de yok. | No sentence says that she got no prize.
+k in 1858 Nightingale became the first woman to join the society of British statisticians
+e Kral ya da ödül metinde geçmiyor.
+n The text doesn't mention a king or a prize.
+? mcq gonderim | “to come out of it” — *it* =
+* her room
+- her illness | Rapor ve mektuplar odadan çıkıyor. | Reports and letters come out of a room.
+- the army | Ordu bu cümlede yok. | The army isn't in this sentence.
+- her life | Anlam tutmuyor. | The meaning doesn't fit.
+k rarely left her room, but reports, letters and tables continued to come out of it
+e Odasından çıkmıyordu ama odadan raporlar çıkıyordu.
+n She rarely left her room, but letters came out of it.
+
+@@ o_b1_words | B1 | dil | g | Words with a Passport | Pasaportlu Kelimeler | YDS,TOEFL
+P Order a yoghurt in London and you are speaking a little Turkish. The word travelled into English about four hundred years ago, and it has changed its spelling several times on the way: yoghurt, yogurt, yaourt. Words, like people, get new papers when they cross a border.
+P Some of them get a new meaning too. A “köşk” was a garden house for the rich in Turkey and Persia. In French it became “kiosque”, a small open building in a park, sometimes with a band playing in it. In English a kiosk is now a little shop that sells newspapers, or a machine that prints your train ticket. Nobody waiting at the machine thinks of a sultan's garden.
+P The story of “tulip” is stranger. The flower came to Europe from the Ottoman lands in the sixteenth century, and the name seems to come from “tülbent”, the cloth that was used for turbans. But the Turkish name of the flower is “lale”. Perhaps a visitor pointed at a flower on a man's turban, or thought that the flower looked like one, and got the wrong answer. We cannot be sure.
+P Travel goes both ways. Turkish has taken “futbol” and “sandviç” from English, and hundreds of words from French, from “kuaför” to “şoför”. Some words even come home with a different face. English took “kiosk”, and Turkish took back “kiosk” for the ticket machine, next to its own old “köşk”.
+P People sometimes worry that borrowed words make a language weaker. English is a good answer to this fear. More than half of its words came from somewhere else.
+W border=sınır; spelling=yazım; papers=kimlik belgeleri; band=müzik grubu; prints=basar; cloth=kumaş; turbans=sarıklar; pointed at=işaret etti; both ways=iki yönde; borrowed=ödünç alınmış; weaker=daha zayıf; fear=korku
+% Merriam-Webster: kiosk | https://www.merriam-webster.com/dictionary/kiosk
+% Merriam-Webster: tulip | https://www.merriam-webster.com/dictionary/tulip
+% Merriam-Webster: yogurt | https://www.merriam-webster.com/dictionary/yogurt
+? mcq esanlam | “Words, like people, get new papers when they cross a border.” What does the writer mean?
+* The form of a word changes in a new language.
+- Words must be written on paper. | *papers* burada kimlik belgesi, benzetme yapılıyor. | *papers* here means documents; it's a comparison.
+- People learn new words when they travel. | İnsanlar yalnız benzetme için var. | People are only used for comparison.
+- Governments decide which words to use. | Hükûmetten söz edilmiyor. | Governments aren't mentioned.
+k it has changed its spelling several times on the way
+e Önceki cümle yazımın değiştiğini söylüyor; *new papers* bunun benzetmesi.
+n The sentence before says that the spelling changed.
+? mcq sira | How did the meaning of “köşk” change?
+* garden house → open building in a park → small shop or machine
+- small shop → garden house → machine | En eski anlam bahçe evi. | The oldest meaning is the garden house.
+- machine → park building → garden house | Tam tersi. | That's the opposite order.
+- garden house → machine → park building | Makine en yeni anlam. | The machine is the newest meaning.
+k A “köşk” was a garden house for the rich in Turkey and Persia. In French it became “kiosque”
+e Türkçe → Fransızca → İngilizce sırasıyla.
+n It moved from Turkish to French and then to English.
+? tfng kesinlik | The writer is certain about how the tulip got its name.
+= F
+k We cannot be sure.
+e *seems to, Perhaps, We cannot be sure*: üç temkin sözü.
+n *seems to*, *Perhaps* and *We cannot be sure* all show doubt.
+? mcq ayrinti | What is the Turkish name of the tulip?
+* lale
+- tülbent | Bu sarık kumaşı. | That's the cloth for turbans.
+- tulip | Bu İngilizcesi. | That's the English name.
+- köşk | Bu bahçe evi. | That's a garden house.
+k But the Turkish name of the flower is “lale”.
+e *lale*; Avrupa adı kumaştan gelmiş görünüyor.
+n The Turkish name is *lale*.
+? mcq amac | Why does the writer mention “futbol” and “sandviç”?
+* to show that words also travel into Turkish
+- to show that Turkish people like sport and food | Konu alışkanlık değil, kelimeler. | It's about words, not habits.
+- to show that Turkish is getting weaker | Yazar bu korkuya karşı çıkıyor. | The writer disagrees with that fear.
+- to explain English spelling | Yazım ilk paragrafta. | Spelling is in paragraph 1.
+k Travel goes both ways.
+e *both ways*: iki yönde.
+n *Travel goes both ways.*
+? mcq tutum | What does the writer think about borrowed words?
+* They don't make a language weaker.
+- They should be stopped. | Tersine, İngilizceyi iyi örnek veriyor. | The writer gives English as a good example.
+- They are always used wrongly. | Böyle bir yargı yok. | The writer doesn't say this.
+- They are only useful for food. | Şoför, kuaför, kiosk da örnek. | There are other examples too.
+k English is a good answer to this fear. More than half of its words came from somewhere else.
+e İngilizcenin yarısından fazlası alıntı ama zayıf değil.
+n English borrowed more than half of its words and it isn't weak.
+
+@@ o_b1_memory_palace | B1 | egitim | g | A House Full of Words | Kelimelerle Dolu Bir Ev | TOEFL,YOKDIL
+P Close your eyes and walk through your home. You can probably “see” the door, the table and the bed without any effort. Now imagine a huge fish on the table, a doctor asleep in your bed and a river running out of the fridge. Ten minutes later you will still remember them. Welcome to the memory palace.
+P The method is more than two thousand years old. Speakers in ancient Greece and Rome used it because they had to talk for hours without notes. They put each part of the speech in a room of a building they knew well. During the speech they simply walked through the rooms in their minds.
+P Does it work for ordinary people? In 2017 a team of scientists asked fifty-one people without any special talent to learn lists of words. At the start they remembered about 26 of 72 words. One group then practised the palace method for half an hour a day. After six weeks they remembered 62. A second group did a different memory exercise and improved much less. Four months later the first group was still far ahead.
+P The method uses something that our brain does well. People are not good at remembering lists, but they are very good at remembering places. Strange pictures help too, because we forget normal things quickly.
+P There is a limit, of course. A palace helps you to remember that “river” is word number three. It does not teach you how to use the word. If you are learning a language, put the word in the palace, but then take it out for a walk: read it, say it and write it in a sentence.
+W effort=çaba; huge=kocaman; fridge=buzdolabı; memory palace=bellek sarayı; speech=konuşma; ordinary=sıradan; talent=yetenek; practised=çalıştı; improved=gelişti; far ahead=çok önde; limit=sınır
+% Dresler et al. (2017), Neuron | https://doi.org/10.1016/j.neuron.2017.02.003
+? mcq amac | Why did speakers in Greece and Rome use this method?
+* They spoke for a long time without notes.
+- They wanted to build palaces. | Saray yalnız zihinde. | The palace is only in the mind.
+- They couldn't read. | Okuyamadıkları yazmıyor. | The text doesn't say that.
+- They forgot the way home. | Yolu değil, konuşmayı hatırlamak için. | It was to remember a speech.
+k because they had to talk for hours without notes
+e Notsuz saatlerce konuşmaları gerekiyordu.
+n They had to talk for hours without notes.
+? fill karsilastirma | After six weeks the palace group remembered ____ words. (rakamla)
+= 62
+x 26 | 26, başlangıçtaki sayı. | 26 is the number at the start.
+x 72 | 72, listedeki kelime sayısı. | 72 is the number of words in the list.
+k After six weeks they remembered 62.
+e Başta 26, altı hafta sonra 62.
+n 26 at the start and 62 after six weeks.
+? tfng ayrinti | The people in the study were memory champions.
+= F
+k fifty-one people without any special talent
+e Özel yeteneği olmayan sıradan insanlardı.
+n They were people *without any special talent*.
+? mcq neden-sonuc | Why does the method work, according to the text?
+* Our brains remember places well.
+- Our brains remember lists well. | Tersine, listelerde iyi değiliz. | We aren't good at lists.
+- It uses only normal pictures. | Tuhaf resimler yardım ediyor. | Strange pictures help.
+- It takes only ten minutes. | On dakika, örnekteki süre. | Ten minutes is only in the example.
+k People are not good at remembering lists, but they are very good at remembering places.
+e Yerleri hatırlamakta iyiyiz.
+n We are *very good at remembering places*.
+? mcq esanlam | “Four months later the first group was still far ahead.” Which is the same?
+* The effect lasted for months.
+- The first group stopped after four months. | Durduklarını değil, önde olduklarını söylüyor. | It says they were ahead, not that they stopped.
+- The groups had the same results. | *far ahead* arada fark olduğunu söylüyor. | *far ahead* shows a difference.
+- The first group needed four months to improve. | Altı haftada geliştiler. | They improved in six weeks.
+k Four months later the first group was still far ahead.
+e *still far ahead* = etki sürüyor.
+n *still far ahead* means that the effect lasted.
+? mcq cikarim | What does “take it out for a walk” mean?
+* use the word in different ways
+- forget the word | Tersi: kullan. | It's the opposite: use it.
+- go outside and study | Mecaz; iki noktadan sonra açıklanıyor. | It's a metaphor, explained after the colon.
+- repeat the list from the start | Listeyi tekrar etmek değil, kelimeyi kullanmak. | It isn't about repeating the list.
+k take it out for a walk: read it, say it and write it in a sentence
+e İki noktadan sonra açıklıyor: oku, söyle, cümlede yaz.
+n After the colon: read it, say it and write it.
+? par yapi | Which paragraph gives the results of an experiment?
+= C
+k In 2017 a team of scientists asked fifty-one people
+e C paragrafı 2017 çalışmasını anlatıyor.
+n Paragraph C describes the 2017 study.
+
+@@ o_b1_persephone | B1 | mitoloji | g | Why There Is Winter | Kış Neden Var?
+P The ancient Greeks had many stories about the seasons. The most famous one is about a mother who would not stop looking.
+P Demeter was the goddess of the harvest. She made the corn grow, and in those days it was always summer. She had one daughter, Persephone. One day the girl was picking flowers when the ground opened. Hades, the god of the world below, came out in a golden chariot and took her down with him. Nobody helped. Only the Sun saw everything.
+P For nine days Demeter walked over the earth with a torch in each hand. She did not eat or wash. When the Sun finally told her the truth, she was so angry that she stopped working. Nothing grew. People began to die of hunger, and the gods, who loved presents, noticed that nobody was bringing them any.
+P So Zeus, the king of the gods, sent a messenger to Hades. Persephone could go home, he said, but there was a rule: anyone who had eaten in the world below had to stay there. Hades smiled and agreed. Before she left, he had given her a pomegranate, and she had eaten a few of its seeds.
+P The gods argued, and in the end they found an answer that made nobody completely happy. Persephone would spend part of every year below with Hades and the rest above with her mother. When she is away, Demeter is sad and the earth is cold and bare. When she returns, the flowers open.
+P It is a story about weather, but also about something else. It says that a loss does not disappear. It becomes part of the calendar.
+W goddess=tanrıça; harvest=hasat; ground=yer, toprak; chariot=savaş arabası; torch=meşale; truth=gerçek; hunger=açlık; messenger=haberci; pomegranate=nar; seeds=taneler, tohumlar; bare=çıplak; loss=kayıp
+% Homeric Hymn to Demeter (Perseus Digital Library) | https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0138%3Ahymn%3D2
+? mcq ayrinti | Who told Demeter what had happened?
+* the Sun
+- Zeus | Zeus haberciyi gönderdi. | Zeus sent the messenger.
+- Hades | Hades kızı kaçırdı. | Hades took the girl.
+- Persephone | Persephone aşağıdaydı. | Persephone was in the world below.
+k When the Sun finally told her the truth
+e Her şeyi yalnız Güneş görmüştü.
+n Only the Sun had seen everything.
+? mcq neden-sonuc | Why did Zeus decide to act?
+* The gods were not getting presents.
+- He was Persephone's friend. | Arkadaşlıktan söz edilmiyor. | Friendship isn't mentioned.
+- Hades asked him to. | Hades istemedi. | Hades didn't ask for this.
+- He liked cold weather. | Böyle bir şey yok. | Nothing says this.
+k the gods, who loved presents, noticed that nobody was bringing them any. // So Zeus, the king of the gods, sent a messenger to Hades.
+e İnsanlar açlıktan ölüyor, tanrılara sunu gelmiyordu; *So* sonucu bağlıyor.
+n No presents came, *So* Zeus sent a messenger.
+? mcq cikarim | Why did Hades smile?
+* He knew that Persephone had already eaten.
+- He was happy that she could go home. | Kuralın onun işine yaradığını biliyordu. | He knew that the rule would help him.
+- He wanted to please Zeus. | Metin bunu desteklemiyor. | The text doesn't support this.
+- He didn't understand the rule. | Kuralı iyi biliyordu. | He understood it very well.
+k Before she left, he had given her a pomegranate, and she had eaten a few of its seeds.
+e *had given, had eaten*: gülümsemeden önce nar tanelerini yemişti.
+n *had given* and *had eaten* show that it had already happened.
+? mcq sira | What happened before Demeter stopped working?
+* She looked for her daughter for nine days.
+- People died of hunger. | Bu, çalışmayı bırakmasının sonucu. | That was the result.
+- Zeus sent a messenger. | Bu daha sonra. | That came later.
+- Persephone came home. | Bu en sonda. | That was at the end.
+k For nine days Demeter walked over the earth with a torch in each hand.
+e Dokuz gün aradı, gerçeği öğrenince çalışmayı bıraktı.
+n She searched for nine days, learned the truth and then stopped working.
+? tfng ayrinti | The final decision made Demeter completely happy.
+= F
+k they found an answer that made nobody completely happy
+e *nobody completely happy*: Demeter da tam mutlu değil.
+n *nobody* includes Demeter.
+? mcq ana-fikir | What does the last paragraph say about the story?
+* It has a deeper meaning than weather.
+- It is not really Greek. | Kökeni tartışılmıyor. | Its origin isn't questioned.
+- It is a true story. | Yazar gerçek olduğunu söylemiyor. | The writer doesn't say that it's true.
+- It is too sad for children. | Çocuklardan söz edilmiyor. | Children aren't mentioned.
+k It is a story about weather, but also about something else.
+e *but also about something else*: kayıp duygusu.
+n *but also about something else*: it's about loss.
+
+@@ o_b1_student_rooms | B1 | egitim | k | Three Rooms for September | Eylül İçin Üç Oda | IELTS,TOEFL
+P ROOM A — Large sunny room in a quiet house, 40 minutes from the campus by bus. You will share the kitchen and bathroom with the owner, a retired teacher, and her two cats. No parties, no smoking. Breakfast is included from Monday to Friday. The rent is 310 euros a month, and this covers water, electricity and the internet. Minimum stay: one year.
+P ROOM B — Small furnished room in a flat with four other students, five minutes' walk from the main library. Our building is above a restaurant, so it can be noisy until midnight, but you will never be late for class. The rent is 290 euros. Bills are extra, usually about 60 euros in winter. You can stay for one term or longer.
+P ROOM C — New student building opposite the sports centre. Every room has its own bathroom and a small kitchen corner. There is a study room that is open day and night, and a laundry in the basement. The rent is 480 euros with everything included. You must pay the first two months when you sign. If you leave before June, you lose this money.
+P HOW TO CHOOSE — Do not look only at the rent. Add the bills, the bus ticket and the price of a washing machine down the street. Visit the room in the evening, not in the morning, and ask the person who is moving out why they are leaving. Their first answer will be polite. Wait for the second one.
+W share=paylaşmak; owner=ev sahibi; retired=emekli; included=dâhil; rent=kira; covers=kapsar; minimum stay=en az kalış; furnished=eşyalı; noisy=gürültülü; bills=faturalar; term=dönem; laundry=çamaşırhane; basement=bodrum; sign=imzalamak; moving out=taşınan
+? mcq karsilastirma | In winter, which room costs the least in total each month, without counting the bus?
+* Room A
+- Room B | 290 + yaklaşık 60 = 350 euro. | 290 plus about 60 is 350 euros.
+- Room C | 480 euro, en pahalısı. | 480 euros is the most expensive.
+- A and B cost the same | A 310, B kışın yaklaşık 350. | A is 310; B is about 350 in winter.
+k The rent is 310 euros a month, and this covers water, electricity and the internet. // Bills are extra, usually about 60 euros in winter.
+e A 310 (her şey dâhil), B yaklaşık 350, C 480.
+n A is 310 with bills, B is about 350 and C is 480.
+? mcq ayrinti | Mert is coming for one term only and has little money. Which room is possible?
+* Room B
+- Room A | En az bir yıl kalmak gerekiyor. | You have to stay for a year.
+- Room C | Hazirandan önce ayrılırsa parasını kaybeder ve oda pahalı. | He'd lose money if he left early, and it's expensive.
+- none of them | B bir dönem için uygun. | B accepts one term.
+k You can stay for one term or longer.
+e Yalnız B bir dönemliğine kabul ediyor.
+n Only B lets you stay for one term.
+? tfng ayrinti | In Room A you get breakfast every day.
+= F
+k Breakfast is included from Monday to Friday.
+e Yalnız hafta içi.
+n Only from Monday to Friday.
+? mcq cikarim | Who should NOT choose Room B?
+* someone who goes to bed at ten
+- someone who often gets up late | Kampüse beş dakika: bu kişi için iyi. | It's five minutes from campus, so it's good for that person.
+- someone who likes company | Dört öğrenciyle yaşanıyor. | There are four other students.
+- someone who has no furniture | Oda eşyalı. | The room is furnished.
+k it can be noisy until midnight
+e Gece yarısına kadar gürültü olabiliyor.
+n It can be noisy until midnight.
+? tfng verilmemis | You can keep a pet in Room C.
+= NG
+x T | Hayvanlardan C ilanında söz edilmiyor. | Animals aren't mentioned in advert C.
+x F | Yasak olduğu da yazmıyor. Kedi yalnız A'da geçiyor. | It doesn't say that pets aren't allowed. Cats are only in A.
+k Every room has its own bathroom and a small kitchen corner.
+e C'nin kuralları arasında hayvan yok.
+n Advert C says nothing about pets.
+? mcq cikarim | Why should you “wait for the second one”?
+* The second answer will be more honest.
+- The first answer will be rude. | İlk cevap kibar olacak. | The first answer will be polite.
+- There will be a second room. | *one* cevabın yerine geçiyor. | *one* stands for *answer*.
+- People need time to move out. | Taşınma süresi değil, dürüstlük anlatılıyor. | It's about honesty, not time.
+k Their first answer will be polite. Wait for the second one.
+e İlk cevap nazik, ikincisi gerçek neden.
+n The first is polite; the second will be the real reason.
+? mcq yapi | What is different about the last part of the text?
+* It gives advice instead of information.
+- It describes a fourth room. | Yeni oda yok. | There's no new room.
+- It repeats the prices. | Fiyat tekrarı yok, hesaplama öğüdü var. | It gives advice about costs but doesn't repeat them.
+- It was written by the owner of Room A. | Böyle bir bilgi yok. | Nothing says so.
+k Do not look only at the rent.
+e Emir cümleleri: öğüt veriyor.
+n It uses imperatives to give advice.
+
+@@ o_b1_four_days | B1 | is | k | Four Days a Week | Haftada Dört Gün | IELTS
+P Last spring the small design company where I work tried an experiment. For six months nobody worked on Fridays, and our pay stayed the same. Our boss, Ingrid, had only one condition: the work had to be finished.
+P The first month was awful. We did five days' work in four, and by Thursday evening I was too tired to enjoy anything. Two people asked to go back to the old system.
+P Then we started to look at how we used our time. We used to have eleven meetings a week. Now we have four, and nobody sits down, so they are short. We answer emails twice a day instead of all day. We also stopped saying yes to everything. That was the hardest part.
+P Not every customer was pleased. One wrote, “I am happy that you are resting. I am not resting.” We lost him, and Ingrid still talks about it. For the others we made a rule: one person answers the phone on Friday, and he or she takes Monday off.
+P At the end we looked at the numbers. We had finished the same number of projects as the year before. People were ill less often. I can't say that we did better work, because nobody knows how to measure that. But when Ingrid asked who wanted to go back to five days, no hands went up, not even the two from the first month.
+P What do I do on Fridays? For the first few weeks I cleaned the flat. Now I do nothing until noon, and I do it very well.
+W design company=tasarım şirketi; condition=koşul; awful=berbat; customer=müşteri; pleased=memnun; resting=dinlenmek; rule=kural; takes Monday off=pazartesi izin yapar; measure=ölçmek; no hands went up=kimse el kaldırmadı; until noon=öğlene kadar
+? mcq ayrinti | What was Ingrid's condition?
+* All the work had to be done.
+- Everybody had to accept less money. | Ücret aynı kaldı. | Their pay stayed the same.
+- Meetings had to stop. | Toplantılar azaldı, bu da sonradan. | They had fewer meetings, and that came later.
+- Everyone had to work on Monday. | Cuma nöbetçisi pazartesi izin yapıyor. | The Friday person has Monday off.
+k Our boss, Ingrid, had only one condition: the work had to be finished.
+e İki noktadan sonra: işler bitecek.
+n After the colon: the work had to be finished.
+? mcq neden-sonuc | Why was the first month so bad?
+* They hadn't changed the way they worked.
+- They had too few customers. | Müşteri azlığından söz edilmiyor. | A lack of customers isn't mentioned.
+- They worked on Fridays too. | Cumaları çalışmıyorlardı. | They didn't work on Fridays.
+- The office was too small. | Ofis boyundan söz edilmiyor. | The size of the office isn't mentioned.
+k We did five days' work in four // Then we started to look at how we used our time.
+e Aynı işi aynı biçimde dört güne sıkıştırdılar; sonra zaman kullanımını değiştirdiler.
+n They did the same work in the same way in less time; they changed that later.
+? mcq cikarim | “I am happy that you are resting. I am not resting.” How did the customer feel?
+* annoyed
+- relaxed | “Ben dinlenmiyorum” diyor. | The customer says “I am not resting”.
+- grateful | Teşekkür değil, kinaye var. | It's ironic, not thankful.
+- jealous of Ingrid's money | Paradan söz edilmiyor. | Money isn't mentioned.
+k Not every customer was pleased.
+e *Not every customer was pleased* ile başlıyor ve müşteri ayrılıyor.
+n The paragraph starts with *Not every customer was pleased*, and they lost him.
+? tfng ayrinti | The company finished fewer projects than the year before.
+= F
+k We had finished the same number of projects as the year before.
+e Aynı sayıda proje.
+n It was *the same number*.
+? tfng verilmemis | The quality of the work improved.
+= NG
+x T | Yazar kalitenin arttığını söyleyemeyeceğini belirtiyor. | The writer can't say that it did.
+x F | Kötüleştiği de söylenmiyor. | It doesn't say that it got worse either.
+k I can't say that we did better work, because nobody knows how to measure that.
+e Kalite ölçülmemiş: bilgi yok.
+n Quality wasn't measured, so we don't know.
+? mcq esanlam | “no hands went up” means
+* nobody wanted five days again
+- nobody understood the question | Sorunun anlaşılmadığını gösteren bir şey yok. | Nothing suggests that.
+- everybody was tired | El kaldırmak oy vermek demek. | Raising a hand means voting.
+- the meeting was over | Bitişten söz edilmiyor. | The end of the meeting isn't mentioned.
+k when Ingrid asked who wanted to go back to five days, no hands went up
+e El kaldırmak = istiyorum demek; kimse kaldırmadı.
+n Raising a hand means yes, and nobody did.
+? mcq tutum | How does the writer feel about Fridays now?
+* very satisfied
+- guilty | Suçluluk belirten söz yok. | Nothing shows that the writer feels guilty.
+- bored | Hiçbir şey yapmamayı “çok iyi yapıyorum” diyor. | The writer jokes about doing nothing very well.
+- worried about work | İşten söz etmiyor. | The writer doesn't mention work here.
+k Now I do nothing until noon, and I do it very well.
+e Şakacı ama memnun bir ton.
+n The tone is playful and happy.

@@ -1,0 +1,836 @@
+@ yokdil-saglik1 | YOKDIL | YÖKDİL Sağlık Denemesi 1 | 10800 | 1.25 | alan=saglik | en=YÖKDİL Health Sciences Mock Test 1 | bicim=YÖKDİL 2026/2
+#B Kelime bilgisi | Vocabulary | Cümlede boş bırakılan yere uygun düşen sözcüğü ya da ifadeyi bulun.
+Q Measles is highly ----: a single patient can infect more than ten people who have not been vaccinated.
+- beneficial
+* contagious
+- reluctant
+- reversible
+- accurate
+E İki noktadan sonrası açıklıyor: tek hasta ondan çok kişiye bulaştırıyor. contagious = bulaşıcı.
+N The second half explains it: one patient passes the disease to many others. contagious = spreading easily from person to person.
+X D | reversible = geri döndürülebilir; bulaşmayla ilgisi yok. | reversible means that something can be undone; it has nothing to do with infecting others.
+Q The drug has few side effects, and most patients ---- it well.
+- prevent
+- deserve
+- neglect
+- imitate
+* tolerate
+E Yan etkisi az olan ilacı vücut iyi kaldırır: tolerate a drug well = ilacı iyi tolere etmek.
+N A drug with few side effects is easy for the body to accept: tolerate a drug well.
+X A | İlaç hastayı bir şeyden korur; hasta ilacı "önlemez". | A drug may prevent an illness, but patients do not prevent a drug.
+Q Regular check-ups make the early ---- of many cancers possible, which greatly improves the chances of recovery.
+- prescription
+- infection
+* detection
+- extension
+- resistance
+E Kontroller hastalığın erken fark edilmesini sağlar: early detection = erken teşhis.
+N Check-ups allow a disease to be found early: early detection.
+X A | prescription = reçete; kanser "reçete edilmez". | A prescription is for a medicine, not for a disease.
+Q The new treatment is only ---- effective: it eases the pain but does nothing to stop the disease.
+- equally
+* partially
+- permanently
+- extremely
+- similarly
+E Ağrıyı azaltıyor ama hastalığı durdurmuyor: etkisi kısmi. partially = kısmen.
+N It helps with the pain but not with the disease itself, so its effect is incomplete: partially.
+X D | "only" ile "extremely" birbirini tutmaz. | "only" and "extremely" contradict each other.
+Q Patients with high blood pressure are usually advised to ---- on salt.
+- look after
+- break out
+* cut down
+- get over
+- turn up
+E cut down on = ...i azaltmak. Yüksek tansiyonda tuzun azaltılması önerilir.
+N cut down on = eat or use less of something, which is the usual advice about salt.
+X D | get over = (hastalığı) atlatmak; "on" ile kullanılmaz. | get over means recover from, and it is not followed by "on".
+Q Nurses ---- the patient's breathing every ten minutes until the effect of the anaesthetic had completely passed.
+- resembled
+- recommended
+* monitored
+- donated
+- postponed
+E Belirli aralıklarla solunum izleniyor: monitor = izlemek, takip etmek.
+N Breathing was checked at regular intervals: monitor = watch and check over a period of time.
+#B Dil bilgisi | Grammar | Cümlede boş bırakılan yerlere uygun düşen sözcüğü ya da ifadeyi bulun.
+Q Since the worldwide campaign against polio ---- in 1988, the number of cases ---- by more than ninety-nine per cent.
+- has begun / fell
+- began / fell
+- had begun / falls
+- was beginning / had fallen
+* began / has fallen
+E Since + past simple (başlangıç noktası), ana cümlede present perfect (bugüne kadarki sonuç).
+N Since + past simple marks the starting point; the present perfect gives the result up to now.
+X B | "Since 1988" bugüne kadar uzanır; ana cümlede past simple olmaz. | "Since 1988" runs up to now, so the main clause cannot be in the past simple.
+D gr_x2_perfect_tenses
+Q Antibiotics ---- only when they are really needed; otherwise, bacteria may become resistant to them.
+- should have been taken
+- should be taking
+* should be taken
+- should have taken
+- should take
+E Antibiyotik "alınır": edilgen; genel bir öğüt olduğu için should be + V3.
+N Antibiotics are taken by people, so the passive is needed; it is general advice, so should be + past participle.
+X A | should have been taken geçmişte yapılmamış bir işi eleştirir. | should have been taken criticises something in the past.
+D gr_x2_passive
+Q The patient ---- have been told about the risks before the operation, but nobody mentioned them.
+- shall
+* should
+- may
+- can
+- must
+E Söylenmesi gerekirdi ama söylenmedi: should have been told, eleştiri bildirir.
+N It was the right thing to do, but it was not done: should have been told.
+X E | must have been told = kesin söylenmiştir; "nobody mentioned them" ile çelişir. | must have been told means that it certainly happened, which contradicts "nobody mentioned them".
+D gr_x6_past_modals
+Q If the infection ---- earlier, the patient would not have lost so much weight.
+* had been treated
+- would have been treated
+- has been treated
+- is treated
+- was treated
+E Gerçekleşmemiş geçmiş: If + had been V3, would have V3.
+N An unreal past condition: if + past perfect, would have + past participle.
+X B | "if" tarafında would have kullanılmaz. | would have does not belong in the if-clause.
+D gr_x2_conditionals
+Q The doctor warned him ---- the dangers of mixing alcohol ---- sleeping pills.
+- at / of
+- from / by
+- for / to
+* about / with
+- on / into
+E warn somebody about something; mix something with something.
+N The patterns are "warn somebody about" and "mix one thing with another".
+D ds_b2_prepositions_verbs
+Q The age ---- children can safely be given this medicine varies from country to country.
+- whose
+- in whom
+- with that
+- which
+* at which
+E "at the age of" kalıbındaki at, ilgi zamirinin önüne geçer: the age at which.
+N We say "at an age", so the preposition moves in front of the pronoun: the age at which.
+X D | Yan cümle zaten tam; yalın "which" boşta kalır. | The clause is already complete, so "which" alone has no role in it.
+D gr_x6_advanced_relatives
+Q ---- the wound was cleaned at once, it became infected two days later.
+* Even though
+- As long as
+- In case
+- Because
+- So that
+E Hemen temizlendi ama iltihap kaptı: beklenmedik sonuç, even though.
+N It was cleaned at once, yet it became infected: an unexpected result, so even though.
+X D | Temizlemek iltihabın nedeni olamaz. | Cleaning a wound is not a reason for infection.
+D gr_x6_contrast_purpose
+Q Vaccines must be kept cold during transport ---- they do not lose their effect.
+* so that
+- whereas
+- unless
+- as if
+- even if
+E Soğuk tutmanın amacı etkinin korunması: so that = ...sin diye.
+N Keeping them cold has a purpose: so that they stay effective.
+X C | unless + "do not" iki olumsuz yapar ve anlamı bozar. | unless with "do not" gives two negatives and makes no sense.
+D gr_x6_contrast_purpose
+Q ---- of the two treatments had been tested on children, so doctors were unwilling to recommend them.
+- Either
+- Every
+- Both
+* Neither
+- Each
+E Doktorlar çekindiğine göre ikisi de denenmemiş: neither of the two.
+N The doctors were unwilling, so not one of the two had been tested: neither.
+X C | İkisi de denenmiş olsaydı doktorlar çekinmezdi. | If both had been tested, the doctors would have had no reason to hesitate.
+D gr_x5_quantifiers
+Q ---- with a thin layer of silver, the new bandages kill bacteria on contact.
+- Having covered
+- Cover
+- To cover
+* Covered
+- Covering
+E Bandajlar gümüşle kaplanmış (edilgen): Covered with ... = ... ile kaplı olan.
+N The bandages are covered with silver, so the clause is passive: Covered with ...
+X E | Covering etken olur: bandajlar başka bir şeyi kaplıyor demek olurdu. | Covering would mean that the bandages cover something else.
+D gr_x5_participle_clauses
+Q Under no circumstances ---- this medicine without first asking a doctor.
+- are patients taken
+- to take patients
+- patients take
+- patients should take
+* should patients take
+E Olumsuz ifadeyle başlayan cümlede yardımcı fiil özneden önce gelir: should patients take.
+N After a negative expression at the beginning, the auxiliary comes before the subject.
+X D | Anlam doğru ama devrik yapı yok. | The meaning is right, but the inversion is missing.
+D gr_x2_inversion
+Q Before travelling to the region, visitors are advised to have their teeth ----, as dental care is hard to find there.
+* checked
+- check
+- to be checked
+- checking
+- to check
+E have something done = bir işi başkasına yaptırmak: have their teeth checked.
+N have something done = arrange for somebody else to do it.
+D gr_x5_causatives
+Q The disease is believed ---- from animals to humans about a century ago.
+- to pass
+- passing
+- having passed
+* to have passed
+- that it passed
+E "is believed" + geçmişte olmuş iş: to have + V3.
+N "is believed" is followed by to have + past participle when the event is in the past.
+X A | to pass bugünü ya da geneli anlatır; "about a century ago" geçmişi ister. | to pass refers to the present, but "about a century ago" needs the past.
+D gr_x6_passive_reporting
+Q The symptoms of the two diseases are ---- similar that even experienced doctors sometimes confuse them.
+- as
+- such
+- too
+* so
+- very
+E so + sıfat + that = o kadar ... ki.
+N so + adjective + that gives the result.
+X B | such bir isim ister: such similar symptoms. | such needs a noun: such similar symptoms.
+D gr_x6_so_such_too_enough
+#P c1
+In 1901 a young dentist named Frederick McKay moved to Colorado Springs and was surprised to find that many of the children there had ugly brown stains (21) ---- their teeth. No one could explain the stains, (22) ---- did most people in the town seem to care. What interested McKay even more was that the stained teeth hardly ever decayed. It took thirty years (23) ---- the cause was found: the local water contained large amounts of fluoride. Researchers then discovered that a much (24) ---- amount protects teeth without leaving any mark. In 1945 Grand Rapids became the first city in the world to add fluoride to its drinking water, and over the next eleven years tooth decay among children born there (25) ---- by more than sixty per cent.
+#B Cloze test | Cloze test | Parçada numaralanmış yere uygun düşen sözcüğü ya da ifadeyi bulun.
+Q (21) numaralı boşluk
+P c1
+* on
+- at
+- in
+- for
+- by
+E Leke yüzeyin üzerindedir: stains on their teeth.
+N A stain is on a surface: stains on their teeth.
+Q (22) numaralı boşluk
+P c1
+- either
+- so
+* nor
+- yet
+- but
+E Olumsuz cümleden sonra "ve ... da değil" anlamı: nor did most people ... Devrik yapı da bunu gösterir.
+N After a negative sentence, nor + inversion adds another negative idea.
+X B | "so did" olumlu cümleyi sürdürür; burada ilk cümle olumsuz. | "so did" continues a positive idea, but the first clause is negative.
+D gr_x2_inversion
+Q (23) numaralı boşluk
+P c1
+* before
+- since
+- while
+- unless
+- after
+E "It took ... before ..." = ...nın olması ... sürdü.
+N "It took thirty years before ..." = the thing happened only thirty years later.
+Q (24) numaralı boşluk
+P c1
+- as small
+* smaller
+- small
+- smallest
+- so small
+E "much" karşılaştırma sıfatını güçlendirir: much smaller.
+N "much" is used to strengthen a comparative: much smaller.
+D gr_x2_comparatives
+Q (25) numaralı boşluk
+P c1
+* fell
+- had fallen
+- is falling
+- has fallen
+- falls
+E 1945'ten sonraki on bir yıl geçmişte tamamlanmış bir dönemdir: past simple.
+N The eleven years after 1945 are a finished period in the past: past simple.
+X D | Present perfect bugüne uzanan bir dönem ister. | The present perfect needs a period that reaches the present.
+D gr_x6_presentperfect_vs_past
+#P c2
+Strictly speaking, coffee does not give us energy; it merely hides our tiredness. While we are awake, a substance called adenosine builds up in the brain, and the more of it there is, (26) ---- we feel. Caffeine has a similar shape and occupies the places (27) ---- adenosine would normally attach itself. The tiredness has not gone away, (28) ----; it is only waiting its turn. When the caffeine wears off, the adenosine that has collected (29) ---- the meantime makes itself felt. (30) ---- it takes the body about five hours to remove half of the caffeine in a cup of coffee, people who sleep badly are advised not to drink any after lunch.
+Q (26) numaralı boşluk
+P c2
+* the sleepier
+- more sleepy
+- sleepier
+- as sleepy
+- the sleepiest
+E "the more ..., the + karşılaştırma" = ne kadar çok ..., o kadar.
+N The pattern is "the more ..., the + comparative".
+D gr_x6_emphatic_structures
+Q (27) numaralı boşluk
+P c2
+- whose
+- whom
+* where
+- what
+- which
+E Yan cümle tam; yer bildiren "where" gerekir: adenosinin tutunduğu yerler.
+N The clause that follows is complete, so we need the adverb of place: the places where it attaches itself.
+X E | which için yan cümlede eksik bir özne ya da nesne olmalı. | which would need a gap in the clause that follows.
+D gr_x2_relative_clauses
+Q (28) numaralı boşluk
+P c2
+- otherwise
+- moreover
+* however
+- for example
+- therefore
+E Kahve içince geçti sanılır ama geçmemiştir: karşıtlık, however.
+N We feel better, but the tiredness is still there: a contrast, so however.
+X E | therefore sonuç bildirir; yorgunluğun sürmesi kafeinin sonucu değil. | therefore would make it a result of the caffeine, which it is not.
+D gr_x6_discourse_markers
+Q (29) numaralı boşluk
+P c2
+- on
+* in
+- for
+- at
+- by
+E "in the meantime" kalıp: bu arada, o süre içinde.
+N "in the meantime" is a fixed phrase.
+Q (30) numaralı boşluk
+P c2
+- Until
+- Unless
+- Whether
+- Although
+* Since
+E Beş saat sürmesi, öğleden sonra içmemenin gerekçesi: since = -dığı için.
+N The five hours are the reason for the advice: since = because.
+X D | İki cümle arasında karşıtlık yok; biri ötekinin nedeni. | There is no contrast; the first half is the reason for the second.
+#B Cümle tamamlama | Sentence completion | Verilen cümleyi uygun şekilde tamamlayan ifadeyi bulun.
+Q Although the operation itself lasted only twenty minutes, ----.
+- so the patient was able to go home the same day
+* the patient needed several weeks to recover fully
+- the doctors had expected it to be a very short one
+- because a new technique was used for the first time
+- it was carried out by a very experienced surgeon
+E Kısa süren ameliyatla karşıtlık kuran şey, iyileşmenin uzun sürmesidir.
+N What contrasts with a short operation is a long recovery.
+X E | Deneyimli cerrah, kısa süreyle karşıtlık kurmaz. | An experienced surgeon does not contrast with a short operation.
+D gr_x6_contrast_purpose
+Q ---- unless they are started within the first few hours after a stroke.
+- The patient had already recovered most of his speech
+- Many hospitals have opened special units
+- It is not known what causes the condition
+* Such drugs are of little use
+- Doctors would have been able to save more lives
+E "they are started" ilaçları gösterir; erken başlanmazsa pek işe yaramazlar.
+N "they are started" can only refer to drugs: they do not help much if they are given too late.
+X B | "they" hastane birimleri olsaydı "within hours after a stroke" anlamsız kalırdı. | Special units cannot be "started within hours of a stroke".
+D g_conditionals
+Q By the time the ambulance arrived, ----.
+- the patient is taken to the nearest hospital
+- doctors have been waiting at the entrance
+* a passer-by had already restarted the man's heart
+- the accident will have been reported to the police
+- the driver has got lost in the narrow streets
+E By the time + past simple, ana cümlede past perfect: önceden olmuş iş.
+N By the time + past simple is followed by the past perfect for what had happened before.
+D gr_x6_past_perfect
+Q The more sugar a person eats, ----.
+- so the teeth are more likely to decay
+- teeth should be brushed at least twice a day
+- than is good for the health of the teeth
+- it is more difficult to give up the habit
+* the greater the risk of tooth decay becomes
+E "The more ..., the + karşılaştırma ..." = ne kadar çok ..., o kadar.
+N "The more ..." must be answered by "the + comparative".
+X D | Anlamı uygun ama kalıbın ikinci yarısı "the more difficult it is" olmalıydı. | The idea fits, but the pattern would need "the more difficult it is".
+D gr_x6_emphatic_structures
+Q ---- that people who sleep less than six hours a night catch colds more easily.
+- The main reason is lack of sleep
+* A number of studies have shown
+- It is advisable for everyone
+- Whatever the doctors recommended
+- Colds are far more common in winter
+E that'li isim cümlesi "have shown" fiilinin nesnesidir.
+N The that-clause is the object of "have shown".
+D gr_x5_noun_clauses
+Q Not only does regular exercise strengthen the heart, ----.
+- as long as it is not done too soon after a meal
+- nor does it cost a great deal of money
+- which is why doctors recommend it so often
+* but it also improves the mood
+- and so people should take more of it
+E "Not only ..., but ... also ..." kalıbı ikinci bir yarar ekler.
+N "Not only ..., but ... also ..." adds a second benefit.
+X B | nor olumsuz cümleyi sürdürür; ilk cümle olumlu bir yarar anlatıyor. | nor continues a negative idea, but the first half describes a benefit.
+D gr_x2_inversion
+Q If penicillin had not been discovered, ----.
+- many wounded soldiers had died during the war
+- doctors will not be able to treat such diseases
+- researchers have been looking for similar substances
+- it was first used on a large scale in the 1940s
+* millions of people would have died of simple infections
+E If + past perfect, ana cümlede would have + V3.
+N If + past perfect goes with would have + past participle.
+D gr_x2_conditionals
+Q Whether or not a new drug reaches the market ----.
+- it is decided by an independent committee
+* depends on the results of years of testing
+- because it has to be tested on thousands of people
+- which may take more than ten years
+- if it is safe and better than the existing ones
+E "Whether or not ..." cümlenin öznesidir; ardından yüklem gelmelidir: depends on.
+N "Whether or not ..." is the subject of the sentence, so a verb must follow: depends on.
+X A | Özne zaten var; "it" fazladan ikinci bir özne olur. | The subject is already there, so "it" would be a second one.
+D gr_x5_noun_clauses
+Q The doctor asked the patient ----.
+* whether he had ever had an allergic reaction to a drug
+- why was he still smoking
+- that he should describe the pain more exactly
+- how long had he been feeling dizzy
+- did he take any medicine regularly
+E Dolaylı soruda düz cümle sırası kullanılır: whether he had ever had ...
+N An indirect question has normal word order: whether he had ever had ...
+X D | Dolaylı soruda yardımcı fiil öne geçmez: how long he had been ... | In an indirect question the auxiliary does not come first: how long he had been ...
+D gr_x2_reported_speech
+Q Elderly people should have their eyes tested regularly, ----.
+- whose sight has become weaker with age
+- so that they had noticed the problem earlier
+* since many eye diseases show no symptoms at first
+- until the right glasses would have been found
+- in spite of they already wear glasses
+E Düzenli muayenenin gerekçesi: birçok göz hastalığı başta belirti vermez (since = çünkü).
+N The reason for regular tests: many eye diseases show no early symptoms (since = because).
+X E | in spite of tam cümle almaz; isim ya da -ing ister. | in spite of cannot be followed by a full clause.
+Q It is not the virus itself but the body's own reaction to it ----.
+- when the patient begins to feel ill
+- what makes people feel tired and weak
+- because the immune system is defending itself
+- which they often last for a week or longer
+* that causes most of the symptoms
+E "It is not A but B that ..." vurgu kalıbıdır.
+N "It is not A but B that ..." is used to stress B.
+X B | Vurgu cümlesinde what değil that kullanılır. | This pattern takes that, not what.
+D gr_x5_cleft_sentences
+#B Çeviri | Translation | Verilen cümlenin en yakın çevirisini bulun.
+Q The earlier the illness is diagnosed, the easier it is to treat.
+- Hastalık erken teşhis edildiği için tedavisi beklenenden kolay oldu.
+- Tedavisi kolay olan hastalıklar genellikle daha erken teşhis edilir.
+- Hastalığın teşhisi kolaylaştıkça tedaviye daha erken başlanabiliyor.
+- Hastalık erken teşhis edilse de tedavisi her zaman kolay olmayabilir.
+* Hastalık ne kadar erken teşhis edilirse tedavisi de o kadar kolay olur.
+E "The earlier ..., the easier ..." = ne kadar erken ..., o kadar kolay.
+N "The earlier ..., the easier ..." links two things that change together.
+X B | Neden ile sonuç yer değiştirmiş. | Cause and effect have been swapped.
+D gr_x6_emphatic_structures
+Q Contrary to what many people believe, going out with wet hair does not cause a cold.
+- Birçok kişi, ıslak saçla dışarı çıkmanın soğuk algınlığına yol açtığını artık düşünmüyor.
+* Birçok kişinin sandığının aksine, ıslak saçla dışarı çıkmak soğuk algınlığına yol açmaz.
+- Birçok kişi ıslak saçla dışarı çıktığı hâlde soğuk algınlığına yakalanmaz.
+- Islak saçla dışarı çıkmanın soğuk algınlığına yol açmadığını çok az kişi bilir.
+- Birçok kişinin de belirttiği gibi, ıslak saçla dışarı çıkmak soğuk algınlığına yol açabilir.
+E "Contrary to what many people believe" = birçok kişinin sandığının aksine.
+N "Contrary to what many people believe" says that a common belief is wrong.
+X D | "çok az kişi bilir" özgün cümlede yok. | "very few people know" is not in the original.
+Q Patients who had been given the new drug recovered two days sooner, on average, than those who had not.
+* Yeni ilaç verilen hastalar, verilmeyenlere göre ortalama iki gün daha erken iyileşti.
+- Yeni ilaç verilen hastalar ortalama iki gün içinde iyileşirken diğerleri iyileşemedi.
+- Hastalara yeni ilaç verilseydi ortalama iki gün daha erken iyileşirlerdi.
+- İyileşmesi ortalama iki gün gecikenler, yeni ilacı kullanan hastalardı.
+- Yeni ilaç, hastalara iyileşmelerinden ortalama iki gün önce verilmeye başlandı.
+E "two days sooner ... than" = ...e göre iki gün daha erken.
+N "two days sooner than those who had not" compares two groups.
+X B | "iki gün içinde" süreyi, "iki gün daha erken" farkı bildirir. | "within two days" gives a length of time, not a difference.
+D bc_sayi
+Q Were it not for vaccines, diseases that we now hardly ever see would still be killing thousands of children every year.
+- Bugün neredeyse hiç görmediğimiz hastalıklar, aşılar bulunmadan önce her yıl binlerce çocuğu öldürüyordu.
+- Aşılar sayesinde, her yıl binlerce çocuğu öldüren hastalıkları artık hiç görmüyoruz.
+* Aşılar olmasaydı, bugün neredeyse hiç görmediğimiz hastalıklar her yıl binlerce çocuğu öldürmeye devam ediyor olurdu.
+- Aşılar yaygınlaşmazsa, bugün nadiren gördüğümüz hastalıklar her yıl binlerce çocuğu öldürmeye başlayacak.
+- Aşılar olduğu hâlde, bugün nadiren gördüğümüz bazı hastalıklar her yıl binlerce çocuğu öldürmeyi sürdürüyor.
+E "Were it not for X" = X olmasaydı; "would still be killing" = öldürmeye devam ediyor olurdu.
+N "Were it not for X" = if there were no X; "would still be killing" is an unreal present.
+X A | Geçmişte olanı anlatıyor; özgün cümle bugünle ilgili bir varsayım. | This reports the past, but the original imagines a different present.
+D gr_x6_conditional_inversion
+Q What worries doctors most is not how many people catch the disease but how few of them seek help in time.
+* Doktorları en çok kaygılandıran, kaç kişinin hastalığa yakalandığı değil, bunların ne kadar azının zamanında yardım istediğidir.
+- Hastalığa yakalananları en çok kaygılandıran, doktorlardan zamanında yardım alamamaktır.
+- Doktorlar, hastalığa kaç kişinin yakalandığını bilmedikleri için zamanında yardım edememekten kaygılanıyor.
+- Doktorlar, hastalığa yakalananların çok azının zamanında yardım bulabildiğini söylüyor.
+- Doktorları en çok kaygılandıran, hastalığa çok kişinin yakalanması ve bunların çoğunun zamanında yardım istememesidir.
+E "not A but B" = A değil B: kaygının nedeni hasta sayısı değil, başvuranların azlığı.
+N "not A but B": the worry is not the number of cases but the small number who ask for help.
+X E | İkisini de kaygı nedeni sayıyor; özgün cümle birincisini dışlıyor. | It names both as causes of worry, but the original rules out the first.
+D gr_x5_cleft_sentences
+Q The wound had healed so well that it was hardly possible to tell where the surgeon had cut.
+* Yara o kadar iyi iyileşmişti ki cerrahın nereyi kestiğini anlamak neredeyse imkânsızdı.
+- Cerrahın nereyi kestiği belli olmasın diye yaranın iyice iyileşmesi beklenmişti.
+- Cerrah o kadar dikkatli kesmişti ki yaranın nasıl iyileştiğini anlamak imkânsızdı.
+- Yara iyi iyileşmediği için cerrahın nereyi kestiği hâlâ belli oluyordu.
+- Yara iyileştikten sonra cerrahın nereyi kestiğini anlamak oldukça kolaydı.
+E "so well that" = o kadar iyi ki; "hardly possible" = neredeyse imkânsız.
+N "so well that" gives the result; "hardly possible" = almost impossible.
+D gr_x6_so_such_too_enough
+Q Hastaların çoğu, ilacı bıraktıktan sonra belirtilerin geri geldiğini bildirdi.
+- Many patients stopped taking the drug after they had reported that the symptoms were returning.
+- Most of the patients reported that they would stop taking the drug if the symptoms returned.
+- The symptoms returned in most of the patients because they had stopped taking the drug.
+- Few of the patients reported that the symptoms returned once they stopped taking the drug.
+* Most of the patients reported that the symptoms had returned after they stopped taking the drug.
+E "geri geldiğini bildirdi" = reported that ... had returned; "bıraktıktan sonra" = after they stopped.
+N The order is: they stopped, the symptoms returned, and then they reported it.
+X C | "çünkü" yok; bu yalnız hastaların bildirdiği bir sıralama. | There is no "because" in the original, only an order of events.
+Q Düzenli yürüyüş yapmak kadar basit bir alışkanlık bile kalp hastalığı riskini azaltabilir.
+- Unless simple habits such as regular walking are adopted, the risk of heart disease cannot be reduced.
+* Even a habit as simple as taking regular walks can reduce the risk of heart disease.
+- As simple as it may be, the habit of taking regular walks does not reduce the risk of heart disease.
+- Taking regular walks is the simplest way of reducing the risk of heart disease.
+- Even people who take regular walks may run the risk of heart disease.
+E "... kadar basit bir alışkanlık bile" = even a habit as simple as ...
+N "kadar basit ... bile" = even something as simple as ...
+X D | "en basit yol" demiyor. | The original does not say "the simplest way".
+Q Doktorlar, o gün hastaneye getirilmiş olsaydı hastanın kurtarılabileceğini söyledi.
+- The doctors said that the patient had been saved after being brought to hospital that day.
+- According to the doctors, the patient who was brought to hospital that day could not be saved.
+- The doctors wanted the patient to be brought to hospital that day so that they could operate.
+- The doctors said that they could not have saved the patient even if they had operated that day.
+* The doctors said that the patient could have been saved if brought to hospital that day.
+E "getirilmiş olsaydı ... kurtarılabilirdi": gerçekleşmemiş geçmiş, could have been saved.
+N An unreal past: the patient was not brought in, and so could not be saved.
+X A | Hastanın kurtulduğunu söylüyor; özgün cümlede kurtulmuyor. | This says that the patient was saved, which did not happen.
+D gr_x2_conditionals
+Q Bebekler doğduklarında yüzleri seçebilir ama renkleri ayırt etmeleri birkaç ay sürer.
+- A few months after they are born, babies can tell people apart by looking at the colours they wear.
+- It takes babies a few months to make out faces, although they can tell colours apart from birth.
+- Babies can recognise both faces and colours by the time they are only a few months old.
+- Babies cannot make out faces until they have learned, after a few months, to tell colours apart.
+* Babies can make out faces when they are born, but it takes them a few months to tell colours apart.
+E "yüzleri seçebilir" = can make out faces; "birkaç ay sürer" = it takes them a few months.
+N Faces come first, at birth; colours take a few months.
+X B | Yüzler ile renkler yer değiştirmiş. | Faces and colours have been swapped.
+Q Uykusuz kalan sürücülerin kaza yapma olasılığı, alkollü sürücülerinki kadar yüksek olabilir.
+- Drivers who have not slept are more likely to have an accident than those who have been drinking.
+- Drivers who have been drinking may have an accident because they have not slept enough.
+- Neither drivers who have not slept nor those who have been drinking should be allowed to drive.
+* Drivers who have not slept may be as likely to have an accident as those who have been drinking.
+- Drivers who have not slept are less likely than others to notice that they have been drinking.
+E "... kadar yüksek" = as likely as; "olabilir" = may be.
+N "kadar" compares two equal things (as likely as) and "olabilir" is may be.
+X A | "more likely than" eşitlik değil üstünlük bildirir. | "more likely than" is not equal comparison.
+D gr_x2_comparatives
+Q Yeni yasa, doktorların hastalara ilacın bütün yan etkilerini anlatmasını zorunlu kılıyor.
+- The new law allows doctors to tell patients about the side effects of a drug.
+- Under the new law, patients are required to tell doctors about all the side effects of a drug.
+* The new law requires doctors to tell patients about all the side effects of a drug.
+- The new law was passed because doctors did not tell patients about all the side effects of a drug.
+- According to the new law, doctors must not give patients drugs that have side effects.
+E "zorunlu kılıyor" = requires; anlatan doktor, dinleyen hasta.
+N "zorunlu kılıyor" = requires; it is the doctors who must do the telling.
+X A | allows = izin veriyor; zorunluluk yok. | allows gives permission, not an obligation.
+X B | Anlatan ve dinleyen yer değiştirmiş. | The doctors and the patients have changed places.
+#B Paragraf tamamlama | Paragraph completion | Boş bırakılan yere, parçada anlam bütünlüğünü sağlamak için getirilebilecek cümleyi bulun.
+Q Some people have high blood pressure only when they are sitting in front of a doctor. At home their readings are perfectly normal. ---- To avoid this mistake, many doctors now ask patients to wear a small device that measures their blood pressure throughout the day. The readings it takes during ordinary activities give a far more reliable picture than a single visit.
+- Eating less salt is a simple way of lowering blood pressure.
+* If this goes unnoticed, they may be given drugs that they do not need.
+- High blood pressure often has no symptoms at all in the early stages.
+- Others are afraid of needles and faint when they see one.
+- Doctors used to visit their patients at home more often.
+E Sonraki cümledeki "this mistake", gereksiz ilaç verilmesine gönderme yapıyor.
+N "this mistake" in the next sentence refers to giving drugs that are not needed.
+X C | Doğru bilgi ama ortada bir "hata" bırakmıyor. | True, but it does not give us any "mistake" to avoid.
+D bc_gonderim
+Q A healthy person can live with one kidney, so relatives often offer to give one of theirs to a patient. Sadly, many of these offers come to nothing because the two bodies do not match. ---- The first donor gives a kidney to the second patient, and the second donor gives one to the first. With the help of computers, such exchanges can now link many pairs of strangers in long chains.
+- Some patients have to visit the hospital three times a week.
+- Kidneys remove waste products and extra water from the blood.
+- The number of people who need a new kidney is rising in many countries.
+* One solution is to bring together two families with the same problem.
+- The operation itself usually takes about three hours.
+E "The first donor", "the second patient" iki aileyi gerektirir; "such exchanges" de bunu karşılar.
+N "The first donor" and "the second patient" need two families, and "such exchanges" refers back to them.
+X C | Sorunu büyütüyor ama takas düşüncesini başlatmıyor. | It adds to the problem but does not introduce the exchange.
+D bc_gonderim
+Q Most of us learned at school that the normal temperature of the human body is 37 °C. The figure goes back to a German doctor of the nineteenth century, who took the temperature of thousands of patients. ---- When American researchers compared measurements made since the 1860s, they found that the average had fallen a little with every generation. One possible reason is that we now suffer from fewer long-lasting infections than people did then.
+* Today, however, it seems to be slightly too high.
+- He also studied diseases of the heart and the lungs.
+- Thermometers containing mercury are no longer sold in many countries.
+- Children's temperature rises more quickly than that of adults.
+- A high temperature is one of the ways in which the body fights infection.
+E "however" eski sayıyla bugünü karşılaştırır; sonraki cümle bunun kanıtını veriyor.
+N "however" contrasts the old figure with today, and the next sentence gives the evidence.
+X E | Ateşin işlevi, ortalamanın düşmesine bağlanmıyor. | What a fever is for does not lead to the falling average.
+Q The smooth layer that covers the ends of our bones, known as cartilage, contains no blood vessels. ---- It gets them instead from the liquid inside the joint, which is pressed out and sucked in again each time we move, as if from a sponge. This is why doctors advise people with painful knees to keep walking rather than to rest as much as possible.
+* It therefore cannot receive food and oxygen from the blood.
+- Some athletes injure their knees again and again.
+- Knees carry several times the weight of the body when we run.
+- Broken bones, by contrast, usually heal within a few months.
+- Cartilage is also found in the nose and the ears.
+E "It gets them instead" için önceki cümlede çoğul bir nesne gerekir: food and oxygen.
+N "It gets them instead" needs a plural noun before it: food and oxygen.
+X D | "them" kemikleri karşılayamaz; "gets them from the liquid" anlamsız kalır. | "them" cannot be the bones: cartilage does not get bones from a liquid.
+D bc_gonderim
+Q Malaria is spread by mosquitoes that bite mainly at night. ---- Treated with an insecticide, it not only keeps the insects away from the sleeper but also kills those that land on it. According to one study, the infection became half as common in Africa between 2000 and 2015, and nets of this kind prevented about two thirds of the cases that were avoided.
+- Mosquitoes lay their eggs in still water, even in old tyres.
+- Several drugs against it have lost their effect over the years.
+- The disease causes fever, headaches and extreme tiredness.
+- Most of its victims are children under the age of five.
+* The simplest protection against them is a net hung over the bed.
+E "it ... keeps the insects away", "nets of this kind": önceki cümle cibinliği tanıtmalı.
+N "it" and "nets of this kind" show that the missing sentence introduces the net.
+X B | "it" ilaca değil, böcekleri uzak tutan bir şeye gönderme yapıyor. | "it" is something that keeps insects away, not a drug.
+D bc_gonderim
+Q In 1984 Roger Ulrich published a study of patients who had had the same operation in a hospital in Pennsylvania. Half of them had been given a room whose window looked out on trees, while the others could see nothing but a brick wall. ---- They went home earlier, complained less and needed fewer strong painkillers. The study was a small one, yet it has influenced the design of hospitals ever since.
+- Nurses often have to look after several patients at the same time.
+- Most of them said that the food was better than expected.
+- The hospital had been built outside the city some years before.
+- Trees also make the air in cities cleaner.
+* Those who had a view of nature did noticeably better.
+E "They went home earlier" karşılaştırmanın bir tarafını gösterir: ağaç gören hastalar.
+N "They went home earlier" needs one of the two groups: the patients who could see trees.
+X B | "Most of them" iki grubu birlikte anlatır; karşılaştırma kurmaz. | "Most of them" covers both groups, so there is no comparison.
+#B Anlatımı bozan cümle | Irrelevant sentence | Cümleler sırasıyla okunduğunda parçanın anlam bütünlüğünü bozan cümleyi bulun.
+Q (I) Loud noise destroys the tiny hair cells of the inner ear, and in human beings these do not grow again. (II) The damage builds up slowly, so most people do not notice it until it is too late. (III) The first sign is often difficulty in following a conversation in a noisy room. (IV) The ear also contains the organ that gives us our sense of balance. (V) Turning the volume down and giving the ears a rest are therefore the best protection.
+- I
+- II
+- III
+* IV
+- V
+E Gürültünün işitmeye zararı anlatılıyor; denge organı kulakla ilgili ama konu dışı.
+N The paragraph is about noise and hearing; balance is also a job of the ear but not the topic.
+X C | III, II'deki "notice" düşüncesini sürdürüyor. | III carries on the idea of noticing from II.
+Q (I) Most vaccines lose their effect if they become too warm. (II) The word "vaccine" itself comes from the Latin word for cow. (III) From the factory to the clinic they must therefore be kept between two and eight degrees. (IV) This is no easy task in regions where electricity is unreliable or roads are poor. (V) Refrigerators that run on solar power have made it possible to reach many villages for the first time.
+- I
+* II
+- III
+- IV
+- V
+E Aşıların soğuk tutulması anlatılıyor; sözcüğün kökeni bu akışı kesiyor. III'teki "therefore" I'e bağlı.
+N The topic is keeping vaccines cold; the origin of the word interrupts it. "therefore" in III depends on I.
+X D | "This" III'teki soğuk tutma işini gösteriyor. | "This" refers to keeping them cold in III.
+Q (I) The human gut is home to trillions of bacteria, most of which are harmless or even useful. (II) They break down food that we cannot digest by ourselves and produce certain vitamins. (III) A course of antibiotics may kill many of them along with the bacteria that cause the illness. (IV) This is why some patients have stomach trouble while they are taking such drugs. (V) Antibiotics have no effect on illnesses caused by viruses, such as colds.
+- I
+- II
+- III
+- IV
+* V
+E Konu bağırsaktaki yararlı bakteriler; antibiyotiğin virüslere etkisizliği başka bir konu.
+N The topic is the useful bacteria in the gut; that antibiotics do not work on viruses is another matter.
+X D | IV, III'teki etkinin sonucunu veriyor. | IV gives the result of what is said in III.
+Q (I) Falls are among the most common causes of injury in people over sixty-five. (II) Weak muscles and a poor sense of balance are often to blame. (III) Life expectancy has risen in almost every country over the last hundred years. (IV) Exercises that train strength and balance have been shown to prevent about a quarter of such falls. (V) Even people in their nineties can benefit, provided that they practise regularly.
+- I
+- II
+* III
+- IV
+- V
+E Yaşlılarda düşme ve önlenmesi anlatılıyor; yaşam süresinin uzaması konuyu dağıtıyor.
+N The paragraph is about falls and how to prevent them, not about how long people live.
+X B | II düşmelerin nedenini veriyor; IV bu nedene çözüm getiriyor. | II gives the cause that IV offers a solution to.
+Q (I) The bad handwriting of doctors has been the subject of countless jokes. (II) Medical students usually study for at least six years. (III) Its consequences, however, can be serious, since the names of many drugs look very much alike. (IV) A pharmacist who misreads a single letter may hand over the wrong medicine. (V) Hospitals that have moved to electronic prescriptions report far fewer mistakes of this kind.
+- I
+* II
+- III
+- IV
+- V
+E III'teki "Its" kötü el yazısını gösteriyor; eğitim süresi araya giriyor.
+N "Its" in III refers to the bad handwriting in I; the length of studies does not belong.
+X C | "Its consequences" doğrudan I'e bağlı. | "Its consequences" depends directly on I.
+Q (I) Astronauts lose bone far more quickly than elderly people do on Earth. (II) Without the pull of gravity, the skeleton no longer has to carry any weight and slowly breaks itself down. (III) To limit the loss, crews on the Space Station exercise for about two hours a day. (IV) The station travels round the Earth roughly sixteen times a day. (V) Research into this problem may also help patients who have to stay in bed for months.
+- I
+- II
+- III
+* IV
+- V
+E Kemik kaybı ve önlemi anlatılıyor; istasyonun kaç tur attığı konu dışı.
+N The paragraph is about bone loss, not about how often the station goes round the Earth.
+X E | "this problem" kemik kaybını gösteriyor. | "this problem" refers to the loss of bone.
+#P r1
+Short-sightedness, once found in a small minority, now affects the great majority of young people in some cities of East Asia. Genes cannot explain so rapid a change, since they hardly alter within two or three generations. For a long time reading was blamed, and parents were told not to let their children hold books too close. Later studies, however, pointed to something that children no longer do: spend enough time outside. In an experiment carried out in twelve primary schools in the Chinese city of Guangzhou, half of the schools added a forty-minute outdoor class to every school day. After three years about thirty per cent of the children in these schools had become short-sighted, compared with nearly forty per cent in the others. The effect is generally thought to come from bright light, which seems to slow the growth of the eye, rather than from exercise as such; even on a cloudy day it is many times brighter outdoors than in a classroom. The method appears to be of little help to those who already need glasses, and nobody knows yet how long the protection lasts. Few other treatments, however, are so cheap or have such pleasant side effects.
+#P r2
+In 2007 and 2008, hospitals in eight cities around the world tried out a simple idea borrowed from aviation. Before and after each operation, the team went through a list of nineteen points, checking, for example, that this was the right patient and that everyone knew one another's name. The results, published the following year, were astonishing: deaths fell from 1.5 to 0.8 per cent, and complications by more than a third. Health authorities rushed to make the checklist compulsory. When researchers later examined about a hundred hospitals in the Canadian province of Ontario, however, they found hardly any difference between the months before and after the list had been introduced. Had the first study been wrong? Not necessarily. In the original hospitals the staff had been trained and had wanted to take part; in Ontario many teams may simply have ticked the boxes because they had to. A list cannot make a nervous assistant speak up if the surgeon does not want to listen. What saves lives, in other words, may not be the piece of paper but the conversation that it is meant to start.
+#P r3
+Before 1922, children with type 1 diabetes rarely lived for more than a year or two. The only treatment was a diet so strict that it amounted to slow starvation. In the summer of 1921 Frederick Banting, a young surgeon, and Charles Best, a student, began to experiment with dogs in a laboratory lent to them by John Macleod at the University of Toronto. By the winter they had obtained an extract from the pancreas that lowered blood sugar. In January 1922 it was given to Leonard Thompson, a fourteen-year-old boy who was close to death. It did little good and caused an allergic reaction. James Collip, a biochemist who had joined the team a few weeks before, worked day and night to purify the extract, and twelve days later the boy received it again. This time his blood sugar dropped to almost normal, and he lived for another thirteen years. The discoverers sold the patent to the university for a token sum, believing that nobody should grow rich on a medicine that patients could not live without. When the Nobel Prize went to Banting and Macleod alone, Banting at once announced that he would share his half of the money with Best.
+#P r4
+Smallpox killed about three in ten of those who caught it and left many of the survivors scarred or blind. In 1980 it became the first human disease to be wiped out, and it is still the only one. Why did the campaign succeed where others have failed? Part of the answer lies in the disease itself. It spread only from person to person, so there were no animals in which the virus could hide. Almost everyone who was infected developed an unmistakable rash, and a single dose of the vaccine gave protection for years. From the 1950s the vaccine could also be dried, so that it survived long journeys in hot countries without refrigeration. The other part of the answer is a change of method. At first the aim was to vaccinate whole populations. Later, teams searched from house to house for new cases and vaccinated those who might have been in contact with the patient, forming a ring around each outbreak. Far fewer doses were needed in this way. The last person to catch the disease naturally, a cook in a hospital in Somalia, fell ill in 1977. Influenza, which also infects birds and pigs and changes from year to year, offers no such easy target.
+#P r5
+Our bodies contain only a tiny amount of iodine, yet without it the thyroid, a gland in the neck, cannot do its work. In mountain areas far from the sea the soil contains very little of it, and in the nineteenth century it was common to see people there with a large swelling in the neck, known as goitre. The swelling was the visible part of the problem. The hidden part was worse: when a pregnant woman lacks iodine, the brain of the unborn child may be damaged for ever. The solution is remarkably simple. Everyone eats salt, in roughly the same quantity every day, and adding iodine to it costs next to nothing. Switzerland began to do so in 1922, and the United States two years later. The change was not entirely without harm: some older people who had lived without enough iodine all their lives fell seriously ill when they suddenly received more of it. Yet goitre soon became rare, and by some estimates the intelligence of children in the worst affected regions rose noticeably. Today the danger is a different one. Precisely because the problem has disappeared from view, it is easily forgotten, and in parts of Europe the deficiency is coming back.
+#B Okuduğunu anlama | Reading comprehension | Soruları parçaya göre cevaplayın.
+Q According to the passage, genes cannot be the main cause of the rise in short-sightedness because ----.
+P r1
+T neden-sonuc
+- the growth of the eye does not depend on them
+- children with the same genes read different books
+* the change has taken place too quickly
+- most of the children's parents had normal sight
+- the condition is found only in East Asia
+E "Genes cannot explain so rapid a change": genler iki üç kuşakta pek değişmez.
+N Genes hardly alter within two or three generations, but the change has been rapid.
+K Genes cannot explain so rapid a change, since they hardly alter within two or three generations.
+X E | Parça East Asia'daki kentleri örnek veriyor; "only" demiyor. | The passage gives East Asian cities as an example; it does not say "only".
+Q The experiment in Guangzhou showed that spending more time outdoors ----.
+P r1
+T ayrinti
+- was useful only when the children took exercise
+- cured the children who were already short-sighted
+* made it less likely that children would become short-sighted
+- protected all the children who took part in the outdoor classes
+- helped the children to concentrate better in class
+E Dışarıda kalan okullarda oran yüzde otuz, ötekilerde yüzde kırka yakın: risk azaldı ama yok olmadı.
+N Thirty per cent against nearly forty: the risk became smaller but did not disappear.
+K After three years about thirty per cent of the children in these schools had become short-sighted, compared with nearly forty per cent in the others.
+X B | Gözlük kullananlara pek yararı olmadığı söyleniyor. | The method is said to be of little help to those who already need glasses.
+X D | Bu okullarda da çocukların yüzde otuzu miyop oldu. | Thirty per cent of these children became short-sighted too.
+D bc_sayi
+Q It can be inferred from the passage that ----.
+P r1
+T cikarim
+- lights in classrooms are now as bright as daylight
+- reading in bright light is more harmful than reading in dim light
+- children should wear glasses when they are outside
+* sitting in the open air may be as useful to the eyes as playing there
+- outdoor classes are of no use on cloudy days
+E Etki spordan değil parlak ışıktan geliyor; demek ki yalnızca dışarıda oturmak da işe yarayabilir.
+N The effect comes from light and not from exercise, so simply being outside may be enough.
+K The effect is generally thought to come from bright light, which seems to slow the growth of the eye, rather than from exercise as such
+X C | "even on a cloudy day it is many times brighter outdoors": bulutlu günde de yararlı. | It is many times brighter outdoors even on a cloudy day.
+D bc_cikarim
+Q According to the passage, in the first study ----.
+P r2
+T karsilastirma
+- complications disappeared almost completely
+- nurses were asked to lead the operations
+* the death rate fell by almost half
+- the list was made compulsory from the start
+- only hospitals in rich countries took part
+E Ölüm oranı yüzde 1,5'ten 0,8'e indi: neredeyse yarıya.
+N Deaths fell from 1.5 to 0.8 per cent, which is almost half.
+K deaths fell from 1.5 to 0.8 per cent, and complications by more than a third
+X A | Komplikasyonlar üçte birden biraz fazla azaldı, yok olmadı. | Complications fell by more than a third; they did not disappear.
+D bc_sayi
+Q The writer suggests that the results in Ontario may have been different because ----.
+P r2
+T neden-sonuc
+- the researchers did not examine enough hospitals
+- the operations were more dangerous than in the first study
+- the list contained fewer points than the original one
+* the staff used the list without really believing in it
+- the hospitals there were already the safest in the world
+E "may simply have ticked the boxes because they had to": zorunlu olduğu için, inanmadan doldurmuş olabilirler.
+N Many teams "may simply have ticked the boxes because they had to".
+K in Ontario many teams may simply have ticked the boxes because they had to
+Q What is the main idea of the passage?
+P r2
+T ana-fikir
+* A checklist helps only if it makes the team talk to one another.
+- Safety rules work best when they are made compulsory.
+- The first study of the checklist was based on false figures.
+- Surgeons make more mistakes than the rest of the team.
+- Checklists should be used in aviation rather than in medicine.
+E Son cümle özetliyor: hayat kurtaran kâğıt değil, başlattığı konuşma.
+N The last sentence sums it up: not the piece of paper but the conversation it starts.
+K What saves lives, in other words, may not be the piece of paper but the conversation that it is meant to start.
+X C | "Had the first study been wrong? Not necessarily." | The writer says "Not necessarily" when asking whether it was wrong.
+X B | Ontario örneği tam tersini düşündürüyor. | The example of Ontario suggests the opposite.
+D bc_anafikir
+Q According to the passage, the boy's second treatment succeeded because ----.
+P r3
+T neden-sonuc
+- it had first been tested on other children
+- his allergy had been treated in the meantime
+- his diet had become even stricter
+- he was given a much larger amount of sugar
+* the extract had been made purer
+E Collip özütü saflaştırdı; ikinci uygulama bu yüzden işe yaradı.
+N Collip had purified the extract before it was given again.
+K James Collip, a biochemist who had joined the team a few weeks before, worked day and night to purify the extract, and twelve days later the boy received it again.
+X C | Sıkı diyet eski tedaviydi. | The strict diet was the old treatment.
+Q The word "token" in the passage is closest in meaning to ----.
+P r3
+T kelime-baglam
+- unusually high
+- fair and reasonable
+* very small and symbolic
+- borrowed
+- secret and unofficial
+E Kimse bu ilaçtan zengin olmasın diye çok küçük, simgesel bir bedelle sattılar.
+N They did not want anyone to grow rich on it, so the price was only a symbol.
+K The discoverers sold the patent to the university for a token sum, believing that nobody should grow rich on a medicine that patients could not live without.
+X B | Makul bir fiyat kazanç demek olurdu; kazanmak istemediler. | A fair price would have brought a profit, which they did not want.
+D bc_kelime
+Q It can be inferred from the passage that Banting ----.
+P r3
+T cikarim
+- did not know that Macleod had been chosen
+- needed the money to pay for further research
+- had wanted to win the prize alone
+* thought that Best had also earned the prize
+- believed that Collip had done nothing useful
+E Ödül payını hemen Best'le paylaşması, onun da hak ettiğini düşündüğünü gösterir.
+N Sharing his money with Best at once shows that he thought Best deserved it too.
+K When the Nobel Prize went to Banting and Macleod alone, Banting at once announced that he would share his half of the money with Best.
+D bc_cikarim
+Q According to the passage, what made smallpox easier to fight than many other diseases?
+P r4
+T neden-sonuc
+- Most people recovered from it without help.
+* People who had it could be recognised easily.
+- It could be treated with cheap drugs.
+- It spread more slowly than other diseases.
+- It was found only in hot countries.
+E "an unmistakable rash": hastalık döküntüsünden hemen tanınıyordu.
+N The unmistakable rash showed at once who had the disease.
+K Almost everyone who was infected developed an unmistakable rash
+X C | Metinde tedaviden değil aşıdan söz ediliyor. | The passage mentions a vaccine, not a treatment.
+Q What was the advantage of the method used later in the campaign?
+P r4
+T karsilastirma
+- It could be used without telling people.
+* It stopped the disease with less vaccine.
+- It reached the whole population more quickly.
+- It made it unnecessary to look for patients.
+- It did not require trained teams.
+E "Far fewer doses were needed in this way": daha az aşıyla sonuç alındı.
+N "Far fewer doses were needed in this way."
+K Far fewer doses were needed in this way.
+X C | Bütün nüfusu aşılamak ilk yöntemdi. | Vaccinating whole populations was the first method.
+Q It can be inferred from the passage that influenza is hard to wipe out partly because ----.
+P r4
+T cikarim
+- the vaccine has to be kept frozen
+- its symptoms are the same as those of smallpox
+- people are no longer afraid of it
+* animals can carry the virus as well
+- it kills too few of those who catch it
+E Grip kuşları ve domuzları da hasta ediyor; çiçekte ise virüsün saklanacağı hayvan yoktu.
+N Influenza also infects birds and pigs, whereas smallpox had no animals to hide in.
+K so there were no animals in which the virus could hide // Influenza, which also infects birds and pigs and changes from year to year, offers no such easy target.
+X C | Çiçek gibi belirgin bir döküntüsü olduğu söylenmiyor; tersine kolay bir hedef değil. | The passage says that it is not such an easy target; it never compares the symptoms.
+D bc_cikarim
+Q Goitre is called "the visible part of the problem" because lack of iodine also ----.
+P r5
+T cikarim
+* caused harm that could not be seen
+- made people avoid going out in public
+- changed the colour of the skin
+- affected people who lived near the sea
+- made salt taste different
+E Görünen şişlikti; gizli kalan, doğmamış çocuğun beynindeki hasardı.
+N The swelling could be seen; the damage to the brain of the unborn child could not.
+K The hidden part was worse: when a pregnant woman lacks iodine, the brain of the unborn child may be damaged for ever.
+Q According to the passage, salt was a good choice because ----.
+P r5
+T neden-sonuc
+- people with goitre wanted to eat more of it
+- it already contains iodine in mountain areas
+- it was cheaper in Switzerland than elsewhere
+* everybody uses about the same amount of it each day
+- it protects iodine from the heat of cooking
+E Herkes her gün aşağı yukarı aynı miktarda tuz yediği için dozu ayarlamak kolaydır.
+N Everyone eats salt in roughly the same quantity, so everyone gets the right amount.
+K Everyone eats salt, in roughly the same quantity every day, and adding iodine to it costs next to nothing.
+X E | Fiyat iyotun eklenmesiyle ilgili; ülkeler karşılaştırılmıyor. | The low cost is that of adding iodine; countries are not compared.
+Q The writer's attitude towards adding iodine to salt can best be described as ----.
+P r5
+T tutum
+- critical, because it is no longer necessary
+* positive, though its harmful side is admitted
+- doubtful, because it made many people ill
+- neutral, since its effects cannot be measured
+- enthusiastic, as it has never harmed anyone
+E "remarkably simple", "goitre soon became rare" olumlu; "not entirely without harm" zararı da kabul ediyor.
+N The writer praises a "remarkably simple" solution but adds that it was "not entirely without harm".
+K The solution is remarkably simple. // The change was not entirely without harm
+X C | Zarar yalnız bazı yaşlılarla sınırlı ve "Yet goitre soon became rare" ile dengeleniyor. | Only some older people were harmed, and "Yet" introduces the larger benefit.
+X E | "The change was not entirely without harm" bunu yalanlıyor. | "The change was not entirely without harm" says otherwise.
+D bc_ynng

@@ -1,0 +1,369 @@
+@ ielts-l2 | IELTS | listening | IELTS Listening 2 | 2400 | bicim=IELTS Academic 2026
+## Part 1 | Moving to a new flat
+~ R=m1 C=f1
+R: Good afternoon, Greenway Removals. Ben speaking.
+C: Hello. I'm moving to a new flat next month, and I'd like to know how much it would cost.
+R: Of course. I'll need to ask you a few questions. Can I have your name, first of all?
+C: It's Priya Lennox. That's L, E, double N, O, X.
+R: Thank you. And when are you planning to move?
+C: I was hoping for Saturday the twenty-third, but I suppose everyone wants a Saturday.
+R: They do, I'm afraid. We're full on the twenty-third. We could do Thursday the twenty-first, and weekdays are cheaper as well.
+C: Thursday's fine. I can take the day off.
+R: Good. And where are you moving from?
+C: Flat six, eighteen Harbour Road. It's just behind the railway station.
+R: And the new address?
+C: Forty-two Mill Lane, in Weston.
+R: That's about eleven miles, so there's no extra charge for distance. We only charge for anything over twenty. Which floor are you on at the moment?
+C: The third, and there isn't a lift. The new one's on the ground floor, thank goodness.
+R: All right. I'll send three people instead of two, then. Now, what about the furniture? Is there anything especially large or heavy?
+C: There's a double bed, a sofa, a desk. Nothing unusual. Oh, and a piano.
+R: It's a good thing you mentioned that. We'll need special equipment for it. Is it a small one?
+C: Yes, quite small. It belonged to my aunt, so I'd hate anything to happen to it.
+R: Don't worry, we move one almost every week. How many boxes do you think you'll have?
+C: I've counted twenty-five so far, but I haven't started on the kitchen. Shall we say thirty-five?
+R: Thirty-five. We can lend you the boxes, if you like. They're free as long as you give them back within a month.
+C: That would be a great help, thanks.
+R: I'll have them delivered next week. So, let me see. With the special equipment and the extra person, that comes to three hundred and forty pounds.
+C: Does that include insurance?
+R: It does, but not for things that you've packed yourself. If you're worried about your glasses, we can pack the kitchen for you. That would be another sixty.
+C: No, I'll do that myself. But I've got a question about parking. There are yellow lines outside my building.
+R: Then you'll need a permit for our van. You can get one from the council, but please apply at least five working days before the move.
+C: I'll do it today. What time will you come?
+R: Between eight and half past. It usually takes about four hours altogether.
+C: And when do I have to pay?
+R: Fifty pounds now, and the rest on the day.
+C: Great. Let's book it, then.
+#G fill | Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer. | Formu doldurun. Her yanıt bir sözcük ve/veya bir sayı.
+? Customer's name: Priya ____
+= Lennox
+e Harf harf söylüyor: L, E, çift N, O, X.
+n She spells it: L, E, double N, O, X.
+k That's L, E, double N, O, X.
+t ayrinti
+? Day of the move: ____ 21st
+= Thursday
+e İstediği cumartesi (23) dolu; perşembede anlaşıyorlar. İlk söylenen günü yazmak sık yapılan hatadır.
+n The Saturday she wanted is full, so they agree on Thursday. Writing down the first day you hear is a common mistake.
+k We could do Thursday the twenty-first // Thursday's fine.
+t ayrinti
+? Present address: Flat 6, 18 ____ Road
+= Harbour / Harbor
+e "Flat six, eighteen Harbour Road".
+n "Flat six, eighteen Harbour Road."
+k eighteen Harbour Road
+t ayrinti
+? New address: 42 ____ Lane, Weston
+= Mill
+e "Forty-two Mill Lane".
+n "Forty-two Mill Lane."
+k Forty-two Mill Lane
+t ayrinti
+? The flat she is leaving is on the ____ floor.
+= third / 3rd / 3
+e Şimdiki daire üçüncü katta, asansör yok. Zemin kattaki yeni dairesi.
+n Her present flat is on the third floor and has no lift; it is the new one that is on the ground floor.
+k The third, and there isn't a lift.
+t karsilastirma
+? Special equipment is needed for the ____.
+= piano
+e Mobilyada özel bir şey yok derken piyanoyu hatırlıyor; Ben de özel donanım gerektiğini söylüyor.
+n She says there is nothing unusual, then remembers the piano, and Ben says that it needs special equipment.
+k Oh, and a piano. // We'll need special equipment for it.
+t gonderim
+? Number of boxes: about ____
+= 35 / thirty-five / thirty five
+e Şimdiye kadar 25 saymış ama mutfak daha duruyor; 35'te karar kılıyorlar.
+n She has counted twenty-five so far, but the kitchen is still to come, so they agree on thirty-five.
+k Shall we say thirty-five?
+t ayrinti
+? Total cost: £ ____
+= 340 / three hundred and forty
+e 60 sterlin yalnız mutfağı onlar toplarsa ekleniyor ve bunu istemiyor.
+n The extra sixty pounds is only for packing the kitchen, which she turns down.
+k that comes to three hundred and forty pounds
+t ayrinti
+? The customer has to get a ____ for the van.
+= permit
+e Bina önünde sarı çizgi var; belediyeden park izni almalı.
+n There are yellow lines outside, so she needs a permit from the council.
+k Then you'll need a permit for our van.
+t neden-sonuc
+? Amount to pay now: £ ____
+= 50 / fifty
+e Şimdi 50 sterlin, kalanı taşınma günü.
+n Fifty pounds now and the rest on the day.
+k Fifty pounds now, and the rest on the day.
+t ayrinti
+## Part 2 | The Riverside Lantern Festival
+~ G=f2
+G: Good evening, everyone, and thank you for giving up your Tuesday. I'm Carol, and I look after the volunteers at the Riverside Lantern Festival. Some of you have done this before, but I can see a lot of new faces, so I'll start at the beginning.
+G: The festival began nine years ago, when a primary school asked parents to help the children carry paper lanterns along the river on the shortest day of the year. About sixty people came. Last December there were fourteen thousand. We're very proud of that, but it does mean that we can't organise it around a kitchen table any more, which is exactly what we did for the first three years.
+G: This year there are a few changes. You may have read in the paper that there won't be any fireworks. That's not because of the cost, and it's not because of the noise either, although some dog owners will be pleased. The fact is that the wind spoiled them two years running, and we've decided not to take the risk again. Instead, there'll be music on the old bridge at the end of the evening.
+G: The route's different, too. The procession used to leave from the park, but the path there floods in winter, so this time we'll start in the market square and finish at the boathouse. It's a little shorter than before, but there's much more room for people to stand and watch.
+G: So, what do we expect from you? Each of you will work one shift of three hours. Please don't offer to do two. We've learned that tired volunteers make mistakes. You'll get a yellow jacket, a torch and a hot meal. What we can't give you is gloves, so bring your own, the warmest you've got.
+G: Now, the jobs. There are five of them, and I'd like you to tell me tonight which one you'd prefer. The information desk suits people who really know the town, because the question we hear most isn't about lanterns at all. It's where to park. If you like working with your hands, join the lantern workshop. You'll be helping children to repair lanterns that have been damaged on the way, so you do have to be patient.
+G: The stewards walk beside the procession. It's the job that everybody asks for, but remember that you'll be on your feet for the whole of your shift, in whatever weather we get. Then there's the first-aid tent. You don't need to be a doctor or a nurse, but you must have a certificate that's no more than three years old, and we'll ask to see it.
+G: And finally, the clean-up team. They start when everybody else goes home, at about ten, and they finish after midnight. I know how that sounds, but ask anyone who's done it. They have the best party of all, and the café by the bridge gives them breakfast the next morning.
+G: That's all from me for now. If you've got any questions, come and find me while you're having your tea.
+#G mcq | Choose the correct letter, A, B or C. | Doğru seçeneği bulun.
+? The first festival was held because
+* a school needed help.
+- a new bridge had been opened. | Eski köprü, akşamın sonundaki müzik için anılıyor. | The old bridge is mentioned only as the place where music will be played.
+- the town wanted more visitors. | Ziyaretçi sayısı sonradan arttı; başlangıçta amaç bu değildi. | The number of visitors grew later; it was not the reason for starting.
+e Bir ilkokul, çocukların fenerleri nehir boyunca taşımasına yardım etmeleri için velilerden destek istemişti.
+n A primary school asked parents to help the children carry their lanterns along the river.
+k when a primary school asked parents to help the children carry paper lanterns
+t neden-sonuc
+? Why will there be no fireworks this year?
+* The wind has spoiled them before.
+- They have become much too expensive. | "That's not because of the cost": maliyet açıkça dışlanıyor. | "That's not because of the cost": the cost is ruled out.
+- People complained about the noise. | Köpek sahipleri sevinecek ama karar gürültü yüzünden alınmadı. | Dog owners will be pleased, but noise is not the reason.
+e Rüzgâr gösteriyi iki yıl üst üste bozdu.
+n The wind spoiled the display two years running.
+k the wind spoiled them two years running
+t neden-sonuc
+d bc_neden
+? This year the procession will start from
+* the market square.
+- the park. | Eskiden parktan başlıyordu; oradaki yol kışın su altında kalıyor. | It used to start there, but the path floods in winter.
+- the boathouse. | Yürüyüş kayıkhanede bitiyor, orada başlamıyor. | The boathouse is where the procession finishes.
+e Üç yer de geçiyor: park eskisi, kayıkhane bitiş, pazar meydanı başlangıç.
+n All three places are mentioned: the park is the old starting point, the boathouse is the finish, and the market square is the new start.
+k this time we'll start in the market square and finish at the boathouse
+t ayrinti
+? What does Carol say about volunteers who work too long?
+* They are more likely to do something wrong.
+- They are given an extra meal. | Yemek herkese veriliyor, uzun çalışana özel değil. | Everybody gets a hot meal; it is not a reward for long hours.
+- They are usually the most experienced ones. | Deneyimli gönüllüler başta anılıyor ama uzun çalıştıkları söylenmiyor. | Experienced volunteers are mentioned, but not in connection with long hours.
+e "tired volunteers make mistakes": yorgun gönüllü hata yapar; bu yüzden kimse iki vardiya almasın.
+n "Tired volunteers make mistakes", so nobody should do two shifts.
+k We've learned that tired volunteers make mistakes.
+t neden-sonuc
+? Volunteers will have to bring their own
+* gloves.
+- torches. | Feneri (el feneri) festival veriyor. | The festival provides a torch.
+- jackets. | Sarı yelek veriliyor. | A yellow jacket is provided.
+e Yelek, el feneri ve yemek veriliyor; eldiveni herkes kendisi getiriyor.
+n A jacket, a torch and a meal are provided; gloves are not.
+k What we can't give you is gloves, so bring your own
+t ayrinti
+#G match | What does the speaker say about each of the following jobs? Choose the correct answer, A–G. | Konuşmacı bu işlerin her biri için ne diyor? A–G arasından seçin.
+/ It is the least popular job.
+/ It requires proof of training.
+/ It ends late at night.
+/ It needs patience with children.
+/ It means standing or walking the whole time.
+/ It has already been filled.
+/ It suits people with local knowledge.
+? the information desk
+= G
+e En çok sorulan şey park yeri; kasabayı iyi bilen biri gerekiyor.
+n Most people ask where to park, so it suits those who really know the town.
+k suits people who really know the town
+t esanlam
+? the lantern workshop
+= D
+e Çocukların bozulan fenerlerini onarmasına yardım ediliyor: sabır şart.
+n Volunteers help children to repair damaged lanterns, so they have to be patient.
+k so you do have to be patient
+t ayrinti
+? the stewards
+= E
+e Herkesin istediği iş ama vardiya boyunca ayaktasınız. "A" tam tersini söylüyor.
+n It is the job everybody asks for, but you are on your feet for the whole shift. Answer A says the opposite.
+k you'll be on your feet for the whole of your shift
+t esanlam
+? the first-aid tent
+= B
+e Doktor olmak gerekmiyor ama üç yıldan eski olmayan bir sertifika göstermek gerekiyor.
+n You need not be a doctor, but you must show a certificate that is no more than three years old.
+k you must have a certificate that's no more than three years old
+t esanlam
+? the clean-up team
+= C
+e Ona doğru başlıyor, gece yarısından sonra bitiyor.
+n They start at about ten and finish after midnight.
+k they finish after midnight
+t ayrinti
+## Part 3 | Recording the city at dawn
+~ T=f2 O=m1 E=f1
+T: So, Ellie and Omar, you wanted to talk about your field project.
+E: Yes. We'd like to record the sounds of the city early in the morning, mainly the birds, and compare different places.
+T: What gave you the idea?
+O: I'd read an article about birds in a Dutch city. In noisy streets, great tits sing at a higher pitch than they do in quiet ones, probably because the noise of traffic is so low.
+E: And I'd seen something about San Francisco. When everybody stayed at home in the spring of 2020, the sparrows there began to sing more softly, and yet you could hear them from further away.
+T: Both of those are excellent studies. But what can two students do in six weeks?
+O: That's our problem. At first we wanted to measure the pitch of the songs, like the Dutch researchers.
+T: I'd be careful there. The microphones we have in the department simply aren't good enough for that.
+E: That's what we thought. So we've decided to count the number of species that we can hear in ten minutes instead.
+T: That's much more realistic. Can you identify them by ear?
+O: I can't, to be honest. Ellie can recognise about twenty.
+E: And there's an app that suggests a name.
+T: Apps can be a great help, but they make more mistakes when there's a lot of background noise, and that's exactly the situation you want to study.
+E: Oh, I see. So we'd find fewer species in the noisy places, but only because the app hadn't recognised them.
+T: Precisely. You need somebody with good ears to check a sample of your recordings. There's a birdwatching club that meets here on Wednesdays. I expect they'd be delighted.
+O: I'll write to them today.
+T: Good. Now, what about the places?
+E: We've visited five so far, and we'd like to choose three. The botanic garden was my favourite, but it doesn't open until nine, and by then the birds are nearly silent.
+O: The old cemetery was the real surprise. I'd expected a few crows, and we counted fourteen species in ten minutes.
+E: Then there's the canal. There's hardly any traffic there, so we thought it'd be perfect. But the water runs over a small dam, and it's so loud that you can't hear anything else.
+T: That's interesting in itself, but perhaps for another project. What else?
+O: The hospital gardens. There are plenty of trees, and quite a lot of cars as well. We can't just walk in with a microphone, though. We have to write to the director first.
+T: Then do it soon. They'll need at least two weeks to answer.
+E: And the last one's the station square. Buses, taxis, delivery vans from five in the morning. It's the loudest place in town, so it'd be ideal for comparison.
+T: So, the cemetery, the hospital and the station. From quiet to loud. I like that. And you should go to each of them more than once, because one rainy morning could spoil everything.
+O: We were planning three visits to each.
+T: Excellent. Then send me a plan by Friday, no more than one page.
+#G mcq | Choose the correct letter, A, B or C. | Doğru seçeneği bulun.
+? What do the two studies mentioned by the students have in common?
+* They show how noise affects the way birds sing.
+- They deal with the same kind of bird. | Biri baştankara (great tit), öteki serçe (sparrow). | One is about great tits, the other about sparrows.
+- They were carried out while people were staying at home. | Evde kalınan bahar yalnız San Francisco çalışması için geçerli. | Only the San Francisco study took place then.
+e Hollanda'da gürültülü sokakta daha tiz ötüyorlar; San Francisco'da sessizlik gelince daha yavaş (alçak sesle) ötmüşler.
+n In the Dutch city birds sing higher in noisy streets; in San Francisco they sang more softly when it became quiet.
+k In noisy streets, great tits sing at a higher pitch // the sparrows there began to sing more softly
+t karsilastirma
+? Why does the tutor advise the students not to measure the pitch of the songs?
+* The equipment is not suitable.
+- They have only six weeks. | Süre genel bir sınır olarak anılıyor; ölçüm için verilen neden mikrofonlar. | The six weeks are a general limit; the reason given here is the microphones.
+- Dutch researchers have already done it. | Hollandalıların yapmış olması engel olarak gösterilmiyor. | The Dutch study is not given as an objection.
+e Bölümdeki mikrofonlar bu iş için yeterince iyi değil.
+n The department's microphones are not good enough for that.
+k The microphones we have in the department simply aren't good enough for that.
+t neden-sonuc
+d bc_neden
+? What will the students measure?
+* how many kinds of bird can be heard in a fixed time
+- how loudly the birds are singing in each place | Ses yüksekliği ölçülmüyor. | They are not going to measure loudness.
+- how long each bird goes on singing after sunrise | On dakika dinleme süresi, ötüşün süresi değil. | Ten minutes is the listening time, not the length of a song.
+e On dakikada duydukları tür sayısını sayacaklar.
+n They will count the number of species that they can hear in ten minutes.
+k to count the number of species that we can hear in ten minutes
+t esanlam
+? The tutor points out that the app
+* is less reliable where there is a lot of noise.
+- can recognise only about twenty species. | Yirmi türü tanıyan uygulama değil, Ellie. | It is Ellie who can recognise about twenty.
+- would be better than a person with good ears. | Öğretmen iyi kulağı olan birinin denetlemesini istiyor. | The tutor wants a person with good ears to check the recordings.
+e Arka plan gürültüsü arttıkça daha çok hata yapıyor; bu da sonucu çarpıtır.
+n It makes more mistakes when there is background noise, which would distort the results.
+k they make more mistakes when there's a lot of background noise
+t esanlam
+? What is Omar going to do first?
+* contact a birdwatching club
+- learn to recognise more birds | Tanıyamadığını söylüyor ama öğreneceğini söylemiyor. | He admits that he cannot identify birds, but he does not say that he will learn.
+- check all the recordings himself | Örnekleri kulüpten birinin denetlemesi isteniyor. | Somebody from the club is to check a sample.
+e "I'll write to them today": bugün kulübe yazacak.
+n "I'll write to them today" refers to the club.
+k There's a birdwatching club that meets here on Wednesdays. // I'll write to them today.
+t gonderim
+d bc_gonderim
+#G match | What do the students say about each of the following places? Choose the correct answer, A–G. | Öğrenciler bu yerlerin her biri için ne diyor? A–G arasından seçin.
+/ It is closed at the time when they want to record.
+/ They need permission to work there.
+/ It had more birds than they had expected.
+/ It is too far from the university.
+/ Another sound hides the birds.
+/ It is useful because it is so noisy.
+/ It can be dangerous early in the morning.
+? the botanic garden
+= A
+e Dokuzda açılıyor; o saatte kuşlar neredeyse susmuş oluyor.
+n It does not open until nine, when the birds are nearly silent.
+k it doesn't open until nine
+t neden-sonuc
+? the cemetery
+= C
+e Birkaç karga bekliyorlardı, on dakikada on dört tür saydılar.
+n They expected a few crows and counted fourteen species in ten minutes.
+k The old cemetery was the real surprise.
+t esanlam
+? the canal
+= E
+e Trafik yok ama küçük bentten dökülen su her sesi bastırıyor.
+n There is hardly any traffic, but the water is so loud that nothing else can be heard.
+k it's so loud that you can't hear anything else
+t neden-sonuc
+? the hospital gardens
+= B
+e Önce müdüre yazmaları gerekiyor.
+n They have to write to the director first.
+k We have to write to the director first.
+t esanlam
+? the station square
+= F
+e Kentin en gürültülü yeri: karşılaştırma için ideal.
+n It is the loudest place in town, which makes it ideal for comparison.
+k It's the loudest place in town, so it'd be ideal for comparison.
+t neden-sonuc
+## Part 4 | The year without a summer
+~ L=m2
+L: Good morning. Last week we looked at volcanoes that destroyed the cities around them. Today I want to talk about one that caused hunger on the other side of the world, and I'd like you to think about a question while you listen. How much of the damage was done by the volcano, and how much by people?
+L: The volcano is called Tambora, and it stands on an island in Indonesia. In April 1815 it produced the largest eruption in recorded history. What's left at the top of the mountain today is a hole about seven kilometres wide and more than a thousand metres deep. Tens of thousands of people died in the region. Some were killed by the eruption itself, but far more died in the months that followed, because the ash had ruined their crops.
+L: Now, it wasn't the ash that affected the rest of the planet. Ash is heavy, and most of it falls back to the ground within days. What mattered was a gas, sulphur dioxide. Something like sixty to eighty million tonnes of it reached the upper atmosphere, where it turned into tiny drops of acid. These spread around the globe and sent part of the sun's light back into space, rather like a mirror.
+L: The effects were felt the following year, 1816. In the north-east of the United States, there was snow in June. In Geneva, the summer was about three degrees cooler than normal. That may not sound like much, but it can be the difference between a good harvest and a bad one. And it rained. In one Swiss town, Aarau, it rained on twenty-eight of the thirty-one days of July. Farmers there were still picking grapes in November, and even then the fruit wasn't ripe.
+L: What did this mean for ordinary people? In Switzerland the harvest fell by between twenty and thirty per cent. Prices, however, rose by far more than that. Many families were already spending more than half of their income on food, so when prices doubled, and in some towns they did a great deal more than double, people simply couldn't manage. Some baked what was known as hunger bread, made with things that nobody would normally eat. Others left their homes for ever, and set off for Russia or America.
+L: You may have heard that we owe two famous inventions to that terrible summer. The first is a novel. Mary Shelley was staying with friends near Lake Geneva, and since the rain kept them indoors, they decided to write ghost stories. Hers became Frankenstein. That much is well documented. The second is the bicycle. In 1817 a German called Karl Drais presented a wooden machine with two wheels and no pedals, and it's often said that he built it because oats had become too expensive, and people could no longer feed their horses. It's a lovely story, but historians are still arguing about it, so please don't present it as a fact in your essays.
+L: Let me come back to my question. At the time, nobody in Europe connected the weather with a volcano in Asia. That link was made only about a hundred years later. And more recent research suggests that Tambora can't be blamed for everything. The sun was unusually quiet in those years, and Europe was poor after a long period of war. More important still were the decisions that governments took. In the west of Switzerland, they stepped in early and bought grain before the winter. In the east they waited, and it was in the east that prices rose most and hunger was at its worst. So a volcano may start a crisis, but politics often decides who suffers from it.
+#G fill | Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer. | Notları tamamlayın. Her yanıt bir sözcük ve/veya bir sayı.
+? Hole at the top of Tambora today: about ____ km wide
+= 7 / seven
+e Genişliği yedi kilometre, derinliği bin metreyi aşıyor.
+n It is seven kilometres wide and more than a thousand metres deep.
+k a hole about seven kilometres wide
+t ayrinti
+? Most deaths in the region happened later, because the ash had destroyed the ____.
+= crops
+e Kül ekinleri mahvettiği için sonraki aylarda çok daha fazla insan öldü.
+n Far more people died in the following months, because the ash had ruined their crops.
+k because the ash had ruined their crops
+t neden-sonuc
+d bc_neden
+? The rest of the world was affected not by the ash but by a ____.
+= gas
+e Kül ağırdır, günler içinde yere iner; asıl etkiyi kükürt dioksit gazı yaptı.
+n Ash is heavy and falls back within days; what mattered was a gas, sulphur dioxide.
+k What mattered was a gas, sulphur dioxide.
+t karsilastirma
+? High in the atmosphere, tiny drops of acid acted like a ____.
+= mirror
+e Güneş ışığının bir kısmını ayna gibi uzaya geri yansıttılar.
+n They sent part of the sun's light back into space, "rather like a mirror".
+k sent part of the sun's light back into space, rather like a mirror
+t esanlam
+? 1816, north-east of the United States: ____ in June
+= snow
+e Haziranda kar yağdı.
+n There was snow in June.
+k there was snow in June
+t ayrinti
+? Aarau, Switzerland: rain on ____ days in July
+= 28 / twenty-eight / twenty eight
+e Temmuzun 31 gününden 28'i. Sayı ile ayın gün sayısını karıştırma.
+n It rained on twenty-eight of the thirty-one days. Do not write the number of days in the month.
+k it rained on twenty-eight of the thirty-one days of July
+t ayrinti
+? In November farmers were still harvesting ____ that were not ripe.
+= grapes
+e Kasımda hâlâ üzüm topluyorlardı ve üzüm olgun değildi.
+n They were still picking grapes in November, and even then the fruit was not ripe.
+k Farmers there were still picking grapes in November
+t gonderim
+? Some families ate "____ bread", which contained unusual ingredients.
+= hunger
+e "hunger bread" (açlık ekmeği): normalde kimsenin yemeyeceği şeylerle yapılıyordu.
+n "Hunger bread" was made with things that nobody would normally eat.
+k Some baked what was known as hunger bread
+t ayrinti
+? According to a popular story, the bicycle was invented because ____ had become too expensive.
+= oats
+e Atların yemi olan yulaf pahalanmıştı. Konuşmacı bunun kesin bilgi olmadığı konusunda uyarıyor.
+n Oats, the food of horses, had become too expensive. The speaker warns that this is not an established fact.
+k he built it because oats had become too expensive
+t kesinlik
+d bc_kesinlik
+? In the west of Switzerland, governments bought ____ in time; in the east they waited.
+= grain
+e Batıda kıştan önce tahıl alındı; doğuda beklendi ve açlık orada en ağır hâlini aldı.
+n In the west they bought grain before the winter; in the east they waited, and hunger was worst there.
+k bought grain before the winter
+t karsilastirma

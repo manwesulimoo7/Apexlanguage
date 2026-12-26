@@ -1,0 +1,230 @@
+// Konuşma Sınavı, IELTS setleri 7–12. Biçim ielts-1.txt ile aynıdır. Sorular ve örnek cevaplar özgündür; anlatılan kişiler ve olaylar kurgudur.
+// ie_news setindeki ağaç ve yıldız sayıları gerçektir: Crowther ve diğerleri, Nature 2015 (10.1038/nature14967); yıldız sayısı NASA.
+
+@@ ie_help | Tanımadığın birine yardım | Helping a stranger
+%1 Let's talk about your home.
+? Do you live in a house or a flat?
+> {c} A flat, on the fourth floor of an old building. {a} There are only three of us, so it's big enough. {k} The one thing I miss is a balcony; every neighbour seems to have one except us.
+? Which room do you spend most of your time in?
+> {c} The kitchen, funnily enough. {n} It's the warmest room, and there's always someone to talk to. {a} I do my homework at the kitchen table, even though I've got a perfectly good desk.
+? What would you change about your home if you could?
+> {c} I'd make the walls thicker. {o} I know exactly when my neighbour wakes up, what he listens to and who he's angry with. {s} Apart from that, I wouldn't change a thing.
+%1 Now let's talk about music.
+? What kind of music do you listen to?
+> {c} All sorts, depending on the time of day. {o} It's something calm in the morning, something loud when I'm cleaning, and old Turkish songs when my aunt's in the car.
+? Did you learn to play an instrument at school?
+> {c} I tried the recorder, like everybody else. {a} I could play two songs, and my family heard them about a thousand times. {s} Nobody was sad when I stopped.
+? Do you like listening to music while you work?
+> {c} Only if there are no words in it. {n} As soon as somebody starts singing, I start listening to the story. {k} For boring jobs, though, like tidying my room, words are fine.
+%2 Describe a time when you helped someone you did not know well.
+- who the person was
+- what the problem was
+- what you did to help
+& and explain how you felt about it afterwards.
+# lend a hand ; go out of my way to ; the least I could do ; it made my day
+> {1} I'd like to talk about an elderly man I met at a bus station last winter. I never found out his surname; he just told me to call him uncle, as people do in my country. {2} He was standing in front of a ticket machine with his glasses in one hand and a small suitcase in the other, and there was a queue of impatient people behind him. The ticket office had closed that month and had been replaced by two machines. He needed to get to his daughter's town, because his first grandchild had been born that morning, and the last bus was leaving in fifteen minutes. {3} I'm not someone who usually talks to strangers, but I asked if I could lend a hand. I read the instructions aloud, he chose his seat, and then the machine refused his card. So I paid with mine, and he gave me the cash, counting it out twice. After that I walked him to the right platform, which wasn't really going out of my way, since my own bus left from the next one. {4} Afterwards I felt happy, and also slightly ashamed. Happy, because he waved from the window like a child, and it really made my day. Ashamed, because I'd been in that queue for five minutes before I said anything. It was the least I could do, and it cost me nothing. Since then I've tried to speak up a little sooner.
+?+ Do you think that person still remembers you?
+> {c} Probably not my face, but perhaps the story. {n} It was an important day for him, and people tend to remember every detail of days like that.
+%3
+? Why are some people more willing to help strangers than others?
+> {c} A lot of it comes down to experience, I think. {n} If you've been helped by a stranger yourself, you know what it feels like, and you want to pass it on. {k} Some people who don't help aren't unkind at all; they're just shy, or they're afraid of making things worse. {s} So it may be more about confidence than about character.
+? Are people in big cities less helpful than people in villages?
+> {c} It can look that way, but I'm not sure it's true. {n} In a village you know the person, so helping is almost automatic. In a city you pass thousands of people a day, and you can't stop for all of them. {o} Yet when someone falls over in a metro station, three people run to help. {s} I'd say city people help quickly and then disappear.
+? Should schools require students to do voluntary work?
+> {c} I like the idea, but not the word "require". {n} If it's compulsory, it isn't really voluntary, and some students will just wait for the hour to end. {o} A better way might be to offer real choices, such as visiting a care home, helping younger pupils or looking after a park, and to give time for it during the school day. {s} Most students would find something they actually enjoy.
+? Can helping someone too much ever be a bad thing?
+> {c} Definitely. {o} Take parents who do their children's homework: the work gets done, but the child learns that it's somebody else's problem. {n} Help should make a person stronger, not more dependent. {k} Of course, it's different in an emergency; nobody needs a lesson when their house is flooded.
+? Do you think technology has made it easier to help other people?
+> {c} In some ways, yes. {o} After an earthquake, people can donate money within minutes or share a list of what's needed, and that's extremely valuable. {k} On the other hand, clicking on a button can make us feel that we've already done our part. {s} Technology makes the first step easier, but somebody still has to carry the boxes.
+W funnily enough = tuhaf ama ; Apart from that = onun dışında ; lend a hand = yardım etmek ; going out of my way = özellikle zahmete girmek ; made my day = günümü güzelleştirdi ; the least I could do = yapabileceğimin en azı ; speak up = sesini çıkarmak ; comes down to = sonuçta …-e dayanır ; pass it on = (gördüğün iyiliği) başkasına aktarmak ; care home = bakımevi ; done our part = üzerimize düşeni yapmış olmak ; On the other hand = öte yandan
+i İki karışık duygu, tek duygudan daha inandırıcı: önce *happy, and also slightly ashamed*, sonra her birinin nedeni ayrı ayrı. | Two mixed feelings sound more convincing than one: first *happy, and also slightly ashamed*, then a reason for each.
+
+@@ ie_object | Kaybetmek istemediğin bir eşya | Something you would not want to lose
+%1 Let's talk about languages.
+? Which languages can you speak?
+> {c} Turkish is my first language, and I speak English fairly well. {a} I also understand a little Georgian, because my grandmother uses it when she has a secret. {s} She hasn't noticed yet.
+? What is the hardest thing about learning English for you?
+> {c} The small words, like "in", "on" and "at". {n} They look so easy, and yet I still get them wrong after all these years. {k} Long academic words are much simpler, because I can just learn them as a list.
+? Is there another language you would like to learn?
+> {c} Japanese, if I ever have the time. {n} I love the way it looks on paper. {k} Realistically, I'll probably start with Spanish, because I'd have more chances to use it.
+%1 Now let's talk about clothes.
+? What do you usually wear on an ordinary day?
+> {c} Jeans, a plain T-shirt and very old trainers. {n} I want to be able to run for the bus. {a} I only really think about clothes when there's a wedding.
+? Do you keep clothes that you no longer wear?
+> {c} I do, and I shouldn't. {o} I've still got a jacket from secondary school, just in case it fits again one day. {s} It won't.
+? Does what you wear change the way you feel?
+> {c} Yes, more than I used to believe. {o} If I wear a shirt and proper shoes to an exam, I sit up straighter. {k} At home, the opposite is true; I can't relax until I've changed into something soft.
+%2 Describe something you own that you would not want to lose.
+- what it is
+- how you got it
+- how often you use it
+& and explain why it means so much to you.
+# sentimental value ; it has seen better days ; hand down to ; worth its weight in gold
+> {1} What I'd like to describe is an old notebook full of recipes. It's about the size of a paperback, it has a blue cover, and it's definitely seen better days: the spine is held together with tape, and there's a tomato stain on almost every page. {2} It belonged to my great-aunt, who ran a small restaurant for about thirty years. When she closed it, everybody expected her to give the notebook to one of her own children. Instead, she handed it down to me, because, she said, I was the only one who asked "why" and not just "how much". {3} I don't use it every day, but I open it at least once a week. Her handwriting is terrible, so I've slowly been typing everything out. Some of the instructions make me laugh. One of them just says, "Cook until it smells right." {4} Nobody would pay anything for it, but it has enormous sentimental value, and to me it's worth its weight in gold. There are two reasons. One is practical: I really do cook from it. The other is harder to put into words. She wrote little notes in the margins, such as "rainy day, only four customers" or "the doctor liked this one". So it isn't just a cookbook; it's a diary written by someone who would never have kept a diary. When I read it, I can almost hear her voice.
+?+ What would you do if you lost it?
+> {c} I'd be heartbroken, but I wouldn't lose the recipes. {a} I've taken a photo of every page, so the words are safe. {k} The stains and the smell would be gone, though.
+%3
+? Why do people keep things they never use?
+> {c} Often because the object stands for a person or a time. {o} My mother has never used her own mother's sewing machine, but she'd never give it away either. {n} Throwing it out would feel like throwing out the memory. {k} Some things we keep for a less noble reason: we paid a lot for them, and we don't want to admit it was a mistake.
+? Are people today more interested in owning things or in having experiences?
+> {c} Among my friends, experiences seem to win. {n} Most of us can't afford a house or even a car, so we'd rather spend what we have on a trip or a concert. {k} But I notice that we photograph those experiences and collect the pictures, which is a kind of owning as well. {s} Perhaps we haven't changed as much as we think.
+? Why do so many products break after only a few years?
+> {c} Partly because we want them to be cheap. {n} A company that has to sell a toaster for the price of two pizzas can't use the best materials. {a} Some also say that firms do it on purpose, so that we'll buy again. {k} It's hard to prove that, but it's certainly true that many products are now impossible to open, let alone repair.
+? Should companies have to repair the things they sell?
+> {c} I think they should at least have to make repair possible. {n} That means selling spare parts and not gluing everything together. {o} When my phone battery died, a new one would have cost very little, but the shop told me to buy a new phone. {s} If the law made that kind of answer more difficult, we'd throw away a lot less.
+? Is it a good idea to teach children the value of money early?
+> {c} Yes, as long as it's done in a relaxed way. {o} A little pocket money teaches more than a long speech: if you spend it all on Monday, you learn something by Wednesday. {k} I wouldn't discuss the family's debts with a six-year-old, though. {n} Children should learn to plan, not to worry.
+W just in case = ne olur ne olmaz ; the opposite is true = tam tersi geçerli ; seen better days = eskimiş, iyi günlerini geride bırakmış ; handed it down to me = bana devretti ; sentimental value = manevi değer ; worth its weight in gold = altın değerinde ; harder to put into words = sözle anlatması daha zor ; stands for = …-i temsil eder ; on purpose = bilerek ; let alone = … şöyle dursun ; spare parts = yedek parça ; as long as = … şartıyla ; pocket money = harçlık
+i Nesneyi anlatırken küçük, gerçek ayrıntılar uzun sıfatlardan iyi iş görür: bant, domates lekesi, kenara yazılmış bir not. | Small, concrete details do more than long adjectives when you describe an object: tape, a tomato stain, a note in the margin.
+
+@@ ie_nature | Sana iyi gelen bir doğa parçası | A place in nature that calms you
+%1 Let's talk about animals.
+? Have you ever had a pet?
+> {c} Yes, a tortoise, if that counts. {a} It lived in our garden and disappeared every winter. {s} Each spring we were as surprised as if it had come back from abroad.
+? Which wild animals can people see in your area?
+> {c} Not many, because I live in the city centre. {o} There are seagulls everywhere, and at night you sometimes see a hedgehog crossing the car park. {k} If you drive for an hour, though, there are foxes and even wild boar.
+? Would you like to work with animals?
+> {c} In theory, yes, but I don't think I'd be strong enough for it. {n} A vet sees animals mainly when they're in pain. {s} I'd rather help at a shelter at weekends.
+%1 Now let's talk about sport.
+? Do you do any sport?
+> {c} I play table tennis twice a week, and I take it far too seriously. {n} It's perfect for people like me, who hate running but still want to move.
+? Do you prefer watching sport or doing it?
+> {c} Doing it, without a doubt. {n} Ninety minutes in front of a football match feels very long to me. {k} The Olympics are the exception; then I'll watch anything, even sports I can't name.
+? What sports did you play as a child?
+> {c} Football in the street, like everyone else. {a} Two stones were the goal, and the game stopped whenever a car came. {s} We never knew the score, but we always argued about it.
+%2 Describe a place in nature where you feel calm.
+- where it is
+- how you discovered it
+- what you do there
+& and explain why it has this effect on you.
+# get away from it all ; in the middle of nowhere ; recharge my batteries ; as far as the eye can see
+> {1} I'm going to tell you about a small lake in the hills, about an hour and a half from the city where I study. It isn't famous, and I'm not even sure that it has an official name. {2} I discovered it by mistake, actually. Three years ago a friend and I were looking for a campsite, we took the wrong road, and we ended up in the middle of nowhere with very little petrol. We stopped to look at the map, and there it was, just behind the trees. {3} Since then I've been back perhaps a dozen times. I don't do anything special there. I take a flask of tea and a book, and I usually read about three pages. Most of the time I just sit on the same flat rock and watch the water. In spring there are frogs, and they make an incredible noise until you move, and then suddenly there's silence. {4} Why does it calm me down? I think it's mainly a question of distance. In the city my eyes always stop at a wall or a screen. There, you can see hills as far as the eye can see, and after a while your thoughts slow down as well. There's no phone signal either, so nobody can ask me for anything. Everyone needs some way to get away from it all, and this is mine. Two hours there recharge my batteries better than a whole weekend at home.
+?+ Do you usually go there alone?
+> {c} Usually with one friend, the same one who got us lost. {a} We have an agreement that nobody talks for the first half hour.
+%3
+? Why do people who live in cities feel the need to spend time in nature?
+> {c} I suppose it's because cities never leave us alone. {n} There's always a sign to read, a noise to ignore or somebody to avoid. {o} In a forest, nothing is trying to get your attention, so your mind can finally rest. {k} Not everyone feels this way, of course; my brother gets bored within ten minutes if he can't hear traffic.
+? Should entrance to national parks be free for everyone?
+> {c} Ideally, yes, because nature shouldn't be a luxury. {k} However, somebody has to pay for the paths, the toilets and the people who look after the place. {o} One solution is to make entry free for children and local people and to charge visitors who arrive by car. {s} That way the money comes mainly from those who have the biggest impact.
+? How can children be encouraged to spend more time outdoors?
+> {c} Not by telling them that it's good for them, that's for sure. {n} Children go out when there's something to do and somebody to do it with. {o} If schools held one lesson a week outside, and if every neighbourhood had a safe place to build things and get dirty, I think the rest would follow. {a} Adults would also have to put down their own phones first.
+? Is it possible for a country to develop without harming nature?
+> {c} Without any harm at all, probably not. {n} Roads, farms and houses always take space from something else. {k} But there's an enormous difference between building carefully and building as fast as you can. {o} A country can choose to put a factory on empty industrial land instead of by a river, for example. {s} So the question isn't really "development or nature", but how much harm we accept, and who decides.
+? Who can do more to protect the environment: individuals or governments?
+> {c} Governments, in my opinion, because they make the rules for everyone. {o} I can take my own bag to the shop, but one law about packaging changes what millions of people do. {k} That doesn't mean individuals are powerless. {n} Politicians act when they feel that voters care, so what we do and say at home eventually reaches them.
+W if that counts = o da sayılırsa ; In theory = kâğıt üstünde, teoride ; by mistake = yanlışlıkla ; in the middle of nowhere = ıssız bir yerde ; as far as the eye can see = göz alabildiğine ; get away from it all = her şeyden uzaklaşmak ; recharge my batteries = enerji toplamak ; that's for sure = orası kesin ; the rest would follow = gerisi gelir ; look after = bakmak, korumak ; I suppose = sanırım ; That way = böylece
+i Son bölüm bir soruyla açılıyor (*Why does it calm me down?*) ve tek neden uzunca açıklanıyor. Üç nedeni saymaktansa birini derinleştirmek daha doğal. | The last part opens with a question (*Why does it calm me down?*) and explains one reason fully. Going deeper into one reason sounds more natural than listing three.
+
+@@ ie_news | Seni çok şaşırtan bir bilgi | A fact that surprised you
+%1 Let's talk about noise.
+? Is the area where you live quiet or noisy?
+> {c} Noisy, but I've got used to it. {a} There's a primary school opposite our building, so I always know when it's break time. {s} In the summer holidays it's so quiet that I wake up wondering what's wrong.
+? Can you concentrate when there is noise around you?
+> {c} It depends on the noise. {k} The sound of a café doesn't bother me at all, but one person whispering behind me drives me mad. {n} I think it's because I start trying to hear the words.
+? Which sounds do you like?
+> {c} Rain on a window, first of all. {a} And I like the sound of someone cooking in the next room. {n} It means that somebody's home and that there'll be dinner.
+%1 Now let's talk about films.
+? What kind of films do you enjoy?
+> {c} Documentaries and slow, quiet dramas. {k} My friends never let me choose when we go out together. {s} They say my favourite films are two hours of people looking out of windows.
+? Do you prefer watching films at home or at the cinema?
+> {c} At the cinema, if I can afford it. {n} At home I stop the film every ten minutes to get something from the kitchen. {a} In a dark room with strangers, I actually watch it.
+? Would you like to be in a film?
+> {c} Perhaps as someone walking past in the background. {n} I'd love to see how a film is made, but I couldn't say the same line thirty times and still look surprised.
+%2 Describe something you read or heard that completely surprised you.
+- what it was about
+- where you read or heard it
+- who you told about it
+& and explain why it surprised you so much.
+# my jaw dropped ; take it with a pinch of salt ; it turns out that ; common knowledge
+> {1} I'd like to talk about something I learned about trees. It turns out that there are more trees on Earth than there are stars in our galaxy. Scientists have estimated that there are about three trillion trees, which is roughly four hundred for every person, while the Milky Way has somewhere between one hundred and four hundred billion stars. {2} I first heard it in a science podcast while I was waiting at the dentist's, and my jaw dropped, which was quite convenient, considering where I was. The presenter mentioned it in one sentence, as if it were common knowledge, and moved on. {3} I told everyone: the dentist, my flatmates, my mother. Most of them told me to take it with a pinch of salt. My flatmate, who studies physics, was sure I'd mixed up the two numbers, so we looked it up together that evening and found the study. He still owes me a coffee. {4} Why did it surprise me so much? Partly because I'd always heard the opposite kind of comparison. The stars are what we use when we want to say "too many to count". But mainly it was the second half of the story. The same study estimated that the number of trees has fallen by almost half since the beginning of human civilisation. So in the space of a few minutes I went from thinking "that's incredible, there are so many" to thinking "and there used to be nearly twice as many". I've never looked at the few trees on my street in quite the same way.
+?+ Did you check whether it was true?
+> {c} We did, because my flatmate didn't believe me. {a} We found the original study, not just an article about it. {s} That took about five minutes, and it felt surprisingly good.
+%3
+? How do most people in your country get their news?
+> {c} Mostly from their phones, I'd say, and often without looking for it. {n} The news simply appears between a friend's holiday photos and an advertisement. {k} Older people still watch the evening news on television; in my grandparents' house nobody's allowed to speak while it's on. {s} So in one family you may find two completely different pictures of the same day.
+? Why does false information spread so quickly?
+> {c} Because it's usually more exciting than the truth. {n} A true story is often complicated, while a false one has a clear hero and a clear villain. {a} People also share things to show which side they're on, not because they've checked them. {o} I've done it myself: I once shared a photo of a snowstorm that turned out to be ten years old.
+? Should schools teach students how to check what they read online?
+> {c} Absolutely, and not just in one special lesson. {n} Checking a source is a habit, so it should be part of history, science and language classes. {o} A teacher could give the class three articles about the same event and simply ask who wrote each one and why. {s} After doing that twenty times, you start asking the question automatically.
+? Is it important for everyone to follow the news?
+> {c} To some extent, yes. {n} If you don't know what's being decided, you can't vote sensibly or complain about the right thing. {k} But following the news every hour isn't the same as being informed; it mostly makes people anxious. {s} Personally, I think reading one good summary a day is healthier than checking the headlines fifty times.
+? Will there still be printed newspapers in thirty years?
+> {c} A few, perhaps, in the same way that there are still vinyl records. {n} Some people enjoy the feel of paper, and a newspaper has an end, which the internet doesn't. {k} As a way of reaching millions of people, though, I think print is finished. {s} What worries me more is whether anyone will still pay journalists.
+W got used to = …-e alıştım ; drives me mad = beni deli ediyor ; It turns out that = meğer … -miş ; my jaw dropped = ağzım açık kaldı ; common knowledge = herkesin bildiği şey ; take it with a pinch of salt = pek inanmamak, ihtiyatla karşılamak ; looked it up = araştırıp baktık ; in the space of = … gibi kısa bir sürede ; which side they're on = kimin tarafında oldukları ; To some extent = bir ölçüde ; turned out to be = … çıktı ; the feel of paper = kâğıda dokunma hissi
+i Sayı söylerken *about*, *roughly*, *somewhere between* gibi yaklaşıklık sözleri hem doğru hem doğal durur. | When you give numbers, words such as *about*, *roughly* and *somewhere between* are both accurate and natural.
+
+@@ ie_habit | Küçük ama işe yarayan bir değişiklik | A small change that helped
+%1 Let's talk about your neighbours.
+? Do you know your neighbours well?
+> {c} Some of them. {a} We know the family next door so well that we have each other's keys. {k} With the people upstairs it's just "good morning" and a conversation about the lift.
+? What makes a good neighbour?
+> {c} Someone who's there when you need them and invisible when you don't. {o} Our neighbour waters our plants every August, but she never asks where we've been.
+? Have you ever had a problem with a neighbour?
+> {c} Only once, over a drum kit. {a} The boy below us was learning to play, and he practised at seven in the morning. {s} We talked to him, he moved it to the afternoon, and now he's actually quite good.
+%1 Now let's talk about time.
+? Are you usually early or late?
+> {c} Early, which sounds like a good quality, but it means I spend half my life waiting. {n} I get it from my father, who arrives at airports before the staff do.
+? Do you wear a watch?
+> {c} Yes, every day. {n} If I look at my phone to check the time, I read three messages and then forget what time it was. {a} My watch just tells me the time and nothing else.
+? What do you do when you have to wait for something?
+> {c} I watch people and make up stories about them. {k} If it's a long wait, I read. {a} I always have a thin book in my bag for exactly that reason.
+%2 Describe a small change that made your daily life better.
+- what the change was
+- what made you decide to try it
+- how difficult it was at first
+& and explain what difference it has made.
+# little by little ; stick to ; it has paid off ; second nature
+> {1} The change I'd like to talk about is tiny: I get off the bus two stops early and walk the rest of the way. That's all. It takes about eighteen minutes, and I do it every weekday, both in the morning and in the evening. {2} It started last autumn because of a strike. There were no buses for three days, so I had to walk, and I was annoyed about it. But on the third day I noticed that I'd arrived in a better mood than usual and that I wasn't falling asleep in the first lecture. So when the buses came back, I decided to keep a part of the walk. {3} It wasn't as easy as it sounds. The first two weeks were fine, because it was new. Then it rained, and the bus was warm, and my stop came and I just didn't get up. What helped me stick to it was making the rule smaller: on bad days I only had to get off one stop early. Little by little it became second nature, and now I stand up without thinking. {4} Has it made a difference? Yes, and not only to my health. I know the names of two bakers and a very old dog. I've also solved more problems on that walk than at my desk, because there's nothing to do but think. It's a small investment, but it's paid off in all sorts of ways I didn't expect.
+?+ Have you persuaded anyone else to try it?
+> {c} I tried to persuade my sister, but she told me she'd rather sleep for eighteen more minutes. {s} To be honest, I couldn't really argue with that.
+%3
+? Why is it so difficult to change old habits?
+> {c} Because a habit doesn't feel like a decision. {n} Most of the time we're already doing it before we've noticed. {o} I know someone who gave up smoking, and she said the cigarette itself wasn't the hard part; it was not knowing what to do with her hands after lunch. {s} You have to replace a habit, not just remove it.
+? Do people learn habits mainly from their families?
+> {c} The first ones, certainly. {o} We learn when to eat, how to argue and whether to say thank you long before we go to school. {k} Later, friends become just as powerful, for better or worse. {s} So I'd say the family gives you the first draft, and the rest of your life is editing.
+? Should governments try to change people's eating habits, for example with taxes?
+> {c} I'm in two minds about it. {n} A tax on very sweet drinks can work, partly because companies then put less sugar in them. {k} But food taxes hit poor families hardest, and healthy food is often more expensive to begin with. {s} If a government takes money from fizzy drinks, I think it should use that money to make fruit and school meals cheaper.
+? Is it better to make one big change or many small ones?
+> {c} For most people, small ones. {n} A big change needs a lot of willpower every day, and willpower runs out. {o} Every January my gym is full, and by March you can have any machine you like. {k} Sometimes you do need one big step, though; if you're in the wrong job, changing your chair won't help.
+? How have working habits changed in recent years?
+> {c} The biggest change is that work is no longer always a place. {o} My cousin works for a company in another city and goes there twice a month. {n} That saves time and money, and parents can be at home when their children get back from school. {k} The price is that work never quite ends; she answers messages at dinner. {s} We've gained freedom but lost the walk home.
+W I get it from my father = bu huyum babamdan ; make up stories = hikâye uydurmak ; than usual = her zamankinden ; stick to = …-i sürdürmek, bırakmamak ; Little by little = azar azar ; second nature = kendiliğinden yapılan alışkanlık ; paid off = karşılığını verdi ; for better or worse = iyi ya da kötü ; in two minds = kararsız ; to begin with = en başta, zaten ; runs out = tükenir ; no longer = artık … değil
+i Zorluk dürüstçe anlatılıyor: *Then it rained … and I just didn't get up.* Kusursuz bir hikâyeden daha akılda kalıcı. | The difficulty is told honestly: *Then it rained … and I just didn't get up.* That is more memorable than a perfect story.
+
+@@ ie_team | Birlikte yapılan bir iş | Something you did as a team
+%1 Let's talk about presents.
+? Do you enjoy giving presents?
+> {c} I love giving them; it's choosing them that I hate. {o} I can spend a whole afternoon in shops and come home with a candle. {s} My friends have a lot of candles.
+? What was the last present you received?
+> {c} A pair of thick socks from my grandmother, which she'd knitted herself. {a} One is slightly longer than the other. {s} They're the warmest thing I own.
+? Is it better to give money or to choose something yourself?
+> {c} It depends on the person. {n} For a wedding, money is normal in my country, and it's really useful for a young couple. {k} For a close friend, I'd rather choose something, even if it's small, because it shows I've been listening.
+%1 Now let's talk about finding your way.
+? Are you good at finding your way around?
+> {c} In nature, yes; in shopping centres, not at all. {n} Outside, I can use the sun or a hill. {a} Inside, every corner looks the same, and I always come out of the wrong door.
+? Do you ever use a paper map?
+> {c} When I go hiking, always. {n} Batteries die, and paper doesn't. {k} In a city I use my phone like everyone else.
+? What do you do when you get lost?
+> {c} First I pretend that I'm not. {a} Then I ask somebody, preferably someone with a dog, because dog owners know every street. {s} It's never failed so far.
+%2 Describe something you did as part of a team.
+- what the team was trying to do
+- what your own role was
+- what problems you had
+& and explain what you learned from working with other people.
+# pull together ; play to our strengths ; pull your weight ; on the same page
+> {1} I'm going to describe a play that we put on at university last year. There were fourteen of us, we had almost no money, and we had six weeks to prepare it for the spring festival. {2} I can't act, so I was in charge of the lights and the set, which means that I built a wall, a door and a very unsafe window. I also made the timetable, because nobody else wanted to. {3} We had every problem you can imagine. For the first two weeks we weren't on the same page at all: half the group thought it was a comedy, and the other half didn't. One person kept missing rehearsals, and the others felt that he wasn't pulling his weight. Then, four days before the show, our main actress lost her voice. That's when we finally pulled together. Somebody had the idea of giving the part to the quiet girl who'd been helping everyone to learn their lines, because she knew the whole play by heart. She was wonderful. {4} What I learned is that a team isn't a group of people who are good at the same thing. We only started to work well when we played to our strengths and stopped trying to do each other's jobs. I also learned to ask before getting angry. The boy who kept missing rehearsals had been working at night to pay his rent, and none of us had thought of asking him. Once we knew, we simply moved the rehearsals to the afternoon.
+?+ Would you like to work with the same people again?
+> {c} With almost all of them, yes. {a} We're already talking about another play for next spring. {k} This time, though, somebody else is building the window.
+%3
+? What makes a team work well?
+> {c} Trust, more than talent. {n} If people are afraid of looking stupid, they hide their mistakes, and small problems become big ones. {a} It also helps if everyone knows exactly who's responsible for what. {o} In our theatre group, things went wrong mainly when two people each thought that the other one was doing the job.
+? Is it better to have one strong leader or to share decisions?
+> {c} It depends on how much time there is. {n} In an emergency you need one clear voice; nobody wants a fire brigade to vote. {k} For long projects, though, shared decisions are usually better, because people work harder for a plan they helped to make. {s} A good leader knows which situation they're in.
+? Do schools encourage children to compete too much?
+> {c} In my country, I'm afraid they do. {o} Teenagers spend years preparing for one exam, and they know exactly where they stand compared with their friends. {k} A little competition can be fun and can push you to improve. {n} The trouble starts when another person's success feels like your failure. {s} I'd like to see more tasks where the class succeeds together.
+? Can people work together well if they never meet face to face?
+> {c} Yes, but it takes more effort than working face to face. {n} You can't see that somebody's tired or confused, so you have to ask, and you have to write very clearly. {o} I've worked on an online project with students from four countries, and the work went well only after we'd had one long call just to chat. {s} So a meeting isn't necessary, but getting to know each other is.
+? Should employees be rewarded as individuals or as a team?
+> {c} A mixture of both would be fairest. {n} If only individuals are rewarded, people stop helping each other. If only the team is rewarded, the one who does nothing gets the same as everyone else. {o} A shop, for example, could give a small bonus to everyone when sales go up and also thank the person who trained the new staff. {s} The important thing is that the rules are clear from the start.
+W so far = şimdiye kadar ; put on = (oyun) sahnelemek ; in charge of = …-den sorumlu ; on the same page = aynı fikirde, aynı noktada ; pulling his weight = üzerine düşeni yapmak ; pulled together = el birliği yaptık ; by heart = ezbere ; played to our strengths = güçlü olduğumuz işleri yaptık ; getting to know each other = birbirini tanımak ; face to face = yüz yüze ; compared with = …-e kıyasla ; from the start = en baştan
+i Ders, olaydan sonra tek cümleyle söyleniyor (*What I learned is that …*) ve hemen bir örnekle destekleniyor. | The lesson comes after the story in one sentence (*What I learned is that …*) and is supported at once by an example.

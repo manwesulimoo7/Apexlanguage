@@ -1,0 +1,500 @@
+@ toefl-l2 | TOEFL | t-listening | TOEFL Listening 2 | 1740 | bicim=TOEFL iBT 2026
+## Responses | Listen and Choose a Response
+#G mcq | Listen, then choose the best response. | Dinleyin, en uygun karşılığı seçin.
+?
+s f1 | Have you decided which dorm you want to live in next year?
+* I'm still waiting to see the floor plans.
+- I lived there for almost two years.
+- It's a ten-minute walk from here.
+- No, she moved out at the end of May.
+e Karar verip vermediğini soruyor. "Hâlâ planları görmeyi bekliyorum" = henüz vermedim.
+n The question asks about a decision. "I'm still waiting" means that no decision has been made yet.
+?
+s m1 | Excuse me, is this the line for the registrar's office?
+* No, that's the one by the stairs.
+- The office is open until five on weekdays.
+- Yes, I drew that line myself.
+- I registered for five classes this semester.
+e line = sıra, kuyruk. Doğru kuyruğu gösteriyor; "drew a line" başka anlamdaki "çizgi".
+n Here "line" means people waiting; "drew a line" plays on another meaning of the word.
+?
+s f1 | I can't get the projector to turn on.
+* Is it plugged in?
+- It was a great project, wasn't it?
+- Turn left at the end of the hall.
+- We're getting off at the next stop.
+e Dolaylı yardım isteği. Fişe takılı mı diye sormak ilk akla gelen çözüm.
+n The speaker is asking for help indirectly, and checking the plug is the obvious first step.
+?
+s m2 | When did the professor say she'd return our papers?
+* By the end of next week, I think.
+- She returned from Canada on Sunday.
+- I handed mine in yesterday morning.
+- On paper, it looks very easy.
+e Zaman soruyor. "return papers" ödevleri geri vermek; "returned from Canada" ise dönmek.
+n The question asks for a time. "Return papers" is to give them back, not to come back from somewhere.
+?
+s f1 | Would you rather present first or last?
+* First, so I can relax afterward.
+- I'd rather not say how much it cost.
+- It was a lovely present, thank you.
+- The last bus leaves at eleven o'clock.
+e would you rather A or B: birini seçip nedenini söylüyor.
+n "Would you rather" asks for a choice, and this is the only answer that makes one.
+?
+s m1 | I heard you got the internship at the museum.
+* Yes, I start right after graduation.
+- The museum is closed on Mondays in winter.
+- I've heard that song at least a hundred times.
+- It's an unusual collection of old maps.
+e Haberi doğrulayıp ne zaman başlayacağını ekliyor.
+n The speaker confirms the news and adds when the internship begins.
+?
+s f1 | Do you mind if I open the window?
+* Go ahead. It's stuffy in here.
+- It's about three feet wide.
+- I mind my little brother on weekends.
+- The store opens at nine tomorrow.
+e "Do you mind if…" izin ister; "Go ahead" = buyur. mind = bakmak (çocuğa) burada tuzak.
+n "Do you mind if" asks for permission and "Go ahead" gives it. "Mind my brother" uses another meaning.
+?
+s m2 | This is the third time I've lost my student card.
+* Maybe you should wear it around your neck.
+- I was third in line for the tickets.
+- The birthday cards are on the top shelf.
+- We only lost the game by two points.
+e Yakınmaya öneriyle karşılık veriyor. lose burada kaybetmek; "lost the game" yenilmek.
+n The response offers advice for the problem; the others only repeat words such as "third" and "lost".
+?
+s f1 | How come you weren't at the study group last night?
+* I had to cover for a coworker.
+- I came on the number twelve bus.
+- It was a group of about ten people.
+- We studied the whole of chapter five.
+e How come = neden. Gelmeme nedeni: iş arkadaşının yerine çalışması gerekmiş.
+n "How come" means "why". The reason is that the speaker had to work in place of a colleague.
+?
+s m1 | Could you give me a hand with these boxes?
+* Sure, just let me put my bag down.
+- They were delivered yesterday afternoon.
+- He handed it in just before the deadline.
+- There are six of them in each box.
+e give someone a hand = yardım etmek. Kabul edip bir saniye istiyor.
+n "Give me a hand" means "help me". The speaker agrees and asks for a moment.
+?
+s f1 | Is Professor Kim's class as hard as people say?
+* It's demanding, but I learned a lot.
+- The chairs in there are quite hard.
+- Her classroom is the last one on the left.
+- People say that all the time these days.
+e hard = zor. "Demanding" aynı şeyi söylüyor; "hard chairs" ise sert.
+n Here "hard" means difficult, and "demanding" is a synonym. Chairs are hard in another sense.
+?
+s m2 | You look exhausted.
+* I was up all night finishing a lab report.
+- I've looked for it everywhere in my room.
+- It looks like it's going to rain tonight.
+- Yes, all of the tickets were sold last week.
+e Yorgun görünmesinin nedenini açıklıyor.
+n The response explains why the speaker looks tired.
+?
+s f1 | The cafeteria's adding more vegetarian dishes next month.
+* It's about time.
+- I'll wash the dishes after dinner.
+- I added it up twice to be sure.
+- Next month has only thirty days.
+e "It's about time" = nihayet, çoktan yapılmalıydı.
+n "It's about time" means that something should have happened earlier.
+?
+s m1 | Where can I get this poster printed in color?
+* The copy center in the library does that.
+- It was printed for the first time in 1995.
+- You can pick it up in about an hour.
+- Green and white are the school's colors.
+e Yer soruyor: get something printed = bastırmak.
+n The question asks for a place. "Get it printed" means to have somebody print it.
+?
+s f1 | Didn't you say you were allergic to nuts?
+* Thanks for reminding me. I'd better check the label.
+- No, I said that it would be on Tuesday afternoon.
+- They grow very well in California and Turkey.
+- That problem was a really tough nut to crack.
+e Olumsuz soru bir uyarı: "Kuruyemişe alerjin yok muydu?" Teşekkür edip etikete bakıyor.
+n The negative question is a warning, and the speaker is grateful for it.
+?
+s m2 | I'm thinking of dropping statistics.
+* Talk to your adviser before you decide.
+- Don't worry, I'll pick it up for you.
+- The temperature dropped again last night.
+- The latest statistics came out in May.
+e drop a class = dersi bırakmak. Karar vermeden danışmanla konuşmasını öneriyor.
+n "Drop" a class means to stop taking it. The best response is advice about the decision.
+?
+s f1 | What do you say we grab a bite before the lecture?
+* Good idea. I haven't eaten since breakfast.
+- Don't worry. That dog has never bitten anyone.
+- The lecture was mostly about insects and spiders.
+- I said it twice, but nobody was listening.
+e grab a bite = bir şeyler atıştırmak. "What do you say" öneri bildirir.
+n "Grab a bite" means to eat something quickly, and "What do you say" introduces a suggestion.
+?
+s m1 | The deadline for the scholarship has been extended, hasn't it?
+* Only by three days, so don't relax yet.
+- The extension cord is in the other room.
+- She's one of the best scholars in the country.
+- There was a long line in front of the office.
+e Doğruluyor ama uzatmanın kısa olduğunu ekliyor.
+n The speaker confirms it but points out that the extension is short.
+?
+s f1 | I'm not sure this jacket is warm enough for the field trip.
+* You can borrow mine if you like.
+- The soup is still warm, I think.
+- It was a long trip, but it was worth it.
+- I'm sure that it was the same man.
+e Kaygıya çözüm: daha sıcak tutan montunu ödünç veriyor.
+n The response solves the problem by offering a warmer jacket.
+?
+s m2 | How many chapters are we supposed to read for Tuesday?
+* Just the first two, as far as I know.
+- I've read that she's an excellent writer.
+- Tuesday at ten, in the main lecture hall.
+- It was written more than two centuries ago.
+e Sayı soruyor. as far as I know = bildiğim kadarıyla.
+n The question asks for a number, and "as far as I know" shows that the speaker is not completely certain.
+## Conversations | Listen to a Conversation
+#G mcq | Listen to a conversation. | Konuşmayı dinleyip soruları cevaplayın. | Conversation 1
+~ W=f1 M=m1
+M: Are you going home for the long weekend, Dana?
+W: I'd like to, but all the trains on Wednesday are full, and my grandmother's birthday is on Thursday.
+M: You live in Rochester, don't you? I'm driving to Buffalo on Wednesday. I could drop you off on the way.
+W: Really? That would be wonderful. What time are you leaving?
+M: Right after my chemistry lab, so around two.
+W: My last class ends at noon, so that's perfect. Let me pay for half of the gas.
+M: Don't worry about the gas. But if you could stay awake and talk to me, I'd appreciate it. I had a late night yesterday, and I've got another one tonight.
+W: It's a deal. And I'll bring snacks.
+? Why is the woman unable to take the train?
+* There are no seats left.
+- It does not stop in Rochester. | Trenin nereye uğradığı konuşulmuyor. | Nothing is said about where the train stops.
+- It leaves before her last class ends. | Derse çakışan bir saat söylenmiyor; trenler dolu. | The problem is not the time; the trains are full.
+- The tickets are too expensive. | Fiyattan söz edilmiyor. | The price is not mentioned.
+e Çarşamba günkü bütün trenler dolu.
+n All the trains on Wednesday are full.
+k all the trains on Wednesday are full
+t neden-sonuc
+? What does the man ask the woman to do?
+* Keep him company while he is driving
+- Pay for half of the gas | Bunu kadın öneriyor, adam istemiyor. | She offers this, but he refuses.
+- Take turns with him at the wheel | Direksiyonu paylaşmaktan söz edilmiyor. | Sharing the driving is not mentioned.
+- Wake him up early on Wednesday | "Stay awake" kadının uyumaması için söyleniyor. | "Stay awake" refers to the woman, not to him.
+e Uykusuz olduğu için yolda uyanık kalıp kendisiyle konuşmasını istiyor.
+n He has slept little, so he wants her to stay awake and talk to him.
+k if you could stay awake and talk to me, I'd appreciate it
+t esanlam
+#G mcq | Listen to a conversation. | Konuşmayı dinleyip soruları cevaplayın. | Conversation 2
+~ W=f1 M=m2
+M: Hi, I can't get into my university account. It says my password has expired.
+W: That happens every six months. Did you get our email about it?
+M: Probably, but it went to the account I can't open.
+W: Good point. I'll mention that to my boss. OK, I can give you a temporary password, but I need to see your student card first.
+M: Here you are.
+W: Thanks. The temporary password works for one hour only, so change it as soon as you get to a computer. And don't use the old one again. The system won't accept it.
+M: One hour? I have a class in ten minutes.
+W: Then come back after class, and I'll make you a new one then. We're here until six.
+? What does the man point out about the email?
+* It could not be read by people who needed it.
+- It was sent to the wrong student. | Yanlış kişiye değil, açılamayan hesaba gitmiş. | It went to the right person but to an account that he cannot open.
+- It arrived six months too late. | Altı ay, şifrenin süresi. | Six months is how long a password lasts.
+- It contained an old password. | E-postada şifre olduğu söylenmiyor. | Nothing is said about a password in the email.
+e Uyarı, açamadığı hesaba gönderilmiş; kadın da haklı buluyor: "Good point."
+n The warning was sent to the very account that he could not open, and the woman agrees: "Good point."
+k it went to the account I can't open
+t cikarim
+? What will the man probably do next?
+* Go to his class
+- Show his student card | Kartını zaten gösterdi. | He has already shown it.
+- Change his password on a computer | Bir saatlik şifreyi şimdi almıyor; dersten sonra dönecek. | He is not going to take the one-hour password now.
+- Speak to the woman's boss | Patronuyla kadın konuşacak. | It is the woman who will speak to her boss.
+e Dersi on dakika sonra; kadın ona dersten sonra gelmesini söylüyor.
+n His class starts in ten minutes, and the woman tells him to come back afterward.
+k I have a class in ten minutes. // Then come back after class
+t cikarim
+#G mcq | Listen to a conversation. | Konuşmayı dinleyip soruları cevaplayın. | Conversation 3
+~ W=f2 M=m1
+W: Hi, I'm interested in doing a show on the campus radio station.
+M: Great! What kind of show?
+W: Folk music from around the world. My father has a huge collection of records.
+M: We've got nothing like that at the moment. Have you ever used a mixing desk?
+W: A what?
+M: OK, that answers my question. Everybody has to do a two-hour training session before they go on the air. The next one's on Saturday morning.
+W: I can make that. And when would my show be?
+M: New people usually start late at night, from eleven to midnight. It isn't very popular, I know, but not many people are listening, so nobody gets upset if you make a mistake.
+W: To be honest, that sounds perfect.
+? What does the woman have to do before her first show?
+* Attend a training session
+- Buy a collection of records | Plak koleksiyonu babasında zaten var. | Her father already has a collection.
+- Find a second presenter | İkinci sunucudan söz edilmiyor. | A second presenter is not mentioned.
+- Bring a mixing desk to the station | "Mixing desk" istasyondaki ses masası; getirmesi değil, kullanmayı öğrenmesi gerekiyor. | The desk is at the station; she has to learn to use it.
+e Yayına çıkmadan önce herkes iki saatlik eğitime katılıyor.
+n Everybody has to do a two-hour training session before going on the air.
+k Everybody has to do a two-hour training session before they go on the air.
+t esanlam
+? What advantage of the late-night hour does the man mention?
+* Mistakes do not matter very much.
+- The station is quieter at that time. | Sessiz olan istasyon değil, dinleyici az. | It is the number of listeners that is small.
+- It is popular with international students. | Tersine, pek tutulmayan bir saat. | On the contrary, the hour is not popular.
+- The show can last longer than an hour. | Saat 11-12 arası, bir saat. | The show lasts from eleven to midnight, one hour.
+e Az kişi dinlediği için hata yapınca kimse sinirlenmiyor.
+n Few people are listening, so nobody gets upset about a mistake.
+k nobody gets upset if you make a mistake
+t esanlam
+#G mcq | Listen to a conversation. | Konuşmayı dinleyip soruları cevaplayın. | Conversation 4
+~ M=m2 W=f1
+W: Professor Ortiz, could I ask you something about the final project?
+M: Of course. What is it?
+W: The instructions say that we can work alone or with a partner. I'd planned to work alone, but Leila's asked me to join her.
+M: And you're not sure.
+W: Well, we're friends, but her topic is medieval trade, and I've already read a lot about medieval medicine.
+M: What about the plague? It traveled along the trade routes. You'd be able to use everything you've read, and so would she.
+W: I hadn't thought of that. Would we have to write twice as much?
+M: No, the length is the same. But I expect a project by two people to use more sources.
+? What does the professor suggest?
+* A topic that connects the interests of both students
+- Working alone, as the student had planned | Hoca ortak çalışmayı mümkün kılan bir konu öneriyor. | He proposes a topic that makes it possible to work together.
+- Reading more about medieval medicine | Bu konuda zaten çok okumuş. | She has already read a lot about it.
+- Asking for a different partner | Başka bir arkadaş önermiyor. | He does not mention another partner.
+e Veba ticaret yollarıyla yayıldı: hem ticaret hem tıp aynı konuda buluşuyor.
+n The plague spread along the trade routes, so trade and medicine meet in one topic.
+k It traveled along the trade routes. You'd be able to use everything you've read, and so would she.
+t cikarim
+? How is a project by two people different from one by a single student?
+* It must be based on more sources.
+- It has to be twice as long. | Uzunluk aynı. | The length is the same.
+- It is due on a later date. | Teslim tarihinden söz edilmiyor. | The due date is not mentioned.
+- It is presented to the whole class. | Sunumdan söz edilmiyor. | A presentation is not mentioned.
+e Uzunluk değişmiyor ama daha çok kaynak bekleniyor.
+n The length is the same, but more sources are expected.
+k I expect a project by two people to use more sources
+t karsilastirma
+#G mcq | Listen to a conversation. | Konuşmayı dinleyip soruları cevaplayın. | Conversation 5
+~ W=f2 M=m1
+M: Hey, Sofia, are you staying here over the winter break?
+W: Yes, I'm working at the bookstore. Why?
+M: Could you water my plants? There are only four of them, and they need it just once a week.
+W: Are you sure you want to ask me? You remember what happened to my cactus.
+M: Nobody's perfect. I'll put the date on the calendar for you, and I'll send you a message every Sunday.
+W: At this point, it'd be easier to take them with you.
+M: On a plane? They wouldn't let me. Come on, I'll bring you some of my mother's cookies.
+W: The ones with orange? Leave your key on my desk.
+? Why is the woman doubtful about the man's request?
+* She has not taken good care of plants before.
+- She will be away during the break. | Kampüste kalıyor, kitapçıda çalışıyor. | She is staying to work at the bookstore.
+- She thinks that he has too many plants. | Yalnız dört bitki var ve buna itiraz etmiyor. | There are only four, and she does not object to the number.
+- She does not have a key to his room. | Anahtarı en sonda kendisi istiyor. | She asks for the key herself at the end.
+e "You remember what happened to my cactus": bakımı en kolay bitkiyi bile yaşatamamış.
+n "You remember what happened to my cactus" implies that she could not keep even a cactus alive.
+k You remember what happened to my cactus.
+t cikarim
+d bc_cikarim
+? What does the woman mean when she says "Leave your key on my desk"?
+* She agrees to help.
+- She wants to end the conversation. | Konuşmayı kesmek değil, anlaşmayı bağlamak. | She is not ending the talk but closing the deal.
+- She would like to borrow his room. | Odasını kullanmak istemiyor; bitkiler için girecek. | She will enter only to water the plants.
+- She does not trust him with the key. | Güvensizlik anlatılmıyor. | Trust is not in question.
+e Portakallı kurabiye sözü üzerine kabul ediyor: anahtarı bitkileri sulamak için istiyor.
+n The promise of cookies convinces her, and she needs the key in order to water the plants.
+k The ones with orange? Leave your key on my desk.
+t cikarim
+## Announcements | Listen to an Announcement
+#G mcq | Listen to an announcement. | Duyuruyu dinleyip soruyu cevaplayın. | Announcement 1
+~ A=f1
+A: Before you go, here's a quick reminder. Next Tuesday we have a guest, Dr. Amara Nwosu, who has spent the last ten years studying the coral reefs off the coast of Kenya. She'll speak for only twenty minutes, because she'd rather answer your questions than give a long lecture. So please read her short article, which is on the class website, and come with two questions written down. I'll collect them at the door.
+? What must students do before next Tuesday's class?
+* Read an article and prepare questions
+- Write a report about coral reefs | Rapor istenmiyor, iki soru isteniyor. | Two questions are required, not a report.
+- Watch a lecture on the class website | Sitede olan video değil, kısa bir makale. | The website has a short article, not a lecture.
+- Send their questions to Dr. Nwosu by email | Sorular kapıda toplanacak. | The questions will be collected at the door.
+e Kısa makaleyi okuyup iki soruyu yazılı getirecekler.
+n They have to read the short article and bring two written questions.
+k please read her short article // come with two questions written down
+t ayrinti
+#G mcq | Listen to an announcement. | Duyuruyu dinleyip soruyu cevaplayın. | Announcement 2
+~ A=m1
+A: Attention, residents of Baker Hall. There will be a fire drill this evening between seven and eight. When you hear the alarm, please leave the building by the nearest stairs. The elevators will be switched off, so don't wait for them. Go to the tennis courts and stay there until a member of the staff has checked your name. Last time it took us eleven minutes to empty the building. We'd like to do it in under six.
+? What does the speaker imply about the last fire drill?
+* It took too long.
+- It was held in the morning. | Saatinden söz edilmiyor. | The time of the last drill is not mentioned.
+- Many residents did not take part. | Katılımın azlığından söz edilmiyor. | Nothing is said about residents who did not take part.
+- The alarm did not work properly. | Alarmda sorun olduğu söylenmiyor. | No problem with the alarm is mentioned.
+e On bir dakika sürmüş; bu kez altının altına indirmek istiyorlar.
+n It took eleven minutes, and this time they would like to need fewer than six.
+k Last time it took us eleven minutes to empty the building. We'd like to do it in under six.
+t cikarim
+d bc_cikarim
+#G mcq | Listen to an announcement. | Duyuruyu dinleyip soruyu cevaplayın. | Announcement 3
+~ A=f2
+A: This is a message for everyone who uses the swimming pool. We're sorry to say that the pool will be closed for the next two weeks while the heating system is replaced. The gym and the climbing wall will stay open as usual. If you have a pool membership, you don't need to do anything. We'll simply add the two weeks to the end of it. Thank you for your patience.
+? What will people with a pool membership receive?
+* Extra time on their membership
+- Their money back | Para iadesinden söz edilmiyor; süre uzatılıyor. | There is no refund; the time is extended.
+- Free use of the climbing wall | Duvar her zamanki gibi açık, ücretsiz olduğu söylenmiyor. | The wall stays open "as usual"; nothing is free.
+- A ticket for another pool | Başka havuzdan söz edilmiyor. | Another pool is not mentioned.
+e Kapalı kalınan iki hafta üyeliğin sonuna eklenecek.
+n The two weeks will be added to the end of the membership.
+k We'll simply add the two weeks to the end of it.
+t esanlam
+#G mcq | Listen to an announcement. | Duyuruyu dinleyip soruyu cevaplayın. | Announcement 4
+~ A=m2
+A: Do you owe the library money? This week you can pay your fines with food. For every can or packet that you bring to the front desk, we'll take one dollar off what you owe. Everything will go to the city food bank, which has asked especially for rice and canned vegetables. Please check the date on the packet. We can't accept anything that is out of date, or anything in a glass jar. The offer ends on Friday at five.
+? Which of the following would the library accept?
+* A packet of rice
+- A jar of tomato sauce | Cam kavanoz kabul edilmiyor. | Glass jars are not accepted.
+- A basket of fresh vegetables | İstenen konserve sebze; duyuru kutu ya da paketten söz ediyor. | The food bank wants canned vegetables, and only cans and packets are mentioned.
+- A can that is out of date | Tarihi geçmiş ürün alınmıyor. | Nothing that is out of date is accepted.
+e Kutu ya da paket olmalı, tarihi geçmemeli, cam kavanozda olmamalı; pirinç özellikle isteniyor.
+n It has to be a can or packet, in date and not in glass, and rice has been specially asked for.
+k which has asked especially for rice and canned vegetables
+t ayrinti
+#G mcq | Listen to an announcement. | Duyuruyu dinleyip soruyu cevaplayın. | Announcement 5
+~ A=f1
+A: One more thing about tomorrow's trip to the observatory. I know I told you to dress warmly, and that's still true, but please don't wear anything with lights on it, and leave your flashlights at home. It takes your eyes about twenty minutes to get used to the dark, and one flash is enough to spoil it for everybody. If you need to look at your phone, turn the brightness right down. The bus leaves at eight thirty.
+? Why does the speaker ask students not to bring flashlights?
+* Bright light would make it harder to see in the dark.
+- The observatory will lend them its own lamps. | Gözlemevinin lamba vereceği söylenmiyor. | Nothing is said about lamps from the observatory.
+- Flashlights could damage the telescope. | Teleskoba zarardan söz edilmiyor. | Damage to the telescope is not mentioned.
+- The road to the observatory is well lit. | Yol aydınlatması konuşulmuyor. | The road is not mentioned.
+e Göz karanlığa yirmi dakikada alışıyor; tek bir ışık bunu herkes için bozuyor.
+n Eyes need about twenty minutes to get used to the dark, and one flash spoils it for everybody.
+k one flash is enough to spoil it for everybody
+t neden-sonuc
+d bc_neden
+## Academic Talks | Listen to an Academic Talk
+#G mcq | Listen to a talk. | Konuşmayı dinleyip soruları cevaplayın. | Talk 1
+~ A=f2
+A: Here's something you can try at home. Run a finger lightly along the bottom of your foot. Now ask a friend to do exactly the same thing. The touch is the same, but only one of them makes you laugh. So why can't we tickle ourselves?
+A: The answer seems to be prediction. Every time you move, your brain works out in advance what the movement is going to feel like. Then it turns down the volume, so to speak, on whatever it expected. That's useful, because it leaves you free to notice the things you didn't expect, such as an insect on the back of your neck.
+A: In the late nineteen-nineties, a group of scientists in London tested this idea with a robot. Volunteers moved the arm of the robot with their left hand, and a second robot repeated the movement at once, touching the palm of their right hand. People said that this didn't tickle very much. But then the scientists added a tiny delay, just a fraction of a second, between the movement and the touch. Suddenly the same touch began to feel ticklish, and the longer the delay, the stronger the feeling became.
+A: So the brain doesn't only need to know that you're moving. The touch also has to arrive exactly when and where it's expected. Break that link, and your own hand starts to feel a little like somebody else's.
+? What is the main purpose of the talk?
+* To explain why we do not react to our own touch
+- To describe how robots learn to recognize a touch | Robot yalnız deneyin aracı. | The robot is only a tool in the experiment.
+- To show that some people are more ticklish than others | Kişiler arasındaki farktan söz edilmiyor. | Differences between people are not discussed.
+- To give advice on how to make friends laugh | Arkadaş örneği yalnız konuya giriş. | The friend is only an example at the beginning.
+e Sorusunu ilk paragrafın sonunda soruyor, geri kalan her şey onu yanıtlıyor.
+n The question is asked at the end of the first paragraph, and the rest of the talk answers it.
+k So why can't we tickle ourselves?
+t ana-fikir
+d bc_anafikir
+? What does the speaker mean by "turns down the volume"?
+* The brain makes an expected feeling weaker.
+- The brain blocks out sounds from the outside. | "Volume" burada mecaz; konu ses değil, dokunma. | "Volume" is used figuratively; the subject is touch, not sound.
+- The brain slows a movement down. | Hareketin hızı değil, uyandırdığı his değişiyor. | It is the feeling that changes, not the speed of the movement.
+- The brain forgets a movement at once. | Unutmaktan söz edilmiyor. | Forgetting is not mentioned.
+e "so to speak" = deyim yerindeyse: beklenen hissin şiddetini kısmak anlamında bir benzetme.
+n "So to speak" signals a figure of speech: the strength of the expected feeling is reduced.
+k Then it turns down the volume, so to speak, on whatever it expected.
+t kelime-baglam
+d bc_kelime
+? What happened when the scientists introduced a delay?
+* The touch felt more ticklish.
+- The volunteers lost control of the robot. | Denetimi yitirmekten söz edilmiyor. | Losing control is not mentioned.
+- The volunteers could no longer feel the touch. | Tersine, his güçlendi. | On the contrary, the feeling became stronger.
+- The robot began to move by itself. | Robot hep gönüllünün hareketini yineliyordu. | The robot always repeated the volunteer's movement.
+e Gecikme uzadıkça gıdıklanma arttı: beyin dokunuşu artık kendi hareketine bağlayamıyordu.
+n The longer the delay, the stronger the tickle, because the touch no longer matched the movement.
+k the longer the delay, the stronger the feeling became
+t neden-sonuc
+d bc_neden
+? Why does the speaker mention an insect?
+* To give an example of a touch that we need to notice
+- To explain why some people are afraid of being touched | Korkudan söz edilmiyor. | Fear is not mentioned.
+- To compare the brain of an insect with that of a human | Böcek beyni konu değil. | The brain of an insect is not discussed.
+- To introduce another experiment with animals | Hayvan deneyi yok. | There is no experiment with animals.
+e Beklenen hisler kısılınca beklenmeyenler, örneğin ensedeki böcek, fark ediliyor.
+n Because expected feelings are turned down, unexpected ones such as an insect on the neck stand out.
+k it leaves you free to notice the things you didn't expect
+t amac
+#G mcq | Listen to a talk. | Konuşmayı dinleyip soruları cevaplayın. | Talk 2
+~ A=m1
+A: If you visit the Great Smoky Mountains in early June, you may see one of the strangest shows in nature. As soon as it's completely dark, thousands of fireflies begin to flash together. They go on for about three seconds, and then, all at once, the forest turns black. Six seconds later they start again. Nobody is conducting them.
+A: For a long time, scientists didn't believe it. Fireflies that flash together were known in Southeast Asia, but the experts were sure that there were none in North America. Then, in the early nineteen-nineties, a woman named Lynn Faust read an article about the ones in Asia. Her family had a cabin in those mountains, and she'd watched the show there since she was a child. So she wrote to the author. A biologist came to see for himself, and the experts had to change their minds.
+A: But why do they do it? The insects that flash together are males, and they're trying to attract females, which stay close to the ground and answer with a flash of their own. You'd think that every male would want to stand out from the others. In an experiment, though, females answered more than eighty percent of the flashes when the males flashed together, and as few as three percent when they didn't.
+A: Think of a crowded room in which everybody is talking. If you want to hear one quiet voice, all of the others have to stop at the same time. That dark pause of six seconds may be the most important part of the show.
+? According to the speaker, what is unusual about the fireflies in the mountains?
+* They flash and stop at the same time.
+- They can be seen for only one night a year. | Haziran başı deniyor, tek gece değil. | The speaker says early June, not a single night.
+- They are active only when the moon is full. | Aydan söz edilmiyor; ortalık iyice karanlık olmalı. | The moon is not mentioned; it has to be completely dark.
+- They are brighter than fireflies in Asia. | Parlaklık karşılaştırılmıyor. | Their brightness is not compared.
+e Binlercesi üç saniye birlikte yanıp hep birden kararıyor.
+n Thousands of them flash for three seconds and then go dark all at once.
+k thousands of fireflies begin to flash together // all at once, the forest turns black
+t ayrinti
+? How did scientists find out about these fireflies?
+* Somebody who had seen them wrote a letter.
+- A film about the mountains was shown on television. | Film ya da televizyondan söz edilmiyor. | Neither a film nor television is mentioned.
+- A biologist discovered them while on vacation. | Biyolog, mektuptan sonra görmeye geldi. | The biologist came only after the letter.
+- They were brought to a laboratory from Asia. | Asya'daki tür makalenin konusuydu, getirilmedi. | The Asian fireflies were the subject of an article.
+e Lynn Faust çocukluğundan beri izlediği gösteriyi makalenin yazarına yazdı.
+n Lynn Faust, who had watched the show since childhood, wrote to the author of an article.
+k So she wrote to the author.
+t ayrinti
+? What did the experiment show?
+* Females respond much more often when males flash together.
+- Females prefer the male that flashes most brightly. | Parlaklık değil, eşzamanlılık denendi. | The test was about timing, not brightness.
+- Males flash faster when there are many females. | Dişi sayısının etkisi ölçülmüyor. | The number of females was not tested.
+- Males can see a female only from very close by. | Uzaklık ölçülmüyor. | Distance was not measured.
+e Birlikte yanıp söndüklerinde yanıt yüzde 80'in üstünde; ayrı ayrı olunca yüzde 3'e kadar düşüyor.
+n Females answered more than 80 percent of the flashes when they came together and as few as 3 percent when they did not.
+k females answered more than eighty percent of the flashes when the males flashed together
+t karsilastirma
+? Why does the speaker mention a crowded room?
+* To explain why the pause between the flashes is useful
+- To describe the number of tourists in the mountains | Kalabalık oda, ziyaretçileri değil ateş böceklerini anlatıyor. | The room stands for the fireflies, not for the visitors.
+- To show that fireflies also communicate by sound | Ses yalnız benzetmede geçiyor. | Sound is used only as a comparison.
+- To suggest that the insects are disturbed by noise | Gürültünün böcekleri rahatsız ettiği söylenmiyor. | The speaker does not say that noise disturbs them.
+e Herkes aynı anda susunca kısık bir ses duyulur; karanlık ara da dişinin zayıf ışığını görünür kılıyor.
+n When everybody stops talking, one quiet voice can be heard; in the same way, the dark pause makes the female's answer visible.
+k all of the others have to stop at the same time // That dark pause of six seconds may be the most important part of the show.
+t amac
+#G mcq | Listen to a talk. | Konuşmayı dinleyip soruları cevaplayın. | Talk 3
+~ A=m2
+A: Look out of the window at the lawn between this building and the library. There's a paved walkway around the edge, and there's a line of bare earth straight across the middle. Nobody planned that line. Planners call it a desire path, and you'll find one almost anywhere that people walk.
+A: It doesn't take much to start one. By one estimate, as few as fifteen crossings are enough to leave a visible track. And once people can see it, more of them follow it, so it gets clearer every day. Research suggests that this usually happens when the official route is about twenty to thirty percent longer than the direct one.
+A: How should a university react? One answer is a fence or a sign, but that often just produces a second path around the fence. A better answer is to learn from it. Michigan State University, for example, left some of its lawns without walkways, waited to see where students would walk, and then paved those lines. And in Finland, planners visit parks right after the first snowfall, when footprints show exactly where people want to go.
+A: What I like about this idea is that it isn't only about grass. When people use something in a way that its designer didn't intend, they may simply be wrong. But they may also be telling you how it should have been built in the first place.
+? What is a desire path?
+* A track made by people who take a shorter way
+- A walkway that is paved before a building is finished | Kaldırım değil, çimdeki çıplak toprak çizgisi. | It is not paved; it is a line of bare earth.
+- A route that planners recommend to visitors | "Nobody planned that line": kimse planlamadı. | "Nobody planned that line."
+- A trail that was used in the distant past | Eski yollar değil, bugün oluşanlar anlatılıyor. | The talk is about paths that appear today.
+e Kaldırım kenardan dolaşıyor, insanlar ortadan geçiyor ve iz bırakıyor.
+n The paved walkway goes around the edge, while people walk straight across and leave a track.
+k there's a line of bare earth straight across the middle. Nobody planned that line.
+t cikarim
+? According to the speaker, when do people usually leave the official route?
+* When it is considerably longer than the direct one
+- When it is crowded with cyclists | Bisikletlilerden söz edilmiyor. | Cyclists are not mentioned.
+- When there is no sign to show the way | Tabela, yolu göstermek için değil, geçişi engellemek için anılıyor. | A sign is mentioned only as a way of stopping people.
+- When it is covered with snow | Kar yalnız Finlandiya örneğinde izleri göstermek için geçiyor. | Snow is mentioned only because it shows footprints.
+e Resmî yol yüzde 20-30 daha uzunsa kestirme oluşuyor.
+n A shortcut usually appears when the official route is 20 to 30 percent longer.
+k when the official route is about twenty to thirty percent longer than the direct one
+t neden-sonuc
+d bc_neden
+? Why do planners in Finland visit parks after the first snowfall?
+* To find out where people actually walk
+- To decide which paths must be cleared first | Kar temizliğinden söz edilmiyor. | Clearing snow is not mentioned.
+- To count the number of visitors in winter | Sayı değil, yön önemli. | What matters is the direction, not the number.
+- To put up signs before the paths freeze | Tabela dikmekten söz edilmiyor. | Putting up signs is not mentioned.
+e Kardaki ayak izleri insanların nereden geçmek istediğini gösteriyor.
+n Footprints in the snow show exactly where people want to go.
+k when footprints show exactly where people want to go
+t amac
+? What is the speaker's attitude toward desire paths?
+* They can teach designers something useful.
+- They are a sign that people do not respect nature. | Saygısızlık yargısı yok. | The speaker does not judge people in this way.
+- They should be closed with stronger fences. | Çit çoğu kez yalnız ikinci bir yol doğuruyor. | A fence often just produces a second path.
+- They are interesting but too expensive to pave. | Maliyetten söz edilmiyor. | Cost is not mentioned.
+e "They may also be telling you how it should have been built": kullanıcı, tasarımcıya doğrusunu gösteriyor olabilir.
+n Users "may also be telling you how it should have been built in the first place".
+k they may also be telling you how it should have been built in the first place
+t tutum

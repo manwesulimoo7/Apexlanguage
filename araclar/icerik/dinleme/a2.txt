@@ -1,0 +1,345 @@
+@@ dl_a2_kayip | A2 | gunluk | en-GB | Lost property | Kayıp eşya bürosu |  | konusma
+S Clerk=m1; Nadia=f1
+W carriage=vagon; handle=sap; ribbon=kurdele; purse=cüzdan; charge=ücret
+D Clerk: Lost property office, good afternoon.
+D Nadia: Hello. I left my bag on the train this morning.
+D Clerk: I'm sorry to hear that. Which train was it?
+D Nadia: The eight fifteen from Brighton to London.
+D Clerk: And where were you sitting?
+D Nadia: Near the front, in the second carriage. I put the bag on the shelf above my seat, and I forgot it when I got off.
+D Clerk: Can you describe it?
+D Nadia: It's a small brown leather bag with a red ribbon on the handle.
+D Clerk: What was in it?
+D Nadia: My laptop, a notebook and an umbrella. Luckily, my purse was in my coat.
+D Clerk: One moment, please. We have three brown bags here. What colour is the notebook?
+D Nadia: It's yellow, and my name is on the first page. Nadia Rahman.
+D Clerk: Then I have good news. It's here. You can pick it up before six o'clock today.
+D Nadia: Wonderful! Do I need to bring anything?
+D Clerk: Yes, your passport or another card with your photo on it. And there's a charge of five pounds.
+D Nadia: No problem. Thank you so much!
+? mcq ayrinti | Where did Nadia leave her bag?
+* On the shelf above her seat
+- Under her seat in the first carriage
+- At the station | Çantayı trende unuttu: *I left my bag on the train*. | She left it on the train.
+k I put the bag on the shelf above my seat, and I forgot it when I got off.
+e *Get off* trenden ya da otobüsten inmektir. Çantayı rafa koymuş, inerken unutmuş.
+n *Get off* means leave a train or bus. She put the bag on the shelf and forgot it.
+? mcq ayrinti | Which bag is Nadia's?
+* The small brown one with a red ribbon
+- The small red one with a brown handle | Kahverengi olan çanta, kırmızı olan kurdele. | The bag is brown; the ribbon is red.
+- The large brown one with a red ribbon | Çanta küçüktür: *a small brown leather bag*. | The bag is small.
+k It's a small brown leather bag with a red ribbon on the handle.
+e Hangi rengin neye ait olduğunu birlikte not al: *brown bag*, *red ribbon*.
+n Note each colour with its noun: *brown bag*, *red ribbon*.
+? mcq ayrinti | Which thing was NOT in the bag?
+* Her purse
+- Her laptop
+- Her umbrella
+k Luckily, my purse was in my coat.
+e Cüzdan paltosundaydı. *Luckily* "iyi ki" demektir; paranın kaybolmadığını anlatır.
+n Her purse was in her coat. *Luckily* tells you she didn't lose it.
+? mcq cikarim | How does the clerk know which bag is hers?
+* Her name is in the notebook.
+- Hers is the only brown bag. | Büroda üç kahverengi çanta var. | There are three brown bags in the office.
+- He can see her photo.
+k It's yellow, and my name is on the first page.
+e Görevli defterin rengini sorar; ad da içinde yazar. Üç çantayı ayıran bu bilgidir.
+n The notebook is yellow and has her name in it. That is how he can choose between three bags.
+? fill sayi-ad | She can get the bag before ____ o'clock today.
+= six / 6
+k You can pick it up before six o'clock today.
+e *Pick it up* burada "gelip almak" demektir.
+n *Pick it up* here means collect it.
+? mcq ayrinti | What does Nadia need to bring?
+* A card with her photo on it
+- The ticket for the train from Brighton
+- A photo of the bag | *Photo* sözü geçer ama kimlikteki fotoğraftır. | You hear *photo*, but it is the photo on her card.
+k your passport or another card with your photo on it
+e *Passport or another card with your photo on it*: fotoğraflı herhangi bir kimlik yeter.
+n Any card with her photo is fine: a passport or something similar.
+
+@@ dl_a2_hafta | A2 | gunluk | en-US | How was your weekend? | Hafta sonun nasıldı? |  | konusma
+S Leo=m1; Emma=f1
+W cousin=kuzen; cabin=dağ evi, kulübe; there were no tickets left=bilet kalmamıştı; surprise=sürpriz
+D Leo: Hi, Emma. How was your weekend?
+D Emma: It was great, thanks. I went to the mountains with my cousins.
+D Leo: Lucky you! Was the weather good?
+D Emma: On Saturday it was lovely, so we walked for five hours. But on Sunday it rained all day.
+D Leo: Oh no! What did you do?
+D Emma: We stayed in the cabin, played cards and cooked a big lunch. Actually, I enjoyed Sunday more!
+D Leo: Really? Why?
+D Emma: Because I don't see my cousins very often, and we talked and laughed all day. What about you?
+D Leo: Well, I wanted to go to a concert on Saturday night, but there were no tickets left.
+D Emma: That's a pity. So did you stay at home?
+D Leo: No, I went to my neighbor's birthday party. I didn't know many people there, but I met a girl from my old school.
+D Emma: That's a nice surprise!
+D Leo: Yes. We're going to have coffee on Wednesday.
+? mcq ayrinti | What did Emma do on Sunday?
+* She stayed inside.
+- She walked for five hours. | Yürüyüş cumartesi günüydü. | The walk was on Saturday.
+- She went home early.
+k We stayed in the cabin, played cards and cooked a big lunch.
+e Pazar günü yağmur yağdı, kulübede kaldılar.
+n It rained on Sunday, so they stayed in the cabin.
+? mcq neden-sonuc | Why did Emma like Sunday more?
+* She spent time with her cousins.
+- The weather was better than on Saturday. | Pazar günü bütün gün yağmur yağdı. | It rained all day on Sunday.
+- She likes cooking.
+k Because I don't see my cousins very often, and we talked and laughed all day.
+e Leo *Why?* diye sorar, cevap *Because …* ile gelir: kuzenleriyle bol bol konuşup gülmüşler.
+n Leo asks *Why?*, and the answer starts with *Because*: they talked and laughed all day.
+? mcq neden-sonuc | Why didn't Leo go to the concert?
+* There were no more tickets.
+- He was at work.
+- It was too expensive for him.
+k there were no tickets left
+e *There were no tickets left* = hiç bilet kalmamıştı. *Left* burada "kalan" demektir, "sol" değil.
+n *No tickets left* means all the tickets were sold. *Left* here means remaining.
+? mcq ayrinti | Where was Leo on Saturday night?
+* At a party
+- At a concert | Konsere gitmek istedi ama gidemedi. | He wanted to go to a concert, but he couldn't.
+- At home | *Did you stay at home?* sorusuna *No* der. | Emma asks if he stayed at home, and he says no.
+k No, I went to my neighbor's birthday party.
+e *No* evde kalmadığını söyler; komşusunun doğum gününe gitmiş.
+n He says *no* to staying at home: he went to his neighbor's birthday party.
+? mcq ayrinti | Who did Leo meet?
+* A girl from his old school
+- His neighbor's sister
+- Emma's cousin from the mountains
+k I met a girl from my old school
+e *My old school* = eskiden gittiğim okul.
+n *My old school* means the school he went to before.
+? mcq cikarim | What is Leo going to do on Wednesday?
+* See the girl again
+- Go to another party
+- Drink coffee with Emma | *We* burada Leo ile kızdır, Emma değil. | *We* here means Leo and the girl, not Emma.
+k We're going to have coffee on Wednesday.
+e *We're going to …* plan bildirir. *We* kimdir? Bir önceki cümledeki kız ve Leo.
+n *We're going to …* is a plan. *We* means Leo and the girl from his old school.
+
+@@ dl_a2_corba | A2 | gunluk | en-GB | An easy tomato soup | Kolay domates çorbası |  | radyo
+S Rosa=f1
+W onion=soğan; cut=kesmek, doğramak; thick=koyu; pour=dökmek; taste=tatmak
+D Rosa: Hello and welcome to my kitchen! Today I'm making tomato soup. It's cheap, it's easy, and it only takes thirty minutes.
+D Rosa: You need six large tomatoes, one onion, two potatoes and a little olive oil.
+D Rosa: First, cut the onion into small pieces and cook it in the oil for five minutes. Don't let it go brown!
+D Rosa: Next, add the tomatoes and the potatoes. The potatoes make the soup thick, so you don't need any cream.
+D Rosa: Then pour in one litre of hot water, and cook everything slowly for twenty minutes.
+D Rosa: After that, turn off the heat and wait a few minutes before you mix the soup. Hot soup can burn you.
+D Rosa: Finally, taste it. Add some salt, but be careful. You can always add more salt, but you can't take it out!
+D Rosa: I like to eat this soup with cheese on toast. And if there's any left, put it in the fridge. It's even better the next day.
+? fill sayi-ad | Cook the onion for ____ minutes.
+= five / 5
+x twenty | Yirmi dakika, su eklendikten sonraki süredir. | Twenty minutes is after you add the water.
+x 20 | Yirmi dakika, su eklendikten sonraki süredir. | Twenty minutes is after you add the water.
+x thirty | Otuz dakika bütün tarifin süresidir. | Thirty minutes is the time for the whole recipe.
+x 30 | Otuz dakika bütün tarifin süresidir. | Thirty minutes is the time for the whole recipe.
+k cook it in the oil for five minutes
+e Tarifte üç süre var: 5 dakika soğan, 20 dakika çorba, 30 dakika toplam. Sayının neye ait olduğunu yaz.
+n There are three times: 5 minutes for the onion, 20 for the soup, 30 for everything. Note what each number is for.
+? mcq neden-sonuc | Why does Rosa use potatoes?
+* They make the soup thick.
+- They are cheaper than cream. | Ucuz olan bütün çorbadır. | It is the whole soup that is cheap.
+- They cook quickly.
+k The potatoes make the soup thick, so you don't need any cream.
+e *Make the soup thick* = çorbayı koyulaştırmak. *So* sonucu verir: krema gerekmez.
+n *Make the soup thick*; *so* gives the result: you don't need cream.
+? mcq sira | What do you do just after you turn off the heat?
+* Wait a few minutes
+- Mix the soup well | Önce bekle, sonra karıştır: *before you mix*. | Wait first, then mix: *before you mix*.
+- Add hot water
+k turn off the heat and wait a few minutes before you mix the soup
+e *Before* sırayı ters söyler: önce bekle, sonra karıştır.
+n *Before* tells you the order: wait first, mix second.
+? mcq neden-sonuc | Why do you need to be careful with salt?
+* You can't take it out again.
+- Too much salt is bad for you.
+- The cheese is salty.
+k You can always add more salt, but you can't take it out!
+e Tuzu sonradan eklersin ama geri alamazsın; bu yüzden azar azar koy.
+n You can add salt later, but you can't remove it.
+? mcq ayrinti | What does Rosa say about the soup on the next day?
+* It tastes better.
+- It isn't safe to eat.
+- It needs more water.
+k It's even better the next day.
+e *Even better* = daha da iyi. *Even* karşılaştırmayı güçlendirir.
+n *Even better*: *even* makes the comparison stronger.
+? mcq sira | Which is the correct order?
+* onion → tomatoes → water → salt
+- tomatoes → onion → water → salt | *First* sözünden sonra soğan gelir. | The word after *First* is about the onion.
+- onion → water → tomatoes → salt | Domates *Next*, su *Then* ile söylenir. | Tomatoes come with *Next*, water with *Then*.
+k Next, add the tomatoes and the potatoes. // Then pour in one litre of hot water
+e *First, Next, Then, After that, Finally*: tarifin iskeleti bu kelimelerdir.
+n *First, Next, Then, After that, Finally* are the skeleton of the recipe.
+
+@@ dl_a2_oda | A2 | gunluk | en-GB | A room to rent | Kiralık oda | IELTS | konusma
+S Hill=m2; Sara=f1
+W rent=kira; furniture=mobilya; wardrobe=gardırop; share=paylaşmak; ring=(zili) çalmak
+y Not kâğıdını doldur: her boşluğa en çok iki kelime ya da bir sayı. | Complete the notes. Write no more than two words or a number.
+D Hill: Hello, David Hill speaking.
+D Sara: Oh, hello. My name's Sara. I'm calling about the room in Mill Road. Is it still free?
+D Hill: Yes, it is. It's free from the first of September.
+D Sara: Great. How much is the rent?
+D Hill: It's four hundred and fifty pounds a month. That includes water and internet, but not electricity.
+D Sara: OK. Is there any furniture in the room?
+D Hill: Yes. There's a bed, a wardrobe and a desk. You'll need your own chair, I'm afraid. The old one is broken.
+D Sara: That's fine. How many people live in the house?
+D Hill: Three, all students. You share the kitchen and the bathroom with them.
+D Sara: And is it near the university?
+D Hill: It's about fifteen minutes by bike, or there's a bus every ten minutes. The stop is just outside.
+D Sara: Can I have a look at the room?
+D Hill: Of course. Are you free on Thursday evening?
+D Sara: I work on Thursdays. What about Friday?
+D Hill: Friday's fine. Let's say half past five. The address is twenty-eight Mill Road. Please ring the top bell. The lower one doesn't work.
+? fill sayi-ad | Free from: 1 ____
+= September
+k It's free from the first of September.
+e Tarihlerde ay adı büyük harfle başlar: *September*.
+n The name of the month has a capital letter: *September*.
+? fill sayi-ad | Rent: £ ____ a month
+= 450 / four hundred and fifty / four hundred fifty
+k It's four hundred and fifty pounds a month.
+e *Four hundred and fifty* = 450. İngiliz İngilizcesinde yüzden sonra *and* gelir.
+n *Four hundred and fifty* is 450. British English uses *and* after *hundred*.
+? fill ayrinti | Not in the price: ____
+= electricity
+x water | Su fiyata dahildir: *That includes water and internet*. | Water is included.
+x internet | İnternet fiyata dahildir. | The internet is included.
+k That includes water and internet, but not electricity.
+e *But not …* dışarıda kalanı söyler. Listede dahil olanlar da sayıldığı için sonuna kadar dinle.
+n *But not …* tells you what is left out. Listen to the end of the sentence.
+? fill ayrinti | Furniture: a bed, a desk and a ____
+= wardrobe
+x chair | Sandalye yok, kiracı kendisi getirecek. | There is no chair; she needs to bring one.
+k There's a bed, a wardrobe and a desk.
+e Notta sıra değişmiş: *bed, desk and …*. Eksik olan *wardrobe*.
+n The notes change the order. The missing word is *wardrobe*.
+? mcq ayrinti | How can Sara get to the university?
+* By bus or by bike
+- Only by bike
+- On foot in ten minutes | On dakika, otobüslerin arasıdır. | Ten minutes is the time between buses.
+k It's about fifteen minutes by bike, or there's a bus every ten minutes.
+e *Every ten minutes* = on dakikada bir. *Or* ikinci yolu verir.
+n *Every ten minutes* tells you how often the bus comes. *Or* gives a second way.
+? fill sayi-ad | Visit: ____ at 5.30
+= Friday
+x thursday | Perşembe önerilir ama Sara o gün çalışır. | Thursday is offered, but Sara works that day.
+k Friday's fine. Let's say half past five.
+e İlk önerilen gün değişir: *I work on Thursdays. What about Friday?* Son karara bak.
+n The first day changes. Write the day they agree on at the end.
+? mcq ayrinti | What does Sara need to do at the house?
+* Ring the top bell
+- Ring the lower bell | Alttaki zil bozuktur. | The lower bell doesn't work.
+- Call Mr Hill
+k Please ring the top bell. The lower one doesn't work.
+e *The lower one* = alttaki (zil). *One* tekrar etmemek için kullanılır.
+n *The lower one* means the lower bell. *One* saves repeating the word.
+
+@@ dl_a2_hayvanat | A2 | doga | en-GB | Welcome to Greenhill Zoo | Greenhill Hayvanat Bahçesi | IELTS | duyuru
+S Announcer=f1
+W main entrance=ana giriş; opposite=karşısında; straight ahead=dümdüz; reptile=sürüngen; on your way out=çıkarken
+G {"ad":"Greenhill Zoo","o":[["bina",40,64,22,7,"Entrance"],["yol",48,6,6,58,""],["deniz",0,42,100,6,"River"],["iskele",45,40,12,10,"Bridge"],["bina",64,28,24,10,""],["bina",14,28,24,10,""],["bina",38,1,26,8,""],["deniz",76,8,22,14,"Lake"],["bina",66,2,8,8,""],["bina",66,62,16,9,""],["bina",14,54,20,9,""]],"n":[["A",51,5],["B",70,6],["C",26,33],["D",76,33],["E",24,58.5],["F",74,66.5]]}
+O A ; B ; C ; D ; E ; F
+y Plandaki harfi seç. Bir harf fazladır. | Choose the letter on the plan. There is one extra letter.
+D Announcer: Good morning, and welcome to Greenhill Zoo. Here is some information for today.
+D Announcer: The zoo closes at five o'clock today, not at six, because it gets dark early in winter.
+D Announcer: If you want to see the penguins, their lunch is at half past eleven. From the main entrance, go straight ahead and over the bridge. The penguins are on your right, just after the bridge.
+D Announcer: The elephants are in the big house on the left, opposite the penguins. Please don't give them any food.
+D Announcer: The café is at the end of the main path. It has hot food and a play area for children.
+D Announcer: If you lose your child or your bag, go to the information desk. It's in the small building between the café and the lake.
+D Announcer: The gift shop is next to the main entrance, on the right as you come in, so you can visit it on your way out.
+D Announcer: Finally, the reptile house is closed this week. We're sorry about that. Have a lovely day!
+? sec ayrinti | Penguins
+= 4
+x 3 | Soldaki büyük bina fillerindir. | The building on the left is for the elephants.
+k The penguins are on your right, just after the bridge.
+e Köprüyü geçince sağda. Yönü girişten yürüyen birinin gözüyle düşün.
+n They are on the right just after the bridge. Imagine you are walking from the entrance.
+? sec ayrinti | Elephants
+= 3
+k The elephants are in the big house on the left, opposite the penguins.
+e *Opposite the penguins* = penguenlerin karşısında; yolun öteki yanı.
+n *Opposite the penguins* means on the other side of the path.
+? sec ayrinti | Café
+= 1
+k The café is at the end of the main path.
+e *At the end of the main path* = ana yolun bittiği yerde.
+n It is where the main path ends.
+? sec ayrinti | Information desk
+= 2
+k It's in the small building between the café and the lake.
+e *Between … and …* = ikisinin arasında: kafe ile gölün arası.
+n *Between the café and the lake* gives you two landmarks.
+? sec ayrinti | Gift shop
+= 6
+x 5 | Yolun solunda kalan bina anons edilmez. | The building on the left isn't mentioned.
+k The gift shop is next to the main entrance, on the right as you come in
+e *On the right as you come in* = girince sağda.
+n It is next to the entrance, *on the right as you come in*.
+? mcq sayi-ad | What time does the zoo close today?
+* At 5.00
+- At 6.00 | *Not at six* denir; altı her zamanki saattir. | The announcer says *not at six*.
+- At 11.30 | On bir buçuk, penguenlerin yemek saatidir. | 11.30 is lunchtime for the penguins.
+k The zoo closes at five o'clock today, not at six
+e *At five, not at six*: önce doğru bilgi, sonra yanlış olan söylenir.
+n *At five o'clock today, not at six*: the correct time comes first.
+? mcq ayrinti | What can't visitors see this week?
+* The reptiles
+- The penguins
+- The elephants | Filler görülür, yalnız yemek vermek yasaktır. | You can see the elephants, but you can't feed them.
+k the reptile house is closed this week
+e Sürüngen evi bu hafta kapalıdır.
+n The reptile house is closed.
+
+@@ dl_a2_mesaj | A2 | gunluk | en-GB | Two messages about a film | Film için iki sesli mesaj |  | mesaj
+S Kate=f1; Paul=m1
+W show=seans; book=ayırtmak; seat=koltuk; next door=bitişikteki
+D Kate: Hi Paul, it's Kate. About our film tonight. I finish work late, so I can't be there at seven.
+D Kate: There's another show at quarter past eight. Is that OK for you? Let's meet outside the cinema at eight.
+D Kate: Oh, and can you book the tickets? My card isn't working. I'll give you the money tonight. Bye!
+D Paul: Hi Kate, Paul here. Quarter past eight is fine.
+D Paul: I booked two seats in the middle, not at the back, because I left my glasses at home. They were eighteen pounds for two.
+D Paul: It's really cold tonight, so let's meet in the café next door, not outside the cinema. I'll be there from half past seven. See you!
+? mcq neden-sonuc | Why can't Kate be there at seven?
+* She finishes work late.
+- She hasn't got a ticket.
+- She is ill.
+k I finish work late, so I can't be there at seven.
+e *So* neden ile sonucu bağlar: işten geç çıkıyor, bu yüzden yedide gelemez.
+n *So* links the reason and the result: she finishes late, so she can't come at seven.
+? mcq sayi-ad | What time does their film start?
+* 8.15
+- 8.00 | Sekiz, buluşma saati olarak önerilir. | Eight is the time Kate suggests for meeting.
+- 7.45 | *Quarter **past** eight* 8.15'tir; 7.45 *quarter **to** eight* olurdu. | *Quarter past eight* is 8.15; 7.45 is *quarter to eight*.
+k There's another show at quarter past eight.
+e *Quarter past* = çeyrek geçe, *quarter to* = çeyrek kala.
+n *Quarter past* is fifteen minutes after; *quarter to* is fifteen minutes before.
+? mcq neden-sonuc | Why does Kate ask Paul to book the tickets?
+* Her card doesn't work.
+- She is at work.
+- She has no money for a ticket. | Parayı akşam vereceğini söyler; sorun karttadır. | She will give him the money tonight. The problem is her card.
+k can you book the tickets? My card isn't working.
+e İki cümle yan yana: istek ve nedeni. *Because* denmese de neden bellidir.
+n The request comes first and the reason comes next, without *because*.
+? mcq neden-sonuc | Why did Paul choose seats in the middle?
+* He hasn't got his glasses with him.
+- They were cheaper than the ones at the back.
+- The back was full.
+k not at the back, because I left my glasses at home
+e Gözlüğünü evde unuttuğu için arkadan iyi göremez.
+n Without his glasses he can't see well from the back.
+? mcq ayrinti | Where are they going to meet?
+* In the café next to the cinema
+- Outside the cinema at eight o'clock | Bu Kate'in önerisidir; Paul hava soğuk diye değiştirir. | That was Kate's idea. Paul changes it because it is cold.
+- At Kate's office
+k let's meet in the café next door, not outside the cinema
+e İkinci mesaj birincisini değiştirir. Son karar geçerlidir.
+n The second message changes the plan. The last decision is the one that counts.
+? fill cikarim | Kate needs to give Paul £ ____.
+= 9 / nine
+x 18 | On sekiz sterlin iki kişinin toplamıdır. | Eighteen pounds is for two tickets.
+x eighteen | On sekiz sterlin iki kişinin toplamıdır. | Eighteen pounds is for two tickets.
+k They were eighteen pounds for two.
+e *Eighteen pounds for two*: iki bilet 18 sterlin, bir bilet 9 sterlin.
+n Two tickets cost £18, so one costs £9.

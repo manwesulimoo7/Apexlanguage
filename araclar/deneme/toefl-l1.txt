@@ -1,0 +1,492 @@
+@ toefl-l1 | TOEFL | t-listening | TOEFL Listening 1 | 1740 | bicim=TOEFL iBT 2026
+## Responses | Listen and Choose a Response
+#G mcq | Listen, then choose the best response. | Dinleyin, en uygun karşılığı seçin.
+!
+s f1 | Did you manage to find the lecture hall?
+- It lasts about an hour.
+- I'd rather sit at the front, if you don't mind.
+* Yes, but only after asking three people.
+- The lecture was about history.
+e "Did you manage to …?" bir işi başarıp başaramadığını sorar. Bulmuş, ama üç kişiye sorduktan sonra. Ötekiler derslikle değil dersle ya da yerle ilgili.
+n "Did you manage to …?" asks whether somebody succeeded. The speaker found the hall, but only after asking three people.
+!
+s m1 | When is the assignment due?
+* Professor Lee gave us until Friday.
+- It's about daily life in ancient Rome.
+- I did it on my own.
+- In the library, I think.
+e "When … due?" teslim tarihini sorar; yalnız "until Friday" bir tarih veriyor.
+n "When … due?" asks for a deadline, and only "until Friday" gives one.
+!
+s f1 | Would you mind turning the music down a little?
+- Yes, I love this song.
+- I turned it on this morning.
+- It's a new band from Canada.
+* Not at all. Sorry about that.
+e "Would you mind …?" sorusunda "Not at all" isteği kabul etmek demektir. "Yes" demek ise "rahatsız olurum" anlamına gelir.
+n After "Would you mind …?", "Not at all" agrees to the request. "Yes" would mean "I do mind".
+!
+s m2 | The printer on the second floor isn't working again.
+- I'll take the second one.
+* Try the one next to the café.
+- No, I've never printed it.
+- It works until ten every night.
+e Konuşan bir sorun bildiriyor; işe yarayan yanıt başka bir yazıcı önermek. "Second one" ile "second floor" yalnız ses benzerliği.
+n The speaker reports a problem, so a helpful reply suggests another printer. "The second one" only repeats a word from the sentence.
+!
+s f1 | How was your presentation?
+* Better than I'd expected, actually.
+- It's on Thursday afternoon.
+- I presented it to her.
+- With slides, probably.
+e "How was …?" nasıl geçtiğini sorar: "Better than I'd expected" bir değerlendirme. Günü ya da kullanılan aracı söylemek soruyu yanıtlamaz.
+n "How was …?" asks for an opinion, and "Better than I'd expected" gives one. The day and the slides do not answer the question.
+!
+s m1 | You've taken chemistry with Dr. Owens before, haven't you?
+- No, she takes the bus.
+- I'll take it back to her.
+- The chemistry labs are all on the third floor.
+* Last year. Her exams are tough but fair.
+e Doğrulama sorusu: "Last year" deyip dersi aldığını doğruluyor, sınavları için de bilgi veriyor. "Take the bus" ve "take it back" başka anlamdaki "take".
+n The tag question asks for confirmation. "Last year" confirms it and adds an opinion. The other replies use "take" in different meanings.
+!
+s f1 | I can't believe the campus store charges ten dollars for a notebook.
+- Yes, it opens at ten.
+- I'll write it down for you.
+* You'd find the same one online for half the price.
+- Thanks, but I already have ten of them in my room at home.
+e Fiyattan yakınan birine daha ucuz bir seçenek söyleniyor. "Ten"in geçtiği yanıtlar saat ya da sayı hakkında.
+n The speaker is complaining about the price, and the reply names a cheaper option. The answers with "ten" are about a time or a number.
+!
+s m2 | Could you cover my shift at the help desk on Saturday?
+- It's covered with papers.
+* I would, but I'm away this weekend.
+- The desk is just to the right of the entrance.
+- Yes, I helped him on Saturday.
+e "Cover my shift" birinin yerine çalışmak demek. "I would, but …" kibar bir geri çevirme.
+n "Cover my shift" means to work in somebody's place. "I would, but …" is a polite refusal.
+d gr_x2_conditionals
+!
+s f1 | Why was the field trip cancelled?
+* Not enough people signed up.
+- To the science museum.
+- By bus, I suppose.
+- It was a great trip.
+e "Why" neden sorar: yeterince kişi yazılmamış. Yer ve ulaşım aracı neden değildir.
+n "Why" asks for a reason: not enough people signed up. A place or a means of transport is not a reason.
+!
+s m1 | Is this seat taken?
+- I took it yesterday.
+- It seats four people.
+* No, go ahead.
+- I'll take two, please.
+e "Is this seat taken?" yerin dolu olup olmadığını sorar. "No, go ahead" boş, oturabilirsin demek.
+n "Is this seat taken?" asks whether the seat is free. "No, go ahead" means that it is.
+!
+s f1 | Let's go over the notes once more before the quiz.
+- The quiz was a lot easier than I'd thought it would be.
+- He goes there more than once.
+- I noticed it too.
+* Good idea. I'm still confused about chapter four.
+e "Go over" gözden geçirmek. "Good idea" öneriyi kabul ediyor, dördüncü bölüm de nedenini veriyor.
+n "Go over" means "review". "Good idea" accepts the suggestion, and chapter four explains why.
+!
+s m2 | Do you know whether the gym is open during the holidays?
+- I don't need to lose weight.
+* There should be a schedule on its website.
+- We spent them by the sea.
+- Yes, I've known him quite well since we were children.
+e Yanıtı bilmiyor ama nereden öğrenileceğini söylüyor. Dolaylı sorularda bu sık rastlanan doğru yanıttır.
+n The speaker does not know the answer but says where to find it. This is a common right answer to an indirect question.
+!
+s f1 | I was hoping to speak to someone about changing my major.
+* You'll need to make an appointment with an adviser.
+- The major problem is the cost.
+- She speaks three languages.
+- I'm afraid I can't change a twenty-dollar bill at the moment.
+e "Major" ana dal demek. Bunun için danışmandan randevu almak gerekiyor. "Major problem" ve "change a bill" sözcüklerin başka anlamları.
+n "Major" means the main subject of a degree, and the student needs an appointment. "Major problem" and "change a bill" use other meanings of the words.
+!
+s m1 | How long have you been waiting for the shuttle?
+- It goes to the station and back again.
+- About two miles.
+* Since a quarter past eight.
+- In ten minutes.
+e "How long have you been waiting?" süre ya da başlangıç noktası ister: "Since a quarter past eight." "In ten minutes" gelecekten söz eder.
+n "How long have you been waiting?" needs a period or a starting point: "Since a quarter past eight." "In ten minutes" is about the future.
+d gr_x6_present_perfect_continuous
+!
+s f1 | Which of these two articles should I read first?
+- Yes, you should.
+- I read it last week.
+- Both of them were late for the first class.
+* The shorter one is a good introduction.
+e "Which of these two" bir seçim ister: "The shorter one". Bu soruya "Yes" denmez.
+n "Which of these two" asks for a choice: "The shorter one". "Yes" cannot answer it.
+!
+s m2 | Sorry, I think I picked up your umbrella by mistake.
+- It's going to rain tomorrow.
+* Oh, I was wondering where it had gone.
+- I'll pick you up at six.
+- You should have brought one with you this morning.
+e Şemsiyesi yanlışlıkla alınmış; nereye gittiğini merak ettiğini söylüyor. "Pick you up" (arabayla almak) başka anlamda.
+n The umbrella was taken by mistake, and its owner had been wondering where it was. "Pick you up" has a different meaning.
+!
+s f1 | Has anyone told Marcus that the meeting has been moved?
+* I sent him a message this morning.
+- He moved to Boston last year.
+- We met him at a party.
+- It was a very moving story.
+e Soru birinin Marcus'a haber verip vermediği. "I sent him a message" evet demek. Burada "move" toplantının saatini değiştirmek; "moved to Boston" taşınmak.
+n The question is whether somebody has told Marcus. "I sent him a message" means yes. A meeting is "moved" to another time; "moved to Boston" is about a home.
+!
+s m1 | I don't suppose you have a charger I could borrow?
+- I was charged twenty dollars.
+- I suppose he does.
+- The battery lasts all day.
+* Sorry, mine's at home.
+e "I don't suppose you have …?" çok kibar bir istek. Şarj aleti evdeymiş: özür dileyip geri çeviriyor.
+n "I don't suppose you have …?" is a very polite request. The charger is at home, so the answer is a polite no.
+!
+s f1 | The professor said we could work in pairs on this one.
+- I bought a new pair.
+- She's been working here for years.
+* Great. Do you want to be my partner?
+- There's only one left.
+e "Work in pairs" ikişer kişi çalışmak. "Do you want to be my partner?" bunun doğal devamı. "A pair" (ayakkabı gibi) çift anlamında.
+n "Work in pairs" means in groups of two, so asking for a partner is the natural reply. "A new pair" is about things such as shoes.
+!
+s m2 | It's freezing in here, isn't it?
+- It was here a minute ago.
+* I'll ask them to turn up the heating.
+- No, just put it in the refrigerator, please.
+- I prefer ice cream.
+e "It's freezing" soğuktan yakınma. Yanıt ısıtmayı açtırmayı öneriyor. Buzdolabı ve dondurma yalnız "soğuk" çağrışımı.
+n "It's freezing" is a complaint about the cold, and the reply offers to do something about it. The refrigerator and the ice cream are only linked to the word "freezing".
+## Conversations | Listen to a Conversation
+#G mcq | Listen to a conversation. | Konuşmayı dinleyip soruları cevaplayın. | Conversation 1
+~ W=f1 M=m1
+W: Hi. I'd like to return these two books, but I'm afraid one of them is late.
+M: Let me see. Yes, this one was due last Tuesday.
+W: How much do I owe you?
+M: Actually, nothing. We stopped charging for late books in September.
+W: Really? That's good news.
+M: The only thing is, you can't borrow anything new until everything has been returned. But you've just taken care of that.
+W: Great. In that case, could I take the first one again? I haven't finished it.
+M: Let me check. No, someone else is waiting for it. I can put your name on the list, though.
+W: Yes, please.
+! What does the man say about late books?
+* Students no longer have to pay for them.
+- They must be returned to another desk. | Başka bir masadan söz edilmiyor. | Another desk is not mentioned.
+- The library has too many of them this term. | Kitapların çok olduğu söylenmiyor. | Nobody says that there are too many of them.
+- Students receive an email about them. | E-posta gönderildiği söylenmiyor. | No email is mentioned.
+e Kütüphane geç getirilen kitaplar için eylülden beri para almıyor.
+n The library stopped charging for late books in September, so students no longer pay.
+k We stopped charging for late books in September.
+t esanlam
+! Why can't the woman borrow the first book again?
+- She returned it too late. | Gecikmenin artık bir sonucu yok; kitapların hepsi de geri verildi. | Being late no longer matters, and all the books have now been returned.
+- The library is about to close. | Kütüphanenin kapanacağı söylenmiyor. | Nothing is said about closing time.
+* Another person has asked for it.
+- She has already borrowed too many books. | Ödünç sınırından söz edilmiyor. | No limit on the number of books is mentioned.
+e Kitabı bekleyen başka biri var; kadının adı bu yüzden sıraya yazılıyor.
+n Somebody else is waiting for the book, which is why the woman's name goes on the list.
+k No, someone else is waiting for it.
+t neden-sonuc
+#G mcq | Listen to a conversation. | Konuşmayı dinleyip soruları cevaplayın. | Conversation 2
+~ M=m2 W=f1
+M: Are we still going hiking on Saturday?
+W: I was going to call you about that. Have you seen the weather forecast?
+M: No. Don't tell me it's going to rain.
+W: All day. Sunday looks perfect, though.
+M: I'm working on Sunday until two.
+W: We could start after that. The lake trail only takes about three hours, and it doesn't get dark until eight.
+M: All right. Shall I drive?
+W: My sister needs the car, so that would be a big help. I'll bring the sandwiches.
+! Why do the speakers change their plan?
+- The man has to work on Saturday. | Adamın çalıştığı gün cumartesi değil, pazar. | The man works on Sunday, not on Saturday.
+- The trail is closed until the end of the month. | Yolun kapalı olduğu söylenmiyor. | Nobody says that the trail is closed.
+- The woman's sister is visiting. | Kız kardeşinin yalnız arabaya ihtiyacı var. | The sister only needs the car.
+* The weather will be bad on Saturday.
+e Cumartesi bütün gün yağmur bekleniyor; pazar hava güzel.
+n It is going to rain all day on Saturday, while Sunday looks perfect.
+k All day. Sunday looks perfect, though.
+t neden-sonuc
+! What will the man probably do on Sunday afternoon?
+- Prepare some food | Sandviçleri kadın getirecek. | The woman will bring the sandwiches.
+* Drive to the trail
+- Lend his car to a friend | Araba kadının kız kardeşine lazım; adam kendi arabasını kullanacak. | It is the woman's sister who needs a car; the man will use his own.
+- Look at the weather forecast | Hava tahminine kadın çoktan bakmış. | The woman has already checked the forecast.
+e Adam "Shall I drive?" diye soruyor, kadın da arabası olmadığı için kabul ediyor.
+n The man offers to drive, and the woman accepts because her sister needs the car.
+k All right. Shall I drive?
+t cikarim
+#G mcq | Listen to a conversation. | Konuşmayı dinleyip soruları cevaplayın. | Conversation 3
+~ W=f1 M=m1
+W: Excuse me, I left my bicycle here on Monday. The name's Park.
+M: Oh yes, the blue one. I've replaced the chain, but I found another problem while I was working on it.
+W: That doesn't sound good.
+M: It's the back brake. It still works, but the cable is almost worn through. I didn't want to change it without asking you.
+W: How much would that be?
+M: Fifteen dollars, and I could do it while you wait. It takes ten minutes.
+W: Then please go ahead. I ride down a steep hill every morning.
+M: In that case, you've made the right decision.
+! Why did the man not repair the brake earlier?
+* He wanted to ask the woman first.
+- He did not have the right cable. | Kablo hazır: işi on dakikada, o beklerken yapabiliyor. | He has the cable, since he can do the job while she waits.
+- He noticed the problem too late in the day. | Sorunu zinciri değiştirirken fark etmiş; saatten söz edilmiyor. | He noticed it while he was replacing the chain; the time of day is not mentioned.
+- He thought that the brake was still new. | Kablonun neredeyse kopmak üzere olduğunu söylüyor. | He says that the cable is almost worn through.
+e Başka bir sorun bulmuş ama kadına sormadan değiştirmek istememiş.
+n He found a second problem but did not want to change the cable without asking her.
+k I didn't want to change it without asking you.
+t neden-sonuc
+! Why does the woman mention a steep hill?
+- To explain why the chain broke | Zincir zaten değiştirilmiş; yokuş, zincirin kopma nedeni olarak söylenmiyor. | The chain has already been replaced, and the hill is not given as the cause.
+- To say where she found the bicycle | Bisikleti bir yerde bulmamış, dükkâna kendisi bırakmış. | She did not find the bicycle; she left it at the shop.
+* To explain why she needs good brakes
+- To ask for directions to her home | Yol tarifi istemiyor. | She is not asking for directions.
+e Her sabah dik bir yokuştan indiği için iyi fren ona şart: onarımı bu yüzden hemen kabul ediyor.
+n She rides down a steep hill every morning, so good brakes matter to her. That is why she agrees at once.
+k I ride down a steep hill every morning.
+t amac
+#G mcq | Listen to a conversation. | Konuşmayı dinleyip soruları cevaplayın. | Conversation 4
+~ M=m1 W=f1
+M: The kitchen is a mess again. Wasn't it Tom's turn this week?
+W: It was, but he's had three exams since Monday.
+M: I know, but last week I had exams too, and I still did the dishes.
+W: Maybe the problem is the schedule. What if we clean together, for half an hour every Sunday evening?
+M: All four of us at the same time?
+W: Yes. My cousin's apartment does it that way. They put on some music and it's done before they notice.
+M: It might work. Let's ask the others at dinner.
+! What are the speakers mainly discussing?
+- Who should cook dinner this week | Yemeği kimin yapacağı konuşulmuyor; "dinner" yalnız ötekilere soracakları zaman. | Cooking is not discussed; dinner is only the time when they will ask the others.
+- How to prepare for their exams | Sınavlar temizliğin yapılmamasına gerekçe olarak geçiyor. | The exams are mentioned only as a reason for the mess.
+- Whether to look for a new apartment | Kuzeninin evi yalnız bir örnek. | The cousin's apartment is only an example.
+* How to share the housework
+e Mutfağın dağınıklığından yola çıkıp temizliği nasıl paylaşacaklarını konuşuyorlar.
+n They start with the mess in the kitchen and go on to discuss how to share the cleaning.
+k What if we clean together, for half an hour every Sunday evening?
+t ana-fikir
+! What does the woman suggest?
+- Asking Tom to pay for a cleaner | Temizlikçi tutmaktan söz edilmiyor. | Hiring a cleaner is not mentioned.
+* Cleaning together once a week
+- Moving in with her cousin | Kuzeninin evini örnek veriyor, oraya taşınmak istemiyor. | Her cousin's apartment is an example; she does not want to move there.
+- Making a list of rules for the kitchen | Kural listesi değil, ortak bir temizlik saati öneriyor. | She proposes a shared cleaning time, not a list of rules.
+e Kadın her pazar akşamı yarım saat hep birlikte temizlik yapmayı öneriyor.
+n She suggests that they all clean together for half an hour every Sunday evening.
+k What if we clean together, for half an hour every Sunday evening?
+t esanlam
+#G mcq | Listen to a conversation. | Konuşmayı dinleyip soruları cevaplayın. | Conversation 5
+~ W=f1 M=m2
+W: Professor Hale, do you have a minute?
+M: Of course. Come in, Nina.
+W: It's about my term paper. I wanted to write about the history of the city's bridges, but I can only find two sources in the library.
+M: Have you tried the city archive? It's on Park Street. They have the original plans and hundreds of photographs.
+W: I didn't know that students could use it.
+M: Anyone can, but you need to tell them a few days in advance what you're looking for. They bring the material to a reading room.
+W: Then I might need a little more time. Would it be possible to hand in the paper a week later?
+M: If you send me a one-page outline by Friday, yes.
+! What problem does the woman have?
+- She has lost the photographs for her paper. | Fotoğraflar arşivde; kaybolan bir şey yok. | The photographs are in the archive; nothing has been lost.
+* She cannot find enough sources for her topic.
+- She does not like the topic that she was given. | Konuyu kendisi seçmiş: "I wanted to write about". | She chose the topic herself: "I wanted to write about".
+- She has not been allowed to use the archive. | Arşivi herkes kullanabiliyor; o bunu bilmiyordu. | Anyone can use the archive; she simply did not know that.
+e Kütüphanede konusuyla ilgili yalnız iki kaynak bulabilmiş.
+n She has found only two sources on her topic in the library.
+k I can only find two sources in the library.
+t esanlam
+! What must the woman do in order to get more time?
+- Visit the archive before Friday | Cuma, taslağın son günü; arşive gitmenin değil. | Friday is the deadline for the outline, not for the visit to the archive.
+- Choose a topic that is easier to research | Hoca konuyu değiştirmesini istemiyor, arşivi öneriyor. | The professor does not ask for a new topic; he recommends the archive.
+- Ask the library to order more books | Kütüphaneye kitap ısmarlatmaktan söz edilmiyor. | Ordering books is not mentioned.
+* Send the professor a short plan of her paper
+e Ek süre için cumaya kadar bir sayfalık taslak göndermesi gerekiyor: outline = kısa plan.
+n To get the extra week she has to send a one-page outline, that is, a short plan, by Friday.
+k If you send me a one-page outline by Friday, yes.
+t esanlam
+## Announcements | Listen to an Announcement
+#G mcq | Listen to an announcement. | Duyuruyu dinleyip soruyu cevaplayın. | Announcement 1
+~ A=f1
+A: Before we start, a quick word about Thursday's class. We won't be meeting in this room. Because the projector is being repaired, we'll be in the small theatre on the ground floor of the Arts Building. Please come five minutes early, as the doors are locked once the class has begun, and bring your textbook. We'll be reading a scene together.
+! Why should students arrive early on Thursday?
+- The class will be shorter than usual. | Dersin süresi değişmiyor, yalnız yeri değişiyor. | Only the place changes, not the length of the class.
+* It will not be possible to enter after the class has started.
+- They have to help the staff to move the projector to another room. | Projektör onarımda; taşınması istenmiyor. | The projector is being repaired; students are not asked to move it.
+- The theatre has only a few seats. | Koltuk sayısından söz edilmiyor. | The number of seats is not mentioned.
+e Ders başlayınca kapılar kilitleniyor: geç kalan giremez.
+n The doors are locked once the class has begun, so nobody can enter late.
+k the doors are locked once the class has begun
+t neden-sonuc
+#G mcq | Listen to an announcement. | Duyuruyu dinleyip soruyu cevaplayın. | Announcement 2
+~ A=m1
+A: Attention, please. The campus shuttle to the train station will not run between noon and four o'clock today because of the marathon. If you need to catch a train this afternoon, you can walk to Green Street, where city bus number twelve leaves every fifteen minutes. Your student card is valid on this bus today. Normal service will start again at four.
+! What are students advised to do if they want to reach the station at two o'clock?
+* Take a city bus from Green Street
+- Wait for the next campus shuttle | Servis ancak dörtte yeniden başlıyor. | The shuttle starts again only at four.
+- Run part of the marathon route | Maraton, servisin çalışmama nedeni. | The marathon is the reason why the shuttle is not running.
+- Buy a ticket at the train station | Tren bileti konuşulmuyor. | Train tickets are not mentioned.
+e Servis on iki ile dört arasında çalışmıyor. Saat ikide gitmek isteyen, Green Street'e yürüyüp 12 numaralı otobüse binecek.
+n The shuttle does not run between noon and four. At two o'clock, students should walk to Green Street and take city bus number twelve.
+k you can walk to Green Street, where city bus number twelve leaves every fifteen minutes
+t cikarim
+#G mcq | Listen to an announcement. | Duyuruyu dinleyip soruyu cevaplayın. | Announcement 3
+~ A=f1
+A: I have some good news to share. Our chemistry team came second in the state competition last weekend, the best result in the history of this college. There were forty-one teams, and ours was the only one made up entirely of first-year students. There will be a small celebration in the main hall on Wednesday at noon. Come and congratulate them, and try the cake!
+! What was special about the chemistry team?
+- It won the state competition for the second time. | İkinci kez birinci olmadı; ikinci sırada bitirdi. | It did not win for the second time; it came second.
+- It had forty-one members. | 41, üyelerin değil takımların sayısı. | Forty-one is the number of teams, not of members.
+* All of its members were in their first year.
+- It had prepared for the competition for a year. | Hazırlık süresi söylenmiyor. | The length of their preparation is not mentioned.
+e 41 takım arasında, bütünüyle birinci sınıflardan oluşan tek takım onlardı.
+n Among forty-one teams, theirs was the only one made up entirely of first-year students.
+k ours was the only one made up entirely of first-year students
+t esanlam
+#G mcq | Listen to an announcement. | Duyuruyu dinleyip soruyu cevaplayın. | Announcement 4
+~ A=m2
+A: The university art studio is offering free drawing classes on Monday evenings, starting next week. You don't need any experience, and all the materials will be provided. The only thing we ask is that you come to at least six of the eight classes. There are twenty places, and last year they were gone in two days, so put your name on the list outside the studio as soon as you can.
+! What does the speaker imply about the classes?
+- They are more difficult than last year's classes. | Zorluk derecesi karşılaştırılmıyor; deneyim bile gerekmiyor. | Difficulty is not compared, and no experience is needed.
+- Students must bring their own pencils and paper. | Bütün malzeme veriliyor. | All the materials are provided.
+- They will take place only if twenty people come. | Yirmi, açılması için gereken en az sayı değil, yer sayısı. | Twenty is the number of places, not a minimum.
+* They are likely to fill up quickly.
+e Geçen yıl yirmi yer iki günde dolmuş. "As soon as you can" da bu yıl çabuk dolacağını sezdiriyor.
+n Last year the twenty places were gone in two days, and "as soon as you can" implies the same for this year.
+k There are twenty places, and last year they were gone in two days
+t cikarim
+#G mcq | Listen to an announcement. | Duyuruyu dinleyip soruyu cevaplayın. | Announcement 5
+~ A=f1
+A: This is a reminder for everyone who is taking part in Saturday's beach clean-up. We're meeting at the north gate at eight, not at nine as it says on the poster. Gloves and bags will be there, but please bring your own water bottle, since we're trying not to use any plastic cups. We should be back by one.
+! What mistake is there on the poster?
+* The meeting time
+- The meeting place | Yer değişmiyor: kuzey kapısı. | The place is the same: the north gate.
+- The day of the event | Gün cumartesi; düzeltilmiyor. | The day is Saturday, and it is not corrected.
+- The list of things to bring | Getirilecekler söyleniyor ama afişte yanlış olduğu belirtilmiyor. | The things to bring are mentioned, but not as a mistake on the poster.
+e Buluşma saati sekiz; afişte ise dokuz yazıyor.
+n They are meeting at eight, but the poster says nine.
+k at eight, not at nine as it says on the poster
+t ayrinti
+## Academic Talks | Listen to an Academic Talk
+#G mcq | Listen to a talk. | Konuşmayı dinleyip soruları cevaplayın. | Talk 1
+~ A=f1
+A: Imagine that you spill coffee on your shirt just before a class. You walk in feeling that everybody is staring at you. Are they? Probably not. Psychologists call this the spotlight effect. We behave as if a spotlight were following us around, when in fact most people are busy thinking about themselves.
+A: In a well-known experiment, students were asked to put on a T-shirt with a large picture of a singer whom most of them found embarrassing. They then had to enter a room full of other students. Afterwards, they were asked how many people had noticed the shirt. On average they guessed about half. The real figure was closer to a quarter.
+A: Why do we get it so wrong? Because we know our own appearance so well. We start from our own feelings, which are strong, and we don't adjust enough for the fact that others don't share them. The practical lesson is a comforting one. The next time you make a small mistake during a presentation, just carry on. The chances are that you're the only one who will remember it.
+! What is the talk mainly about?
+- Why so many students are afraid of giving presentations in class | Sunum, konuşmanın sonunda verilen öğüdün örneği. | The presentation is only an example in the advice at the end.
+* Why we think that others notice us more than they really do
+- How clothes influence what people think of us | Giysi deneyde bir araçtı; insanların ne düşündüğü araştırılmadı. | The shirt was only a tool; what people thought of the students was not studied.
+- How to improve our memory for faces | Yüzleri anımsamak konuşulmuyor. | Remembering faces is not discussed.
+e Konuşma "spotlight effect"i açıklıyor: başkalarının bizi gerçekte olduğundan daha çok fark ettiğini sanırız.
+n The talk explains the "spotlight effect": we think that others notice us more than they really do.
+k We behave as if a spotlight were following us around, when in fact most people are busy thinking about themselves.
+t ana-fikir
+! Why did the researchers use a T-shirt with a singer's picture?
+* They wanted the students to feel embarrassed.
+- They wanted to find out which singer was most popular. | Hangi şarkıcının sevildiği sorulmadı. | Nobody was asked which singer they liked.
+- The singer had paid for the experiment. | Şarkıcının para verdiğine ilişkin bir şey söylenmiyor. | Nothing is said about the singer paying.
+- It was easier to see than a coffee stain. | Kahve lekesi baştaki örnekti, deneyin parçası değildi. | The coffee stain was an example at the beginning, not part of the experiment.
+e Öğrencilerin çoğunun utanç verici bulduğu bir şarkıcı seçildi; amaç kendilerini göze batıyor hissetmeleriydi.
+n The singer was one whom most of the students found embarrassing. They were meant to feel that everybody was looking.
+k a large picture of a singer whom most of them found embarrassing
+t amac
+! What did the experiment show?
+- Most people in the room had noticed the shirt. | Çoğunluk değil, yaklaşık dörtte biri fark etti. | Only about a quarter noticed it, not most people.
+- Nobody in the room had noticed the shirt. | Yaklaşık dörtte biri fark etti; hiç kimse değil. | About a quarter did notice it.
+- Most students refused to answer any questions about the shirt afterwards. | Yanıt vermeyi reddeden olduğu söylenmiyor. | Nobody is said to have refused to answer.
+* Students greatly overestimated how many people had noticed the shirt.
+e Yarısının fark ettiğini sandılar; gerçek sayı dörtte bire yakındı. Yani çok abarttılar.
+n They guessed about half, but the real figure was closer to a quarter, so they greatly overestimated it.
+k On average they guessed about half. The real figure was closer to a quarter.
+t karsilastirma
+! What advice does the speaker give?
+- To apologise at once after making a mistake | Özür dilemek önerilmiyor; hata neredeyse hiç fark edilmiyor. | Apologising is not recommended; hardly anybody will have noticed.
+- To practise a presentation in front of friends | Prova yapmaktan söz edilmiyor. | Practising is not mentioned.
+* To continue calmly after making a small mistake
+- To avoid wearing unusual clothes in class | Giysi için bir öğüt verilmiyor. | There is no advice about clothes.
+e "Just carry on" hiçbir şey olmamış gibi sürdür demek; yanlışını büyük olasılıkla yalnız sen anımsayacaksın.
+n "Just carry on" means continue as if nothing had happened, because you will probably be the only one who remembers it.
+k The next time you make a small mistake during a presentation, just carry on.
+t esanlam
+#G mcq | Listen to a talk. | Konuşmayı dinleyip soruları cevaplayın. | Talk 2
+~ A=m1
+A: Today I'd like to introduce one of the toughest animals on the planet, and it's smaller than a grain of sand. Tardigrades, sometimes called water bears, have eight short legs and live almost everywhere, from the deep sea to the moss on your roof.
+A: What makes them special is what they do when their surroundings dry out. Most animals would die. A tardigrade pulls in its legs, loses nearly all the water in its body and turns into a tiny dry ball. In this state its life processes almost stop. It can wait like this for years. Then, when it gets wet again, it simply wakes up and walks away, often within an hour.
+A: In 2007 scientists sent some of these dried animals into space on the outside of a spacecraft. Many of them came back alive, although there had been no air and they had been exposed to cosmic radiation. Researchers are now studying the proteins that protect them, because the same trick could be useful in medicine. At the moment most vaccines have to be kept cold. If we could dry them safely, as a tardigrade dries itself, they could be sent anywhere in the world without a refrigerator.
+! What does a tardigrade do when its surroundings dry out?
+- It moves quickly to a wetter place. | Kaçmıyor, olduğu yerde kuruyor. | It does not move away; it dries out where it is.
+- It lays its eggs in the moss. | Yumurtadan söz edilmiyor; yosun yalnız yaşadığı yerlerden biri. | Eggs are not mentioned; moss is only one of the places where it lives.
+* It becomes dry itself and waits.
+- It stores water in its legs. | Bacaklarını içeri çekiyor; suyu saklamıyor, yitiriyor. | It pulls in its legs, and it loses water instead of storing it.
+e Bacaklarını içeri çeker, suyunun neredeyse tamamını yitirir, küçük kuru bir topa dönüşür ve yıllarca bekleyebilir.
+n It pulls in its legs, loses nearly all its water, becomes a tiny dry ball and can wait like this for years.
+k loses nearly all the water in its body and turns into a tiny dry ball
+t esanlam
+! Why does the speaker mention the spacecraft?
+* To show how extreme the conditions were that tardigrades survived
+- To explain how tardigrades first reached the Earth | Dünya'ya nasıl geldikleri konuşulmuyor. | How they reached the Earth is not discussed.
+- To suggest that there may be similar forms of life on other planets | Başka gezegenlerde yaşam konuşulmuyor. | Life on other planets is not discussed.
+- To describe a new method of sending vaccines | Aşılar ayrı bir konu; uzaya gönderilmediler. | Vaccines are a separate point; they were not sent into space.
+e Havasız uzayda kozmik ışınıma karşın birçoğu sağ döndü. Örnek, ne kadar dayanıklı olduklarını gösteriyor.
+n Many came back alive although there was no air and they were exposed to radiation. The example shows how tough they are.
+k Many of them came back alive, although there had been no air and they had been exposed to cosmic radiation.
+t amac
+! Why are researchers interested in the proteins of tardigrades?
+- They could be used as food in space. | Yiyecekten söz edilmiyor. | Food is not mentioned.
+- They could help to clean polluted water. | Su temizliğinden söz edilmiyor. | Cleaning water is not mentioned.
+- They could protect people who work with radiation in hospitals or factories. | Işınım yalnız uzay deneyinde geçiyor; çalışanları korumak konuşulmuyor. | Radiation comes up only in the space experiment; protecting workers is not discussed.
+* They could make it possible to store vaccines without cooling them.
+e Bu proteinler aşıları güvenle kurutmayı sağlayabilir; o zaman soğutmaya gerek kalmaz.
+n The proteins might make it possible to dry vaccines safely, and then no refrigerator would be needed.
+k they could be sent anywhere in the world without a refrigerator
+t neden-sonuc
+! What does the speaker imply about most vaccines?
+- They are too expensive for many countries. | Fiyattan söz edilmiyor. | The price is not mentioned.
+* They are difficult to send to places without electricity.
+- They were developed after scientists had studied tardigrades. | Aşılar su ayılarından önce de vardı; proteinler henüz araştırılıyor. | The proteins are still being studied; the vaccines already exist.
+- They lose their effect when they are frozen. | Dondurmak değil, sıcakta kalmaları sorun. | The problem is warmth, not freezing.
+e Aşıların çoğu soğukta saklanmak zorunda. Bundan, elektriği olmayan yerlere gönderilmelerinin zor olduğu çıkar.
+n Most vaccines have to be kept cold, so it must be hard to send them to places without electricity.
+k At the moment most vaccines have to be kept cold.
+t cikarim
+d bc_cikarim
+#G mcq | Listen to a talk. | Konuşmayı dinleyip soruları cevaplayın. | Talk 3
+~ A=f1
+A: Why don't things last as long as they used to? Sometimes that's just an impression, but there's at least one case in history where products were made worse on purpose. I'm talking about the light bulb.
+A: In the early nineteen-twenties, a good bulb could last for two thousand hours or more. For customers this was excellent. For the manufacturers it was a problem, since people who own a good bulb don't buy a new one. So in nineteen twenty-four, the biggest companies in the world met in Geneva and made a secret agreement. No bulb should last longer than a thousand hours. Every company had to send its bulbs to a laboratory for testing, and if they lasted too long, the company had to pay a fine.
+A: The agreement ended when the Second World War began, but the idea behind it did not disappear. Economists call it planned obsolescence: designing a product so that it will soon need to be replaced. Some countries have now started to fight back. In France, for example, it has been against the law since two thousand and fifteen, and several countries require companies to make products that can be repaired.
+! What is the main topic of the talk?
+- The invention of the electric light bulb | Ampulün icadı anlatılmıyor. | The invention of the bulb is not described.
+* The history of making products that do not last
+- The effect of the Second World War on industry | Savaş yalnız anlaşmanın sona erdiği zamanı veriyor. | The war only tells us when the agreement ended.
+- The advantages of modern light bulbs | Bugünkü ampuller konuşulmuyor. | Modern bulbs are not discussed.
+e Ampul bir örnek; konuşmanın konusu ürünlerin bilerek dayanıksız yapılması.
+n The light bulb is the example. The topic is products that are designed not to last.
+k designing a product so that it will soon need to be replaced
+t ana-fikir
+! Why were long-lasting bulbs a problem for manufacturers?
+* Customers bought new ones less often.
+- They were dangerous to use at home. | Tehlikeli oldukları söylenmiyor. | They are not said to be dangerous.
+- They were more expensive to produce. | Üretim maliyetinden söz edilmiyor. | The cost of production is not mentioned.
+- They used too much electricity. | Elektrik tüketiminden söz edilmiyor. | The use of electricity is not mentioned.
+e İyi ampulü olan yenisini almaz: üretici daha az satar.
+n People who own a good bulb do not buy a new one, so the manufacturers sold less.
+k people who own a good bulb don't buy a new one
+t neden-sonuc
+! What happened to a company whose bulbs lasted too long?
+- It had to leave the agreement. | Anlaşmadan çıkarılmıyordu, para ödüyordu. | It was not expelled; it had to pay.
+- It was not allowed to sell them in Geneva. | Cenevre yalnız anlaşmanın yapıldığı kent. | Geneva is only where the agreement was made.
+* It had to pay money as a punishment.
+- It had to share its design with the others. | Tasarımı paylaşma zorunluluğundan söz edilmiyor. | Sharing a design is not mentioned.
+e Ampulü bin saatten uzun dayanan şirket ceza ödüyordu: fine = para cezası.
+n A company whose bulbs lasted too long had to pay a fine, which is money paid as a punishment.
+k the company had to pay a fine
+t esanlam
+! Why does the speaker mention France?
+- To name the country where the bulbs were tested | Laboratuvarın hangi ülkede olduğu söylenmiyor. | The country of the laboratory is not given.
+- To show that some of the biggest companies refused to sign | Şirketlerin imzalamayı reddettiği söylenmiyor. | No company is said to have refused to sign.
+- To describe where the agreement was made | Anlaşma Cenevre'de yapıldı. | The agreement was made in Geneva.
+* To give an example of a country that has taken action
+e Bazı ülkelerin karşı çıkmaya başladığını söylüyor, Fransa'yı da buna örnek veriyor: 2015'ten beri yasak.
+n The speaker says that some countries are fighting back and gives France as an example: it has been illegal there since 2015.
+k Some countries have now started to fight back.
+t amac

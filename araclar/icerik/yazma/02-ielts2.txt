@@ -1,0 +1,260 @@
+// IELTS Academic Writing Task 2: beş soru tipinin hepsi (görüş, tartışma, artı-eksi, sorun-çözüm, iki soruluk).
+// Örnek cevaplarda uydurma araştırma ya da istatistik yoktur; öğrenciye de bu öğretilir.
+
+@@ w_ielts_t2 | i2 | B2 | Opinion: phones and conversation | Görüş: telefonlar ve sohbet | 250 | 40
+q Some people think that modern technology has made face-to-face communication weaker.
+q To what extent do you agree or disagree?
+h "Ne ölçüde" sorusuna net bir ölçü ver: tamamen mi, kısmen mi? | "To what extent" needs a clear answer: completely, or only partly?
+1 Giriş: konuyu kendi sözlerinle aç, görüşünü söyle. | Introduction: open the topic in your own words and state your view.
+1 Gövde 1: haklı oldukları nokta, bir sahneyle. | Body 1: where the statement is right, shown in a scene.
+1 Gövde 2: asıl gerekçen, bir örnekle. | Body 2: your main reason, with an example.
+1 Gövde 3 ya da sonuç öncesi: sorunun gerçek kaynağı. | Body 3: the real source of the problem.
+1 Sonuç: görüşünü başka sözlerle tekrarla. | Conclusion: repeat your view in different words.
+S It is often said that phones and social media have made people worse at talking to each other. I agree that technology has changed our conversations, but I do not believe that it has weakened them in general.
+S There is certainly some truth in the criticism. Many of us have sat at a table where everyone was looking at a screen, and a message that arrives during a conversation often wins our attention. Parents complain that their teenagers answer with a nod because they are busy with a game. In situations like these, the people who are present receive less attention than those who are far away.
+S However, the same devices also bring people together. Before mobile phones, it was difficult to arrange a meeting at short notice. Today, a group of friends can agree on a place in two minutes and spend the whole evening there. Technology also keeps relationships alive between meetings. When I visit my cousins abroad once a year, we do not begin as strangers, because we have been in touch every week. Without video calls, our first day together would probably be spent on polite questions.
+S It seems to me that the problem is not technology itself but the habits that surround it. Families who put their phones in another room during dinner have shown how easily the balance can be restored. The skill of listening has not disappeared; it simply has more competition than before.
+S In conclusion, although screens can interrupt a conversation, they also make many conversations possible. I therefore disagree with the view that face-to-face communication has become weaker, as long as we decide when to look up.
+N Görüş ilk paragrafta: "I agree that … but I do not believe that …" ölçüyü açıkça veriyor. | The position is in the first paragraph: "I agree that … but I do not believe that …" gives a clear extent.
+N Örnekler kişisel ve küçük. "Araştırmalar gösteriyor ki" diye uydurma bir çalışmaya dayanmıyor; sınavda da gerekmez. | The examples are personal and small. They do not rely on an invented study, and the exam does not ask for one.
+N Sonuç girişi kopyalamıyor; aynı görüşü yeni bir koşulla bitiriyor. | The conclusion does not copy the introduction; it ends the same view with a new condition.
+y There is some truth in … = …de haklılık payı var
+y at short notice = kısa süre önceden haber vererek
+y keep relationships alive = ilişkileri canlı tutmak
+y be in touch = haberleşmek, bağlantıda olmak
+y the problem is not … itself but … = sorun …in kendisi değil, …
+y as long as = …dığı sürece
+x In my opinion, I think technology is useful. => In my opinion, technology is useful. | **In my opinion** ile **I think** aynı şeyi söyler; biri yeter. | **In my opinion** and **I think** mean the same; one is enough.
+x Technology effects our communication. => Technology affects our communication. | Fiil **affect**, isim **effect**. | The verb is **affect**; **effect** is the noun.
+x Nowadays, people are not talking face to face like before. => People talk face to face less often than they used to. | "Eskisi gibi" için **less often than they used to**; genel doğrular şimdiki zamanla değil geniş zamanla anlatılır. | Use the present simple for general truths, and **less often than they used to** for "not like before".
+z Görüşünü ilk paragrafta açıkça söyledin mi? | Did you state your view clearly in the first paragraph?
+z Karşı tarafın haklı olduğu bir noktaya yer verdin mi? | Did you include one point where the other side is right?
+z Örneklerin uydurma istatistik yerine gerçek bir durum mu anlatıyor? | Do your examples describe a real situation instead of invented statistics?
+
+@@ w_discuss | i2 | B2 | Discussion: exams or coursework | Tartışma: sınav mı, dönem ödevi mi | 250 | 40
+q Some people believe that students should be assessed by final exams; others think that continuous coursework is better.
+q Discuss both views and give your own opinion.
+h Üç iş var: iki görüş ve senin görüşün. Biri eksikse görev tamamlanmaz. | There are three jobs: two views and your own. If one is missing, the task is not complete.
+1 Giriş: iki görüş ve kendi yönün. | Introduction: the two views and your own direction.
+1 Gövde 1: sınavı savunanlar ne diyor, neden? | Body 1: what do supporters of exams say, and why?
+1 Gövde 2: ödevi savunanlar ne diyor, neden? | Body 2: what do supporters of coursework say, and why?
+1 Gövde 3: senin çözümün. | Body 3: your own solution.
+1 Sonuç. | Conclusion.
+S Schools and universities use different methods to find out what their students have learned. While some people trust final exams, others prefer coursework that is marked throughout the year. This essay looks at both positions and argues for a combination of the two.
+S Supporters of exams point to fairness. Every candidate answers the same questions, in the same room and in the same amount of time, and nobody can receive help from a parent or a computer program. Exams also encourage students to review a whole subject rather than forget each unit as soon as it is finished. For a profession such as medicine, it is reassuring to know that future doctors can recall essential facts without looking them up.
+S On the other hand, an exam measures a single morning. A student who slept badly or who suffers from anxiety may perform far below their real level. Coursework gives a broader picture, because it includes skills that cannot be tested in two hours, such as planning a project, working with sources and improving a first draft. It also provides feedback while there is still time to use it, whereas an exam result arrives when the course is over.
+S In my opinion, neither method is sufficient on its own. Coursework should carry most of the marks, since it resembles the tasks that people face at work, but it should be accompanied by a short interview in which students explain what they have written. This would make cheating difficult without letting everything depend on one day.
+S In conclusion, exams are strong on fairness and coursework is strong on depth. A system that uses each of them for what it does best would serve students better than either of them alone.
+N Her görüş kendi paragrafında ve kendi gerekçesiyle; yazar henüz araya girmiyor. | Each view has its own paragraph and its own reasons; the writer does not interrupt yet.
+N "Neither method is sufficient on its own" kaçamak değil: ardından somut bir öneri geliyor. | "Neither method is sufficient on its own" is not an escape, because a concrete proposal follows.
+N Bağlaçlar çeşitli ama ölçülü: while, on the other hand, whereas, since. | The linking words vary but are not overused: while, on the other hand, whereas, since.
+y point to fairness = adil olmasına dikkat çekmek
+y it is reassuring to know that = …i bilmek insanın içini rahatlatır
+y perform far below their real level = gerçek düzeyinin çok altında kalmak
+y neither … is sufficient on its own = hiçbiri tek başına yeterli değildir
+y be accompanied by = …in eşliğinde olmak
+y serve students better = öğrencilerin daha çok işine yaramak
+x Both of views have advantages. => Both views have advantages. | **Both** doğrudan isme bağlanır: both views ya da both **of the** views. | **Both** goes directly before the noun: both views, or both **of the** views.
+x Some people think exams are good, other people think bad. => Some people think that exams are useful, while others prefer coursework. | İki cümle yalnız virgülle bağlanmaz; **while** gerekir. *Good/bad* yerine neyi savunduklarını söyle. | Two clauses cannot be joined by a comma alone; use **while**, and say what the others support.
+x Students can't success in exams. => Students can't succeed in exams. | **Success** isim, **succeed** fiildir. | **Success** is a noun; **succeed** is the verb.
+z İki görüşün ikisini de kendi gerekçesiyle anlattın mı? | Did you explain both views with their own reasons?
+z Kendi görüşünü ayrıca ve açıkça yazdın mı? | Did you state your own opinion separately and clearly?
+z Her paragrafın tek bir ana fikri var mı? | Does each paragraph have one main idea?
+
+@@ wr_x5_advantages_essay | i2 | B2 | Advantages and disadvantages: working from home | Artı-eksi: evden çalışmak | 250 | 40
+q More and more people are working from home rather than in an office.
+q Do the advantages of this development outweigh the disadvantages?
+h "Outweigh" tartmak demek: iki kefeyi say ve hangisinin ağır bastığını söyle. | "Outweigh" means to weigh: describe both sides and say which one is heavier.
+1 Giriş: hangisi ağır basıyor? | Introduction: which side is heavier?
+1 Gövde 1: artılar (iki tane, geliştirilmiş). | Body 1: advantages (two, developed).
+1 Gövde 2: eksiler (iki ya da üç). | Body 2: disadvantages (two or three).
+1 Gövde 3: tartı: neden biri daha önemli? | Body 3: the balance: why does one side matter more?
+1 Sonuç. | Conclusion.
+S In recent years, working from home has changed from a rare privilege into an everyday arrangement for many office workers. Although it has some real drawbacks, I believe that its advantages are greater for most people.
+S The most obvious benefit is time. Someone who used to travel for an hour in each direction gains ten hours a week, which can be spent with children, on exercise or simply on sleep. Fewer journeys also mean less traffic and cleaner air. In addition, people are no longer forced to live near expensive city centres. A programmer can keep her job and move back to the small town where her parents live, which helps not only her but also the local shops.
+S On the other hand, the home is not a perfect office. Some employees feel lonely when they see their colleagues only on a screen, and beginners miss the small pieces of advice that are given at the next desk. The border between work and private life can also disappear. If the laptop is always on the kitchen table, it is tempting to answer one more email at ten in the evening.
+S Most of these disadvantages, however, can be reduced. A company can ask its teams to meet on one or two fixed days a week, and it can agree that nobody has to reply to messages after six o'clock. The hours lost in traffic, by contrast, cannot be given back by any rule.
+S In conclusion, working from home causes problems when it is badly organised, but these can be solved. I am therefore convinced that the advantages outweigh the disadvantages, especially if people still meet regularly.
+N Asıl tartı dördüncü paragrafta: eksiler giderilebilir, kayıp zaman geri gelmez. "Outweigh" sorusunun cevabı budur. | The weighing happens in the fourth paragraph: the drawbacks can be reduced, lost time cannot be returned. That is the answer to "outweigh".
+N Artı listesi değil, iki geliştirilmiş artı var. | There is no list of advantages, but two that are developed.
+N On saat hesabı doğrulanabilir: günde iki saat, haftada beş gün. | The ten hours can be checked: two hours a day, five days a week.
+y a rare privilege = az kişiye tanınan bir ayrıcalık
+y drawback = olumsuz yan
+y in each direction = gidiş ve gelişte, her yönde
+y the border between … and … = … ile … arasındaki sınır
+y it is tempting to = insanın … yapası gelir
+y outweigh = ağır basmak
+x The advantages are more than disadvantages. => The advantages outweigh the disadvantages. | Sayı değil ağırlık karşılaştırılıyor; sorunun fiilini kullan: **outweigh**. | The question compares weight, not number; use its verb, **outweigh**.
+x Working from home has an advantage that you save time. => One advantage of working from home is that you save time. | "Bir avantajı şudur ki" = **One advantage of … is that …** | Use the pattern **One advantage of … is that …**
+x People can spend more time to their families. => People can spend more time with their families. | Aileyle vakit = time **with**. | We spend time **with** people.
+z Hangi tarafın ağır bastığını hem girişte hem sonuçta söyledin mi? | Did you say which side is heavier in both the introduction and the conclusion?
+z Neden ağır bastığını açıklayan bir bölüm var mı? | Is there a section that explains why it is heavier?
+
+@@ wr_x5_problem_solution | i2 | C1 | Problems and solutions: traffic | Sorun ve çözüm: trafik | 250 | 40
+q Traffic congestion is becoming a serious problem in many large cities.
+q What are the causes of this problem, and what measures could be taken to solve it?
+h Her çözüm bir nedene cevap vermeli; bağımsız öneri listesi yazma. | Every solution should answer one of the causes; do not write a list of unrelated ideas.
+1 Giriş. | Introduction.
+1 Nedenler: iki tane, sonuçlarıyla. | Causes: two, with their effects.
+1 Çözümler: her neden için bir tane; işe yaramayanı da an. | Solutions: one for each cause; mention one that does not work.
+1 Uzun vadeli çözüm. | A long-term solution.
+1 Sonuç: neden ve çözümü tek cümlede bağla. | Conclusion: link causes and solutions in one sentence.
+S In many large cities, drivers spend a considerable part of the day without moving. This essay examines why roads have become so crowded and suggests what could be done about it.
+S The most important cause is the way in which cities have grown. Since housing near the centre is expensive, families move to the outskirts, while offices, hospitals and universities stay where they are. As a result, huge numbers of people travel in the same direction at the same hour. A second cause is the lack of an attractive alternative. If a bus is caught in the same traffic as the cars and costs nearly as much as petrol, few people will leave their cars at home.
+S It is tempting to respond by building more roads, but new lanes tend to fill up within a few years, because they encourage additional journeys by car. A better solution is to make public transport faster than driving. Separate bus lanes are cheap and can be introduced within months, whereas underground lines take longer but carry far more passengers. The money for these projects could come from a charge for entering the centre during busy hours, as is the case in London, Stockholm and Singapore.
+S In the long term, the need to travel has to be reduced as well. Planners should mix homes, schools and workplaces in the same districts, and employers could allow their staff to start at different times. Even a small shift away from the busiest hour makes a noticeable difference.
+S To sum up, congestion is mainly the result of long distances and weak alternatives. Cities that improve public transport, charge for scarce road space and plan shorter journeys will achieve more than those that simply widen their streets.
+N Çözümler nedenlerle eşleşiyor: uzak evler → karma mahalleler; zayıf toplu taşıma → otobüs şeridi ve metro. | The solutions match the causes: distant homes → mixed districts; weak public transport → bus lanes and underground lines.
+N Akla ilk gelen çözümün (yeni yol) neden yetmediği de anlatılmış; bu, puan getiren bir derinliktir. | It also explains why the obvious solution (more roads) is not enough, which adds depth.
+N Üç şehir örneği gerçektir; hepsinde merkeze girişten ücret alınır. | The three cities are real examples; all of them charge for driving in the centre.
+y traffic congestion = trafik sıkışıklığı
+y the lack of an attractive alternative = çekici bir seçeneğin olmaması
+y tend to fill up = dolma eğiliminde olmak
+y as is the case in London = Londra'da olduğu gibi
+y a noticeable difference = fark edilir bir değişiklik
+y scarce road space = kıt yol alanı
+x The reason of the traffic is because there are many cars. => The reason for the traffic is that there are too many cars. | **Reason for** … is **that** …; "reason … because" aynı şeyi iki kez söyler. | Say **reason for** … is **that** …; "the reason is because" repeats itself.
+x Government should make something for this problem. => The government should do something about this problem. | "Bir şey yapmak" = **do something about**; **the** government. | We **do something about** a problem, and it is **the** government.
+x There is much traffics in the city. => There is a lot of traffic in the city. | **Traffic** sayılamaz, çoğulu yoktur. | **Traffic** is uncountable and has no plural.
+z Her çözümün hangi nedene cevap verdiği belli mi? | Is it clear which cause each solution answers?
+z Hem nedenleri hem çözümleri yazdın mı? | Did you cover both causes and solutions?
+
+@@ wr_x2_ielts_t2_technology | i2 | C1 | Opinion: technology and creativity | Görüş: teknoloji ve yaratıcılık | 250 | 40
+q Some people believe that modern technology is making people less creative.
+q To what extent do you agree or disagree?
+h İddianın en güçlü hâlini önce kendin söyle, sonra sınırını göster. | State the strongest version of the claim yourself, then show its limit.
+1 Giriş: kısmen katılma. | Introduction: partial agreement.
+1 Gövde 1: iddianın en güçlü gerekçesi. | Body 1: the strongest reason for the claim.
+1 Gövde 2: karşı kanıt. | Body 2: the evidence against it.
+1 Gövde 3: belirleyici ayrım. | Body 3: the distinction that decides the question.
+1 Sonuç. | Conclusion.
+S Every new tool has been accused of making its users lazy, from the calculator to the camera. The claim that modern technology damages creativity deserves more attention than such complaints usually receive, but I am only partly convinced by it.
+S The most serious charge is that devices fill the empty moments in which ideas used to appear. A person who is waiting for a bus now has an endless supply of videos, and boredom, which often leads to daydreaming, has become rare. Recommendation systems add to the problem. By suggesting more of what we already like, they make it less likely that we will come across something strange enough to change the way we think.
+S At the same time, technology has lowered the price of making things. Thirty years ago, recording a song required a studio, and showing a film to strangers required a distributor. Today, a teenager with an ordinary phone can do both in an afternoon. Much of what is produced in this way is forgettable, but so were most of the poems that earlier generations hid in their drawers. What matters is that far more people now move from having an idea to trying it out.
+S The decisive question, therefore, is whether we use a device to consume or to create. The same tablet can offer a child eight hours of cartoons or a set of tools for drawing one. Schools and parents cannot remove the technology, but they can make sure that children meet its second use before the first becomes a habit.
+S In conclusion, I agree that technology makes passivity easier, yet I do not accept that it makes people less creative. It widens the distance between those who merely watch and those who make something, and each of us can choose a side.
+N "To consume or to create" ayrımı bütün yazıyı taşıyor; sonuç da ona dönüyor. | The distinction "to consume or to create" carries the whole essay, and the conclusion returns to it.
+N Soru cümlesindeki "making people less creative" sözleri tekrar edilmek yerine değiştiriliyor: damages creativity, makes passivity easier. | The words of the question are rephrased instead of repeated: damages creativity, makes passivity easier.
+N C1 yapıları: "but so were most of the poems", "What matters is that …". | C1 structures: "but so were most of the poems", "What matters is that …".
+y be accused of = …le suçlanmak
+y an endless supply of = bitmek bilmeyen
+y come across = rastlamak
+y What matters is that … = Önemli olan …
+y the decisive question is whether … = belirleyici soru …ıp …madığıdır
+y merely = yalnızca
+x Technology makes people to be lazy. => Technology makes people lazy. | **Make** + kişi + sıfat; araya *to be* girmez. | **Make** + person + adjective, without *to be*.
+x People don't use their brain, because everything is ready in internet. => People have less reason to think for themselves, because answers are available on the internet. | "İnternette hazır" = available **on the** internet. Büyük genelleme yerine ölçülü konuş. | Say available **on the** internet, and prefer a measured statement to a sweeping one.
+z Ne ölçüde katıldığın ilk ve son paragrafta aynı mı? | Is your degree of agreement the same in the first and last paragraphs?
+z Soru cümlesini kopyalamak yerine kendi sözlerini kullandın mı? | Did you use your own words instead of copying the question?
+
+@@ wr_x2_ielts_t2_education | i2 | C1 | Discussion: what are universities for? | Tartışma: üniversite ne içindir? | 250 | 40 | w_essay_c1
+q Some people think universities should focus on practical job skills, while others believe their main role is to develop broad academic knowledge.
+q Discuss both views and give your own opinion.
+h İki görüşü yarıştırmak yerine nerede birleştiklerini bul. | Instead of letting the views compete, find where they meet.
+1 Giriş: sorunun neden önemli olduğu ve görüşün. | Introduction: why the question matters, and your view.
+1 Gövde 1: iş becerileri. | Body 1: job skills.
+1 Gövde 2: geniş bilgi. | Body 2: broad knowledge.
+1 Gövde 3: ikisini birleştiren örnek. | Body 3: an example that joins the two.
+1 Sonuç. | Conclusion.
+S Students spend several years and, in many countries, a great deal of money at university. It is therefore natural to ask what they should receive in return. Some expect preparation for a job, while others expect an education in a wider sense. I believe that the two aims conflict less than is often assumed.
+S Those who emphasise job skills start from the situation of graduates. A young person with debts needs an income, and employers regularly complain that applicants cannot write a clear report or work in a team. If a degree does not teach such things, companies have to provide the training themselves. From this point of view, a course that ignores the labour market lets its students down.
+S Defenders of broad knowledge answer that jobs change faster than courses. The software that every office uses today may be forgotten in ten years, whereas the ability to weigh evidence, to read a difficult text and to understand how a society works does not go out of date. They also point out that a country needs people who can ask whether a policy is fair, not only people who can carry it out.
+S In my view, the best courses combine these aims by teaching skills through demanding content. A history student who has to present an argument to a critical audience is practising exactly what a future employer is looking for, although nobody calls it training. Work placements can add the rest.
+S In conclusion, universities should neither become training centres nor pretend that their students will never need a job. They serve both purposes best when practical abilities grow out of serious study.
+N "Those who …" ve "Defenders of …" görüşleri sahiplerine bağlıyor; okur kimin konuştuğunu karıştırmıyor. | "Those who …" and "Defenders of …" attach each view to its owner, so the reader never loses track of who is speaking.
+N Yazarın görüşü ortada buluşmak değil, yeni bir düşünce: beceri, içerikle birlikte öğrenilir. | The writer's opinion is not a compromise but a new idea: skills are learned through content.
+N "Neither … nor …" sonuçta iki uç tutumu tek cümlede dışarıda bırakıyor. | "Neither … nor …" rejects both extremes in one sentence.
+y in return = karşılığında
+y in a wider sense = daha geniş anlamda
+y let somebody down = birini yarı yolda bırakmak
+y go out of date = eskimek, güncelliğini yitirmek
+y carry out = uygulamak
+y neither … nor … = ne … ne de …
+x Universities should give importance to practical skills. => Universities should place more emphasis on practical skills. | "Önem vermek" kelimesi kelimesine çevrilmez: **place emphasis on** ya da **attach importance to**. | This is a word-for-word translation; use **place emphasis on** or **attach importance to**.
+x Graduated people can't find job. => Many graduates cannot find a job. | "Mezunlar" = **graduates**; tekil sayılabilir isim **a** ister. | The noun is **graduates**, and a singular countable noun needs **a**.
+z İki görüşün kimlere ait olduğu her cümlede anlaşılıyor mu? | Is it clear in every sentence whose view you are reporting?
+z Kendi görüşün iki görüşün özetinden fazlasını söylüyor mu? | Does your own opinion say more than a summary of the two views?
+
+@@ wr_x2_argument_environment | i2 | C1 | Opinion: banning single-use plastics | Görüş: tek kullanımlık plastik yasağı | 250 | 40
+q Governments should ban single-use plastics in order to protect the environment.
+q To what extent do you agree?
+h "Hepsi" ile "hiçbiri" arasında kesin bir çizgi çek: hangi ürünler, neden? | Draw a clear line between "all" and "none": which products, and why?
+1 Giriş: sınırlı katılma. | Introduction: limited agreement.
+1 Gövde 1: yasağın yerinde olduğu ürünler. | Body 1: products for which a ban makes sense.
+1 Gövde 2: tam yasağın yaratacağı sorunlar. | Body 2: problems that a total ban would create.
+1 Gövde 3: yasağın yanında ne yapılmalı? | Body 3: what else should be done?
+1 Sonuç. | Conclusion.
+S A plastic fork is used for twenty minutes and can remain in the environment for centuries. This contrast explains why many people call for a complete ban on single-use plastics. I support a ban on some of these products, but not on all of them.
+S For a number of items the case is clear. Straws, stirrers, plates and thin carrier bags are rarely necessary, alternatives already exist, and they are among the objects that volunteers most often collect on beaches. A ban in such cases is simple and fair, because every shop has to follow the same rule. It also changes habits. Where shops have stopped giving away free bags, customers have learned to bring their own.
+S A total ban, however, would create new problems. Hospitals depend on syringes, gloves and packaging that are used once and thrown away, because anything else could spread infections. Plastic film also keeps food fresh, and throwing away food wastes the water and energy that went into growing it. Moreover, a replacement is not automatically better. A cotton bag has to be used many times before it does less harm than the plastic bag it was meant to replace.
+S For these reasons, governments should combine targeted bans with other measures. Producers could be made to pay for the collection of the waste they create, which would give them an incentive to use less packaging and to design it for recycling. Deposits on bottles have a similar effect on consumers.
+S In conclusion, I agree that unnecessary plastic should disappear from our shops by law. Where a product protects health or food, though, the aim should be to improve it and collect it rather than simply to forbid it.
+N Tez "bazıları evet, hepsi hayır" diyor ve sınırı tanımlıyor: gereksiz olan / sağlık ve gıdayı koruyan. | The thesis says "some, but not all" and defines the line: unnecessary items against those that protect health or food.
+N Karşı kanıtlar somut: şırınga, streç film, pamuklu torba. | The counter-evidence is concrete: syringes, plastic film, cotton bags.
+N "Would create" ve "could be made to pay": henüz olmamış önlemler varsayımla anlatılıyor. | "Would create" and "could be made to pay": measures that do not exist yet are described as hypothetical.
+y call for a ban on = …in yasaklanmasını istemek
+y the case is clear = durum ortada
+y do less harm = daha az zarar vermek
+y targeted bans = belirli ürünlere yönelik yasaklar
+y give them an incentive to = onları …e teşvik etmek
+y by law = yasayla
+x Plastics harm to the environment. => Plastics harm the environment. | **Harm** fiili doğrudan nesne alır; "to" isimde gerekir (do harm **to**). | The verb **harm** takes a direct object; *to* belongs to the noun (do harm **to**).
+x Government should forbid to use plastics. => The government should ban the use of plastics. | Bir ürünü yasaklamak **ban** + isim; **forbid** + kişi + to. | Use **ban** + noun for a product; **forbid** needs a person + to.
+z Hangi ürünler için evet, hangileri için hayır dediğin belli mi? | Is it clear for which products you say yes and for which no?
+z Yasağın yaratabileceği bir sorunu tartıştın mı? | Did you discuss a problem that a ban could create?
+
+@@ w_arts | i2 | C1 | Opinion: public money for the arts | Görüş: sanata kamu desteği | 250 | 40
+q To what extent should governments fund the arts rather than leaving them to the market?
+h Karşı itirazı ciddiye al, sonra neye yönelik olduğunu göster. | Take the objection seriously, then show what it is really about.
+1 Giriş: ölçüyü ver. | Introduction: state the extent.
+1 Gövde 1: piyasanın yapamadığı şey. | Body 1: what the market cannot do.
+1 Gövde 2: en güçlü itiraz ve cevabı. | Body 2: the strongest objection and your answer.
+1 Gövde 3: paranın nereye gitmesi gerektiği. | Body 3: where the money should go.
+1 Sonuç. | Conclusion.
+S Few people object to art, but many object to paying for it through their taxes. In my view, governments should support the arts, although their money should be used to give people access rather than to protect particular institutions from every change in taste.
+S The strongest argument for public funding is that the market pays only for what is already popular. A cinema that shows a new comedy can live on ticket sales; an orchestra with eighty musicians usually cannot, even if the hall is full. Nor does the market think about the future. A wall painting that is allowed to crumble because nobody profits from it this year is lost to every later generation. Where the benefits are shared by all and last for centuries, it is reasonable that the costs should be shared as well.
+S Opponents reply that public money invites waste and favouritism. Admittedly, there are expensive buildings that few citizens ever visit, and officials are not always good judges of talent. There is also something unfair about a system in which a bus driver who never goes to the opera helps to pay for the seats of those who do. These objections, however, are directed at the way in which money is spent, not at the principle of spending it.
+S For this reason, I would give priority to whatever opens doors: music lessons in schools, local libraries and theatres, low ticket prices for young people and the preservation of historical works. Commercial films and popular music, by contrast, can safely be left to their audiences.
+S To conclude, the state should not decide what good art is, but it should make sure that a child in a small town has the chance to find out.
+N "Nor does the market think …": olumsuz başlayan cümlede devrik yapı; C1 dil çeşitliliği. | "Nor does the market think …": inversion after a negative opening shows C1 range.
+N İtiraz üç örnekle güçlü biçimde sunuluyor, sonra tek cümleyle yeri değiştiriliyor (nasıl harcandığı / harcanıp harcanmadığı). | The objection is presented strongly with three examples and then moved in one sentence (how the money is spent, not whether).
+N Öneri somut: dört öncelik ve dışarıda bırakılanlar. | The proposal is concrete: four priorities, and what is left out.
+y object to paying = ödemeye karşı çıkmak
+y live on ticket sales = bilet geliriyle ayakta kalmak
+y Nor does … = … de … etmez
+y be directed at = …e yönelik olmak
+y give priority to = öncelik vermek
+y can safely be left to = gönül rahatlığıyla …e bırakılabilir
+x Government must support to artists. => The government should support artists. | **Support** nesnesini doğrudan alır. Görüşte **should** yeter. | **Support** takes a direct object, and **should** is enough for an opinion.
+x Art is the most important thing of the life. => Art is one of the most important things in life. | Genel anlamda **life** önüne *the* almaz; "en önemli şey" iddiası da kanıtlanamaz. | **Life** in general takes no *the*, and "the most important" cannot be proved.
+z "To what extent" sorusuna bir ölçü verdin mi? | Did you give an extent in answer to the question?
+z İtirazı küçümsemeden aktardın mı? | Did you report the objection without making it look silly?
+
+@@ yz_i2_iki | i2 | B2 | Two-part question: learning from videos | İki soruluk deneme: videodan öğrenmek | 250 | 40
+q More and more people learn practical skills, such as cooking or repairing things, from online videos instead of from other people.
+q Why is this the case? Do you think it is a positive or a negative development?
+h İki soru var: neden böyle ve iyi mi kötü mü? İkisine de tam bir paragraf ver. | There are two questions: why is it so, and is it good or bad? Give each a full paragraph.
+1 Giriş: iki sorunun da kısa cevabı. | Introduction: a short answer to both questions.
+1 Gövde 1: nedenler. | Body 1: the reasons.
+1 Gövde 2: değerlendirmen. | Body 2: your evaluation.
+1 Gövde 3: sınırı. | Body 3: its limit.
+1 Sonuç: iki cevabı birleştir. | Conclusion: bring the two answers together.
+S Not long ago, a person who wanted to bake bread asked a grandmother, and a person with a broken tap asked a neighbour. Today, many people open a video instead. There are good reasons for this change, and I regard it as mainly positive.
+S The first reason is convenience. A video is available at midnight and can be stopped, repeated and watched at half speed, which even the most patient teacher would find tiring. The second is choice. Somebody who wants to repair an old radio may not know a single person who understands that model, but online there is probably a person on another continent who has already done it. Finally, many people live far away from their relatives, so the grandmother who knows the recipe is often not in the next room.
+S In my view, this development does more good than harm. It gives everyone access to knowledge that used to depend on having the right family or enough money for a course. Moreover, people who learn to repair things throw fewer of them away. A friend of mine, for example, has kept the same washing machine for fourteen years with the help of three short films.
+S Nevertheless, there is one important limit. A video cannot see what the learner is doing wrong. This hardly matters if a cake does not rise, but it can be dangerous when someone works with electricity or gas. For tasks of that kind, advice from a qualified person is still necessary.
+S In conclusion, people turn to videos because these are practical, varied and always available. I consider this a welcome change, provided that learners know when to switch off the screen and ask a person.
+N Giriş iki soruya da işaret ediyor: "good reasons" ve "mainly positive". | The introduction points to both questions: "good reasons" and "mainly positive".
+N Nedenler numaralı değil, adlı: convenience, choice, distance. | The reasons have names, not only numbers: convenience, choice, distance.
+N "Provided that" sonuçta görüşü bir koşula bağlıyor. | "Provided that" links the opinion in the conclusion to a condition.
+y regard it as = onu … olarak görmek
+y do more good than harm = zarardan çok yarar getirmek
+y have access to = …e erişebilmek
+y hardly matter = pek önemi olmamak
+y turn to videos = videolara yönelmek
+y provided that = … koşuluyla
+x Why people watch videos? Because it is easy. => People watch videos because they are convenient. | Denemede kendi kendine soru sorma; neden cümlesi de tek başına durmaz. | Do not ask yourself questions in an essay, and a *because* clause cannot stand alone.
+x It has positive and negative sides, so it is both. => On balance, it is a positive development. | Soru bir seçim istiyor; iki yanı andıktan sonra karar ver: **on balance**. | The question asks for a choice; mention both sides, then decide: **on balance**.
+x People can learn by their self. => People can learn by themselves. | "Kendi başlarına" = by **themselves**. | The form is by **themselves**.
+z İki sorunun ikisine de cevap verdin mi? | Did you answer both questions?
+z Olumlu mu olumsuz mu, kararın belli mi? | Is your decision (positive or negative) clear?

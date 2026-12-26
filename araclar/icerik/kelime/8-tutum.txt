@@ -1,0 +1,351 @@
+// Kelime dosyaları 8: düşünce ve tutum. Cümlelerin hepsi bu uygulama için yazıldı; kişiler ve olaylar uydurmadır.
+@= tutum | 8 | Opinion and attitude | Düşünce ve tutum | Yazar katılıyor mu, kuşkulu mu, yoksa yalnız aktarıyor mu? Tutum soruları bu kelimelerle çözülür. | Does the writer agree, doubt, or only report? These words are the key to attitude questions.
+
+@@ tutum-1 | B1
+## view | B1 | n, v | görüş; saymak
+a Bir konudaki düşünce. Fiil olarak "… saymak, … gözüyle bakmak" demektir. | An opinion about something. As a verb, to think of something in a certain way.
+y view (n, v) = görüş; saymak ; viewpoint (n) = bakış açısı ; viewer (n) = izleyici
+c fiil + view | verb + view | hold a view = bir görüşte olmak ; share a view = aynı görüşte olmak ; express a view = görüş bildirmek
+c kalıplar | set phrases | in my view = bence ; a point of view = bakış açısı ; in view of = … göz önüne alınırsa
+c fiil olarak | as a verb | view it as = onu … saymak ; widely viewed as = yaygın olarak … sayılan
+w sight | *View* bir yerden görünen manzaradır: *a room with a view*. *Sight* görme yetisi ya da görülen şeydir: *lose your sight*. | A *view* is what you see from a place: *a room with a view*. *Sight* is the ability to see, or a thing seen: *lose your sight*.
+!! According to me, the plan is wrong => In my view, the plan is wrong | *According to* başkasının sözünü aktarır. Kendi görüşün için *in my view* ya da *in my opinion* de. | *According to* reports what someone else says. For your own opinion, use *in my view* or *in my opinion*.
+s Many doctors hold the view that a short walk is the best medicine after a meal. | Birçok doktor, yemekten sonra en iyi ilacın kısa bir yürüyüş olduğu görüşünde.
+N Romanda *view* çoğu zaman "manzara"dır: *a view of the sea*. Makalede çoğunlukla "görüş"tür. | In a novel, a *view* is often what you see from a window: *a view of the sea*. In an article, it is usually an opinion.
+? mcq kullanim | ____ my view, schools should start an hour later.
+* In
+- According to | Başkasının sözünü aktarırken kullanılır: *according to the report*. | It reports what others say: *according to the report*.
+- For | "Benim için" *for me*'dir; *view* ile *in* gelir. | You can say *for me*, but *view* takes *in*.
+- To | *To my mind* olur, ama *in my view*. | You can say *to my mind*, but *in my view*.
+e *In my view, in my opinion, to my mind*: üçü de "bence" demektir, edatları ayrıdır.
+n *In my view, in my opinion, to my mind*: all three mean "I think", with different prepositions.
+? mcq esdizim | Not everyone ____ the view that exams are the fairest way to choose students.
+* shares
+- thinks | *Think* *that* cümlesi alır; *the view* almaz. | *Think* takes a *that* clause, not *the view*.
+- divides | "Bölmek" demektir; aynı görüşte olmayı anlatmaz. | It means "separate into parts", not "have the same opinion".
+- talks | *Talk* nesne almaz: *talk about the view*. | *Talk* takes no object: *talk about the view*.
+e *Share a view* "aynı görüşte olmak" demektir. *Not everyone shares the view that …* karşı görüşe geçmenin kibar yoludur.
+n To *share a view* is to have the same opinion. *Not everyone shares the view that …* is a polite way to introduce the other side.
+? fill kullanim | The old mill is widely viewed ____ the heart of the village.
+= as
+x like | *Look like* olur, ama *view … as*. | You say *look like* but *view … as*.
+x for | *View* ile *for* kullanılmaz. | *View* does not take *for*.
+e *View X as Y, see X as Y, regard X as Y*: "X'i Y saymak". Üçü de *as* alır.
+n *View X as Y, see X as Y, regard X as Y*: all three take *as*.
+
+## support | B1 | v, n | desteklemek; destek
+a Bir görüşü kanıtla güçlendirmek ya da birine arka çıkmak. | To make an idea stronger with evidence, or to stand behind someone.
+y support (v, n) = desteklemek; destek ; supporter (n) = destekçi ; supportive (adj) = destek olan ; unsupported (adj) = dayanaksız
+c support + isim | support + noun | support an argument = bir savı desteklemek ; support a claim = bir iddiayı desteklemek ; support a family = bir aileyi geçindirmek
+c isim kalıpları | noun patterns | in support of = … desteklemek için ; strong support for = …-e güçlü destek
+w advocate | *Support* desteklemektir. *Advocate* bir düşünceyi açıkça savunup başkalarını da çağırmaktır. | To *support* an idea is to agree with it. To *advocate* it is to argue for it in public.
+!! I support to ban cars => I support banning cars | *Support* fiilinden sonra *to* gelmez; isim ya da *-ing* gelir. | *Support* is not followed by *to*; use a noun or *-ing*.
+s The evidence supports the idea that the two villages traded with each other. | Kanıtlar, iki köyün birbiriyle ticaret yaptığı düşüncesini destekliyor.
+N Romanda *He had a wife and two children to support* "geçindirmesi gereken bir karısı ve iki çocuğu vardı" demektir. Makalede desteklenen bir düşüncedir. | In a novel, *He had a wife and two children to support* is about money. In an article, what is supported is usually an idea.
+? mcq yapi | Which sentence supports the claim that the town needs a second library?
+* The present one is full every evening.
+- Libraries were once open only to men. | Tarihî bir bilgi; ikinci kütüphane ihtiyacını göstermez. | A fact from history; it does not show a need today.
+- The town also has two swimming pools. | Havuzların kütüphane ihtiyacıyla ilgisi yok. | The pools have nothing to do with it.
+- A new library would be expensive to build. | Bu, karşı görüşü destekler. | This supports the other side.
+e Destek cümlesi "neden?" sorusuna cevap verir: neden ikinci kütüphane? Çünkü eldeki yetmiyor.
+n A supporting sentence answers "why?". Why a second library? Because the present one is not enough.
+? fill kullanim | Most teachers support ____ (move) the exam to May.
+= moving
+x to move | *Support* mastar almaz. | *Support* does not take an infinitive.
+x move | İki çekimsiz fiil yan yana gelmez; *-ing* gerekir. | You cannot put two bare verbs together; use *-ing*.
+e *Support, suggest, recommend, oppose* fiillerinden sonra *-ing* gelir (*oppose* için *be opposed to* + *-ing* de olur).
+n *Support, suggest, recommend* and *oppose* take *-ing*. *Be opposed to* also takes *-ing*.
+? mcq sozcuk | The article makes bold claims, but they are ____: it gives no figures and no sources.
+* unsupported
+- supported | Anlam ters: iki noktadan sonra dayanak olmadığı söyleniyor. | The opposite: after the colon we learn that there is no evidence.
+- supportive | "Destek olan" demektir ve insanlar için kullanılır. | It means "giving help" and describes people.
+- supporting | "Destekleyen" demektir: *supporting evidence*. | It means "that supports": *supporting evidence*.
+e *Unsupported claims* "dayanaksız iddialar"dır. Yazma puanını düşüren şeylerden biridir.
+n *Unsupported claims* have no evidence behind them. They also lower a writing score.
+
+## reject | B2 | v | reddetmek
+a Bir öneriyi, görüşü ya da başvuruyu kabul etmemek. | To say no to an offer, an idea or an application.
+y reject (v) = reddetmek ; rejection (n) = ret
+c reject + isim | reject + noun | reject an offer = bir teklifi reddetmek ; reject a theory = bir kuramı reddetmek ; reject the idea that = … düşüncesini reddetmek
+c zarf ve isim | adverb and noun | flatly reject = kesin olarak reddetmek ; a rejection letter = ret mektubu
+w refuse | *Refuse* bir şeyi yapmayı reddetmektir ve *to* alır: *refuse to answer*. *Reject* bir şeyi kabul etmemektir: *reject an answer*. | You *refuse* to do something: *refuse to answer*. You *reject* a thing: *reject an answer*.
+!! The bank rejected to lend him money => The bank refused to lend him money | Arkasından *to* + fiil geliyorsa *refuse* gerekir. | If *to* + verb follows, you need *refuse*.
+s Three publishers rejected the book before it became a success around the world. | Kitap bütün dünyada başarı kazanmadan önce üç yayınevi onu reddetti.
+? mcq karisan | The witness ____ to answer the lawyer's last question.
+* refused
+- rejected | *Reject* isim alır, *to* + fiil almaz. | *Reject* takes a noun, not *to* + verb.
+- denied | *Deny* "inkâr etmek"tir ve *-ing* alır: *denied knowing him*. | To *deny* is to say that something is not true: *denied knowing him*.
+- disagreed | "Aynı görüşte olmamak"tır: *disagreed with the lawyer*. | It means "had a different opinion": *disagreed with the lawyer*.
+e *Refuse to do, deny doing, reject something*: üç yakın fiil, üç ayrı kalıp.
+n *Refuse to do, deny doing, reject something*: three close verbs, three patterns.
+? mcq tutum | "The author flatly rejects the theory." How does the author feel about it?
+* completely against it
+- partly in favour of it | *Flatly* yarım yamalak değil, "kesin olarak" demektir. | *Flatly* means "completely", not "partly".
+- not sure what to think | *Reject* açık bir karardır. | To *reject* something is a clear decision.
+- not interested in it | İlgisizlik değil, karşı çıkma var. | This is opposition, not lack of interest.
+e *Flatly reject, strongly disagree, firmly oppose*: zarf tutumun derecesini söyler. Tutum sorusunda önce zarfa bak.
+n *Flatly reject, strongly disagree, firmly oppose*: the adverb gives the strength of the attitude. Look at it first.
+? dizi kullanim | Kurul, parkın satılması düşüncesini reddetti.
+= The council / rejected / the idea of / selling / the park.
++ rejected to ; sell
+e *Reject the idea of* + *-ing* ya da *reject the idea that* + cümle.
+n *Reject the idea of* + *-ing*, or *reject the idea that* + clause.
+
+@@ tutum-2 | B2
+## approach | B2 | n, v | yaklaşım; yaklaşmak
+a Bir soruna ya da işe yaklaşma biçimi. | A way of dealing with a problem or a task.
+y approach (n, v) = yaklaşım; yaklaşmak ; approachable (adj) = cana yakın
+c sıfat + approach | adjective + approach | a different approach = farklı bir yaklaşım ; a practical approach = uygulamaya dönük bir yaklaşım ; the traditional approach = geleneksel yaklaşım
+c kalıplar | patterns | an approach to = …-e yaklaşım ; approach a problem = bir sorunu ele almak
+w method | *Method* adımları belli bir yoldur. *Approach* soruna bakış biçimidir; içinde birkaç yöntem olabilir. | A *method* has fixed steps. An *approach* is a way of looking at the problem, and may use several methods.
+!! The bus approached to the station => The bus approached the station | Fiil doğrudan nesne alır. İsim *to* alır: *an approach to teaching*. | The verb takes its object directly. The noun takes *to*: *an approach to teaching*.
+s The new teacher took a different approach and let the children choose their own books. | Yeni öğretmen farklı bir yaklaşım benimsedi ve çocukların kitaplarını kendilerinin seçmesine izin verdi.
+N Romanda *approach* çoğu zaman gerçekten yaklaşmaktır: *footsteps approached*. Makalede bir bakış biçimidir. | In a novel, *approach* is often real movement: *footsteps approached*. In an article, it is a way of thinking.
+? fill kullanim | Her approach to ____ (solve) the puzzle was to start at the end and work backwards.
+= solving
+x solve | Buradaki *to* edattır; arkasından *-ing* gelir. | This *to* is a preposition, so *-ing* follows.
+x solution | Hemen ardından nesne geliyor; isim olsaydı *the solution of* gerekirdi. | An object follows at once; a noun would need *the solution of*.
+e *An approach to* + isim ya da *-ing*: *an approach to learning*.
+n *An approach to* + noun or *-ing*: *an approach to learning*.
+? hata kullanim | [As we] [approached to] [the village], we could hear [the bells].
+= 2 | approached
+e "Köye yaklaşmak" *to* yazdırır, ama *approach* fiili edat almaz. *Reach* ve *enter* de almaz.
+n The verb *approach* takes no preposition. *Reach* and *enter* do not take one either.
+? mcq kelime-baglam | "The two scientists took opposite approaches to the same question." What was different?
+* the way they worked
+- the question they asked | *The same question* sorunun aynı olduğunu söylüyor. | *The same question* tells us that it was not different.
+- the place they came from | Nereli olduklarından söz edilmiyor. | Nothing is said about where they came from.
+- the answer they found | Cevaplar aynı da olabilir; söylenmiyor. | The answers may even be the same; we are not told.
+e *Take an approach* "bir yaklaşım benimsemek"tir. Farklı olan yol; varılan yer hakkında bilgi yok.
+n To *take an approach* is to choose a way of working. The way differs; we know nothing about the result.
+
+## attitude | B2 | n | tutum, tavır
+a Bir şey hakkında ne düşündüğün ve ona nasıl davrandığın. Okuma sorularında *the author's attitude* yazarın tutumudur. | What you think of something and how you act towards it. Reading tests ask about *the author's attitude*.
+y attitude (n) = tutum ; attitudinal (adj) = tutumla ilgili
+c sıfat + attitude | adjective + attitude | a positive attitude = olumlu bir tutum ; a critical attitude = eleştirel bir tutum ; a relaxed attitude = rahat bir tavır
+c kalıplar | patterns | an attitude to = …-e karşı tutum ; attitudes towards = …-e karşı tutumlar ; change attitudes = tutumları değiştirmek
+w altitude | Yazılışları benzer: *altitude* "yükseklik" demektir. | They look alike, but *altitude* is height above the sea.
+!! his attitude against work => his attitude to work | Türkçedeki "karşı" *against* yazdırır; doğrusu *to* ya da *towards*'tır. | Turkish "karşı" suggests *against*, but the preposition is *to* or *towards*.
+s Attitudes to working from home have changed completely in a single generation. | Evden çalışmaya karşı tutum tek bir kuşakta tamamen değişti.
+? fill kullanim | What is your attitude ____ online exams?
+= to / towards / toward
+x against | "Karşı" kelimesi yanıltıyor; *against* karşı çıkmak demektir. | *Against* means that you oppose something, not that you have a view of it.
+x for | *Attitude* ile *for* kullanılmaz. | *Attitude* does not take *for*.
+e *Attitude to* ya da *attitude towards*. Olumlu da olabilir, olumsuz da.
+n *Attitude to* or *attitude towards*. It can be positive or negative.
+? mcq tutum | "Once again, the so-called experts failed to see what every farmer knew." What is the writer's attitude to the experts?
+* critical
+- respectful | *So-called* "sözde" demektir ve saygıyı geri alır. | *So-called* suggests that they do not deserve the name.
+- neutral | *So-called* ve *once again* taraf olduğunu gösteriyor. | *So-called* and *once again* show that the writer has taken a side.
+- grateful | Teşekkür edecek bir şey anlatılmıyor. | Nothing here deserves thanks.
+e Tutum tek kelimede saklanabilir: *so-called* "sözde", *failed to* "beceremedi". Nötr yazar *the experts did not see* derdi.
+n Attitude can hide in one word: *so-called*, *failed to*. A neutral writer would say *the experts did not see*.
+? mcq karisan | The plane flew at an ____ of 10,000 metres.
+* altitude
+- attitude | "Tutum" demektir; uçağın yüksekliğini anlatmaz. | It means "way of thinking", not height.
+- aptitude | "Yetenek" demektir: *an aptitude for music*. | It means "natural ability": *an aptitude for music*.
+- latitude | "Enlem" demektir ve derece ile ölçülür. | It is the distance from the equator, measured in degrees.
+e *Altitude* deniz düzeyinden yüksekliktir. İpucu *metres*.
+n *Altitude* is height above the sea. The clue is *metres*.
+
+## challenge | B2 | n, v | zorluk; sorgulamak, karşı çıkmak
+a İsim olarak insanı zorlayan iş. Fiil olarak bir görüşün doğruluğunu sorgulamak. | As a noun, something difficult that tests you. As a verb, to question whether an idea is true.
+y challenge (n, v) = zorluk; sorgulamak ; challenging (adj) = zorlayıcı ; unchallenged (adj) = karşı çıkılmamış
+c isim kalıpları | noun patterns | face a challenge = bir zorlukla karşı karşıya olmak ; meet a challenge = bir zorluğun altından kalkmak ; a major challenge = büyük bir zorluk
+c fiil + isim | verb + noun | challenge a belief = bir inancı sorgulamak ; challenge the idea that = … düşüncesine karşı çıkmak
+w problem | *Problem* kurtulmak istediğin şeydir. *Challenge* zordur ama seni geliştirir. | A *problem* is something you want to get rid of. A *challenge* is hard but can make you better.
+!! The task is very challenge => The task is very challenging | *Very*'den sonra sıfat gerekir: *challenging*. | After *very* you need an adjective: *challenging*.
+s New finds in the cave challenge the idea that the first farmers never hunted. | Mağaradaki yeni buluntular, ilk çiftçilerin hiç avlanmadığı düşüncesini sorgulatıyor.
+N Romanda *He challenged him to a duel* "Onu düelloya çağırdı" demektir. Makalede meydan okunan bir görüştür. | In a novel, *He challenged him to a duel* is an invitation to fight. In an article, it is an idea that is challenged.
+? mcq kelime-baglam | "The study challenges the view that sugar makes children restless." What does the study do?
+* It questions that view.
+- It supports that view. | *Challenge* karşı çıkmaktır. | To *challenge* a view is to go against it.
+- It finds that view difficult. | Bu, isim olan "zorluk" anlamından çıkarılmış. | This comes from the noun meaning "difficulty".
+- It asks children to compete. | Bu, "yarışmaya çağırmak" anlamıdır; burada nesne bir görüş. | That is the "invite to a contest" meaning, but here the object is a view.
+e *Challenge a view, challenge an assumption*: "sorgulamak". Sınavda *question* ve *cast doubt on* ile yer değiştirir.
+n *Challenge a view, challenge an assumption* means "question it". Tests swap it with *question* and *cast doubt on*.
+? fill sozcuk | The first year was the most ____ (challenge) of her career.
+= challenging
+x challenged | "Zorlanan" demektir; zorlayan ise ilk yıldır. | It means "tested by something"; the year did the testing.
+x challenge | *The most*'tan sonra sıfat gerekir. | After *the most* you need an adjective.
+e Zorlayan şey *-ing*, zorlanan kişi *-ed* alır: *a challenging year, a challenged student*.
+n The thing that tests you takes *-ing*; the person tested takes *-ed*: *a challenging year*.
+? mcq esdizim | Small shops ____ a serious challenge from online sellers.
+* face
+- stand | *Stand* bu nesneyi almaz. | *Stand* does not take this object.
+- watch | *Watch* seyretmektir; zorluk seyredilmez. | You *watch* a film, not a challenge.
+- head | *Head* bir yerin başında olmaktır: *head a team*. | To *head* something is to lead it: *head a team*.
+e *Face a challenge, face a problem, face criticism*: "karşı karşıya olmak" *face* ile söylenir.
+n *Face a challenge, face a problem, face criticism*: *face* means "have to deal with".
+
+@@ tutum-3 | B2
+## emphasise | B2 | v | vurgulamak
+a Bir şeyin önemli olduğunu özellikle belirtmek. Amerikan yazımı *emphasize*'dır. | To show that something is especially important. The American spelling is *emphasize*.
+y emphasise (v) = vurgulamak ; emphasis (n) = vurgu ; emphatic (adj) = kesin, vurgulu
+c emphasise + … | emphasise + … | emphasise the importance of = … önemini vurgulamak ; emphasise that = … olduğunu vurgulamak
+c isim kalıpları | noun patterns | place emphasis on = … üzerinde durmak ; too much emphasis on = …-e fazla ağırlık ; with an emphasis on = … ağırlıklı olarak
+w exaggerate | *Emphasise* önemini belirtmektir. *Exaggerate* olduğundan büyük göstermektir. | To *emphasise* is to show that something matters. To *exaggerate* is to make it sound bigger than it is.
+!! emphasise on the need => emphasise the need | Fiil *on* almaz; isim alır: *place emphasis on*. | The verb takes no *on*; the noun does: *place emphasis on*.
+s The doctor emphasised the importance of regular meals, not of expensive vitamins. | Doktor, pahalı vitaminlerin değil düzenli öğünlerin önemini vurguladı.
+? hata kullanim | [The report] [emphasises on] [the need for] [more trees in the centre].
+= 2 | emphasises
+e "… üzerinde durmak" *on* yazdırır. Fiil olarak *emphasise* doğrudan nesne alır.
+n The noun phrase *place emphasis on* causes this mistake. The verb *emphasise* takes its object directly.
+? mcq esdizim | The new course ____ more emphasis on speaking than on grammar.
+* places
+- makes | *Emphasis* ile *make* kullanılmaz; *place, put, lay* kullanılır. | *Emphasis* does not go with *make*; use *place, put* or *lay*.
+- does | *Do* ile *emphasis* kullanılmaz. | *Do* does not go with *emphasis*.
+- says | *Say* söylenen sözü alır. | *Say* takes the words that are spoken.
+e *Place emphasis on* ya da *put emphasis on*: "ağırlık vermek".
+n *Place emphasis on* or *put emphasis on* means "treat as important".
+? mcq ana-fikir | "The hospital was old and its food was poor, but above all it was the nurses' kindness that patients remembered." What does the writer emphasise?
+* how kind the nurses were
+- how old the hospital was | Söyleniyor, ama *but* ile geri plana atılıyor. | It is mentioned, but *but* pushes it into the background.
+- how poor the food was | Bu da *but*'tan önce kalan ayrıntı. | This too is a detail before *but*.
+- how many patients there were | Hasta sayısından söz edilmiyor. | Nothing is said about numbers.
+e İki işaret vurguyu gösteriyor: *above all* ve *it was … that* yapısı. Vurgu çoğu zaman *but*'tan sonradır.
+n Two signals show the emphasis: *above all* and the *it was … that* structure. The main point often comes after *but*.
+
+## criticise | B2 | v | eleştirmek
+a Bir şeyin kötü yanlarını söylemek. Amerikan yazımı *criticize*'dır. | To say what is wrong with something. The American spelling is *criticize*.
+y criticise (v) = eleştirmek ; criticism (n) = eleştiri ; critic (n) = eleştirmen ; critical (adj) = eleştirel; çok önemli
+c fiil kalıpları | verb patterns | criticise someone for = birini … yüzünden eleştirmek ; be widely criticised = çok eleştirilmek
+c isim ve sıfat | noun and adjective | face criticism = eleştiriyle karşılaşmak ; constructive criticism = yapıcı eleştiri ; be critical of = …-e eleştirel bakmak
+w complain | *Complain* "şikâyet etmek"tir ve *about* alır. *Criticise* doğrudan nesne alır. | You *complain about* something, but you *criticise* it directly.
+!! criticise about the plan => criticise the plan | *Criticise* edat almaz; nedeni *for* ile gelir. | *Criticise* takes no preposition; the reason comes with *for*.
+s The film was widely criticised for showing the past as cleaner than it was. | Film, geçmişi olduğundan daha temiz gösterdiği için çok eleştirildi.
+? mcq kelime-baglam | "Water is critical to the success of the farm." What does *critical* mean here?
+* extremely important
+- full of complaints | Bu, "eleştirel" anlamından çıkarılmış; su eleştirmez. | This comes from the "criticising" meaning; water does not criticise.
+- dangerous for people | Bu, *a critical condition* gibi kalıplardaki anlamdır. | That is the meaning in phrases like *a critical condition*.
+- difficult to judge | Yargı verilmesinden söz edilmiyor. | Nothing is being judged.
+e *Critical to* "… için çok önemli", *critical of* "…-e eleştirel" demektir. Anlamı edat ayırır.
+n *Critical to* means "very important for"; *critical of* means "saying bad things about". The preposition decides.
+? fill kullanim | The mayor was criticised ____ spending too much on flowers.
+= for
+x because | *Because* özne ve fiil ister: *because he spent*. | *Because* needs a subject and a verb: *because he spent*.
+x about | *Complain about* olur, ama *criticise … for*. | You *complain about* but *criticise … for*.
+x of | *Accuse … of* ile karışır: *accused of spending*. | This mixes it up with *accused of spending*.
+e *Criticise, blame, praise, thank* + kişi + *for* + *-ing*. *Accuse* ise *of* alır.
+n *Criticise, blame, praise, thank* + person + *for* + *-ing*. *Accuse*, however, takes *of*.
+? mcq sozcuk | Her ____ of the plan was polite but very direct.
+* criticism
+- critic | Kişidir: eleştirmen. | It is a person.
+- critical | Sıfattır; *her*'den sonra isim gerekir. | It is an adjective, and after *her* you need a noun.
+- criticise | Fiildir; *her … of the plan* bir isim ister. | It is a verb, and *her … of the plan* needs a noun.
+e *Critic* eleştiren kişi, *criticism* yaptığı eleştiridir.
+n A *critic* is the person; *criticism* is what the person says.
+
+## acknowledge | B2 | v | kabul etmek, teslim etmek
+a Bir gerçeği, bazen istemeye istemeye, kabul etmek. Yazar karşı görüşe yer verirken bunu yapar. | To accept that something is true, sometimes unwillingly. Writers do this when they give the other side its due.
+y acknowledge (v) = kabul etmek ; acknowledgement (n) = kabul; teşekkür yazısı
+c acknowledge + … | acknowledge + … | acknowledge a problem = bir sorunu kabul etmek ; acknowledge that = … olduğunu kabul etmek ; acknowledge the help of = … yardımına teşekkür etmek
+c edilgen | in the passive | widely acknowledged as = yaygın olarak … kabul edilen ; generally acknowledged = genel olarak kabul edilen
+w admit | *Admit* çoğunlukla bir suç ya da hata içindir. *Acknowledge* bir gerçeği tanımaktır; suç gerektirmez. | You usually *admit* a mistake or a crime. You *acknowledge* a fact; nobody has to be guilty.
+!! acknowledge about the risk => acknowledge the risk | Doğrudan nesne alır; *about* gelmez. | It takes its object directly, with no *about*.
+s The author acknowledges the risks but argues that doing nothing would be worse. | Yazar riskleri kabul ediyor, ama hiçbir şey yapmamanın daha kötü olacağını savunuyor.
+N Romanda *She acknowledged him with a nod* "Ona başıyla selam verdi" demektir. Makalede bir gerçek kabul edilir. | In a novel, *She acknowledged him with a nod* means she greeted him. In an article, a fact is acknowledged.
+? mcq yapi | "Critics are right that the museum is expensive. Even so, it brings the town far more than it costs." What does the first sentence do?
+* It accepts a point made by the other side.
+- It gives the main argument of the writer. | Asıl sav *Even so* ile başlayan ikinci cümlede. | The main argument is in the second sentence, after *Even so*.
+- It proves that the critics are mistaken. | *Critics are right* tam tersini söylüyor. | *Critics are right* says the opposite.
+- It introduces a completely new topic. | İki cümle de müzenin maliyetiyle ilgili. | Both sentences are about the cost of the museum.
+e Önce karşı görüşün hakkını verir, sonra *even so* ile kendi savına döner. Güçlü kompozisyonların sevdiği bir harekettir.
+n It first gives the other side its due and then returns to its own point with *even so*. Strong essays often make this move.
+? dizi kullanim | Şirket, sorunun kendi hatası olduğunu kabul etti.
+= The company / acknowledged / that / the problem / was its fault.
++ about ; to be
+e *Acknowledge that* + cümle ya da *acknowledge* + isim.
+n *Acknowledge that* + clause, or *acknowledge* + noun.
+? mcq kelime-baglam | "He acknowledged her with a nod." What did he do?
+* He showed that he had seen her.
+- He admitted that she was right. | *Acknowledge* burada bir gerçeği değil, bir kişiyi nesne alıyor. | Here the object is a person, not a fact.
+- He thanked her for her help. | Yardımdan söz edilmiyor. | Nothing is said about help.
+- He told her to leave the room. | Baş sallamak gitmesini istemek demek değildir. | A nod does not mean "go away".
+e *Acknowledge* + kişi "onu gördüğünü belli etmek, selam vermek"tir.
+n To *acknowledge* a person is to show that you have noticed them.
+
+@@ tutum-4 | C1
+## controversial | B2 | adj | tartışmalı
+a İnsanların üzerinde çok farklı düşündüğü ve tartıştığı. | Causing a lot of public disagreement.
+y controversial (adj) = tartışmalı ; controversy (n) = tartışma, anlaşmazlık
+c controversial + isim | controversial + noun | a controversial decision = tartışmalı bir karar ; a highly controversial issue = çok tartışmalı bir konu
+c controversy | controversy | cause controversy = tartışma yaratmak ; the controversy over = … konusundaki tartışma ; settle a controversy = bir tartışmayı bitirmek
+w contradictory | *Controversial* insanların üzerinde anlaşamadığı şeydir. *Contradictory* kendi içinde çelişendir. | People disagree about something *controversial*. Something *contradictory* disagrees with itself.
+!! a controversy topic => a controversial topic | *Topic* isminin önünde sıfat gerekir. | You need an adjective before the noun *topic*.
+s The most controversial part of the plan was the closing of the old market. | Planın en tartışmalı bölümü eski pazarın kapatılmasıydı.
+? mcq karisan | The two witnesses gave ____ accounts: one said the car was red, the other that it was blue.
+* contradictory
+- controversial | Kamuoyunda tartışma yaratan bir konu değil; iki ifade birbirini tutmuyor. | This is not a public debate; the two accounts simply do not agree.
+- complementary | "Birbirini tamamlayan" demektir; bunlar ise çelişiyor. | It means "completing each other", but these disagree.
+- complimentary | "Övücü" ya da "ücretsiz" demektir. | It means "praising" or "free of charge".
+e *Contradict* "çelişmek"tir. Kırmızı ile mavi aynı anda doğru olamaz.
+n To *contradict* is to say the opposite. The car cannot be both red and blue.
+? mcq cikarim | "Even the once controversial tower is now loved by the town." What do we learn?
+* People used to disagree about it.
+- People still disagree about it. | *Once* "bir zamanlar" demektir; artık seviliyor. | *Once* means "in the past"; now it is loved.
+- Everybody liked it from the start. | *Controversial* başta anlaşmazlık olduğunu söylüyor. | *Controversial* tells us that people disagreed at first.
+- The town wants to take it down. | *Now loved* bunun tersini gösteriyor. | *Now loved* points the other way.
+e *Once* + sıfat, geçmişte kalan bir durumu anlatır: *a once famous actor* artık ünlü değildir.
+n *Once* + adjective describes a state that has ended: *a once famous actor* is no longer famous.
+? fill sozcuk | The choice of the new flag caused a great deal of ____ (controversial).
+= controversy
+x controversially | *A great deal of*'tan sonra isim gerekir. | After *a great deal of* you need a noun.
+x controversial | Sıfat değil isim gerekir. | You need a noun, not an adjective.
+e *Cause controversy* "tartışma yaratmak" demektir; *controversy* çoğunlukla sayılamaz.
+n To *cause controversy* is to make people disagree in public; the noun is usually uncountable.
+
+## reluctant | C1 | adj | isteksiz, gönülsüz
+a Bir şeyi yapmak istemeyen ya da yaparken ayak sürüyen. | Not wanting to do something, or slow to do it because of that.
+y reluctant (adj) = isteksiz ; reluctantly (adv) = istemeye istemeye ; reluctance (n) = isteksizlik
+c reluctant to + fiil | reluctant to + verb | reluctant to admit = kabul etmeye yanaşmayan ; reluctant to change = değişmeye isteksiz ; seem reluctant to = …-e isteksiz görünmek
+c zarf ve isim | adverb and noun | reluctantly agree = istemeye istemeye kabul etmek ; a reluctance to = … konusunda isteksizlik
+w hesitant | *Reluctant* istemez. *Hesitant* emin değildir. | A *reluctant* person does not want to. A *hesitant* person is not sure.
+!! reluctant for leaving => reluctant to leave | *Reluctant* sonrasında *to* + fiil gelir. | *Reluctant* is followed by *to* + verb.
+s Many drivers are reluctant to give up their cars, even when buses are cheap. | Birçok sürücü, otobüsler ucuz olsa bile arabasından vazgeçmeye yanaşmıyor.
+? fill sozcuk | She ____ (reluctant) agreed to sell the house where she had grown up.
+= reluctantly
+x reluctant | *Agreed* fiilini niteleyen zarf gerekir. | You need an adverb to describe *agreed*.
+x reluctance | İsimdir; fiilin önünde zarf gerekir. | It is a noun; before the verb you need an adverb.
+e *Reluctantly agree* "istemeye istemeye kabul etmek" demektir. Tek zarf bütün tutumu anlatır.
+n To *reluctantly agree* is to say yes without wanting to. One adverb gives the whole attitude.
+? mcq cikarim | "The bank was reluctant to lend them the money." What do we know for certain?
+* It did not want to lend it.
+- It refused to lend it to them. | *Reluctant* isteksizliği söyler, sonucu değil; sonunda vermiş olabilir. | *Reluctant* tells us about its wish, not the result; it may have lent it in the end.
+- It had no money to lend them. | Para olmadığı değil, istemediği söyleniyor. | The sentence is about not wanting to, not about having no money.
+- It was happy to lend it to them. | Tam tersi söyleniyor. | The sentence says the opposite.
+e *Reluctant to do* ile *refuse to do* aynı şey değildir. Aradaki fark iyi bir çeldirici olur.
+n *Reluctant to do* is not the same as *refuse to do*. The difference makes a good wrong option.
+? hata kullanim | [Older workers] [are sometimes reluctant] [for learning] [new software].
+= 3 | to learn
+e *Reluctant, willing, ready, eager* + *to* + fiil.
+n *Reluctant, willing, ready, eager* + *to* + verb.
+
+## sceptical | C1 | adj | kuşkucu
+a Bir şeyin doğru olduğundan kuşku duyan ve kanıt isteyen. Amerikan yazımı *skeptical*'dır. | Doubting that something is true and wanting proof. The American spelling is *skeptical*.
+y sceptical (adj) = kuşkucu ; sceptic (n) = kuşkucu kişi ; scepticism (n) = kuşkuculuk
+c sceptical + edat | sceptical + preposition | sceptical about = … konusunda kuşkulu ; sceptical of = …-e kuşkuyla bakan ; remain sceptical = kuşkusunu korumak
+c isim | noun | treat with scepticism = kuşkuyla karşılamak ; a healthy scepticism = yerinde bir kuşkuculuk
+w cynical | *Sceptical* kanıt ister. *Cynical* insanların hep kendi çıkarını düşündüğüne inanır. | A *sceptical* person wants proof. A *cynical* one believes that people only think of themselves.
+!! sceptical from the results => sceptical about the results | *About* ya da *of* gelir. | Use *about* or *of*.
+s Doctors were sceptical about the new diet until three separate studies gave the same result. | Üç ayrı araştırma aynı sonucu verene kadar doktorlar yeni diyete kuşkuyla bakıyordu.
+? mcq tutum | "The results sound impressive. I would like to see them repeated before I change my mind." What is the writer's tone?
+* sceptical
+- enthusiastic | *Before I change my mind* henüz ikna olmadığını söylüyor. | *Before I change my mind* shows that the writer is not convinced yet.
+- indifferent | Sonuçların tekrarlanmasını isteyen biri ilgisiz değildir. | Someone who asks for a repeat is not uninterested.
+- hostile | Karşı çıkmıyor, kanıt istiyor. | The writer is not attacking, only asking for proof.
+e Kuşkucu yazar kapıyı kapatmaz: "tekrarlanırsa inanırım." *Hostile* ile *sceptical* farkı tutum sorularında önemlidir.
+n A sceptical writer keeps the door open: "show me again and I will believe it." The difference between *hostile* and *sceptical* matters in attitude questions.
+? mcq karisan | He never believes that anyone helps others out of kindness; he is deeply ____.
+* cynical
+- sceptical | Kanıt istemiyor; insanların iyi niyetine baştan inanmıyor. | He is not asking for proof; he has already decided that people are selfish.
+- naive | Tam tersi: her şeye kolayca inanan kişidir. | The opposite: a person who believes things too easily.
+- sensitive | "Duyarlı" demektir. | It means "easily hurt" or "aware of others' feelings".
+e *Cynical* insanların iyi niyetine inanmayan kişidir.
+n A *cynical* person does not believe in good intentions.
+? fill kullanim | Several experts remain sceptical ____ the date of the painting.
+= about / of
+x from | *Sceptical* ile *from* kullanılmaz. | *Sceptical* does not take *from*.
+x to | *Opposed to* ile karışır. | This mixes it up with *opposed to*.
+e *Sceptical about* ya da *sceptical of*. *Doubtful about* da aynı kalıptadır.
+n *Sceptical about* or *sceptical of*. *Doubtful about* follows the same pattern.

@@ -1,4 +1,4 @@
-@ yokdil1 | YOKDIL | YÖKDİL Sosyal Denemesi 1 | 10800 | 1.25
+@ yokdil1 | YOKDIL | YÖKDİL Sosyal Denemesi 1 | 10800 | 1.25 | alan=sosyal | bicim=YÖKDİL 2026/2 | eski=1
 #B Kelime bilgisi | Vocabulary | Cümlede boş bırakılan yere uygun düşen sözcüğü ya da ifadeyi bulun.
 Q The rapid ---- of rural populations to cities in the nineteenth century placed enormous pressure on housing and sanitation.
 - reluctance
@@ -6,42 +6,57 @@ Q The rapid ---- of rural populations to cities in the nineteenth century placed
 - obedience
 - deficiency
 - conservation
-E Kırsal nüfusun kentlere hızla gitmesi anlatılıyor: migration = göç.
+E İnsanlar kırsaldan kentlere akın edince konut ve altyapı yetmemiş: migration = göç.
+N People moved from the countryside to the cities, which put pressure on housing: "migration".
+X D | "Deficiency" eksiklik demektir; eksiklik bir yerden bir yere gitmez. | "Deficiency" means a lack of something, and a lack cannot move "to cities".
 Q Historians must be careful when using memoirs as evidence, since their authors may ---- distort events in order to present themselves in a better light.
 - mutually
 - barely
 - respectively
 * deliberately
 - formerly
-E "Kendilerini iyi göstermek için" amacı, bunun kasten yapıldığını gösterir: deliberately = bilerek, kasten.
+E Amaçları kendilerini iyi göstermek; demek ki olayları bilerek çarpıtabiliyorlar: deliberately = kasten.
+N They distort events "in order to" look better, so they do it on purpose: "deliberately".
+X B | "Barely distort" neredeyse hiç çarpıtmamak demektir; o zaman dikkatli olmaya gerek kalmazdı. | "Barely distort" means hardly at all, and then historians would have no reason to be careful.
 Q The new law was intended to ---- discrimination in the workplace, but critics argue that it has had little practical effect.
 * eliminate
 - encourage
 - imitate
 - inherit
 - postpone
-E Bir yasa ayrımcılığı ortadan kaldırmayı amaçlar: eliminate = yok etmek.
+E Yasanın amacı iş yerindeki ayrımcılığı bitirmek: eliminate = ortadan kaldırmak.
+N A law against unfair treatment aims to remove it: "eliminate" means to get rid of something completely.
+X B | Eleştirenler etkisinin az olmasından yakınıyor; demek ki amaç ayrımcılığı artırmak değildi. | Critics complain that the law had little effect, so its aim cannot have been to encourage discrimination.
+X E | "Postpone" ertelemek demektir; ayrımcılık ileri bir güne ertelenecek bir iş değil. | "Postpone" means to move to a later date, which makes no sense for discrimination.
 Q Trust is regarded as a ---- element of economic life, because few transactions would take place without it.
 - temporary
 - doubtful
 * fundamental
 - harmful
 - superficial
-E "Onsuz çok az işlem yapılırdı" gerekçesi, güvenin temel öğe olduğunu söyler: fundamental = temel.
+E Güven olmadan alışveriş neredeyse olmuyorsa güven ekonominin temel ögesidir: fundamental = temel.
+N Few transactions would happen without trust, so it is a basic part of the economy: "fundamental".
+X E | Yüzeysel (superficial) bir öge eksik olsa da işlemler sürerdi. | Transactions would continue without a "superficial" element.
 Q The committee decided to ---- the proposal after several members pointed out that the costs had been seriously underestimated.
 - take after
 - set off
 - look after
 - make out
 * turn down
-E Maliyetin az hesaplandığı anlaşılınca öneri reddedilir: turn down = reddetmek.
+E Maliyet olduğundan düşük hesaplanmış; kurul bu yüzden öneriyi reddetmiş: turn down = reddetmek.
+N The costs had been underestimated, so the committee rejected the proposal: "turn down" means to refuse.
+D ds_b1_phrasal_verbs
+X D | "Make out" güçlükle seçmek, anlamak demektir; kurulun vereceği bir karar değil. | "Make out" means to see or understand with difficulty, which is not something a committee decides to do.
 Q Although the two societies had no contact with each other, they developed ---- similar methods of irrigation.
 - hardly
 * remarkably
 - carelessly
 - reluctantly
 - hastily
-E "Teması olmadığı halde" ifadesi, benzerliğin şaşırtıcı olduğunu gösterir: remarkably = dikkat çekici derecede.
+E Hiç teması olmayan iki toplumun sulama yöntemleri benziyorsa bu şaşırtıcıdır: remarkably similar.
+N Two societies with no contact developed similar methods, which is surprising: "remarkably similar".
+D gr_x6_collocations
+X A | "Hardly similar" pek benzemediklerini söylerdi; bunda da şaşılacak bir şey olmazdı. | "Hardly similar" would mean that they were different, and that would not be surprising at all.
 #B Dil bilgisi | Grammar | Cümlede boş bırakılan yerlere uygun düşen sözcüğü ya da ifadeyi bulun.
 Q By the time the Ottoman Empire carried out its first modern census in 1831, several European states ---- their populations for decades.
 - have counted
@@ -49,70 +64,102 @@ Q By the time the Ottoman Empire carried out its first modern census in 1831, se
 * had been counting
 - will have counted
 - count
-E "By the time + past simple" ile öncesinde sürmekte olan iş past perfect continuous ister.
+E "By the time + past simple" geçmişte bir an verir. O ana dek on yıllardır süren sayımlar için past perfect continuous gerekir.
+N "By the time" + past simple gives a moment in the past. Counting that had gone on for decades before it takes the past perfect continuous.
+D gr_x2_perfect_tenses
+X A | Present perfect bugüne bağlanır; buradaki an ise 1831. | The present perfect connects the past with now, but the moment here is 1831.
 Q The manuscript is believed ---- in the fourteenth century by a monk who never signed his work.
 - to write
 * to have been written
 - being written
 - having written
 - to have written
-E Geçmişte yapılmış ve edilgen: is believed to have been written.
+E Elyazması yazmaz, yazılır; yazılması da bugünkü inanıştan önce: is believed to have been written.
+N A manuscript is written by someone, so the passive is needed, and the writing came before the belief: "to have been written".
+D gr_x6_passive_reporting
+X E | "To have written" etken: elyazmasının kendisi yazmış olurdu; oysa "by a monk" var. | "To have written" is active, but "by a monk" shows that the manuscript was written by someone.
 Q The ancient traders ---- have used the stars to find their way, as there are no landmarks in that part of the desert, but there is no direct proof of this.
 - can't
 - needn't
 - shouldn't
 - ought to
 * may
-E "Doğrudan kanıt yok" dendiği için yalnızca olasılık: may have used = kullanmış olabilir.
+E "Doğrudan kanıt yok" denince kesin konuşulamaz: may have + V3 = yapmış olabilir.
+N There is "no direct proof", so we can only speak of a possibility: "may have" + past participle.
+D gr_x6_past_modals
+X A | "Can't have used" bunun olanaksız olduğunu söylerdi; oysa çölde başka işaret bulunmaması yıldızları kullandıklarını düşündürüyor. | "Can't have used" would mean that it was impossible, but the lack of landmarks is a reason to think that they did.
+X D | "Ought to have used", kullanmaları gerekirdi ama kullanmadılar anlamına gelir. | "Ought to have used" would mean that they should have done so but did not.
 Q If the city's walls had been repaired in time, the invaders ---- it so easily.
 - did not capture
 - had not captured
 - will not capture
 * would not have captured
 - do not capture
-E Type 3 koşul: If + past perfect, would (not) have V3.
+E Geçmişte gerçekleşmemiş bir koşul: if + had been repaired, sonuçta would not have captured.
+N This is an unreal condition in the past: "if" + past perfect, "would not have" + past participle in the result.
+D gr_x2_conditionals
+X C | "Will not capture" geleceği anlatır; "had been repaired" ile kurulmaz. | "Will not capture" is about the future and does not go with "had been repaired".
 Q The study examines the effects of unemployment ---- the mental health of young adults ---- a period of ten years.
 * on / over
 - in / at
 - with / by
 - for / since
 - to / until
-E "effect on" kalıptır; "over a period of ten years" = on yıllık bir süre boyunca.
+E Kalıp: the effects of … on …; "over a period of ten years" = on yıl boyunca.
+N The pattern is "the effect of something on something", and "over a period of ten years" means during those years.
+D ds_b2_prepositions_verbs
+X D | "Effect" sözcüğünden sonra "for" gelmez; "since" de süre değil, başlangıç noktası ister: since 2010. | "Effect" is not followed by "for", and "since" needs a starting point, such as "since 2010".
 Q The region, ---- economy depends largely on tourism, was badly affected by the travel restrictions.
 - which
 - where
 - that
 * whose
 - whom
-E "Bölgenin ekonomisi" ilişkisi iyelik ister: whose economy.
+E Bölgenin ekonomisi: iyelik bildiren "whose".
+N The economy belongs to the region, so the possessive "whose" is needed.
+D gr_x2_relative_clauses
+X A | "Which" iyelik taşımaz; "which economy" ancak "hangi ekonomi" anlamına gelir. | "Which" does not show possession; "which economy" would be a question.
 Q ---- the treaty was signed more than a century ago, its effects on the region are still debated today.
 - So that
 - Unless
 * Although
 - In case
 - As if
-E Yüz yıldan eski olması ile hâlâ tartışılması arasında karşıtlık var: although.
+E Antlaşma yüz yıldan eski ama etkileri bugün de tartışılıyor: karşıtlık, although.
+N The treaty is old, yet its effects are still debated: this contrast needs "although".
+D gr_x6_contrast_purpose
+X A | "So that" amaç bildirir; antlaşma, etkileri bugün tartışılsın diye imzalanmadı. | "So that" expresses purpose, but the treaty was not signed in order to be debated today.
 Q ---- rising literacy rates, newspapers reached a far wider public in the second half of the nineteenth century.
 - In spite of
 * Thanks to
 - Instead of
 - Except for
 - Regardless of
-E Okuryazarlığın artması olumlu bir neden: thanks to = sayesinde.
+E Okuma yazma oranı artınca gazete daha çok kişiye ulaşmış. Olumlu bir neden: thanks to = sayesinde.
+N More people could read, so newspapers reached more of them: "thanks to" gives the reason for a good result.
+D gr_x5_linking_devices
+X A | "In spite of" bir engel bildirir; oysa okuryazarlık gazetenin yayılmasına yardım eder. | "In spite of" introduces an obstacle, but literacy helps newspapers.
 Q ---- of the participants had taken part in a similar survey before, so the researchers had to explain the procedure in detail.
 - Most
 - Every
 - Much
 - Another
 * Few
-E Ayrıntılı açıklama gerektiyse katılımcıların çok azı deneyimliydi: few of the participants.
+E Araştırmacılar yöntemi ayrıntılı anlatmak zorunda kaldıysa katılımcıların pek azı deneyimliydi: few of the participants.
+N The researchers had to explain everything, so hardly anyone had experience: "few" means not many.
+D gr_x5_quantifiers
+X A | Çoğu deneyimli olsaydı ayrıntılı açıklamaya gerek kalmazdı. | If most of them had had experience, a detailed explanation would not have been necessary.
+X B | "Every" doğrudan "of" almaz: every one of the participants. | "Every" cannot be followed by "of": we say "every one of".
 Q ---- from their original context, such objects tell us very little about the people who made them.
 - Removing
 * Removed
 - To remove
 - Having removed
 - Remove
-E Nesneler bağlamından koparılmış (edilgen): Removed from ... = koparıldığında.
+E Nesneleri birileri yerinden koparmış: edilgen kısaltma "Removed from …" = koparıldığında.
+N Someone removed the objects, so the reduced clause is passive: "removed from their original context".
+D gr_x5_participle_clauses
+X D | "Having removed" etken: nesneler bir şeyi çıkarmış olurdu. | "Having removed" is active, as if the objects had removed something.
 Q Only after the archives were opened ---- how many letters had been destroyed.
 - scholars learned
 - scholars have learned
@@ -120,27 +167,40 @@ Q Only after the archives were opened ---- how many letters had been destroyed.
 * did scholars learn
 - do scholars learn
 E Cümle "Only after" ile başlayınca ana cümle devrik olur: did scholars learn.
+N When a sentence begins with "only after", the main clause is inverted: "did scholars learn".
+D gr_x2_inversion
+X A | Söz dizimi düz; "Only after" başa geldiğinde devrik olmalı. | This is the normal word order, but "only after" at the beginning requires inversion.
+X E | Arşivler geçmişte açıldı; "do" zamanla uyuşmuyor. | The archives were opened in the past, so "do" is the wrong tense.
 Q What surprised the economists most was ---- consumers continued to save money even when prices were falling.
 - which
 - what
 * that
 - whose
 - whom
-E "What surprised ... was that ..." kalıbı: şaşırtan şey ... olmasıydı.
+E "What surprised … was that …" kalıbı: ekonomistleri en çok şaşırtan, tüketicilerin para biriktirmeyi sürdürmesiydi.
+N In "what surprised them was that …", "that" introduces a complete fact: consumers continued to save money.
+D gr_x5_cleft_sentences
+X B | "What" cümlecikte eksik bir öge ister; "consumers continued to save money" ise eksiksiz. | "What" needs a missing part in the clause, but "consumers continued to save money" is complete.
 Q Many parents object to ---- children at such an early age, arguing that it ---- them under unnecessary stress.
 * testing / puts
 - test / puts
 - be tested / putting
 - have tested / put
 - testing / putting
-E "object to" sonrasında fiil -ing alır; genel yargı için geniş zaman: it puts.
+E "Object to" içindeki "to" edattır, ardından -ing gelir. İkinci boşlukta yargı genel ve özne tekil: it puts.
+N The "to" in "object to" is a preposition, so the -ing form follows; "it puts" is a general statement.
+D gr_x2_gerund_infinitive
+X B | "Object to test" mastar gibi duruyor ama buradaki "to" bir edat. | "Object to test" looks like an infinitive, but this "to" is a preposition.
 Q Since the 1990s, the number of people who ---- alone ---- steadily in most European countries.
 - lived / rose
 - are living / rises
 - live / have risen
 - have lived / had risen
 * live / has risen
-E "The number of ..." tekildir ve "since" ile present perfect kullanılır: has risen.
+E "The number of people" tekil bir özne, "since the 1990s" de present perfect ister: has risen. Yalnız yaşayanlar genel bir durum: live.
+N "The number" is singular and "since" takes the present perfect: "has risen". "Live alone" describes a general situation.
+D gr_x6_presentperfect_vs_past
+X C | "Have risen" çoğul; oysa özne "people" değil, "the number". | "Have risen" is plural, but the subject is "the number", not "people".
 #P c1
 The Silk Road was never a single road, (21) ---- a network of routes linking China with the Mediterranean. The name itself is fairly recent; it (22) ---- by the German geographer Ferdinand von Richthofen in the 1870s. Silk was certainly traded along these routes, but so were paper, spices, glass and horses. More important (23) ---- the goods, however, were the ideas that travelled with the merchants. Buddhism spread from India to China in this way, and the art of making paper gradually (24) ---- its way from China to the Islamic world and later to Europe. Few traders covered the entire distance; most goods (25) ---- hands many times before reaching their final destination.
 #B Cloze test | Cloze test | Parçada numaralanmış yere uygun düşen sözcüğü ya da ifadeyi bulun.
@@ -151,7 +211,9 @@ P c1
 - for
 * but
 - either
-E "never a single road, but a network" = tek bir yol değil, bir ağ.
+E "Never …, but …" = hiçbir zaman … değil, …: tek bir yol değil, bir yol ağı.
+N "Never a single road, but a network" means "not one road; a network instead".
+X A | "Nor" olsaydı ağ olduğu da reddedilirdi; oysa ardından "these routes" geliyor. | "Nor" would deny the network too, but the text goes on to talk about "these routes".
 Q (22) numaralı boşluk
 P c1
 * was popularised
@@ -159,7 +221,10 @@ P c1
 - has popularised
 - was popularising
 - to popularise
-E Ad, coğrafyacı tarafından yaygınlaştırıldı: geçmiş zaman edilgen; "by" ipucu.
+E Adı yaygınlaştıran coğrafyacı "by" ile verilmiş: edilgen. "In the 1870s" da geçmiş zaman ister.
+N "By the German geographer" shows who did it, so the verb is passive; "in the 1870s" calls for the past simple.
+D gr_x2_passive
+X C | "Has popularised" etken; "in the 1870s" ile present perfect de kullanılmaz. | "Has popularised" is active, and the present perfect does not go with "in the 1870s".
 Q (23) numaralı boşluk
 P c1
 - as
@@ -167,7 +232,10 @@ P c1
 * than
 - of
 - from
-E "More important than the goods" = mallardan daha önemlisi.
+E Karşılaştırma yapılıyor: more important than the goods = mallardan daha önemlisi.
+N This is a comparison: "more important than the goods".
+D gr_x2_comparatives
+X A | "As" için "as important as" gerekirdi. | "As" would need "as important as".
 Q (24) numaralı boşluk
 P c1
 - did
@@ -175,7 +243,10 @@ P c1
 - held
 - kept
 * made
-E "make its way" = yavaş yavaş ulaşmak, yol almak.
+E Kalıp: make its way = yavaş yavaş ulaşmak, yol almak.
+N The fixed expression is "make its way", which means to move slowly towards a place.
+D gr_x6_collocations
+X B | "Give way" yol vermek, çökmek demektir; "gave its way" denmez. | "Give way" means to yield or collapse, and we do not say "give its way".
 Q (25) numaralı boşluk
 P c1
 - shook
@@ -183,7 +254,10 @@ P c1
 - raised
 - washed
 - clapped
-E "change hands" = el değiştirmek.
+E Kalıp: change hands = el değiştirmek. Mallar varana dek birçok tüccardan geçiyordu.
+N "Change hands" means to pass from one owner to another, which fits goods sold many times on the way.
+D gr_x6_collocations
+X A | "Shake hands" tokalaşmak demektir; bunu mallar değil, insanlar yapar. | "Shake hands" is something that people do, not goods.
 #P c2
 The idea of the teenager is surprisingly modern. (26) ---- most of history, young people moved directly from childhood to work and marriage. It was only in the twentieth century, when more and more of them (27) ---- to stay at school, that a separate stage of life was recognised. The word "teenager" itself became common in the United States in the 1940s. Businesses were quick to (28) ---- the opportunity: young people now had pocket money, and magazines, records and clothes were soon being produced especially for them. (29) ---- some historians point out that young people had always had customs of their own, few deny that the post-war years created something new. (30) ----, the teenager is as much a product of economics as of biology.
 Q (26) numaralı boşluk
@@ -193,7 +267,9 @@ P c2
 * For
 - Until
 - At
-E Süre bildiriyor: "for most of history" = tarihin büyük bölümünde.
+E Süre bildiren "for": for most of history = tarihin büyük bölümü boyunca.
+N "For" shows how long something lasted: "for most of history".
+X A | "Since" bir başlangıç noktası ister: since 1900. | "Since" needs a starting point, such as "since 1900".
 Q (27) numaralı boşluk
 P c2
 - required
@@ -201,7 +277,10 @@ P c2
 - have required
 - were requiring
 - will be required
-E Gençler zorunlu tutuldu: edilgen ve geçmiş zaman.
+E Gençler okulda kalmaya zorunlu tutuldu; zorunlu kılan başkası olduğu için edilgen, geçmiş zaman.
+N Somebody else made this rule for them, so the passive is needed: they "were required" to stay at school.
+D gr_x2_passive
+X A | "Required" etken olurdu ve kimi zorunlu tuttuklarını söyleyen nesne eksik kalırdı. | "Required" would be active, and its object would be missing.
 Q (28) numaralı boşluk
 P c2
 - avoid
@@ -209,7 +288,11 @@ P c2
 - deny
 - delay
 * seize
-E "seize the opportunity" = fırsatı değerlendirmek.
+E Kalıp: seize the opportunity = fırsatı değerlendirmek. Ardından gençler için üretilen dergiler, plaklar ve giysiler sayılıyor.
+N "Seize the opportunity" means to use a chance quickly; the products listed next show how businesses did so.
+K magazines, records and clothes were soon being produced especially for them
+D gr_x6_collocations
+X D | Geciktirmek (delay), "were quick to" ile çelişir. | "Delay" contradicts "were quick to".
 Q (29) numaralı boşluk
 P c2
 - Because
@@ -217,7 +300,10 @@ P c2
 - Once
 * Although
 - As though
-E "Kimi tarihçiler ... dese de çok az kişi inkâr eder": karşıtlık, although.
+E Kimi tarihçilerin itirazı, neredeyse herkesin kabul ettiği görüşün karşısına konuyor: although.
+N The objection of some historians is set against what almost everyone accepts, so "although" is needed.
+D gr_x6_contrast_purpose
+X A | "Because" neden bildirir; eski gelenekler, yeni bir şeyin doğduğunu açıklamaz. | "Because" gives a reason, but old customs do not explain why something new was created.
 Q (30) numaralı boşluk
 P c2
 * In other words
@@ -225,7 +311,11 @@ P c2
 - Otherwise
 - On the contrary
 - Meanwhile
-E Son cümle, anlatılanı başka sözlerle özetliyor: in other words = başka bir deyişle.
+E Son cümle anlatılanı başka sözlerle özetliyor: in other words = başka bir deyişle.
+N The last sentence sums up the paragraph in new words: "in other words".
+D gr_x6_discourse_markers
+X B | Bu cümle bir örnek değil, paragrafın vardığı sonuç. | This is not an example; it is the conclusion of the paragraph.
+X D | Önceki cümleyle çelişmiyor, onu destekliyor. | It does not contradict the sentence before it; it supports it.
 #B Cümle tamamlama | Sentence completion | Verilen cümleyi uygun şekilde tamamlayan ifadeyi bulun.
 Q Although the reform was welcomed by teachers, ----.
 - they had been demanding such a change for many years
@@ -233,77 +323,110 @@ Q Although the reform was welcomed by teachers, ----.
 * it was never fully put into practice because of a lack of funding
 - students were also satisfied with the results
 - teachers had taken part in preparing it
-E "Although" karşıtlık ister: olumlu karşılandı ama uygulanamadı.
+E "Although" olumlu başlangıca karşı bir sorun bekletir: öğretmenler sevindi ama reform tam olarak uygulanamadı.
+N After "although … was welcomed" we expect a problem: the reform was never fully put into practice.
+D gr_x6_contrast_purpose
+X A | Yıllardır istiyor olmaları sevinmelerini açıklar; karşıtlık kurmaz. | The fact that they had been demanding it explains why they welcomed it; there is no contrast.
 Q ---- that the population of the town had declined long before the earthquake.
 * Excavations carried out in recent years have shown
 - The town was completely rebuilt after the disaster
 - Archaeologists have been working in the area since 1995
 - If the inhabitants had been warned in time
 - The reason why the town became so wealthy
-E "that" ile başlayan isim cümlesi, "göstermiştir" gibi bir fiilin nesnesi olabilir.
+E Boşluktan sonra "that" ile bir isim cümleciği geliyor; onu alacak bir özne ve yüklem gerek: excavations … have shown that.
+N A "that" clause follows the gap, so we need a subject and a verb that can take it: "excavations … have shown that".
+D gr_x5_noun_clauses
+X C | Kendi başına tam bir cümle; ardından "that" cümleciği gelemez. | This is already a complete sentence, so a "that" clause cannot follow it.
+X E | "The reason why …" yalnız bir özne; yüklemi eksik kalır. | "The reason why …" is only a subject, and its verb would be missing.
 Q Unless governments provide affordable housing, ----.
 - rents have risen faster than wages
 - house prices fell sharply after the crisis
 - the construction sector would have created thousands of new jobs
 * many young people will continue to live with their parents
 - it was difficult for families to save money
-E Type 1 koşul: unless + geniş zaman, ana cümlede will.
+E Geleceğe ilişkin gerçek bir koşul: unless + geniş zaman, ana cümlede will.
+N This is a real condition about the future: "unless" + present simple, "will" in the main clause.
+D gr_x2_conditionals
+X C | "Would have created" gerçekleşmemiş geçmişi anlatır; "provide" ile uyuşmaz. | "Would have created" is about an unreal past and does not match "provide".
 Q So complex is the language of legal documents ----.
 - because the lawyers who write them use such language every day
 - than ordinary texts are
 - as they are written by experts
 - which makes them difficult to translate
 * that most people need professional help to understand them
-E "So + sıfat + be ... that" kalıbı sonuç bildirir: o kadar karmaşık ki.
+E "So + sıfat" başa gelince sonuç "that" ile verilir: o kadar karmaşık ki çoğu kişinin bir uzmana danışması gerekiyor.
+N "So" + adjective at the beginning is followed by a result with "that": so complex that most people need help.
+D gr_x6_so_such_too_enough
+X B | "Than" karşılaştırma ister: more complex than. | "Than" needs a comparative: "more complex than".
 Q According to a number of studies, ----, though other researchers have failed to find any such advantage.
 - the number of languages spoken in the world is falling
 * children who grow up with two languages find it easier to switch between tasks
 - learning a language as an adult takes much longer
 - parents are unsure which language to speak at home
 - schools in many countries have begun to offer courses in two or three foreign languages
-E "any such advantage" önce bir üstünlükten söz edildiğini gösterir.
+E "Any such advantage" önceki bir üstünlüğe gönderme yapıyor: iki dilli çocuklar işler arasında daha kolay geçiyor.
+N "Any such advantage" refers back to an advantage: bilingual children switch between tasks more easily.
+D bc_gonderim
+X C | Daha uzun sürmesi bir üstünlük değil; "such advantage" boşta kalır. | Taking longer is not an advantage, so "any such advantage" would have nothing to refer to.
 Q The more people rely on social media for news, ----.
 - they no longer buy newspapers every day
 - it is faster than any other source
 * the harder it becomes for traditional newspapers to survive
 - the news is often shared without being checked
 - newspapers have lost many of their readers
-E "The more ..., the harder ..." kalıbı: ne kadar çok ... o kadar zor.
+E "The more …, the harder …" kalıbı: haber için sosyal medyaya ne kadar bel bağlanırsa gazetelerin işi o kadar zorlaşıyor.
+N Both halves of this pattern begin with "the" + comparative: "the more …, the harder …".
+D gr_x2_comparatives
+X E | Anlamı yakın ama kalıbın ikinci "the + karşılaştırma" bölümü yok. | The meaning is close, but the second "the" + comparative is missing.
 Q Had the explorers known how long the winter would last, ----.
 * they would have brought far more food with them
 - they returned home before spring
 - they will be better prepared for such conditions next time
 - the ship had been trapped in the ice
 - their supplies were running out
-E "Had + özne + V3" devrik type 3 koşuldur; ana cümle would have V3 ister.
+E "Had the explorers known" = if the explorers had known. Sonuç bölümü would have + V3 ister.
+N "Had the explorers known" means "if the explorers had known", so the result needs "would have" + past participle.
+D gr_x6_conditional_inversion
+X C | "Will" gelecekle ilgili; gerçekleşmemiş bir geçmişin sonucu olamaz. | "Will" is about the future and cannot be the result of an unreal past.
 Q ---- because they were afraid of losing their jobs.
 - Unemployment had been falling for several years
 - The factory was closed down in the same year
 - It is not easy to find work without a diploma
 * Most workers refused to take part in the survey
 - New machines were more efficient than people
-E "they" işçileri gösterir ve "korktukları için" gerekçesi ankete katılmamayı açıklar.
+E "They" çoğul bir isme, işçilere gönderme yapıyor. İşini yitirme korkusu ankete katılmamayı açıklıyor.
+N "They" refers to the workers, and the fear of losing their jobs explains why they refused to take part.
+D bc_gonderim
+X B | Bir fabrikanın kapanmasını işini yitirme korkusu açıklamaz; "they" de boşta kalır. | Fear of losing a job does not explain why a factory was closed, and "they" would refer to nobody.
 Q Just as a city's buildings reflect its wealth, ----.
 - but the poorer districts are seldom visited by tourists
 - as they were designed by foreign architects
 - unless they are protected by law
 - in order that it should attract more visitors
 * so its street names can reveal much about its past
-E "Just as ..., so ..." = nasıl ... ise, aynı biçimde ... de.
+E "Just as …, so …" = nasıl … ise öyle … de. İkinci bölüm "so" ile başlar.
+N "Just as …, so …" compares two similar things, and the second half begins with "so".
+X A | "But" karşıtlık kurar; "just as" ise benzerlik bekletir. | "But" shows contrast, while "just as" leads us to expect a similarity.
 Q The government announced that taxes would be raised, ----.
 - as soon as the budget will be approved
 * which led to protests in several cities
 - unless the economy has already recovered
 - so that prices had fallen
 - whereas people are paying more than before
-E "which" bütün cümleyi niteler: bu da ... protestolara yol açtı.
+E Virgülden sonraki "which" önceki cümlenin tamamına gönderme yapıyor: bu duyuru protestolara yol açtı.
+N After the comma, "which" refers to the whole announcement: it led to protests.
+D gr_x6_advanced_relatives
+X A | "As soon as" cümleciğinde "will" kullanılmaz. | "Will" is not used in a clause with "as soon as".
 Q ----, the letters give us a rare picture of daily life in a small Anatolian town.
 - Because they had been lost for a long time before the house was sold
 - Unless they are translated into English
 * Written by a shopkeeper to his son over thirty years
 - They were found in an old wooden chest
 - So that historians can read them easily
-E Kısaltılmış edilgen cümle: Written by ... = ... tarafından yazılan mektuplar.
+E Kısaltılmış edilgen cümlecik: mektuplar bir dükkâncı tarafından yazılmış.
+N This is a passive participle clause: the letters were written by a shopkeeper.
+D gr_x5_participle_clauses
+X D | Bu tam bir cümle; iki tam cümle yalnızca virgülle bağlanmaz. | This is a complete sentence, and two sentences cannot be joined with only a comma.
 #B Çeviri | Translation | Verilen cümlenin en yakın çevirisini bulun.
 Q Although democracy is often said to have been born in Athens, women, slaves and foreigners were excluded from political life there.
 - Demokrasi Atina'da doğduğu için kadınlar, köleler ve yabancılar orada siyasi hayata katılabiliyordu.
@@ -311,84 +434,129 @@ Q Although democracy is often said to have been born in Athens, women, slaves an
 * Demokrasinin Atina'da doğduğu sık sık söylense de orada kadınlar, köleler ve yabancılar siyasi hayatın dışında tutuluyordu.
 - Atina'da kadınlar, köleler ve yabancılar siyasi hayatın dışında tutulsa da demokrasinin orada doğduğu bugün de sık sık söylenmektedir.
 - Demokrasinin doğduğu söylenen Atina'da kadınlar, köleler ve yabancılar zamanla siyasi hayata katıldı.
-E "is often said to have been born" = doğduğu sık sık söylenir; "were excluded" = dışında tutuluyordu.
+E "Is often said to have been born" = doğduğu sık sık söylenir; "were excluded from" = dışında tutuluyordu.
+N "Is often said to have been born" is "doğduğu sık sık söylenir", and "were excluded from" is "dışında tutuluyordu".
+D gr_x6_passive_reporting
+X B | Özgün cümle Atina'nın demokrasinin doğduğu yer sayılamayacağını söylemiyor. | The original does not say that Athens cannot be called the birthplace of democracy.
+X D | "Although" öteki cümleciğe geçmiş; asıl söylenen değişiyor. | "Although" has moved to the other clause, so the main idea has changed.
 Q The report suggests that the gap between rich and poor regions has widened over the last two decades, largely because of differences in access to education.
 * Rapor, zengin ve yoksul bölgeler arasındaki uçurumun son yirmi yılda, büyük ölçüde eğitime erişimdeki farklar yüzünden büyüdüğünü öne sürüyor.
 - Rapora göre zengin ve yoksul bölgeler arasındaki uçurum, eğitime erişim kolaylaştığı için son yirmi yılda kapanmaya başladı.
 - Rapor, eğitime erişimdeki farkların zengin ve yoksul bölgeler arasındaki uçurumu önümüzdeki yirmi yılda daha da büyüteceğini ve önlem gerektiğini öne sürüyor.
 - Zengin ve yoksul bölgeler arasında son yirmi yılda büyüyen uçurum, rapora göre eğitime erişimde farklara yol açtı.
 - Rapor, son yirmi yılda eğitime erişimin yalnızca zengin bölgelerde kolaylaştığını gösteriyor.
-E "has widened" = büyüdü; "largely because of" = büyük ölçüde ... yüzünden.
+E "Has widened" = büyüdü; "over the last two decades" = son yirmi yılda; "largely because of" = büyük ölçüde … yüzünden.
+N "Has widened" is "büyüdü", and "largely because of" is "büyük ölçüde … yüzünden".
+X C | Son yirmi yılı değil, gelecek yirmi yılı anlatıyor. | This is about the next twenty years, not the last twenty.
+X D | Neden ile sonuç yer değiştirmiş: uçurumu büyüten, erişimdeki farklar. | Cause and effect have changed places: it is unequal access that widens the gap.
 Q What distinguishes this historian from her colleagues is her ability to make complicated events understandable to ordinary readers.
 - Bu tarihçi, meslektaşlarından farklı olarak yalnızca sıradan okurlar için yazmayı tercih ediyor.
 - Meslektaşları gibi bu tarihçi de karmaşık olayları sıradan okurlar için anlaşılır kılabiliyor.
 - Bu tarihçinin meslektaşlarından ayrıldığı nokta, sıradan okurların anlamadığı karmaşık olayları incelemesidir.
 * Bu tarihçiyi meslektaşlarından ayıran şey, karmaşık olayları sıradan okurlar için anlaşılır kılma becerisidir.
 - Karmaşık olayları anlaşılır kılan tarihçiler, sıradan okurlar arasında meslektaşlarından daha çok tanınır.
-E "What distinguishes X from Y is ..." = X'i Y'den ayıran şey ...'dir.
+E "What distinguishes X from Y is …" = X'i Y'den ayıran şey …; "ability to make … understandable" = anlaşılır kılma becerisi.
+N "What distinguishes X from Y is …" is "X'i Y'den ayıran şey …", and "ability" is "beceri".
+D gr_x5_cleft_sentences
+X B | "Meslektaşları gibi" farkı değil, benzerliği anlatır. | "Meslektaşları gibi" (like her colleagues) expresses a similarity, not a difference.
+X C | Ayıran şey hangi olayları incelediği değil, onları anlaşılır kılması. | The difference is not the choice of events but the ability to make them understandable.
 Q Not until the printing press became widespread did ordinary people begin to own books.
 - Sıradan insanlar kitap sahibi olmaya başlayınca matbaa yaygınlaştı.
 - Matbaa yaygınlaşmadan önce de sıradan insanların kitapları vardı.
 - Matbaa yaygınlaştığı halde sıradan insanlar uzun süre kitap sahibi olamadı.
 - Sıradan insanların kitap sahibi olması, matbaanın yaygınlaşmasını hızlandırdı.
 * Sıradan insanlar ancak matbaa yaygınlaştıktan sonra kitap sahibi olmaya başladı.
-E "Not until X did Y" = ancak X olduktan sonra Y.
+E "Not until X did Y" = Y ancak X'ten sonra oldu: önce matbaa yaygınlaştı, sonra insanlar kitap sahibi oldu.
+N "Not until X did Y" means that Y happened only after X: first printing spread, then ordinary people owned books.
+D gr_x2_inversion
+X A | Sıra ters çevrilmiş: önce kitap, sonra matbaa. | The order is reversed: books first, then printing.
+X C | Özgün cümle, matbaa yaygınlaştıktan sonra uzun bir bekleyişten söz etmiyor. | The original says nothing about a long delay after printing became widespread.
 Q Prices would not have risen so quickly if the central bank had acted earlier.
 - Merkez bankası daha erken harekete geçerse fiyatlar bu kadar hızlı yükselmez.
 * Merkez bankası daha erken harekete geçseydi fiyatlar bu kadar hızlı yükselmezdi.
 - Merkez bankası erken harekete geçtiği için fiyatlar o kadar hızlı yükselmedi.
 - Fiyatlar bu kadar hızlı yükselmeseydi merkez bankası daha erken harekete geçmezdi.
 - Merkez bankası erken harekete geçti ama fiyatların yükselmesini engelleyemedi.
-E Type 3 koşul, gerçekleşmemiş geçmiş: "geçseydi ... yükselmezdi".
+E Gerçekleşmemiş geçmiş: if … had acted = harekete geçseydi; would not have risen = yükselmezdi.
+N This is an unreal past condition: "if … had acted" is "harekete geçseydi", and "would not have risen" is "yükselmezdi".
+D gr_x2_conditionals
+X A | "Geçerse … yükselmez" gerçekleşebilecek bir koşul; özgün cümle ise geçmişi anlatıyor. | "Geçerse … yükselmez" is a real condition, but the original is about the past.
+X D | Koşul ile sonuç yer değiştirmiş. | The condition and the result have changed places.
 Q The more closely linguists study small languages, the more they realise how much is lost when one of them disappears.
 - Dilbilimciler, küçük dilleri yakından inceledikleri için bunların yok olmasını engelleyebiliyor.
 - Küçük diller yok oldukça dilbilimciler onları daha yakından incelemek gerektiğini anlıyor.
 * Dilbilimciler küçük dilleri ne kadar yakından incelerse, bunlardan biri yok olduğunda ne çok şeyin yitirildiğini o kadar iyi anlıyorlar.
 - Küçük dilleri yakından inceleyen dilbilimciler, bunlardan biri yok olduğunda sanıldığı kadar çok şeyin yitirilmediğini her geçen gün daha iyi anlıyorlar.
 - Dilbilimcilere göre küçük diller ne kadar çok konuşulursa yok olma tehlikesi o kadar azalır.
-E "The more closely ..., the more ..." = ne kadar yakından ... o kadar.
+E "The more closely …, the more …" = ne kadar yakından …, o kadar …; "how much is lost" = ne çok şeyin yitirildiği.
+N "The more closely …, the more …" is "ne kadar yakından …, o kadar …", and "how much is lost" is "ne çok şeyin yitirildiği".
+D gr_x2_comparatives
+X D | "Yitirilmediğini" anlamı tersine çeviriyor. | "Yitirilmediğini" (is not lost) turns the meaning around.
 Q Köyden kente göç, yalnızca şehirlerin büyüklüğünü değil, aile yapısını da değiştirmiştir.
 * Migration from villages to cities has changed not only the size of cities but also the structure of the family.
 - As cities have grown, migration from villages has changed the structure of the family.
 - Migration from villages to cities changed the structure of the family rather than the size of cities.
 - The size of cities and the structure of the family both cause migration from villages to cities.
 - Migration from villages to cities would not have changed the structure of the family if cities had not grown so much.
-E "yalnızca ... değil, ... de" = not only ... but also; "değiştirmiştir" = has changed.
+E "Yalnızca … değil, … de" = not only … but also; "değiştirmiştir" = has changed.
+N "Yalnızca … değil, … de" is "not only … but also", and "değiştirmiştir" is "has changed".
+X C | "Rather than" kentlerin büyüklüğünün değişmediğini söyler; oysa ikisi de değişmiş. | "Rather than" says that the size of cities did not change, but the Turkish sentence says that both changed.
+X D | Neden ile sonuç yer değiştirmiş. | Cause and effect have changed places.
 Q Arkeologlar, kazının ilk haftasında bulunan yazıtın hangi dilde yazıldığını hâlâ belirleyemedi.
 - In the first week of the excavation, archaeologists found out in which language the inscription was written.
 - Archaeologists still do not know who wrote the inscription found in the first week of the excavation.
 - Although archaeologists found the inscription in the first week of the excavation, they have still not been able to say when exactly it was written.
 * Archaeologists have still not been able to determine in which language the inscription found in the first week of the excavation was written.
 - Archaeologists were unable to read the inscription until the first week of the excavation was over.
-E "hâlâ belirleyemedi" = have still not been able to determine; "hangi dilde yazıldığını" = in which language ... was written.
+E "Hâlâ belirleyemedi" = have still not been able to determine; "hangi dilde yazıldığını" = in which language … was written.
+N "Hâlâ belirleyemedi" is "have still not been able to determine", and "hangi dilde yazıldığını" is "in which language … was written".
+D gr_x5_noun_clauses
+X B | Bilinmeyen, yazıtı kimin yazdığı değil, hangi dilde yazıldığı. | What is unknown is the language, not the writer.
+X C | Bilinmeyen, yazıtın tarihi değil, dili. | What is unknown is the language, not the date.
 Q Müzeye bağışlanan mektuplar arasında, yazarın hiç yayımlanmamış üç şiiri de vardı.
 - The author donated three letters and some poems that had never been published to the museum.
 * Among the letters donated to the museum were three poems by the author that had never been published.
 - The museum has recently published three of the author's poems, which were found among the letters donated to it.
 - Three of the letters donated to the museum were about poems that the author never published.
 - The letters donated to the museum show that the author never published more than three poems.
-E Devrik yapı: "Among ... were three poems"; "hiç yayımlanmamış" = that had never been published.
+E "Arasında … da vardı" devrik yapıyla verilmiş: among the letters … were three poems. "Hiç yayımlanmamış" = that had never been published.
+N The sentence begins with the place, so the subject comes after the verb: "among the letters … were three poems".
+D gr_x2_inversion
+X C | "Has recently published" özgün cümleyle çelişiyor: şiirler hiç yayımlanmamış. | "Has recently published" contradicts the original: the poems had never been published.
+X E | Cümle bağışlanan üç şiirden söz ediyor, yazarın kaç şiir yayımladığından değil. | The Turkish sentence is about three poems that were donated, not about how many the author published.
 Q Araştırmaya katılanların yarısından fazlası, komşularının adını bilmediğini söyledi.
 - Fewer than half of the participants in the study knew the names of all their neighbours.
 - More than half of the participants said that their neighbours did not know their names.
 - Half of those who took part in the study did not want to give their neighbours' names.
 - According to the study, more than half of all people do not know who their neighbours are.
 * More than half of those who took part in the study said that they did not know their neighbours' names.
-E "yarısından fazlası" = more than half of; "bilmediğini söyledi" = said that they did not know.
+E "Yarısından fazlası" = more than half of; "bilmediğini söyledi" = said that they did not know.
+N "Yarısından fazlası" is "more than half of", and "bilmediğini söyledi" is "said that they did not know".
+D gr_x2_reported_speech
+X B | Adları bilmeyen komşular değil, katılımcılar. | It was the participants who did not know the names, not the neighbours.
+X D | Cümle herkesi değil, yalnızca araştırmaya katılanları anlatıyor. | The sentence is about the participants, not about all people.
 Q Kanun çıkarılmadan önce işçiler günde on altı saate kadar çalışmak zorunda kalıyordu.
 - After the law was passed, workers were allowed to work for up to sixteen hours a day.
 - The law was passed so that workers would not have to work for more than six hours a day.
 * Before the law was passed, workers had to work for up to sixteen hours a day.
 - Workers had been working for at least sixteen hours a day when the law was passed.
 - Before the law was passed, workers chose to work for as long as sixteen hours a day.
-E "-e kadar" = up to; "zorunda kalıyordu" = had to.
+E "-e kadar" = up to; "çalışmak zorunda kalıyordu" = had to work.
+N "On altı saate kadar" is "up to sixteen hours", and "zorunda kalıyordu" is "had to".
+D ext_modals
+X D | "At least" en az demektir; "-e kadar" ise üst sınırı verir. | "At least" gives the lowest number, but "-e kadar" gives the highest.
+X E | "Chose" istek bildirir; Türkçe cümlede zorunluluk var. | "Chose" means that they wanted to, but the Turkish sentence says that they had to.
 Q Bir toplumun geçmişini anlamak istiyorsak, yalnızca kralların değil, sıradan insanların yaşamını da incelemeliyiz.
 - In order to understand the past of ordinary people, we should first study the lives of the kings who ruled that society.
 - We cannot understand a society's past unless kings and ordinary people are compared.
 - If we wanted to understand a society's past, we would study ordinary people instead of kings.
 * If we want to understand a society's past, we should study the lives not only of kings but also of ordinary people.
 - A society that studies only the lives of its kings will never understand its own past.
-E "istiyorsak" = If we want; "yalnızca ... değil ... de" = not only of ... but also of.
+E "İstiyorsak" = if we want; "yalnızca kralların değil, sıradan insanların … da" = not only of kings but also of ordinary people.
+N "İstiyorsak" is "if we want", and "yalnızca … değil, … da" is "not only … but also".
+D gr_x2_conditionals
+X A | Önce kralların incelenmesi gerektiği söylenmiyor. | The Turkish sentence does not say that kings should come first.
+X C | "Instead of kings" kralları dışarıda bırakıyor; Türkçe cümle ikisini de istiyor. | "Instead of kings" leaves the kings out, but the Turkish sentence wants both.
 #B Paragraf tamamlama | Paragraph completion | Boş bırakılan yere, parçada anlam bütünlüğünü sağlamak için getirilebilecek cümleyi bulun.
 Q The first coffee houses in London opened in the middle of the seventeenth century. For the price of a cup of coffee, anyone could sit down, read the newspapers and join the conversation. ---- Merchants met in one, writers in another and scientists in a third. Lloyd's, which began as a coffee house for sailors and ship owners, later grew into a famous insurance market.
 - Coffee was first grown in the highlands of Ethiopia.
@@ -396,42 +564,57 @@ Q The first coffee houses in London opened in the middle of the seventeenth cent
 * Before long, particular houses became known for particular kinds of customers.
 - Tea did not become popular in Britain until much later.
 - Today, many people drink their coffee on the way to work.
-E Sonraki cümle, hangi kahvehanede kimin toplandığını örnekliyor.
+E Sonraki cümle hangi kahvehanede kimin buluştuğunu örnekliyor; boşluktaki cümle bu genellemeyi vermeli.
+N The next sentence gives examples of who met where, so the missing sentence must state this general idea.
+X A | Kahvenin nerede yetiştiği, Londra kahvehaneleri konusunu bölüyor. | Where coffee was first grown interrupts the topic of London coffee houses.
+X B | Doktorların görüşü, tüccarların ve yazarların buluşma yerlerine geçişi hazırlamıyor. | The opinion of doctors does not lead to the meeting places of merchants and writers.
 Q No flat map can show the round Earth without distortion. ---- The familiar Mercator projection, for example, keeps directions accurate, which made it ideal for sailors. The price is size: on such a map Greenland looks about as large as Africa, although Africa is in fact about fourteen times larger.
 * Every mapmaker must therefore decide what to keep and what to sacrifice.
 - The oldest known maps were drawn on clay.
 - Satellites now take thousands of pictures of the Earth every day, so paper maps are rarely printed.
 - Africa is the second largest continent after Asia.
 - Sailors used to find their way by looking at the stars.
-E "for example" öncesinde genel bir ilke gerekir: neyi koruyup neyi feda edeceğine karar vermek.
+E "For example" öncesinde genel bir ilke ister: haritacı neyi koruyup neden vazgeçeceğine karar verir. Mercator yönü korur, büyüklükten vazgeçer.
+N "For example" needs a general rule before it: mapmakers choose what to keep. Mercator keeps directions and gives up size.
+D gr_x6_discourse_markers
+X D | Afrika'nın büyüklüğü, Mercator haritasının örnek olacağı bir ilke değil. | The size of Africa is not a rule that the Mercator map could be an example of.
 Q Psychologists have found that testing yourself is a better way of learning than simply reading your notes again. ---- Rereading makes the material feel familiar, and we easily mistake this feeling for knowledge. A test, by contrast, shows us at once what we have forgotten.
 - Examinations cause a great deal of stress in young people.
 - Notes taken by hand are usually shorter than those typed on a computer.
 - Some people remember faces better than names.
 - Schools have used written tests since the nineteenth century.
 * Most students, however, choose the less effective method.
-E Sonraki cümle, yeniden okumanın neden yanılttığını açıklıyor: öğrenciler az etkili yolu seçiyor.
+E Sonraki cümle yeniden okumanın neden yanılttığını anlatıyor; önce öğrencilerin bu az etkili yolu seçtiği söylenmeli.
+N The next sentence explains why rereading misleads us, so we first need to hear that students choose this weaker method.
+X D | Okullardaki yazılı sınavların tarihi, kendi kendini sınama konusuyla ilgili değil. | The history of school tests is not about testing yourself as a way of learning.
 Q In the early nineteenth century, few European cities had parks that were open to everyone. The great gardens belonged to royal families or rich landowners. ---- Reformers argued that workers living in crowded streets needed fresh air as much as the wealthy did. By the end of the century, hardly any large city was without a public park.
 - Many of these gardens had been designed by famous architects.
 * As industrial cities grew, however, this began to seem unfair.
 - Flowers from distant countries were very expensive at that time.
 - Working hours were shorter in the countryside than in the city.
 - Some workers preferred to spend their free time at home.
-E "this" bahçelerin zenginlere ait olmasını gösterir; ardından reformcuların itirazı gelir.
+E "This" bahçelerin yalnız zenginlere açık olmasını gösteriyor; ardından reformcuların itirazı geliyor.
+N "This" refers to the gardens being only for the rich, and the next sentence gives the reformers' argument.
+D bc_gonderim
+X A | Bahçeleri kimin tasarladığı, reformcuların temiz hava isteğine bağlanmıyor. | The architects do not lead to the reformers' argument about fresh air.
 Q Money does not need to be made of gold, or even of metal. Shells, salt and blocks of tea have all been used as money at different times. ---- As long as everybody is confident that others will accept it tomorrow, a piece of paper can be worth as much as a cow.
 - Salt was also used for preserving meat and fish.
 - Gold is difficult to find and expensive to mine.
 - Paper was invented in China about two thousand years ago.
 * What matters is not the material itself but the trust that people place in it.
 - The first coins were produced in what is now western Türkiye.
-E Son cümle güven üzerine; önüne "önemli olan malzeme değil, güvendir" gelir.
+E Son cümle güven üzerine: "as long as everybody is confident". Boşluktaki cümle de önemli olanın malzeme değil, güven olduğunu söylemeli.
+N The last sentence is about confidence, so the missing sentence must say that trust matters more than the material.
+X B | Altının pahalılığı, bir kâğıt parçasının da para olabileceği düşüncesinden uzaklaştırıyor. | The cost of gold leads away from the idea that a piece of paper can be money.
 Q For a long time, historians worked almost entirely with written documents. ---- Farm workers, servants and migrants seldom left letters or diaries behind. When tape recorders became cheap in the second half of the twentieth century, researchers began to interview such people, and a new branch of history was born.
 - Many old documents have been damaged by water or fire.
 - Libraries keep such documents in cool, dark rooms so that the paper does not turn yellow.
 * This meant that the experiences of large groups of people went unrecorded.
 - Diaries were often written in a secret code.
 - Some of them also taught at universities.
-E Ardından kimlerin yazılı iz bırakmadığı sayılıyor: büyük grupların deneyimi kayda geçmemiş.
+E Sonraki cümle yazılı iz bırakmayanları sayıyor: tarım işçileri, hizmetçiler, göçmenler. Boşluktaki cümle, onların deneyiminin kayda geçmediğini söylemeli.
+N The next sentence lists people who left no letters or diaries, so the missing sentence must say that their experiences were not recorded.
+X A | Belgelerin zarar görmesi, hiç belge bırakmayanlarla ilgili değil. | Damage to documents has nothing to do with people who never left any.
 #B Anlatımı bozan cümle | Irrelevant sentence | Cümleler sırasıyla okunduğunda parçanın anlam bütünlüğünü bozan cümleyi bulun.
 Q (I) The British Museum, one of the first public museums in the world, opened in 1759. (II) Entrance was free, but visitors had to apply in writing for a ticket. (III) They were then led quickly through the rooms by a guide. (IV) London was also home to several large theatres at the time. (V) Only in the nineteenth century were ordinary people able to walk around as they pleased.
 - I
@@ -439,42 +622,54 @@ Q (I) The British Museum, one of the first public museums in the world, opened i
 - III
 * IV
 - V
-E Parça müzenin ziyaretçi kuralları üzerine; tiyatrolar konu dışı.
+E Parça müzeye girişin nasıl olduğunu anlatıyor; IV. cümle Londra tiyatrolarına geçiyor.
+N The paragraph describes how people visited the museum; sentence IV is about theatres.
+X C | III. cümledeki "They", II. cümledeki ziyaretçileri gösterir. | "They" in sentence III refers to the visitors in II.
 Q (I) In many societies, giving a gift is never entirely free. (II) The person who receives it is expected to give something back one day. (III) Wrapping paper became popular only in the twentieth century. (IV) The French scholar Marcel Mauss described this exchange in a famous essay in 1925. (V) For him, gifts were a way of creating and keeping relationships between groups.
 - I
 - II
 * III
 - IV
 - V
-E Konu armağanın karşılık beklentisi; ambalaj kâğıdı akışı bozar.
+E Konu armağanın karşılık beklentisi; III. cümle ambalaj kâğıdının tarihine geçiyor.
+N The topic is that a gift creates a duty to give something back; sentence III is about wrapping paper.
+X D | IV. cümledeki "this exchange", II. cümledeki karşılık vermeyi gösterir. | "This exchange" in sentence IV refers to the giving back described in II.
 Q (I) According to some historians, many people in Europe used to sleep in two parts. (II) A good mattress can last for up to ten years. (III) They went to bed soon after dark, woke around midnight and stayed up for an hour or so. (IV) During this time they prayed, talked or even visited their neighbours. (V) The habit slowly disappeared as artificial lighting made evenings longer.
 - I
 * II
 - III
 - IV
 - V
-E Eski uyku alışkanlığı anlatılıyor; yatağın ömrü konu dışı.
+E Parça iki bölümlü uykuyu anlatıyor; II. cümle yatağın ömründen söz ediyor.
+N The paragraph is about sleeping in two parts; sentence II is about how long a mattress lasts.
+X C | III. cümle iki bölümlü uykunun nasıl olduğunu açıklar. | Sentence III explains how people slept in two parts.
 Q (I) A census is an official count of a country's population. (II) The Romans held one roughly every five years in order to collect taxes and raise armies. (III) Modern states use the results to plan schools, hospitals and transport. (IV) In most countries a census now takes place every ten years. (V) The population of the world passed eight billion in 2022.
 - I
 - II
 - III
 - IV
 * V
-E Parça nüfus sayımının ne olduğu ve amacı üzerine; dünya nüfusu ayrı bir konu.
+E Parça nüfus sayımının ne olduğunu ve ne işe yaradığını anlatıyor; V. cümle dünya nüfusuna atlıyor.
+N The paragraph explains what a census is and why it is held; sentence V gives the population of the world.
+X B | Romalıların sayımı aynı konunun geçmişi; akışı bozmuyor. | The Roman census is the history of the same topic, so it fits.
 Q (I) Supermarkets are carefully designed to influence what we buy. (II) Fruit and vegetables are usually placed near the entrance to create a feeling of freshness. (III) The first self-service shop opened in the United States in 1916. (IV) Everyday products such as milk are often kept at the back, so that customers have to walk past everything else. (V) The most expensive brands are generally put on the shelves at eye level.
 - I
 - II
 * III
 - IV
 - V
-E Süpermarketin yerleşim düzeni anlatılıyor; ilk self servis dükkânın tarihi akışı bozar.
+E Parça süpermarketlerin yerleşim düzenini anlatıyor; III. cümle ilk self servis dükkânın tarihini veriyor.
+N The paragraph is about how supermarkets are arranged to influence us; sentence III gives the date of the first self-service shop.
+X D | Sütün arkada durması da müşteriyi yönlendiren düzenin parçası. | Keeping milk at the back is another way of influencing customers.
 Q (I) The number of languages spoken in the world is falling. (II) When parents stop using a language with their children, it can disappear within two or three generations. (III) Linguists are therefore recording the last speakers of many small languages. (IV) Learning a foreign language is easier if you practise a little every day. (V) Some communities have gone further and opened nurseries where only the local language is spoken.
 - I
 - II
 - III
 * IV
 - V
-E Konu yok olan dilleri korumak; yabancı dil öğrenme önerisi akışı bozar.
+E Konu yok olan dilleri yaşatmak; IV. cümle yabancı dil öğrenmek için öneri veriyor.
+N The topic is how to save disappearing languages; sentence IV gives advice on learning a foreign language.
+X E | V. cümledeki "gone further", III. cümledeki kayıt çalışmasının ötesine geçildiğini söyler. | "Gone further" in sentence V means further than the recording described in III.
 #P r1
 In 1776 Adam Smith described a small workshop that made pins. One man drew out the wire, another straightened it, a third cut it, a fourth sharpened the point, and so on. Divided in this way, the work of ten men produced about 48,000 pins a day. Working alone, Smith thought, each of them might not have made even twenty. He gave three reasons for the difference: a worker who repeats one task becomes skilful at it, no time is lost in moving from one job to another, and people who concentrate on a single operation are more likely to invent machines that make it easier. Yet Smith did not think that the system was perfect. A man who spends his whole life on a few simple operations, he warned, has no chance to use his mind and loses the habit of doing so. For this reason he believed that the state should provide some education for ordinary workers.
 #B Okuduğunu anlama | Reading | Soruyu parçaya göre cevaplayın.
@@ -485,7 +680,13 @@ P r1
 * the work was divided into small operations
 - machines had already replaced most of the workers
 - the wire they used was of better quality
-E "Divided in this way, the work of ten men produced about 48,000 pins a day."
+E İş küçük adımlara bölündüğü için on kişi günde yaklaşık 48.000 iğne yapıyordu.
+N The work was divided into small steps, and in this way ten men made about 48,000 pins a day.
+K Divided in this way, the work of ten men produced about 48,000 pins a day.
+T neden-sonuc
+D bc_neden
+X A | Tersi doğru: her biri işin yalnızca bir adımını yapıyordu. | The opposite is true: each man did only one step of the work.
+X D | Makineler işçilerin yerini almamıştı; işi kolaylaştıran makineleri işçilerin bulması bekleniyordu. | Machines had not replaced the workers; the workers were likely to invent machines.
 Q Which of the following is NOT given as a reason for the higher production?
 P r1
 - Workers become better at a task they repeat.
@@ -493,7 +694,11 @@ P r1
 - People are more likely to invent helpful machines.
 * Workers are paid according to the number of pins they make.
 - Concentrating on a single operation has advantages.
-E Ücret parçada hiç geçmiyor; üç neden: ustalık, zaman kazancı, makine icadı.
+E Parça üç neden sayıyor: ustalık, zaman kazancı ve yeni makineler. Ücretten hiç söz edilmiyor.
+N The passage gives three reasons: skill, saving time and new machines. Pay is not mentioned.
+K a worker who repeats one task becomes skilful at it, no time is lost in moving from one job to another, and people who concentrate on a single operation are more likely to invent machines that make it easier
+T verilmemis
+X B | Zaman kaybının önlenmesi üç nedenden ikincisi. | Saving time is the second of the three reasons.
 Q It is understood from the passage that Smith ----.
 P r1
 * was aware that the system could harm workers' minds
@@ -501,7 +706,13 @@ P r1
 - believed that workers did not need to be educated
 - thought that only the owners should attend school
 - had worked in a pin workshop himself
-E "has no chance to use his mind"; bu yüzden devletin eğitim vermesi gerektiğini savunuyor.
+E Smith sistemi yararlı buluyor ama sakıncasını da görüyor: ömrünü birkaç basit işe veren kişi aklını kullanma alışkanlığını yitiriyor.
+N Smith saw the benefits of the system but also warned that a man who repeats a few simple operations loses the habit of using his mind.
+K has no chance to use his mind and loses the habit of doing so
+T cikarim
+D bc_cikarim
+X B | İş bölümüne son vermeyi değil, işçilere eğitim verilmesini öneriyor. | He did not want to end the system; he wanted the state to educate the workers.
+X C | Tam tersi: devletin sıradan işçilere eğitim vermesi gerektiğini düşünüyor. | The opposite is true: he believed that ordinary workers should receive some education.
 #P r2
 In 1799 French soldiers repairing a fort near the Egyptian town of Rosetta found a dark stone covered with writing. The same official text had been carved on it three times: in hieroglyphs, in a simpler Egyptian script and in ancient Greek. Since scholars could read Greek, they hoped that the stone would soon unlock the secret of the hieroglyphs. It took more than twenty years. Most experts had assumed that hieroglyphs were pictures that stood for ideas, not for sounds. The English scientist Thomas Young managed to connect some of the signs with the sounds of a royal name, but it was the young Frenchman Jean-François Champollion who finally understood the system in 1822. He had one great advantage: he knew Coptic, a language that had developed from ancient Egyptian. He realised that the signs were a mixture of the two, some representing ideas and others sounds. The stone has been in the British Museum since 1802.
 Q Why did scholars expect the stone to be useful?
@@ -511,7 +722,12 @@ P r2
 - It contained the names of all the Egyptian kings.
 - It explained how the three scripts should be read.
 * It carried the same text in a language that they already understood.
-E "The same official text ... in ancient Greek. Since scholars could read Greek ..."
+E Aynı metin taşa üç yazıyla kazınmıştı ve bilginler bunlardan birini, Yunancayı okuyabiliyordu.
+N The same text was carved three times, and scholars could read one version, the Greek one.
+K The same official text had been carved on it three times // Since scholars could read Greek, they hoped that the stone would soon unlock the secret of the hieroglyphs.
+T neden-sonuc
+D bc_neden
+X D | Taş yazıların nasıl okunacağını anlatmıyordu; anlatsaydı çözüm yirmi yıldan uzun sürmezdi. | The stone did not explain how to read the scripts; otherwise the work would not have taken more than twenty years.
 Q According to the passage, progress was slow because most experts ----.
 P r2
 - were not allowed to see the stone
@@ -519,7 +735,11 @@ P r2
 - could not agree on the meaning of the Greek text
 - were interested only in royal names
 - did not know where the stone had been found
-E "Most experts had assumed that hieroglyphs were pictures that stood for ideas, not for sounds."
+E Uzmanlar hiyerogliflerin sesleri değil, yalnızca düşünceleri gösterdiğini sanıyordu; oysa bir bölümü sesleri gösteriyordu.
+N The experts believed that the signs stood only for ideas, but some of them stood for sounds.
+K Most experts had assumed that hieroglyphs were pictures that stood for ideas, not for sounds.
+T neden-sonuc
+X D | Kral adı işi yavaşlatmadı; tersine Young'a bir ipucu verdi. | A royal name did not slow the work down; it gave Young a clue.
 Q What helped Champollion to succeed?
 P r2
 - His long stay in Egypt
@@ -527,7 +747,11 @@ P r2
 * His knowledge of a language related to ancient Egyptian
 - His position at the British Museum
 - His belief that all the signs represented sounds
-E "He had one great advantage: he knew Coptic, a language that had developed from ancient Egyptian."
+E Eski Mısır dilinden gelişen Kıpticeyi biliyordu; parça bunu en büyük üstünlüğü olarak anıyor.
+N He knew Coptic, which had developed from ancient Egyptian: the passage calls this his "one great advantage".
+K He had one great advantage: he knew Coptic, a language that had developed from ancient Egyptian.
+T ayrinti
+X E | İşaretlerin bir bölümünün sesleri, bir bölümünün düşünceleri gösterdiğini anlamıştı. | He realised that only some of the signs stood for sounds, while others stood for ideas.
 #P r3
 In a famous series of experiments that began in the late 1960s, the psychologist Walter Mischel offered young children a choice: they could eat one marshmallow at once, or wait alone in the room for a while and receive two. Some ate the sweet immediately, while others covered their eyes, sang or talked to themselves in order to resist it. Years later, Mischel found that the children who had waited tended to do better at school. The story became popular, and many parents concluded that self-control was the secret of success. In 2018, however, a team of researchers repeated the study with a much larger and more varied group of children. They found a similar connection, but it was far weaker, and it almost disappeared when they took the family's income and education into account. A child who cannot be sure that there will be food tomorrow, they suggested, has good reasons not to wait. What had looked like a difference in character was partly a difference in circumstances.
 Q Some children in Mischel's experiments sang or covered their eyes ----.
@@ -537,7 +761,13 @@ P r3
 - in order to attract the researcher's attention
 - after they had eaten the first marshmallow
 - because they had been told to do so
-E "in order to resist it": kendini tutabilmek için.
+E "In order to resist it": şekeri yememek için kendilerini oyalıyorlardı. Resist = direnmek; give in = dayanamamak.
+N They did these things "in order to resist" the sweet; "so as not to give in" has the same meaning.
+K sang or talked to themselves in order to resist it
+T amac
+D bc_esanlam
+X A | Verilen neden sıkılmak değil, şekere direnmek. | The reason given is resisting the sweet, not being bored.
+X E | Parçada böyle bir yönergeden söz edilmiyor. | The passage mentions no such instruction.
 Q The 2018 study showed that the connection between waiting and later success ----.
 P r3
 - did not exist at all
@@ -545,7 +775,13 @@ P r3
 - was found only in children whose families had a high income
 - could be explained by the children's age
 * was to a large extent related to family background
-E "it almost disappeared when they took the family's income and education into account".
+E Ailenin geliri ve eğitimi hesaba katılınca ilişki neredeyse kayboldu; demek ki büyük ölçüde aile koşullarından geliyordu.
+N When family income and education were taken into account, the connection almost disappeared, so it came largely from family background.
+K it almost disappeared when they took the family's income and education into account
+T cikarim
+D bc_kapsam
+X A | "Almost disappeared" ilişkinin hiç olmadığı anlamına gelmez. | "Almost disappeared" does not mean that it did not exist at all.
+X B | Tersi doğru: "it was far weaker". | The opposite is true: "it was far weaker".
 Q The author's main point is that ----.
 P r3
 - parents should not give their children sweets
@@ -553,7 +789,12 @@ P r3
 - self-control can easily be taught at home
 * a behaviour that seems to come from character may depend on living conditions
 - children who eat the sweet at once are less intelligent than those who manage to wait
-E Son cümle: karakter farkı sanılan şey kısmen koşulların farkıydı.
+E Yazar sonucu son cümlede söylüyor: karakter farkı sanılan şey kısmen yaşam koşullarının farkıydı.
+N The last sentence gives the main point: what looked like character was partly the effect of living conditions.
+K What had looked like a difference in character was partly a difference in circumstances.
+T ana-fikir
+D bc_anafikir
+X B | Yazar tek bir deneyi tartışıyor; çocuklarla yapılan bütün deneyleri yargılamıyor. | The author discusses one experiment and does not judge all experiments with children.
 #P r4
 Few plants have shaped history as much as the potato. Spanish sailors brought it from the Andes to Europe in the sixteenth century, but at first most Europeans distrusted it; some even claimed that it caused disease. In time, however, farmers noticed that a field of potatoes fed far more people than the same field of wheat. By the eighteenth century it had become the main food of the poor in several countries, and populations grew rapidly. Nowhere was this more true than in Ireland, where millions of people ate almost nothing else and most of them planted a single variety. In 1845 a disease that attacked this variety arrived from America. Harvest after harvest was lost. About a million people died, and at least as many left the country, most of them for the United States. The disaster was not caused by the disease alone: food continued to be exported from Ireland throughout the famine, since the poor could not afford to buy it.
 Q When the potato first arrived in Europe, ----.
@@ -563,7 +804,13 @@ P r4
 - it replaced wheat almost immediately
 - farmers found it difficult to grow
 - it was used to treat various diseases
-E "at first most Europeans distrusted it".
+E "Distrust" güvenmemek demektir: Avrupalıların çoğu patatese önce kuşkuyla bakmış.
+N "Distrusted" means that they did not trust it, so they were suspicious of the new plant.
+K at first most Europeans distrusted it
+T esanlam
+D bc_esanlam
+X C | Buğdayın yerini hemen almadı; çiftçiler üstünlüğünü zamanla fark etti: "in time". | It did not replace wheat at once; farmers noticed its advantage only "in time".
+X E | Hastalığı iyileştirdiği değil, hastalık yaptığı söyleniyordu. | People claimed that it caused disease, not that it cured it.
 Q What made Ireland particularly vulnerable?
 P r4
 - It had the largest population in Europe.
@@ -571,7 +818,12 @@ P r4
 - It imported most of its food from America.
 * Its poor depended on one variety of one crop.
 - Its fields were too small for wheat.
-E "millions of people ate almost nothing else and most of them planted a single variety".
+E Milyonlarca kişi neredeyse yalnız patates yiyor, çoğu da tek bir çeşit ekiyordu; o çeşit hastalanınca yiyecek kalmadı.
+N Millions of people ate almost nothing but potatoes, and most of them planted a single variety, so one disease was enough.
+K millions of people ate almost nothing else and most of them planted a single variety
+T neden-sonuc
+D bc_neden
+X C | Amerika'dan gelen yiyecek değil, hastalıktı. | It was the disease that came from America, not the food.
 Q The last sentence of the passage suggests that ----.
 P r4
 - the disease was less serious than the newspapers of the time had made people believe
@@ -579,7 +831,12 @@ P r4
 * people starved partly because they were too poor to buy the food that existed
 - exporting food helped the country to recover quickly
 - the United States sent food to Ireland during the famine
-E Kıtlık boyunca yiyecek ihraç edildi, çünkü yoksulların satın alacak parası yoktu.
+E Kıtlık sürerken yiyecek dışarı satılıyordu, çünkü yoksulların onu alacak parası yoktu. Sorun yalnızca hastalık değildi.
+N Food was still being exported during the famine because the poor could not afford it, so the problem was money as well as the disease.
+K food continued to be exported from Ireland throughout the famine, since the poor could not afford to buy it
+T cikarim
+D bc_cikarim
+X B | Tersi doğru: ihraç edilecek kadar başka yiyecek üretiliyordu. | The opposite is true: other food was being produced and even exported.
 #P r5
 In 2014 the highest court of the European Union made a decision that surprised many internet companies. A Spanish lawyer had discovered that anyone who searched for his name was shown a newspaper notice from 1998 about debts that he had paid long before. The court ruled that he could ask the search engine to remove the link. The page itself was not deleted; it simply no longer appeared in the results for his name. This principle has become known as the "right to be forgotten". It is not absolute, however. Search engines have to weigh a person's privacy against the interest of the public, so a politician who wants to hide a past crime is unlikely to succeed. Supporters say that people should not be punished for ever for an old mistake. Critics reply that private companies are being given the power to decide what we can find out, a power that ought to belong to judges.
 Q As a result of the court's decision, ----.
@@ -589,7 +846,12 @@ P r5
 - search engines were closed down in Spain
 - newspapers stopped publishing notices about debts
 * the link stopped appearing when people searched for the man's name
-E "The page itself was not deleted; it simply no longer appeared in the results for his name."
+E Sayfa silinmedi; yalnızca kişinin adı aratılınca çıkan sonuçlardan kaldırıldı.
+N The page was not deleted; it only stopped appearing in the results for the man's name.
+K The page itself was not deleted; it simply no longer appeared in the results for his name.
+T ayrinti
+X A | Gazetenin sayfası yerinde kaldı; karar arama motoruyla ilgiliydi. | The newspaper page stayed where it was; the decision was about the search engine.
+X B | Borçlar karardan çok önce ödenmişti. | The debts had been paid long before the decision.
 Q Why would a politician probably fail to have such a link removed?
 P r5
 - Politicians do not use search engines.
@@ -597,7 +859,11 @@ P r5
 - The law applies only to people in Spain.
 - Old crimes are never reported in newspapers.
 - Politicians have to apply to a different court.
-E Kişinin gizliliği ile kamunun bilme hakkı tartılıyor.
+E Arama motoru iki şeyi tartıyor: kişinin gizliliği ve kamunun yararı. Bir politikacının suçunda kamunun bilme hakkı ağır basar.
+N Privacy is weighed against the interest of the public, and a politician's past crime is something the public should know about.
+K Search engines have to weigh a person's privacy against the interest of the public
+T cikarim
+X C | Kararı Avrupa Birliği'nin en yüksek mahkemesi verdi; yalnızca İspanya'yı ilgilendirmiyor. | The decision came from the highest court of the European Union, so it is not only for Spain.
 Q What worries the critics is that ----.
 P r5
 * companies rather than judges decide what may be hidden
@@ -605,4 +871,9 @@ P r5
 - search engines will lose their customers
 - the right cannot be used by ordinary people
 - too few links are being removed
-E "private companies are being given the power to decide ..., a power that ought to belong to judges".
+E Eleştirenlere göre neyi bulabileceğimize şirketler karar veriyor; oysa bu yetki yargıçların olmalı.
+N Critics say that private companies now decide what we can find out, although this power should belong to judges.
+K private companies are being given the power to decide what we can find out, a power that ought to belong to judges
+T tutum
+X B | Eski hatalar, eleştirenlerin değil, destekleyenlerin savında geçiyor. | Old mistakes are part of the supporters' argument, not of the critics'.
+X E | Parçada az bağlantı kaldırıldığından yakınan kimse yok. | Nobody in the passage complains that too few links are being removed.

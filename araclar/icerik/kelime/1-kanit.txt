@@ -1,0 +1,353 @@
+// Kelime dosyaları 1: kanıt ve iddia. Cümlelerin hepsi bu uygulama için yazıldı.
+@= kanit | 1 | Evidence and claims | Kanıt ve iddia | Kim neyi ne kadar kesin söylüyor? Çıkarım ve tutum sorularında ipucu çoğu zaman bu fiillerdedir. | Who says what, and how surely? In questions about inference and attitude, the clue is often in these verbs.
+
+@@ kanit-1 | B1
+## evidence | B1 | n | kanıt, delil
+a Bir görüşü destekleyen ya da zayıflatan bilgi ve bulgular. Kesin ispat demek değildir: zayıfı da olur, güçlüsü de. | Facts and findings that support or weaken a view. It is not final proof: evidence can be weak or strong.
+y evidence (n) = kanıt ; evident (adj) = açık, belli ; evidently (adv) = belli ki ; self-evident (adj) = kendiliğinden belli
+c fiil + evidence | verb + evidence | provide evidence = kanıt sunmak ; gather evidence = kanıt toplamak ; find evidence of = bir şeyin izine rastlamak
+c sıfat + evidence | adjective + evidence | compelling evidence = ikna edici kanıt ; growing evidence = giderek artan kanıt ; anecdotal evidence = kişisel anlatılara dayanan kanıt
+c evidence + fiil | evidence + verb | evidence suggests that = kanıtlar … düşündürüyor ; evidence points to = kanıtlar … işaret ediyor
+c sayarken | when counting | a piece of evidence = bir kanıt ; a body of evidence = kanıtların bütünü
+w proof | Proof tartışmayı bitiren kesin ispattır. Evidence terazinin bir kefesine konan ağırlıktır; karşı kefede de evidence olabilir. | Proof ends the argument. Evidence only adds weight to one side, and the other side may have evidence too.
+!! many evidences show => a lot of evidence shows | *Evidence* sayılamaz: sonuna -s gelmez, fiili tekil olur. Tek tek saymak için *pieces of evidence* denir. | *Evidence* is uncountable: no -s, and a singular verb. To count it, say *pieces of evidence*.
+s There is growing evidence that regular sleep helps students remember what they have studied. | Düzenli uykunun, öğrencilerin çalıştıklarını hatırlamasına yardım ettiğine dair kanıtlar giderek artıyor.
+N Romanlarda *give evidence* mahkemede tanıklık etmek demektir. Akademik metinde *evidence* tanığın sözü değil, araştırmanın bulgularıdır. | In novels, *give evidence* means to speak as a witness in court. In academic texts, *evidence* is what the research found.
+? mcq esdizim | The report offers ____ evidence that the bridge was unsafe: photographs, test results and the notes of three engineers.
+* compelling
+- anecdotal | *Anecdotal evidence* kişisel anlatılara dayanır. Burada fotoğraf ve deney sonucu var. | *Anecdotal evidence* rests on personal stories. Here there are photographs and test results.
+- vague | *Vague* belirsiz demektir; sayılan belgeler ise somut. | *Vague* means unclear, but the documents listed are concrete.
+- heavy | *Heavy* yağmur ve trafik için kullanılır. Kanıtın gücü *strong* ya da *compelling* ile anlatılır. | *Heavy* goes with rain and traffic. The strength of evidence is *strong* or *compelling*.
+e *Compelling evidence* ikna edici kanıttır. İki noktadan sonra sayılan belgeler kanıtın güçlü olduğunu gösteriyor.
+n *Compelling evidence* is evidence that convinces. The documents listed after the colon show how strong it is.
+? fill kullanim | Taken together, the evidence we have today ____ (suggest) that the tomb was opened long before 1900.
+= suggests
+x suggest | *Evidence* sayılamaz ve tekildir; geniş zamanda fiil -s alır. | *Evidence* is uncountable and singular, so the verb takes -s.
+x suggested | *Today* bugünkü durumu anlatıyor; geniş zaman gerekir. | *Today* points to the present, so the present tense is needed.
+e *Evidence suggests that …* akademik metnin en sık kalıplarından biridir. *Evidence* tekil olduğu için fiil *suggests* olur.
+n *Evidence suggests that …* is one of the most common academic patterns. *Evidence* is singular, so the verb is *suggests*.
+? hata kullanim | In the ash, the archaeologists found [an important evidence], and [it] [changed] what we [know] about the fire.
+= 1 | an important piece of evidence
+e *Evidence* sayılamaz, bu yüzden önüne *an* gelmez. Bir tanesinden söz ederken *a piece of evidence* denir.
+n *Evidence* is uncountable, so it cannot follow *an*. For a single item, say *a piece of evidence*.
+
+## claim | B1 | n, v | iddia; öne sürmek
+a Doğru olduğu söylenen ama henüz kanıtlanmamış görüş. Yazar *claim* dediğinde çoğu zaman araya mesafe koyar: "Öyle diyorlar, ben demiyorum." | A statement presented as true but not yet proven. By writing *claim*, an author often keeps a distance: "They say so; I do not."
+y claim (n, v) = iddia; öne sürmek ; claimant (n) = hak iddia eden kişi ; unclaimed (adj) = sahibi çıkmamış
+c fiil + claim | verb + claim | make a claim = iddiada bulunmak ; support a claim = iddiayı desteklemek ; reject a claim = iddiayı reddetmek ; challenge a claim = iddiaya karşı çıkmak
+c claim + yapı | claim + structure | claim that = … olduğunu öne sürmek ; claim to be = … olduğunu söylemek ; claim to have done = … yaptığını söylemek
+c haber dilinde | in the news | claim lives = can almak ; claim responsibility = eylemi üstlenmek
+w argue | *Argue* gerekçe göstererek savunmaktır; *claim* gerekçe olmadan da yapılır. | To *argue* is to defend a view with reasons; you can *claim* something with no reasons at all.
+!! He claimed me that he was a doctor => He claimed that he was a doctor | *Claim* kişi nesnesi almaz; "bana iddia etti" İngilizcede söylenmez. | *Claim* takes no personal object.
+s The company claims that its new battery lasts twice as long, but no independent test has confirmed this. | Şirket yeni pilinin iki kat uzun dayandığını öne sürüyor, ama bunu doğrulayan bağımsız bir test yok.
+N Eski romanlarda *claim* çoğu zaman "hak" ya da "hakkını istemek" demektir. Makalede ise "iddia"dır. | In older novels, *claim* often means a right, or to ask for what is yours. In an article it is a statement that needs support.
+? mcq esdizim | Advertisements often ____ claims about vitamins that no study has supported.
+* make
+- do | Türkçedeki "yapmak" yüzünden akla gelir, ama *claim* ile *make* kullanılır. | Turkish "yapmak" suggests it, but the natural verb is *make*.
+- tell | *Tell* hikâye ve yalan için kullanılır: *tell a story, tell a lie*. | *Tell* goes with stories and lies.
+- say | *Say* söylenen sözü alır, *claims* gibi bir isim almaz. | *Say* takes the words spoken, not a noun like *claims*.
+e "İddiada bulunmak" *make a claim* olur. *Make* konuşma eylemlerinin çoğuyla kullanılır: *make a suggestion, make a promise*.
+n To put forward a claim is to *make a claim*. *Make* goes with many speech acts: *make a suggestion, make a promise*.
+? dizi kullanim | Dükkân, şehrin en eski fırını olduğunu öne sürüyor.
+= The shop / claims / to be / the oldest bakery / in the city.
++ claim ; that is
+e Özne aynı kaldığında *claim* + *to* kullanılır: *claims to be*. Uzun hâli *claims that it is* olurdu.
+n When the subject stays the same, use *claim to*: *claims to be*. The longer form would be *claims that it is*.
+? mcq kelime-baglam | "The storm claimed three lives." What does this sentence mean?
+* The storm killed three people.
+- The storm is said to have killed three people. | Bu *claim*'in "iddia" anlamıdır. *Claim lives* ise kalıptır ve kesin bilgi verir. | That is the "say" meaning of *claim*. *Claim lives* is a fixed phrase and reports a fact.
+- Three people asked for money after the storm. | Bu *claim*'in "hak talep etmek" anlamıdır; burada özne fırtına. | That is the "ask for a right" meaning, but here the storm is the subject.
+- Three people were rescued from the storm. | Tam tersi: *claim lives* can almak demektir. | The opposite: to *claim lives* is to cause deaths.
+e *Claim lives* "can almak" demektir ve felaket haberlerinde geçer. *Claim*'in üç anlamını cümlenin öznesi ve nesnesi ayırır.
+n *Claim lives* means to cause deaths, and it appears in news about disasters. The subject and object show which meaning is used.
+
+## suggest | B1 | v | düşündürmek, işaret etmek; önermek
+a Akademik metinde çoğunlukla "önermek" değil, "düşündürmek, işaret etmek" demektir. Öznesi insan değil bulgudur ve kesinliği *show*'dan düşüktür. | In academic texts it usually means "make you think", not "recommend". The subject is a finding, and it is less certain than *show*.
+y suggest (v) = düşündürmek; önermek ; suggestion (n) = öneri; belirti ; suggestive (adj) = akla getiren
+c isim + suggest | noun + suggest | results suggest that = sonuçlar … düşündürüyor ; research suggests that = araştırmalar … işaret ediyor
+c suggest + yapı | suggest + structure | suggest doing = … yapmayı önermek ; suggest that he go = gitmesini önermek ; suggest a link between = arasında bağ olduğunu düşündürmek
+c zarf + suggest | adverb + suggest | strongly suggest = güçlü biçimde düşündürmek
+w show | *Show* "gösteriyor, böyledir" der. *Suggest* "böyle olabilir" der ve kapıyı açık bırakır. | *Show* says "this is so". *Suggest* says "this may be so" and leaves the door open.
+!! She suggested me to wait => She suggested that I wait | *Suggest* kişi + *to* almaz. Ya *that* cümlesi ya da *-ing* gelir: *suggested waiting*. | *Suggest* never takes a person + *to*. Use a *that* clause or *-ing*: *suggested waiting*.
+s The footprints suggest that at least two adults and a child walked along the lake shore. | Ayak izleri, göl kıyısından en az iki yetişkinle bir çocuğun geçtiğini düşündürüyor.
+N Romanda *he suggested* çoğunlukla "diye önerdi" demektir; konuşan bir insandır. Makalede özne veridir ve anlam "düşündürüyor" olur. | In a novel, *he suggested* is a person proposing something. In an article the subject is the data, and the meaning is "point to".
+? mcq kelime-baglam | "The results suggest that the drug may reduce pain, although larger trials are needed." What does the sentence say?
+* The findings point that way but are not final.
+- The authors advise patients to take the drug. | Bu, *suggest*'in "önermek" anlamıdır. Özne *results* olduğunda anlam "düşündürüyor"dur. | That is the "recommend" meaning. With *results* as the subject, it means "point to".
+- The trials have proved that the drug works. | *Suggest*, *may* ve *larger trials are needed* kesinlik olmadığını söylüyor. | *Suggest*, *may* and *larger trials are needed* all say it is not certain.
+- The drug had no effect in larger trials. | Büyük denemeler henüz yapılmadı: *are needed*. | The larger trials have not happened yet: they *are needed*.
+e Özne *results* olduğu için *suggest* "işaret ediyor" anlamındadır. *May* ve *although …* kapıyı bilerek açık bırakıyor.
+n With *results* as the subject, *suggest* means "point to". *May* and *although …* leave the question open on purpose.
+? fill kullanim | The guide suggested ____ (visit) the old harbour before sunset.
+= visiting
+x to visit | *Suggest* sonrasında *to* gelmez; *-ing* gelir. | *Suggest* is not followed by *to*; it takes *-ing*.
+x visit | Yalın fiil için araya özne girmeli: *suggested that we visit*. | The bare verb needs a subject: *suggested that we visit*.
+e *Suggest* + *-ing*: kimin yapacağı söylenmeden bir öneri verilir. Kişi söylenecekse *suggested that we visit* olur.
+n *Suggest* + *-ing* gives an idea without naming who will do it. With a person, say *suggested that we visit*.
+? hata kullanim | [At our first meeting], [my supervisor] [suggested me to read] two articles [about the topic].
+= 3 | suggested that I read
+e "Bana okumamı önerdi" cümlesini kelime kelime çevirince bu hata çıkar. *Suggest* kişi + *to* almaz; *advise* alır: *advised me to read*.
+n *Suggest* cannot take a person + *to*. *Advise* can: *advised me to read*.
+
+@@ kanit-2 | B2
+## assume | B2 | v | varsaymak; üstlenmek
+a Denetlemeden doğru kabul etmek. "Many people assume …" diye başlayan cümlenin arkasından çoğu zaman *but* gelir. | To accept something as true without checking. After "Many people assume …", expect a *but*.
+y assume (v) = varsaymak ; assumption (n) = varsayım ; assumed (adj) = varsayılan ; assuming (that) (phr) = … olduğunu varsayarsak
+c fiil + assumption | verb + assumption | make an assumption = varsayımda bulunmak ; question an assumption = bir varsayımı sorgulamak ; be based on the assumption that = … varsayımına dayanmak
+c zarf + assume | adverb + assume | wrongly assume = yanlış yere varsaymak ; commonly assumed = yaygın olarak varsayılan
+c assume + isim | assume + noun | assume responsibility = sorumluluk üstlenmek ; assume a role = bir görev üstlenmek
+w presume | *Assume* dayanak istemez. *Presume* makul bir ipucuna dayanır: "Işıklar kapalı, *I presume* evde yoklar." | *Assume* needs no reason. *Presume* rests on a sensible clue: the lights are off, so *I presume* they are out.
+!! make an assume => make an assumption | *Assume* yalnız fiildir; ismi *assumption*'dır. | *Assume* is only a verb; the noun is *assumption*.
+s It is often assumed that children learn languages without effort, but classroom studies tell a more complicated story. | Çocukların dilleri zahmetsizce öğrendiği sık sık varsayılır, ama sınıf araştırmaları daha karmaşık bir hikâye anlatıyor.
+N Romanda *assume* "takınmak" olabilir: *He assumed a serious look* "Ciddi bir tavır takındı" demektir. | In a novel, *assume* can mean "put on": *He assumed a serious look*.
+? mcq esdizim | After the director resigned, her deputy assumed ____ for the whole project.
+* responsibility
+- attention | *Attention* ile *pay* kullanılır: *pay attention to*. | *Attention* goes with *pay*: *pay attention to*.
+- a conclusion | *Conclusion* ile *draw* ya da *reach* kullanılır. | A conclusion is *drawn* or *reached*.
+- an effort | *Effort* ile *make* kullanılır: *make an effort*. | *Effort* goes with *make*: *make an effort*.
+e *Assume responsibility for* "sorumluluğu üstlenmek" demektir. Burada *assume* varsaymak anlamında değildir.
+n To *assume responsibility for* something is to take it on. Here *assume* has nothing to do with guessing.
+? fill sozcuk | The whole plan was based on the ____ (assume) that fuel would stay cheap.
+= assumption
+x assuming | *The*'dan sonra isim gerekir. *Assuming* "varsayarsak" anlamında bağlaç gibi kullanılır. | After *the* you need a noun. *Assuming* works as a linking word.
+x assume | *The*'dan sonra fiil gelmez; ismi *assumption*'dır. | A verb cannot follow *the*; the noun is *assumption*.
+e *Be based on the assumption that …* hazır bir kalıptır: "… varsayımına dayanmak".
+n *Be based on the assumption that …* is a ready-made pattern.
+? mcq cikarim | "It was long assumed that the statue was Roman." What does the writer probably want us to understand?
+* That view is now in doubt.
+- Experts have tested and confirmed the view. | Doğrulanmış olsaydı yazar *assumed* değil *confirmed* ya da *shown* derdi. | If it had been confirmed, the writer would say *confirmed* or *shown*.
+- Nobody used to care how old it was. | Cümle, uzun süre bir görüş olduğunu söylüyor. | The sentence says there was a view for a long time.
+- The statue took a long time to make. | *Long* yapım süresini değil, varsayımın süresini anlatıyor. | *Long* describes the assumption, not the making of the statue.
+e *It was long assumed that …* geçmişte kalan ve denetlenmemiş bir görüşü anlatır. Yazar büyük olasılıkla "ama artık" diye sürdürecek.
+n *It was long assumed that …* describes an unchecked view that belongs to the past. The writer will probably continue with "but now".
+
+## indicate | B2 | v | göstermek, işaret etmek
+a Bir verinin ya da işaretin bir şeyi göstermesi. *Suggest*'ten bir derece güçlü, *prove*'dan zayıftır. | When data or a sign shows something. One step stronger than *suggest*, weaker than *prove*.
+y indicate (v) = göstermek ; indication (n) = belirti, işaret ; indicator (n) = gösterge ; indicative (adj) = göstergesi olan
+c isim + indicate | noun + indicate | figures indicate that = rakamlar … gösteriyor ; surveys indicate that = anketler … gösteriyor
+c zarf + indicate | adverb + indicate | clearly indicate = açıkça göstermek
+c isim kalıpları | noun patterns | there is no indication that = … dair hiçbir belirti yok ; a reliable indicator of = güvenilir bir göstergesi ; an early indication of = erken bir belirtisi
+w point out | *Point out* insanın yaptığı iştir: "belirtmek, dikkat çekmek". *Indicate* verinin yaptığı iştir. | People *point out* facts; data *indicates* them.
+!! The chart indicates us that => The chart indicates that | *Indicate* kişi nesnesi almaz. "Bize gösteriyor" demek istersen *shows us that* yaz. | *Indicate* takes no personal object. If you need "us", write *shows us that*.
+s Early figures indicate that fewer young people are learning to drive. | İlk rakamlar, araba kullanmayı öğrenen gençlerin azaldığını gösteriyor.
+? mcq esdizim | The tests ____ indicate that the water is safe: not one sample was above the limit.
+* clearly
+- hardly | *Hardly* "neredeyse hiç" demektir; tek bir örnek bile sınırı aşmadığına göre sonuç güçlü. | *Hardly* means "almost not", but no sample broke the limit, so the result is strong.
+- roughly | *Roughly* sayıların önünde "yaklaşık" demektir: *roughly 200*. | *Roughly* goes before numbers: *roughly 200*.
+- wrongly | *Wrongly* sonucu yanlış sayar; cümlenin devamı ise sonucu destekliyor. | *Wrongly* would reject the result, but the rest of the sentence supports it.
+e *Clearly indicate* "açıkça göstermek" demektir. İki noktadan sonrası neden bu kadar açık olduğunu söylüyor.
+n *Clearly indicate* is a natural pair. What follows the colon explains why the result is so clear.
+? fill sozcuk | There is no ____ (indicate) that the letter was ever sent.
+= indication
+x indicator | *Indicator* bir ölçü ya da göstergedir: *an economic indicator*. *There is no … that* kalıbı *indication* ister. | An *indicator* is a measure: *an economic indicator*. The pattern *there is no … that* needs *indication*.
+x indicating | *There is no* sonrasında isim gerekir. | *There is no* needs a noun.
+e *There is no indication that …* "… dair hiçbir belirti yok" demektir ve raporlarda çok geçer.
+n *There is no indication that …* is very common in reports.
+? hata kullanim | [The bar chart] [indicates us] that sales [rose] [in all three countries].
+= 2 | indicates
+e *Indicate* "kime" sorusunu almaz. Doğrusu *indicates that* ya da *shows us that* olur.
+n *Indicate* does not take "to whom". Write *indicates that*, or *shows us that*.
+
+## confirm | B2 | v | doğrulamak
+a Daha önce düşünülen ya da bulunan bir şeyin doğru olduğunu yeni kanıtla göstermek. | To show with new evidence that something believed or found earlier is true.
+y confirm (v) = doğrulamak ; confirmation (n) = doğrulama ; confirmed (adj) = doğrulanmış ; unconfirmed (adj) = doğrulanmamış
+c confirm + isim | confirm + noun | confirm a hypothesis = hipotezi doğrulamak ; confirm earlier findings = önceki bulguları doğrulamak ; confirm a diagnosis = tanıyı kesinleştirmek
+c edilgen | in the passive | have yet to be confirmed = henüz doğrulanmadı ; independently confirmed = bağımsız olarak doğrulanmış
+w approve | Türkçede ikisi de "onaylamak"tır. *Confirm* "doğrudur" demek, *approve* "izin veriyorum, uygundur" demektir. | *Confirm* means "yes, it is true"; *approve* means "yes, you may".
+!! The board confirmed the budget and released the money => The board approved the budget and released the money | Para için izin veriliyor; doğruluk denetlenmiyor. | The board is giving permission, not checking whether something is true.
+s Later surveys confirmed what the first team had only suspected: the island was slowly sinking. | Sonraki ölçümler, ilk ekibin yalnızca şüphelendiği şeyi doğruladı: ada yavaş yavaş batıyordu.
+? mcq karisan | Before a new medicine can be sold, it must be ____ by the health authority.
+* approved
+- confirmed | *Confirm* bir bilginin doğruluğu için kullanılır. İlaç doğrulanmaz, satışına izin verilir. | You *confirm* information. A medicine is given permission: it is *approved*.
+- agreed | *Agree* kişiyle ya da planla ilgilidir ve nesneyi böyle almaz. | *Agree* does not take a medicine as its object.
+- proved | *Prove* bir savı ispatlamaktır; *proved by the health authority* anlamsız kalır. | You *prove* a statement, not a product.
+e Kurumun verdiği izin *approval*'dır: *approved by the health authority*. "Onaylamak" gördüğünde kendine sor: doğru mu deniyor, izin mi veriliyor?
+n Permission from an authority is *approval*. Ask yourself: is someone saying "true", or "allowed"?
+? mcq esdizim | The first study found a link, but its results have yet to be ____ by other teams.
+* confirmed
+- approved | *Approve* izin vermektir; sonuçlar için başka ekiplerin izni gerekmez. | *Approve* is to give permission; results do not need permission from other teams.
+- convinced | *Convince* yalnız insanlar için kullanılır: *convince a reader*. | Only people can be *convinced*.
+- confined | Görünüşü benzer ama *confined* "sınırlı, kapatılmış" demektir. | It looks similar, but *confined* means "kept within limits".
+e *Have yet to be confirmed* "henüz doğrulanmadı" demektir. *Yet* burada olumsuz anlam taşır, ama cümlede *not* yoktur.
+n *Have yet to be confirmed* means "have not been confirmed so far". *Yet* carries the negative meaning without *not*.
+? fill sozcuk | We are still waiting for ____ (confirm) from a second laboratory.
+= confirmation
+x confirming | *For* burada bir isim ister: beklenen şey doğrulamadır. | *For* needs a noun here: the thing we are waiting for.
+x confirm | Edattan sonra yalın fiil gelmez. | A bare verb cannot follow a preposition.
+e *Confirm* fiilinin ismi *confirmation*'dır. *Waiting for* gibi bir edattan sonra isim gerekir.
+n The noun of *confirm* is *confirmation*. After a preposition, as in *waiting for*, you need a noun.
+
+@@ kanit-3 | B2
+## demonstrate | B2 | v | kanıtla göstermek; gösteri yapmak
+a Kanıt ya da örnekle açıkça göstermek. Kesinliği *suggest* ve *indicate*'ten yüksektir. | To show clearly with proof or an example. It is more certain than *suggest* or *indicate*.
+y demonstrate (v) = göstermek ; demonstration (n) = gösterim; protesto gösterisi ; demonstrable (adj) = kanıtlanabilir ; demonstrably (adv) = kanıtlanabilir biçimde ; demonstrator (n) = gösterici
+c demonstrate + yapı | demonstrate + structure | demonstrate that = … olduğunu göstermek ; demonstrate how = nasıl … olduğunu göstermek ; demonstrate the need for = … gerektiğini göstermek
+c zarf + demonstrate | adverb + demonstrate | clearly demonstrate = açıkça göstermek ; repeatedly demonstrated = defalarca gösterilmiş
+c haber dilinde | in the news | demonstrate against = -e karşı gösteri yapmak ; a peaceful demonstration = barışçıl bir gösteri
+w perform | Türkçede ikisi de "gösteri yapmak"tır. *Demonstrate* sokaktaki protesto, *perform* sahnedeki gösteridir. | You *demonstrate* in the street to protest; you *perform* on a stage.
+!! The study demonstrates about the danger => The study demonstrates the danger | *Demonstrate* doğrudan nesne alır, *about* almaz. | *Demonstrate* takes a direct object, without *about*.
+s The experiment demonstrated that the birds could solve a problem in several steps. | Deney, kuşların bir problemi birkaç adımda çözebildiğini gösterdi.
+? mcq kelime-baglam | "Thousands of farmers demonstrated outside parliament against the new water law." What did the farmers do?
+* They protested in public.
+- They explained the law to visitors. | *Demonstrate* "göstererek anlatmak" da olabilir, ama *against* burada karşı çıkmayı gösteriyor. | *Demonstrate* can mean "show how", but *against* signals opposition.
+- They proved that the law was working. | *Against the new water law* yasaya karşı olduklarını söylüyor. | They were *against* the law.
+- They performed a traditional show. | Sahne gösterisi *perform* ile anlatılır. | A stage show is *performed*.
+e *Demonstrate against* "-e karşı gösteri yapmak" demektir. Edat, fiilin hangi anlamda kullanıldığını ele verir.
+n To *demonstrate against* something is to protest. The preposition tells you which meaning is used.
+? fill sozcuk | The trial was a clear ____ (demonstrate) of how quickly the method works.
+= demonstration
+x demonstrating | *A clear* sonrasında isim gerekir. | *A clear* needs a noun.
+x demonstrate | Sıfattan sonra fiil gelmez; ismi *demonstration*'dır. | A verb cannot follow an adjective; the noun is *demonstration*.
+e *A clear demonstration of how …* "… açık bir göstergesi" demektir.
+n *A clear demonstration of how …* is a natural academic phrase.
+? mcq kesinlik | Which sentence expresses the most certainty?
+* The results demonstrate that the method works.
+- The results strongly suggest that the method works. | *Strongly* güçlendirir, ama *suggest* yine de "olabilir" der. | *Strongly* helps, but *suggest* still means "may be so".
+- The results may indicate that the method works. | *May* kesinliği iyice düşürür. | *May* lowers the certainty.
+- The results appear to show that the method works. | *Appear to* "öyle görünüyor" der; kapı açık kalır. | *Appear to* says "it looks that way".
+e Sıra şöyledir: *may indicate* < *suggest* < *indicate* < *demonstrate, prove*. True/False/Not Given ve "yakın anlam" sorularında bu fark cevabı değiştirir.
+n The order is: *may indicate* < *suggest* < *indicate* < *demonstrate, prove*. In exam questions this difference changes the answer.
+
+## imply | B2 | v | sezdirmek, ima etmek
+a Açıkça söylemeden sezdirmek. Sınavda "It is implied in the passage that …" metinde yazmayan ama çıkarılabilen bilgiyi sorar. | To say something without stating it. In exams, "It is implied that …" asks for what the text does not say directly.
+y imply (v) = sezdirmek ; implication (n) = olası sonuç; ima ; implicit (adj) = üstü kapalı ; implicitly (adv) = üstü kapalı biçimde
+c imply + yapı | imply + structure | imply that = … olduğunu sezdirmek ; as the name implies = adından anlaşılacağı gibi
+c implication + | implication + | have implications for = … için sonuçlar doğurmak ; serious implications = ciddi sonuçlar ; practical implications = uygulamadaki sonuçlar
+w infer | *Imply* yazarın, *infer* okurun işidir: yazar sezdirir, okur çıkarır. | The writer *implies*; the reader *infers*.
+!! What can we imply from the text? => What can we infer from the text? | Metinden çıkarım yapan okurdur; bu yüzden *infer* gerekir. | It is the reader who draws the meaning out, so use *infer*.
+s The minister did not mention a date, which implied that the project had been delayed. | Bakan tarih vermedi; bu da projenin ertelendiğini sezdirdi.
+? mcq karisan | From the tone of the letter, we can ____ that the writer was angry.
+* infer
+- imply | *Imply* mektubu yazanın işidir. Bizim yaptığımız çıkarmaktır: *infer*. | The writer of the letter *implies*; we, the readers, *infer*.
+- refer | *Refer to* "söz etmek, başvurmak" demektir ve *that* cümlesi almaz. | *Refer to* means "mention" and takes no *that* clause.
+- inform | *Inform* kişi nesnesi ister: *inform someone that*. | *Inform* needs a person: *inform someone that*.
+e Özne *we* okurdur ve *from the tone* çıkarımın kaynağını veriyor: *infer … from …*
+n The subject *we* is the reader, and *from the tone* gives the source: *infer … from …*
+? fill sozcuk | The new rules have serious ____ (imply) for small farms.
+= implications
+x implication | *Serious* önünde *a* yok; kalıp da çoğuldur: *have implications for*. | There is no *a* before *serious*, and the pattern is plural: *have implications for*.
+x implyings | *Imply* fiilinin ismi *implication*'dır. | The noun of *imply* is *implication*.
+e *Have implications for* "… için sonuçlar doğurmak" demektir ve hemen her zaman çoğuldur.
+n *Have implications for* means "will affect", and it is almost always plural.
+? dizi esdizim | Adından anlaşılacağı gibi, Uzun Göl çok uzundur.
+= As / the name / implies, / Long Lake / is / very long.
++ is implied ; like
+e *As the name implies* hazır bir kalıptır: "adından anlaşılacağı gibi". Virgülle ayrılır.
+n *As the name implies* is a fixed phrase, followed by a comma.
+
+## conclude | B2 | v | sonucuna varmak
+a Kanıtları tarttıktan sonra bir yargıya varmak. Resmî dilde "sona erdirmek" de demektir. | To reach a judgement after weighing the evidence. In formal English it also means "to end".
+y conclude (v) = sonucuna varmak ; conclusion (n) = sonuç, yargı ; conclusive (adj) = kesin ; inconclusive (adj) = kesin sonuç vermeyen ; conclusively (adv) = kesin olarak
+c fiil + conclusion | verb + conclusion | draw a conclusion = sonuç çıkarmak ; reach a conclusion = bir sonuca varmak ; jump to conclusions = acele hüküm vermek
+c conclude + yapı | conclude + structure | conclude that = … sonucuna varmak ; conclude from = -den sonuç çıkarmak ; in conclusion = sonuç olarak
+w result | Türkçede ikisi de "sonuç"tur. *Result* deneyden çıkan veridir; *conclusion* o veriden senin çıkardığın yargıdır. | A *result* is the data an experiment gives; a *conclusion* is the judgement you form from it.
+!! As a conclusion, cities need more trees => In conclusion, cities need more trees | "Sonuç olarak" *in conclusion* olur. *As a result* ise "bunun sonucunda" demektir. | The fixed phrase is *in conclusion*. *As a result* means "because of this".
+s The inspectors concluded that the fire had started in the kitchen. | Müfettişler yangının mutfakta başladığı sonucuna vardı.
+N Romanda *concluded* sık sık yalnızca "sözünü bitirdi" demektir. Makalede "sonucuna vardı" anlamındadır. | In a novel, *concluded* often just means "finished speaking". In an article it means "reached the judgement".
+? mcq esdizim | It is too early to ____ a firm conclusion from only ten interviews.
+* draw
+- pull | "Çıkarmak" diye düşününce akla gelir, ama *conclusion* ile *draw* kullanılır. | It translates "pull out", but the natural verb is *draw*.
+- take | *Take a decision* olur, *take a conclusion* olmaz. | You can *take a decision*, but not a conclusion.
+- give | *Give* burada anlam vermez; yargıyı sen oluşturuyorsun, vermiyorsun. | You form a conclusion; you do not *give* it.
+e *Draw a conclusion from* "-den sonuç çıkarmak" demektir. *Reach* ve *come to* da olur, ama onlar *from* istemez.
+n You *draw a conclusion from* evidence. *Reach* and *come to* also work, but without *from*.
+? mcq karisan | The table gives the ____ of the blood tests; what we think they mean is explained in the last section.
+* results
+- conclusions | Yargı, yani *conclusion*, son bölümde: "what we think they mean". Tabloda ham veri var. | The judgement comes in the last section. The table holds the raw data.
+- effects | *Effect* bir şeyin başka bir şeye yaptığı etkidir; kan testinin etkisi sorulmuyor. | An *effect* is what one thing does to another.
+- reasons | *Reason* "neden"dir; tablo testlerin nedenini vermez. | A *reason* says why; the table does not.
+e Testin verdiği sayı *result*, ondan çıkarılan yargı *conclusion*'dır. Cümlenin ikinci yarısı bu farkı kuruyor.
+n The number a test gives is a *result*; the judgement about it is a *conclusion*.
+? fill sozcuk | The tests were ____ (conclude): half of them said yes and half said no.
+= inconclusive
+x conclusive | Testler ikiye bölünmüş; "kesin" değil. Olumsuz anlam için *in-* gerekir. | The tests were split, so they were not certain. You need *in-*.
+x concluded | *Were concluded* "tamamlandı" demek olur; iki noktadan sonrası ise belirsizliği anlatıyor. | *Were concluded* means "were finished", but the colon introduces uncertainty.
+e *Inconclusive* "kesin sonuç vermeyen" demektir. Aile sorusunda önce anlamın olumlu mu olumsuz mu olduğuna bak.
+n *Inconclusive* means "giving no clear answer". In word-family questions, first check whether the meaning is positive or negative.
+
+@@ kanit-4 | B2
+## argue | B2 | v | savunmak, öne sürmek; tartışmak
+a Gerekçe göstererek savunmak. Günlük dilde "kavga etmek", makalede "öne sürmek" demektir. | To defend a view with reasons. In daily life it means to quarrel; in an article it means to put a case.
+y argue (v) = savunmak ; argument (n) = sav, gerekçe; tartışma ; arguable (adj) = tartışmaya açık ; arguably (adv) = belki de, savunulabilir ki
+c argue + yapı | argue + structure | argue that = … olduğunu savunmak ; argue for = -den yana olmak ; argue against = -e karşı çıkmak
+c … argument | … argument | a convincing argument = ikna edici bir sav ; put forward an argument = bir sav öne sürmek ; an argument in favour of = lehine bir gerekçe
+w discuss | *Discuss* iki yanı da ele almak, *argue* bir yanı savunmaktır. Yazma görevinde hangisinin istendiğine bak. | To *discuss* is to look at both sides; to *argue* is to defend one. Check which one a writing task asks for.
+!! discuss about the problem => discuss the problem | *Discuss* zaten "hakkında konuşmak" demektir, *about* almaz. *Argue about* ise doğrudur. | *Discuss* already means "talk about", so no *about*. *Argue about* is fine.
+s Critics argue that the museum should return the statues to the country they came from. | Eleştirmenler, müzenin heykelleri geldikleri ülkeye geri vermesi gerektiğini savunuyor.
+N Romanda *they argued* "tartıştılar, atıştılar" demektir. Makalede *they argue* "şunu savunuyorlar" demektir; kavga yoktur. | In a novel, *they argued* means they quarrelled. In an article, *they argue* means they put a case, with no anger.
+? mcq kullanim | Several economists have argued ____ raising the tax, because it would hit poorer families hardest.
+* against
+- for | *Argue for* desteklemektir; verilen gerekçe ise vergiye karşı. | *Argue for* means support, but the reason given is against the tax.
+- with | *Argue with* kişiyle tartışmaktır: *argue with a friend*. | You *argue with* a person.
+- to | *Argue* sonrasında *to* gelmez. | *Argue* is not followed by *to*.
+e Gerekçe olumsuz ("en çok yoksul aileleri vurur"), öyleyse ekonomistler karşı: *argue against* + *-ing*.
+n The reason is negative (it hurts poorer families), so they are against it: *argue against* + *-ing*.
+? mcq kesinlik | "She is arguably the finest pianist of her generation." What does the writer mean?
+* Many would call her the best, though not everyone.
+- She often argues with other pianists. | *Arguably* kavgayla ilgili değildir; yargıyı yumuşatan bir zarftır. | *Arguably* has nothing to do with quarrels; it softens a judgement.
+- There is no doubt at all that she is the best player. | Bu *undoubtedly* olurdu. | That would be *undoubtedly*.
+- She believes that she is the best. | Görüş piyanistin değil, yazarın görüşü. | The opinion is the writer's, not hers.
+e *Arguably* "savunulabilir ki, belki de" demektir: yazar görüşünü söyler, ama itiraz edilebileceğini de kabul eder.
+n *Arguably* means "you could make a good case for it": the writer gives an opinion and admits that others may disagree.
+? hata kullanim | [In this essay], I [will discuss about] the effects [of tourism] [on small islands].
+= 2 | will discuss
+e "Hakkında tartışmak" çevirisi *about* ekletir, ama *discuss* doğrudan nesne alır. Yazma görevlerinin ilk cümlesinde en sık görülen hatalardan biridir.
+n *Discuss* takes a direct object, without *about*. This is a very common slip in the first line of an essay.
+
+## doubt | B1 | n, v | şüphe; sanmamak
+a Emin olmamak. Dikkat: *I doubt that he will come* "Geleceğini sanmıyorum" demektir. | Not being sure. Note: *I doubt that he will come* means "I think he will not come".
+y doubt (n, v) = şüphe; sanmamak ; doubtful (adj) = şüpheli, belirsiz ; doubtless (adv) = kuşkusuz ; undoubtedly (adv) = şüphesiz
+c fiil + doubt | verb + doubt | cast doubt on = üzerine şüphe düşürmek ; raise doubts about = hakkında kuşku uyandırmak
+c edat + doubt | preposition + doubt | without doubt = şüphesiz ; beyond doubt = kuşkuya yer bırakmadan ; in doubt = belirsiz
+c there is … doubt | there is … doubt | there is little doubt that = … neredeyse kesindir ; there is no doubt that = … kesindir
+w suspect | İkisi de "şüphelenmek" diye çevrilir ama terstir. *I doubt he did it*: yapmadığını düşünüyorum. *I suspect he did it*: yaptığını düşünüyorum. | They are opposites. *I doubt he did it*: I think he did not. *I suspect he did it*: I think he did.
+!! I doubt that he is the thief (hırsız o bence) => I suspect that he is the thief | Suçlu olduğunu düşünüyorsan *suspect*; olmadığını düşünüyorsan *doubt*. | If you think he is guilty, use *suspect*; if you think he is not, use *doubt*.
+s New measurements have cast doubt on the accepted age of the cave paintings. | Yeni ölçümler, mağara resimlerinin kabul edilen yaşına gölge düşürdü.
+? mcq esdizim | A larger study has ____ doubt on the idea that breakfast speeds up the body.
+* cast
+- put | "Şüphe koymak" gibi düşünülür, ama *doubt* ile *cast* kullanılır. | *Put* sounds possible, but the fixed verb is *cast*.
+- made | *Make* burada kullanılmaz: *make a claim* ama *cast doubt*. | You *make a claim* but *cast doubt*.
+- given | *Give* ile *doubt on* kurulmaz. | *Give* does not combine with *doubt on*.
+e *Cast doubt on* "üzerine şüphe düşürmek" demektir. *Cast* üç hâlinde de aynıdır: *cast, cast, cast*.
+n To *cast doubt on* an idea is to make it less certain. *Cast* never changes form: *cast, cast, cast*.
+? mcq karisan | His story is full of holes. I ____ that he is hiding something.
+* suspect
+- doubt | *I doubt that he is hiding something* "Bir şey sakladığını sanmıyorum" demek olur; ilk cümleyle çelişir. | *I doubt that …* would mean "I think he is not hiding anything", against the first sentence.
+- distrust | *Distrust* "güvenmemek"tir ve isim alır: *distrust him*. | *Distrust* takes a noun: *distrust him*.
+- wonder | *Wonder* "merak etmek" anlamında *if* ya da *whether* alır. | In this meaning *wonder* takes *if* or *whether*.
+e İlk cümle güvensizlik kuruyor: bir şey sakladığını düşünüyorum, yani *suspect*.
+n The first sentence shows distrust: I think he *is* hiding something, so *suspect*.
+? fill sozcuk | It is ____ (doubt) whether the bridge will be ready by June; work has already stopped twice.
+= doubtful
+x doubtless | *Doubtless* "kuşkusuz" demektir; tam ters anlam verir. | *Doubtless* means "certainly", which is the opposite.
+x doubted | *It is doubted whether* pek kullanılmaz; durumu anlatan sıfat *doubtful*'dur. | *It is doubted whether* is rare; the adjective *doubtful* describes the situation.
+e *It is doubtful whether …* "… belli değil, pek olası değil" demektir. İşin iki kez durması kuşkuyu destekliyor.
+n *It is doubtful whether …* means "it is not likely". The two stops support the doubt.
+
+## assess | B2 | v | değerlendirmek
+a Bir şeyin değerini, miktarını ya da niteliğini ölçüp tartmak. | To judge the value, amount or quality of something.
+y assess (v) = değerlendirmek ; assessment (n) = değerlendirme ; reassess (v) = yeniden değerlendirmek ; assessor (n) = değerlendiren kişi
+c assess + isim | assess + noun | assess the impact of = etkisini değerlendirmek ; assess the damage = hasarı belirlemek ; assess the risk = riski değerlendirmek
+c … assessment | … assessment | carry out an assessment = değerlendirme yapmak ; a careful assessment = dikkatli bir değerlendirme
+c kalıp | pattern | difficult to assess = değerlendirmesi zor
+w access | Yazılışı benzer: *access* "erişim, erişmek", *assess* "değerlendirmek". *Access to* edat alır, *assess* almaz. | They look alike: *access* is getting in or using something, *assess* is judging it. *Access* as a noun takes *to*.
+!! make an assess of the risk => carry out an assessment of the risk | *Assess* fiildir; ismi *assessment*'tır ve *carry out* ile kullanılır. | *Assess* is a verb; the noun is *assessment*, used with *carry out*.
+s Engineers were sent to assess the damage before anyone was allowed back into the building. | Kimse binaya geri alınmadan önce hasarı belirlemeleri için mühendisler gönderildi.
+? mcq karisan | Many rural schools still have poor ____ to fast internet.
+* access
+- assess | *Assess* fiildir ve "değerlendirmek" demektir; *poor* sonrasında isim gerekir. | *Assess* is a verb meaning "judge"; after *poor* you need a noun.
+- excess | *Excess* "fazlalık" demektir: *an excess of sugar*. | *Excess* means "too much": *an excess of sugar*.
+- assets | *Assets* "mal varlığı"dır ve *to* almaz. | *Assets* are things you own, and take no *to*.
+e *Have access to* "-e erişimi olmak" demektir. Dört kelime birbirine benziyor; *to* edatı ve anlam doğru olanı seçtiriyor.
+n *Have access to* means to be able to use something. Four look-alikes: the preposition *to* and the meaning decide.
+? fill sozcuk | Before the dam was built, the ministry ordered an environmental ____ (assess).
+= assessment
+x assess | *An environmental* sonrasında isim gerekir. | *An environmental* needs a noun.
+x assessing | *An* ile *-ing* biçimi değil, isim kullanılır: *assessment*. | After *an*, use the noun *assessment*, not the *-ing* form.
+e *An environmental assessment* "çevresel değerlendirme"dir. *-ment* fiilden isim yapar: *assess, assessment*.
+n *An environmental assessment* is a study of effects on nature. The ending *-ment* turns the verb into a noun.
+? dizi esdizim | Raporun amacı, yeni yolun köy üzerindeki etkisini değerlendirmektir.
+= The aim of the report / is to assess / the impact / of the new road / on the village.
++ to the village ; accessing
+e *Assess the impact of X on Y* "X'in Y üzerindeki etkisini değerlendirmek" demektir. *Impact* ile *on* kullanılır.
+n *Assess the impact of X on Y* is a ready-made academic frame. *Impact* goes with *on*.
