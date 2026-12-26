@@ -125,7 +125,9 @@ function paket() {
   });
   if (!out.length) return out;
   const g = grupla(out, (x) => x.sinav.toLowerCase() + "-" + x.tur); for (const k of Object.keys(g)) yaz(`paket/${k}.json`, { t: g[k] });
-  yaz("paket/dizin.json", { d: Object.entries(g).map(([k, l]) => ({ f: k, sinav: l[0].sinav, tur: l[0].tur, set: l.length, q: l.reduce((a, x) => a + x.s.length, 0), alan: l.reduce((o, x) => { const a = x.alan || "genel"; o[a] = (o[a] || 0) + x.s.length; return o; }, {}) })) });
+  /* l: günlük oturum, set dosyasını indirmeden sıradaki yeni malzemeyi buradan seçer (n: metindeki kelime, b: soruların becerileri) */
+  yaz("paket/dizin.json", { d: Object.entries(g).map(([k, l]) => ({ f: k, sinav: l[0].sinav, tur: l[0].tur, set: l.length, q: l.reduce((a, x) => a + x.s.length, 0), alan: l.reduce((o, x) => { const a = x.alan || "genel"; o[a] = (o[a] || 0) + x.s.length; return o; }, {}),
+    l: l.map((x) => ({ id: x.id, lv: x.lv, q: x.s.length, ...(x.alan ? { alan: x.alan } : {}), ...(x.p ? { n: kelimeSay(x.p.join(" ")) } : {}), ...(x.s.some((s) => s.b) ? { b: x.s.map((s) => s.b || k) } : {}) })) })) });
   return out;
 }
 
@@ -175,7 +177,7 @@ function yazma() {
     out.push(o);
   });
   if (uyar.length) console.log("yazma uyarı:\n  " + uyar.join("\n  "));
-  if (out.length) yaz("yazma.json", { v: 1, g: G, t: out });
+  if (out.length) { yaz("yazma.json", { v: 1, g: G, t: out }); yaz("yazma/dizin.json", { d: out.map((x) => ({ id: x.id, gr: x.gr, lv: x.lv, ad: x.ad, tr: x.tr, dk: x.dk, ...(x.eski ? { eski: x.eski } : {}) })) }); }
   return out;
 }
 
