@@ -15,6 +15,7 @@ export const BECERI = {
   kesinlik: ["Kesinlik derecesi", "Degree of certainty", "bc_kesinlik"], verilmemis: ["Verilmemiş bilgi", "Not given", "bc_tfng"], gonderim: ["Zamir ve gönderim", "Reference", "bc_gonderim"], "kelime-baglam": ["Bağlamda kelime", "Vocabulary in context", "bc_kelime"],
   yapi: ["Metnin kuruluşu", "Text organisation", "bc_uzun"], "neden-sonuc": ["Neden ve sonuç", "Cause and effect", "bc_neden"], karsilastirma: ["Karşılaştırma ve sayı", "Comparison and numbers", "bc_sayi"], amac: ["Amaç", "Purpose", "bc_anafikir"], esanlam: ["Başka sözle anlatım", "Paraphrase", "bc_esanlam"],
   sira: ["Olayların sırası", "Sequence", "gr_x2_perfect_tenses"], konusan: ["Konuşanın niyeti", "Speaker's intention", "bc_cikarim"], "sayi-ad": ["Sayı, saat, ad yakalama", "Numbers, times, names", "bc_sayi"],
+  esdizim: ["Eşdizim", "Collocation", "gr_x6_collocations"], sozcuk: ["Sözcük ailesi", "Word family", "ds_a2_adverbs_adjectives"], karisan: ["Karıştırılan kelimeler", "Confusable words", "bc_kelime"], kullanim: ["Kelimenin kalıbı", "Word patterns", "ds_b2_prepositions_verbs"],
 };
 export const KONU = {
   gunluk: ["Günlük hayat", "Daily life"], egitim: ["Eğitim ve kampüs", "Education and campus"], doga: ["Doğa ve çevre", "Nature and environment"], bilim: ["Bilim", "Science"], saglik: ["Sağlık", "Health"], teknoloji: ["Teknoloji", "Technology"],

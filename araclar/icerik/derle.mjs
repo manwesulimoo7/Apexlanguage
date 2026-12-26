@@ -3,6 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { KAYNAK, DUZEY, KONU, BECERI, bloklar, bol, dosyalar, duz, sorular, sozluk, kelimeSay, Hata } from "./ortak.mjs";
+import { kopru } from "./kopru.mjs";
 
 const hatalar = [], dene = (f) => { try { return f(); } catch (e) { if (!(e instanceof Hata)) throw e; hatalar.push(e.message); return null; } };
 const yaz = (f, o) => { const p = path.join(KAYNAK, f); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, JSON.stringify(o)); };
@@ -209,8 +210,49 @@ function yazma() {
   return out;
 }
 
-const R = { okuma: okuma(), dinleme: dinleme(), ders: ders(), paket: paket(), yazma: yazma() };
+/* ---------- kelime dosyaları: @= konu | sıra | Title | Başlık | konu özeti | summary
+   @@ konu-n | düzey (birlikte çalışılan üç kelime) ve altında ## kelime | düzey | tür | Türkçe karşılığı
+   a anlam (TR | EN)   y ailesi: form (tür) = karşılık ; …   c kalıp TR | pattern EN | eşdizim = karşılık ; …
+   w karıştırılan | fark | difference   !! yanlış => doğru | neden | why   s örnek cümle | çeviri   N romandaki anlamı | in novels
+   Her kelimenin en az iki ayrı biçimde üç görevi olur; anahtar "kd:kume:sıra" olduğundan soru yalnız kümenin sonuna eklenir. ---------- */
+const TURLER = ["n", "v", "adj", "adv", "prep", "phr"], kokte = (w) => w.toLowerCase().replace(/(?:e|y|ate|ise|ze)$/, "").slice(0, Math.max(3, w.length - 3));
+const esler = (v, yer) => v.split(" ; ").map((x) => { const k = x.indexOf(" = "); if (k < 1) throw new Hata(`${yer} "form = karşılık" bekleniyor: ${x}`); return [x.slice(0, k).trim(), x.slice(k + 3).trim()]; });      // karşılığın içinde noktalı virgül olabilir
+function kelime() {
+  const K = [], gorulen = new Set();
+  for (const d of dosyalar("kelime")) { let konu = null; for (const b of dene(() => bloklar(d)) || []) dene(() => {
+    if (b.tur === "@=") { const [id, no, en, tr, oz, ozEn] = b.ust; if (!ozEn) throw new Hata(`${b.yer} konu başlığı eksik`); konu = { f: id, no: +no, ad: [tr, en], oz: [oz, ozEn], t: [] }; K.push(konu); return; }
+    const [id, lv] = b.ust; kimlik(id, b.yer); if (!konu || !id.startsWith(konu.f + "-") || !DUZEY.includes(lv)) throw new Hata(`${b.yer} küme başlığı hatalı: ${id}`);
+    const W = [], s = []; let w = null;
+    for (const x of b.l) { if (x.i === "##") { const [ad, l, tur, tr] = bol(x.v); if (!DUZEY.includes(l) || !tr) throw new Hata(`${x.no} kelime başlığı "kelime | düzey | tür | karşılık" olmalı`); w = { ad, lv: l, tur, tr, l: [], no: x.no }; W.push(w); } else if (!w) throw new Hata(`${x.no} kelimeden önce satır`); else w.l.push(x); }
+    const cikti = W.map((x) => {
+      const [bas, son] = soruBol(x.l), hata = (m) => { throw new Hata(`${x.no} ${x.ad}: ${m}`); }, iki = (i) => { const v = tek(bas, i); if (v === undefined) return undefined; const y = bol(v); if (y.length !== 2) hata(`${i} satırı iki alan olmalı`); return y; };
+      if (gorulen.has(x.ad)) hata("iki kez yazılmış"); gorulen.add(x.ad);
+      const y = esler(tek(bas, "y") || "", x.no).map(([k, tr]) => { const m = /^(.+?) \(([a-z, ]+)\)$/.exec(k); if (!m || m[2].split(", ").some((t) => !TURLER.includes(t))) hata("ailede tür eksik: " + k); return [m[1], m[2], tr]; });
+      /* ekranda kelimenin kendisi ortada bir sütun olur: [sol, kelime, sağ, karşılığı] */
+      const kokler = [x.ad.split(" ")[0], ...y.map((z) => z[0])].map((z) => z.toLowerCase().replace(/^self-/, "")).map((z) => z.slice(0, Math.max(3, z.length - (z.length > 5 ? 3 : z.length > 4 ? 2 : 1))));
+      const ortala = ([en, tr]) => { const l = en.split(" "), i = l.findIndex((t) => kokler.some((k) => t.toLowerCase().startsWith(k))); if (i < 0) hata(`eşdizimde kelime yok: ${en}`); return [l.slice(0, i).join(" "), l[i], l.slice(i + 1).join(" "), tr]; };
+      const c = alt(bas, "c").map((z) => { const [tr, en, l] = bol(z.v); if (!l) hata("eşdizim satırı üç alan olmalı"); return [[tr, en], esler(l, z.no).map(ortala)]; }), f = alt(bas, "w").map((z) => bol(z.v)), t = bas.find((z) => z.i === "!!");
+      const o = { w: x.ad, lv: x.lv, t: x.tur, tr: x.tr, a: iki("a"), y, c, f, s: iki("s") }, N = iki("N"); if (N) o.n = N;
+      if (t) { const [k, tr, en] = bol(t.v), q = k.split(" => "); if (q.length !== 2 || !en) hata("tuzak satırı"); o.x = [q[0], q[1], tr, en]; }
+      const eksik = [["anlam", o.a], ["aile", y.length >= 2], ["eşdizim", c.length >= 2 && c.reduce((a, z) => a + z[1].length, 0) >= 5], ["karıştırılan", f.length && f.every((z) => z.length === 3)], ["tuzak", o.x], ["cümle", o.s && kelimeSay(o.s[0]) >= 9]].filter((z) => !z[1]).map((z) => z[0]); if (eksik.length) hata("eksik " + eksik.join(", "));
+      if (!o.s[0].toLowerCase().includes(kokte(x.ad))) hata("örnek cümlede kelime yok");
+      const q = sorular(son, { id: id + "." + x.ad, nerede: "dosya" }); if (q.length !== 3) hata("üç görev olmalı"); if (new Set(q.map((z) => z.tur + (z.tur === "mcq" ? z.b : ""))).size < 3 || new Set(q.map((z) => z.tur)).size < 2) hata("görevler birbirine benziyor");
+      for (const z of q) { if (!BECERI[z.b]) hata("bilinmeyen beceri: " + z.b); if (z.tur === "mcq" && (z.o.length !== 4 || Object.values(z.x || {}).filter((n) => n.length === 2).length !== 3)) hata("dört şık ve her yanlış şıkka iki dilde gerekçe: " + z.q.slice(0, 40)); }
+      s.push(...q); return o;
+    });
+    if (W.length !== 3) throw new Hata(`${b.yer} kümede üç kelime olmalı`);
+    konu.t.push({ id, lv, w: cikti, s });
+  }); }
+  if (!K.length) return K;
+  K.sort((a, b) => a.no - b.no); for (const k of K) yaz(`dosya/${k.f}.json`, { t: k.t });
+  yaz("dosya/dizin.json", { d: K.map((k) => ({ f: k.f, ad: k.ad, oz: k.oz, set: k.t.length, kel: k.t.length * 3, q: k.t.reduce((a, x) => a + x.s.length, 0), l: k.t.map((x) => ({ id: x.id, lv: x.lv, w: x.w.map((w) => w.w), tr: x.w.map((w) => w.tr), q: x.s.length, b: x.s.map((s) => s.b) })) })) });
+  return K;
+}
+
+const R = { okuma: okuma(), dinleme: dinleme(), ders: ders(), paket: paket(), yazma: yazma(), kelime: kelime() };
 yaz("beceri.json", { b: BECERI, k: KONU });
-const say = { okuma: [R.okuma.length, R.okuma.reduce((a, x) => a + x.s.length, 0)], dinleme: [R.dinleme.length, R.dinleme.reduce((a, x) => a + x.s.length, 0)], ders: [R.ders.length, R.ders.reduce((a, x) => a + x.s1.length + x.s2.length + x.s3.length, 0)], paket: [R.paket.length, R.paket.reduce((a, x) => a + x.s.length, 0)], yazma: [R.yazma.length, 0] };
+const KP = kopru(R, yaz); hatalar.push(...KP.hatalar);
+const say = { okuma: [R.okuma.length, R.okuma.reduce((a, x) => a + x.s.length, 0)], dinleme: [R.dinleme.length, R.dinleme.reduce((a, x) => a + x.s.length, 0)], ders: [R.ders.length, R.ders.reduce((a, x) => a + x.s1.length + x.s2.length + x.s3.length, 0)], paket: [R.paket.length, R.paket.reduce((a, x) => a + x.s.length, 0)], yazma: [R.yazma.length, 0], kelime: [R.kelime.reduce((a, k) => a + k.t.length * 3, 0), R.kelime.reduce((a, k) => a + k.t.reduce((b, x) => b + x.s.length, 0), 0)] };
 for (const [k, [a, q]] of Object.entries(say)) console.log(`${k.padEnd(8)} ${String(a).padStart(4)} birim ${String(q).padStart(5)} soru`);
+console.log(`köprü    ${String(KP.n).padStart(4)} kelime, ${KP.ayrim} elle yazılmış anlam ayrımı`);
 if (hatalar.length) { console.error(`\n${hatalar.length} HATA\n` + hatalar.slice(0, 60).join("\n")); process.exitCode = 1; }
