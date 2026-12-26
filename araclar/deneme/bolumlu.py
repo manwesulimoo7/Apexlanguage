@@ -9,7 +9,7 @@ Metin biçimi (ielts-*.txt, toefl-*.txt):
   / liste satırı                          match için seçenek listesi (A, B, C … sırasıyla)
   ? soru           s f1 | cümle           soru kökü; s: yalnız o soruya ait ses
   * doğru   - yanlış | gerekçe | reason   mcq seçenekleri (yerleri denge için derlerken dağıtılır; ! ile başlayan soru dağıtılmaz)
-  = yanıt / kabul edilen başka yazım      tfng ynng: T F NG Y N · match: listedeki harf · fill: yazılacak yanıt · dizi: tam cümle
+  = yanıt / kabul edilen başka yazım      tfng ynng: T F NG Y N · match: listedeki harf · fill: yazılacak yanıt · dizi: tam cümle / kurulabilen başka doğru cümle
   o parça / parça / parça   o+ fazla      dizi (Build a Sentence) parçaları, doğru sırayla
   h kelime | anlam | meaning              harf (Complete the Words) sözlüğü
   e açıklama   n explanation   k kanıt // kanıt   t beceri   d ders kimliği
@@ -92,10 +92,10 @@ def bitir(d):
                 if g["tur"]=="fill": q["a"]=[x.strip() for x in q["a"].split(" / ")]
                 if g["tur"]=="match": q["a"]="ABCDEFGHIJKLMNOP".index(q["a"]); assert q["a"]<len(g["sec"]),q["_yer"]
                 if g["tur"]=="dizi":
-                    tam=q["a"]; p=q.pop("_p"); assert re.sub(r"\s+"," "," ".join(p)).lower()==re.sub(r"[.?!]$","",tam).lower() or re.sub(r" ,",",",re.sub(r"\s+"," "," ".join(p))).lower()==re.sub(r"[.?!]$","",tam).lower(),(q["_yer"],p,tam)
+                    kabul=[x.strip() for x in q["a"].split(" / ")]; tam=kabul[0]; p=q.pop("_p"); assert re.sub(r"\s+"," "," ".join(p)).lower()==re.sub(r"[.?!]$","",tam).lower() or re.sub(r" ,",",",re.sub(r"\s+"," "," ".join(p))).lower()==re.sub(r"[.?!]$","",tam).lower(),(q["_yer"],p,tam)
                     o=p+q.pop("_f",[]); once=o[:]
                     while o==once: zar.shuffle(o)
-                    q["o"]=o; q["a"]=[tam]
+                    q["o"]=o; q["a"]=kabul
                 for k in [k for k in q if k.startswith("_") and k!="_yer"]: del q[k]
     return d
 def denetle(d,n,dersler,beceri):
@@ -118,3 +118,14 @@ def denetle(d,n,dersler,beceri):
     if sum(mc)>=8: assert uzun<=sum(mc)*.25,(d["id"],"doğru seçenek çok sık en uzun",uzun,sum(mc))
     return {"soru":n,"anahtar":mc,"en uzun doğru":uzun,"gerekçe":ner,"sözcük":kel,"türler":dict(collections.Counter(g["tur"] for _,g,_ in hepsi))}
 SAYI={("IELTS","reading"):40,("IELTS","listening"):40,("TOEFL","t-reading"):50,("TOEFL","t-listening"):47,("TOEFL","t-writing"):10}
+if __name__=="__main__":   # python3 bolumlu.py ielts-r2.txt  → doğru seçeneği belirgin biçimde en uzun olan sorular ve cevap anahtarı
+    import sys
+    for f in sys.argv[1:]:
+        d=oku(f)
+        for b in d["bolum"]:
+            for g in b["g"]:
+                if g["tur"]!="mcq": continue
+                for q in g["s"]:
+                    en=max(len(o) for i,o in enumerate(q["o"]) if i!=q["a"])
+                    if len(q["o"][q["a"]])>1.1*en: print(q["_yer"],len(q["o"][q["a"]]),en,"|",q["o"][q["a"]],"|",max((o for i,o in enumerate(q["o"]) if i!=q["a"]),key=len))
+        print(d["id"],"".join("ABCDE"[q["a"]] for b in d["bolum"] for g in b["g"] if g["tur"]=="mcq" for q in g["s"]))
