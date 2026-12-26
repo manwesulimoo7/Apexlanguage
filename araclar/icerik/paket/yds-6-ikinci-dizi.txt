@@ -498,3 +498,156 @@ p (I) The ice of Antarctica is a kind of archive. (II) Every year new snow falls
 - V | *It* IV'teki eski hava. | *It* is the old air in IV.
 e Konu buzdaki eski hava; turistlerin yolculuğu değil.
 n The paragraph is about old air in the ice, not about how tourists travel.
+
+@@ yds-tamamla-04 | YDS | tamamla | B2 | genel | 2026-YDS/1
+h Yalnız yapıya değil, neyin neyle karşılaştırıldığına ve neden-sonuç ilişkisine de bak. | Look not only at the structure but also at what is compared and at cause and effect.
+% University of Illinois, Wildlife Medical Clinic: Owl oddities | https://vetmed.illinois.edu/vetmed-wildlife-blog/owl-oddities/
+? mcq | Unlike other metals, ----.
+* mercury is liquid at room temperature
+- the temperature of mercury is usually lower | Metaller bir sıcaklıkla karşılaştırılıyor; karşılaştırılan iki şey aynı türden olmalı. | This compares metals with a temperature; the two things must be of the same kind.
+- a glass can easily be filled with mercury | Bu kez metaller bir bardakla karşılaştırılıyor. | This compares metals with a glass.
+- which are usually solid at room temperature | Ana cümle kalmıyor. | There would be no main clause.
+- gold and silver are solid at room temperature | Altın ve gümüş de öteki metaller gibi katı; ortaya bir fark çıkmıyor. | Gold and silver are solid like other metals, so there is no difference.
+d gr_x6_contrast_purpose
+e *Unlike other metals* bir metali ötekilerden ayırır; cümlenin öznesi, farklı olan o metal olmalı.
+n *Unlike other metals* sets one metal apart from the rest, so the subject must be the metal that is different.
+? mcq | Whether the experiment will succeed ----.
+* depends largely on how pure the water is
+- if the water that is used is pure enough | Cümlenin ana fiili eksik kalıyor. | The sentence would have no main verb.
+- depending mostly on the purity of the water | Çekimli bir fiil gerekiyor. | A finite verb is needed.
+- the water must be as pure as possible | *Whether …* zaten özne; ikinci bir özne gelemez. | *Whether …* is already the subject; a second subject can't follow.
+- and nobody knows how pure the water is | *and* öncesinde tam bir ana cümle ister. | *and* needs a complete main clause before it.
+d gr_x5_noun_clauses
+e *Whether …* bütünüyle özne; arkasından tekil bir ana fiil gelir: *depends*.
+n The whole *Whether …* clause is the subject, so a singular main verb must follow: *depends*.
+? mcq | The museum will remain closed ----.
+* until the flood damage has been repaired
+- until the flood damage will be repaired | Zaman cümleciğinde *will* kullanılmaz. | *will* isn't used in a time clause.
+- as soon as the flood damage is repaired | *as soon as* yeniden açılacağı anı bildirir; “kapalı kalacak” ile çelişir. | *as soon as* would fit *reopen*, not *remain closed*.
+- since the flood damage was repaired | Onarım bittiyse kapalı kalması için neden yok. | If the repairs are finished, there is no reason to stay closed.
+- by the time the flood had damaged the building | *will remain* ile *had damaged* bağdaşmaz. | *will remain* doesn't match *had damaged*.
+d gr_x2_perfect_tenses
+e Kapalı kalma, onarım bitene kadar sürer: *until* + present perfect (*has been repaired*).
+n It stays closed up to the moment when the repairs are finished: *until* + present perfect.
+? mcq | Owls have to turn their whole heads to look sideways ----.
+* because their eyes are fixed in their sockets
+- although they can't move their eyes at all | Gözlerini oynatamamaları bir engel değil, bunun nedeni. | Fixed eyes are the reason, not an obstacle.
+- unless their eyes are fixed in their sockets | *unless* mantığı ters çevirir: gözler sabit olmasaydı başını çevirmesi gerekmezdi. | *unless* turns the logic around: they must do it exactly because the eyes are fixed.
+- so their eyes are fixed in their sockets | Neden ile sonuç yer değiştirmiş. | Cause and effect have changed places.
+- as if they could move their eyes freely | Gözlerini oynatabilselerdi başlarını çevirmek zorunda kalmazlardı. | If they could move their eyes, they wouldn't have to turn their heads.
+d bc_neden
+e Başını çevirmek zorunda; çünkü gözleri yuvasında hareket edemiyor.
+n Their eyes can't move in their sockets, and that is why they must turn their heads.
+? mcq | There is little point in buying organic vegetables ----.
+* if you throw half of them away
+- unless you throw half of them away | *unless* “atmazsan” demektir; anlam tersine döner. | *unless* means “if you don't”, which reverses the meaning.
+- if you had thrown half of them away | *There is* bugünü anlatır; *had thrown* uymaz. | *There is* is about now, so *had thrown* doesn't fit.
+- although half of them are thrown away | Çöpe gitmesi, almanın boşuna olmasının nedeni; karşıtlık değil. | Throwing them away is the reason, not a contrast.
+- so that half of them are thrown away | Kimse sebzeyi çöpe gitsin diye almaz. | Nobody buys vegetables in order to throw them away.
+d gr_x2_conditionals
+e *There is little point in …* = pek bir anlamı yok. Hangi durumda? Yarısını atıyorsan.
+n *There is little point in …* needs the situation that makes it useless: *if you throw half of them away*.
+? mcq | The bridge was designed in such a way ----.
+* that tall ships could pass through
+- so tall ships could pass through it | *such a way* sonucunu *that* ile verir. | *such a way* must be followed by *that*.
+- which tall ships could pass through | *such* arkasından *which* değil *that* gelir. | *such* is followed by *that*, not by *which*.
+- than any other bridge on that river | *than* karşılaştırma ister. | *than* needs a comparative.
+- as tall ships could pass through it | *as* olsaydı arkasından *to let …* gelirdi. | With *as* it would have to be *as to let …*.
+d gr_x6_so_such_too_enough
+e *in such a way that* = “öyle bir biçimde ki”; arkasından sonuç gelir.
+n *in such a way that* is followed by the result.
+? mcq | The novel had been rejected by twelve publishers ----.
+* before it finally appeared in print
+- after it had finally appeared in print | Önce reddedilmiş, sonra basılmış; *after* sırayı bozar. | The rejections came first, so *after* reverses the order.
+- until it will finally appear in print | Geçmiş anlatılırken *will* olmaz. | *will* doesn't fit a story about the past.
+- while it finally appears in print | *had been* ile *appears* bağdaşmaz. | *had been* and *appears* don't match.
+- since it had already appeared in print | Basılmış olması, on iki kez reddedilmesinin nedeni olamaz. | Being already in print can't be the reason for the rejections.
+d gr_x6_past_perfect
+e Önce olan iş past perfect (*had been rejected*), sonra olan *before* ile gelir.
+n The earlier event is in the past perfect; the later one follows *before*.
+? mcq | Rather than closing the old railway line, ----.
+* the council turned it into a cycle path
+- cyclists began to use it as a cycle path | Hattı kapatma yetkisi bisikletlilerde değil; *closing* onların işi olamaz. | Cyclists can't close a railway line, so they can't be the subject of *closing*.
+- the line was later used by many cyclists | Özne hat olunca “hat kendini kapatmak yerine” anlamı çıkar. | This would mean that the line could close itself.
+- to turn it into a popular cycle path | Ana cümle yok. | There is no main clause.
+- so the council turned it into a cycle path | *Rather than …* öbeğinden sonra *so* gelmez. | *so* can't follow a *Rather than …* phrase.
+d gr_x5_participle_clauses
+e *closing* eyleminin gizli öznesi ana cümlenin de öznesidir: hattı kapatabilecek olan belediye.
+n The hidden subject of *closing* must be the subject of the main clause: the council.
+
+@@ yds-tamamla-05 | YDS | tamamla | C1 | genel | 2026-YDS/1
+h C1 kalıpları: ikinci yarıyı ilk sözcükler belirler (No sooner …, However …, Were …). | C1 patterns: the first words decide the second half (No sooner …, However …, Were …).
+% NASA: Venus facts | https://science.nasa.gov/venus/venus-facts/
+% NSIDC: Why ice sheets matter | https://nsidc.org/learn/parts-cryosphere/ice-sheets/why-ice-sheets-matter
+? mcq | No sooner had the rain stopped ----.
+* than the streets filled with children
+- when the streets filled with children | *when*, *hardly* ve *scarcely* ile gelir; *no sooner* *than* ister. | *when* goes with *hardly*; *no sooner* takes *than*.
+- that the streets filled with children | *sooner* bir karşılaştırma; *that* değil *than* gerekir. | *sooner* is a comparative, so it needs *than*, not *that*.
+- the streets were filled with children | İki cümleyi bağlayan sözcük yok. | There is no word to link the two clauses.
+- than the streets will fill with children | *had stopped* ile *will* bağdaşmaz. | *will* doesn't match *had stopped*.
+d gr_x2_inversion
+e *No sooner had … than …* = “… -er … -mez”. *sooner* karşılaştırma olduğu için arkasından *than* gelir.
+n *No sooner had … than …* means that the second event followed at once.
+? mcq | However carefully a poem is translated, ----.
+* something of the original is always lost
+- but something of its music is always lost | *However carefully …* yan cümle; ana cümleden önce *but* gelmez. | *However carefully …* is a dependent clause, so *but* can't follow.
+- the translator who loses some of its music | Cümlenin ana fiili yok. | There is no main verb.
+- it had sounded different from the original | Genel bir yargı için geniş zaman gerekir; *had sounded* uymaz. | A general statement needs the present, not *had sounded*.
+- so that readers never notice the difference | İki yan cümle var, ana cümle yok. | There are two dependent clauses and no main clause.
+d gr_x6_contrast_purpose
+e *However* + zarf = “ne kadar … -se de”; arkasından bağlaçsız bir ana cümle gelir.
+n *However* + adverb means “no matter how”; a main clause without a linker follows.
+? mcq | Given that the runners had not slept for two nights, ----.
+* it was hardly surprising that many gave up
+- and many of them gave up before the finish | *Given that …* yan cümle; *and* ana cümleyi bozar. | *Given that …* is a dependent clause, so *and* can't follow.
+- which made many of them give up the race | Ana cümle yok. | There is no main clause.
+- because many of them had given up the race | İki yan cümle var, ana cümle yok. | There are two dependent clauses and no main clause.
+- many of them will give up before the finish | *had not slept* ile *will* bağdaşmaz. | *will* doesn't match *had not slept*.
+d gr_x5_linking_devices
+e *Given that* = “… göz önüne alınırsa”; arkasından bağlaçsız ve geçmiş zamanlı bir ana cümle gerekir.
+n *Given that* = considering that; a main clause in the past must follow, without another linker.
+? mcq | The inspectors recommended ----.
+* that the old library be kept open
+- to keep the old library open | *recommend* arkasından doğrudan *to* gelmez: *recommended keeping* denir. | We say *recommended keeping*, not *recommended to keep*.
+- that the old library will be kept open | *will* öneriyi kesin bir bilgiye çevirir; bu kalıpta yalın fiil gerekir. | *will* turns the advice into a fact; this pattern needs the base form.
+- that keeping the old library open | *that* cümleciğinin çekimli fiili yok. | The *that* clause has no finite verb.
+- so that the old library could stay open | *recommend* nesne ister: neyi önerdiler? | *recommend* needs an object: what did they recommend?
+d gr_x5_subjunctive
+e *recommend that + özne + yalın fiil*; edilgen olunca *be kept*.
+n *recommend that* + subject + base form; in the passive this is *be kept*.
+? mcq | The letter was dated 1910 but written on paper that was not made until 1950, ----.
+* which is how the experts recognised the forgery
+- that proved to the experts it was a forgery | Virgülden sonra bütün cümleye *that* ile gönderme yapılmaz. | *that* can't refer back to a whole sentence after a comma.
+- what made the experts doubt that it was genuine | *what* önceki cümleye bağlanmaz; *which* gerekir. | *what* can't refer back; it should be *which*.
+- the experts recognised it at once as a forgery | İki ana cümle yalnız virgülle bağlanamaz. | A comma can't join two main clauses.
+- whose experts recognised it at once as a forgery | *whose* bir sahip ister; burada yok. | *whose* needs an owner, and there is none here.
+d gr_x6_advanced_relatives
+e *which is how …* önceki cümlenin tamamına gönderme yapar: sahteciliği kâğıt ele vermiş.
+n *which is how …* refers to the whole fact before the comma: the paper gave the forgery away.
+? mcq | Strange as it may seem, ----.
+* Venus takes longer to spin once than to orbit the Sun
+- but Venus takes longer to spin once than to orbit the Sun | *Strange as it may seem* yan cümle; *but* gelmez. | This is a dependent clause, so *but* can't follow.
+- that Venus takes longer to spin once than to orbit the Sun | Ana cümle yok. | There is no main clause.
+- because Venus spins so slowly on its axis | İki yan cümle var, ana cümle yok. | There are two dependent clauses and no main clause.
+- the remarkably slow spin of Venus on its axis | Yüklem yok. | There is no verb.
+d gr_x6_contrast_purpose
+e *Strange as it may seem* = “tuhaf görünse de”; arkasından bağlaçsız bir ana cümle gelir.
+n *Strange as it may seem* = although it may seem strange; a main clause without a linker follows.
+? mcq | It is not the amount of rain that worries the farmers ----.
+* but the fact that it falls at the wrong time
+- than the fact that it falls at the wrong time | *than* karşılaştırma ister. | *than* needs a comparative.
+- and it falls at the wrong time of the year | *not …* karşılığını *but* ile bulur; asıl kaygı söylenmemiş olur. | *not …* must be answered by *but …*; the real worry is never named.
+- so it falls at the wrong time of the year | Kaygı, yağmurun zamanını belirlemez. | The farmers' worry doesn't decide when it rains.
+- but it is falling at the wrong time of the year | *but* arkasından *the amount* gibi bir isim öbeği gerekir. | After *but* we need a noun phrase that matches *the amount*.
+d gr_x5_cleft_sentences
+e *It is not A that …, but B*: asıl kaygı *but* ile gelir ve A gibi bir isim öbeğidir.
+n *It is not A that … but B*: the real cause follows *but* and is a noun phrase like A.
+? mcq | Were the ice on Greenland to melt completely, ----.
+* sea levels would rise by about seven metres
+- sea levels will rise by about seven metres | *Were … to* gerçek dışı bir koşul; sonuç *would* ister. | *Were … to* is hypothetical, so the result needs *would*.
+- the sea had already risen by seven metres | Koşulun sonucu *had risen* olamaz. | The result of a condition can't be *had risen*.
+- if sea levels rose by about seven metres | Bu ikinci bir koşul; sonuç yok. | That is a second condition, not a result.
+- so sea levels would rise by about seven metres | Koşul cümlesinin sonucu *so* ile başlamaz. | *so* can't introduce the result of a condition.
+d gr_x6_conditional_inversion
+e *Were … to melt* = *If … were to melt*; sonuç *would* + yalın fiil.
+n *Were … to melt* = *If … were to melt*; the result takes *would*.

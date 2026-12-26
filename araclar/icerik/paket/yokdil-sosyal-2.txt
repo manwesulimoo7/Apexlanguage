@@ -497,3 +497,59 @@ n *seems to have been written* = it looks as if it was written.
 d gr_x2_comparatives
 e *no earlier example* = bundan daha eski bir örnek yok; yani en eskisi bu.
 n *no earlier example* means that this one is the oldest.
+
+@@ yokdil-ceviri_sosyal-04 | YOKDIL | ceviri | B2 | sosyal | 2026-YÖKDİL/2
+? mcq | Not a single document from the period mentions the queen by name.
+* Dönemin hiçbir belgesinde kraliçenin adı geçmez.
+- Dönemin yalnızca bir belgesinde kraliçenin adı geçer. | *not a single* “hiçbir”; “yalnızca bir” değil. | *not a single* means none, not only one.
+- Dönemin bazı belgelerinde kraliçenin adı geçmez. | “Bazı” değil, hiçbiri. | It isn't *some* documents but all of them.
+- Kraliçenin adının geçtiği belgeler o döneme ait değildir. | Başka belgelerden söz edilmiyor. | Nothing is said about other documents.
+- Dönemin belgelerinde kraliçeden adıyla söz edilmesi yasaktı. | Yasak eklenmiş. | A ban has been added.
+d bc_kapsam
+e *not a single* = tek bir … bile; *mentions by name* = adını anar.
+n *Not a single* is stronger than *no*: there isn't even one.
+? mcq | The law was passed to protect tenants, yet it has made it harder for them to find a home.
+* Yasa kiracıları korumak için çıkarıldı, ancak ev bulmalarını zorlaştırdı.
+- Yasa, ev bulmakta zorlanan kiracıları korumak için çıkarıldı. | Zorluk yasadan önce değil, sonra. | The difficulty came after the law, not before it.
+- Yasa kiracıları korumak için çıkarıldı ve ev bulmalarını kolaylaştırdı. | *yet … harder* tersine dönmüş. | *yet … harder* has been reversed.
+- Yasa çıkarılmasaydı kiracıların ev bulması daha da zor olacaktı. | Koşula dönmüş ve anlam tersine çevrilmiş. | It has become a condition with the opposite meaning.
+- Yasa, ev bulmaları zorlaştığı için kiracıları artık korumuyor. | Neden ile sonuç yer değiştirmiş. | Cause and effect have changed places.
+d gr_x6_contrast_purpose
+e *was passed to protect* = korumak için çıkarıldı; *yet* = ancak; *made it harder for them* = zorlaştırdı.
+n *to protect* gives the aim, and *yet* introduces the opposite result.
+? mcq | It is easier to count the words that a language has borrowed than those that it has lost.
+* Bir dilin ödünç aldığı sözcükleri saymak, yitirdiklerini saymaktan kolaydır.
+- Bir dilin yitirdiği sözcükleri saymak, ödünç aldıklarını saymaktan kolaydır. | İki yan yer değiştirmiş. | The two sides have changed places.
+- Bir dilin ödünç aldığı sözcükleri saymak, yitirdiklerini saymak kadar kolaydır. | *easier than* “kadar” olmuş. | *easier than* has become “as easy as”.
+- Bir dilin ödünç aldığı sözcüklerin sayısı, yitirdiklerinin sayısından çoktur. | Kolaylık değil, sayı karşılaştırılmış. | This compares numbers, not how easy it is to count.
+- Bir dil, başka dillerden ödünç aldığı sözcükleri kendi sözcüklerinden daha kolay yitirir. | *those* yanlış okunmuş; saymak kaybolmuş. | *those* has been misread, and counting has disappeared.
+d bc_gonderim
+e *those* = *the words*; *easier to count … than …* = saymak … saymaktan kolay.
+n *those* stands for *the words*; the comparison is about how easy it is to count them.
+? mcq | Arkeologlar, mezarın daha önce soyulmuş olduğunu ilk bakışta anladı.
+* The archaeologists realised at first glance that the tomb had been robbed before.
+- The archaeologists thought at first that the tomb had been robbed before. | *at first* “önceleri”; “ilk bakışta” değil. | *at first* means in the beginning, not “at first glance”.
+- The archaeologists realised at first glance that the tomb had never been robbed. | Anlam tersine dönmüş. | The meaning has been reversed.
+- The archaeologists realised that the tomb would be robbed if they did not act at once. | Geçmişteki soygun geleceğe taşınmış. | A past robbery has been moved to the future.
+- The tomb had been robbed before the archaeologists had even had a chance to see it. | “Anladı” kaybolmuş; anlatılan başka bir olay. | “Realised” has been lost; this describes something else.
+d gr_x6_past_perfect
+e “Soyulmuş olduğunu” = *had been robbed*; “ilk bakışta” = *at first glance*.
+n The robbery came before they realised it: *had been robbed*; “ilk bakışta” = *at first glance*.
+? mcq | Seçmenlerin yaklaşık üçte biri, hangi partiye oy vereceğine son hafta karar verdiğini söylüyor.
+* About a third of voters say that they decide in the last week which party to vote for.
+- About a third of voters say that they decide in the last week whether to vote. | “Hangi partiye” kaybolmuş; oy verip vermemek değil. | The choice is about the party, not about whether to vote.
+- About a third of voters say that they change their minds in the last week. | “Karar vermek” ile “fikir değiştirmek” aynı değil. | Deciding isn't the same as changing one's mind.
+- Voters say that they decide in the last week which third party to vote for. | “Üçte biri” *third party* olmuş. | “A third of” has become *third party*.
+- About a third of voters decided last week which party they were going to vote for. | “Son hafta” burada seçimden önceki hafta; genel bir alışkanlık anlatılıyor. | This is about one past week, but the Turkish sentence describes a habit.
+d gr_x5_noun_clauses
+e “Üçte biri” = *a third of*; “hangi partiye oy vereceğine” = *which party to vote for*.
+n “Üçte biri” = *a third of*; *which party to vote for* is the object of *decide*.
+? mcq | Kitap, yazıldığı dönemde yasaklanmış olsa da elden ele dolaşarak geniş bir okur kitlesine ulaştı.
+* Although it was banned when it was written, the book passed from hand to hand and reached many readers.
+- Because it was banned when it was written, the book passed from hand to hand but reached few readers. | Karşıtlık nedene dönmüş, okur sayısı da tersine. | The contrast has become a reason, and the number of readers has been reversed.
+- Although it had passed from hand to hand, the book was banned before it could reach many readers. | Olayların sırası değişmiş; kitap okura ulaşmış. | The order has changed; in fact the book did reach its readers.
+- The book was banned when it was written because it passed from hand to hand and reached many readers. | Yasağın nedeni uydurulmuş. | A reason for the ban has been invented.
+- Although it was not banned when it was written, the book had to pass from hand to hand to reach readers. | Yasaklanmıştı; olumsuz eklenmiş. | It was banned; a negative has been added.
+d gr_x6_contrast_purpose
+e “-se de” = *although*; “elden ele dolaşarak” = *passed from hand to hand*; “geniş bir okur kitlesi” = *many readers*.
+n “-se de” = *although*; the two past events follow each other: it passed from hand to hand and reached many readers.

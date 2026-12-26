@@ -490,3 +490,62 @@ n *depend on*.
 d gr_x2_relative_clauses
 e *other worlds, where the light … may be weak*: yer bildirir.
 n *where* = on those worlds.
+
+@@ yokdil-ceviri_fen-04 | YOKDIL | ceviri | B2 | fen | 2026-YÖKDİL/2
+% UMBC: How can the James Webb Space Telescope see so far? | https://umbc.edu/stories/how-can-the-james-webb-space-telescope-see-so-far/
+% Simons Foundation: How the ‘Hell Planet’ got so hot | https://www.simonsfoundation.org/news/how-the-hell-planet-got-so-hot/
+% GIA: Natural and laboratory-grown diamonds | https://www.gia.edu/gia-news-research/difference-between-natural-laboratory-grown-diamonds
+? mcq | The higher you climb, the lower the temperature at which water boils.
+* Ne kadar yükseğe çıkılırsa su o kadar düşük sıcaklıkta kaynar.
+- Ne kadar yükseğe çıkılırsa su o kadar yüksek sıcaklıkta kaynar. | *lower* “yüksek” olmuş. | *lower* has become “higher”.
+- Yükseğe çıkıldıkça suyun sıcaklığı düştüğü için kaynaması uzun sürer. | Düşen, suyun kendi sıcaklığı değil, kaynadığı sıcaklık. | It is the boiling point that falls, not the temperature of the water.
+- Su ne kadar düşük sıcaklıkta kaynarsa o kadar yükseğe çıkılabilir. | Neden ile sonuç yer değiştirmiş. | Cause and effect have changed places.
+- Su, en düşük sıcaklıkta ancak en yüksek yerlerde kaynar. | “Ne kadar … o kadar” ilişkisi, tek bir duruma dönmüş. | The gradual relation has become a single case.
+d gr_x2_comparatives
+e *The higher …, the lower …* = ne kadar yükseğe …, o kadar düşük …; *at which water boils* = suyun kaynadığı.
+n *The higher …, the lower …* links two changes; *at which water boils* describes the temperature.
+? mcq | The telescope is so sensitive that it could detect the heat of a bee on the Moon.
+* Teleskop, Ay'daki bir arının ısısını algılayabilecek kadar duyarlıdır.
+- Teleskop, Ay'daki bir arının ısısını algıladığı için çok duyarlı sayılıyor. | *could* bir olasılık; burada olmuş bir olaya dönmüş. | *could* is a possibility, but here it has become a real event.
+- Teleskop daha duyarlı olsaydı Ay'daki bir arının ısısını algılayabilirdi. | *so … that* koşula dönmüş; yetenek ortadan kalkmış. | *so … that* has become a condition, and the ability has disappeared.
+- Ay'daki bir arının ısısını algılamak için daha duyarlı bir teleskop gerekir. | Tersini söylüyor. | This says the opposite.
+- Teleskop o kadar duyarlıdır ki Ay'daki bir arının ısısından bile bozulabilir. | *detect* “algılamak”; “bozulmak” değil. | *detect* means to notice, not to be damaged by.
+d gr_x6_so_such_too_enough
+e *so sensitive that it could* = …-ebilecek kadar duyarlı.
+n *so sensitive that it could* describes how great the sensitivity is.
+? mcq | The bridge might have collapsed if the crack had not been noticed during a routine inspection.
+* Çatlak olağan bir denetimde fark edilmeseydi köprü çökebilirdi.
+- Çatlak olağan bir denetimde fark edilmezse köprü çökebilir. | Gerçekleşmemiş geçmiş, gelecekteki bir olasılığa dönmüş. | An unreal past has become a future possibility.
+- Çatlak olağan bir denetimde fark edilmediği için köprü çöktü. | Köprü çökmedi, çatlak da fark edildi. | The bridge didn't collapse, and the crack was noticed.
+- Çatlak olağan bir denetimde fark edilmeseydi köprü kesinlikle çökerdi. | *might* “kesinlikle” olmuş. | *might* has become “certainly”.
+- Köprü çökmeseydi çatlak olağan bir denetimde fark edilebilirdi. | Koşul ile sonuç yer değiştirmiş. | The condition and the result have changed places.
+d gr_x2_conditionals
+e *might have collapsed if … had not been noticed* = fark edilmeseydi çökebilirdi.
+n *might have* + past participle: a possible result that did not happen.
+? mcq | Yıldızına çok yakın olan bu gezegende bir yıl, Dünya'daki on sekiz saatten daha kısa sürer.
+* A year on this planet, which is very close to its star, is shorter than eighteen hours on Earth.
+- A day on this planet, which is very close to its star, is shorter than eighteen hours on Earth. | “Yıl” *a day* olmuş. | “Yıl” has become *a day*.
+- A year on this planet, which is very close to its star, is no shorter than eighteen hours on Earth. | *no shorter* “daha kısa değil” demek. | *no shorter* means that it isn't shorter.
+- Because a year there is shorter than eighteen hours on Earth, this planet is very close to its star. | Yılın kısalığı, yakınlığın nedeni yapılmış. | The short year has become the reason for the short distance.
+- This planet is so close to its star that eighteen hours on Earth are longer than a day there. | Hem “gün” olmuş hem de *so … that* eklenmiş. | “Year” has become “day”, and *so … that* has been added.
+d gr_x2_relative_clauses
+e “Yıldızına çok yakın olan” = *which is very close to its star*; “…-den daha kısa” = *shorter than*.
+n The relative clause adds information about the planet; the main clause compares its year with hours on Earth.
+? mcq | Suyun donunca genleşmesi, kışın boruların neden patladığını açıklar.
+* The fact that water expands when it freezes explains why pipes burst in winter.
+- The fact that pipes burst in winter explains why water expands when it freezes. | Açıklayan ile açıklanan yer değiştirmiş. | What explains and what is explained have changed places.
+- Water expands so much when it freezes that all pipes burst in winter. | “Bütün borular” denmiyor. | The sentence doesn't say that all pipes burst.
+- It has not been explained why water expands in pipes when it freezes in winter. | Açıklandığı söyleniyor; burada açıklanmamış. | The sentence gives an explanation; this one says there is none.
+- The reason why pipes burst in winter is that the water in them does not freeze. | Donma olmazsa genleşme de olmaz. | Without freezing there would be no expansion.
+d gr_x5_noun_clauses
+e “Suyun genleşmesi” burada özne: *The fact that water expands*; “neden patladığını” = *why pipes burst*.
+n The subject is a whole fact: *The fact that water expands when it freezes*.
+? mcq | Laboratuvarda üretilen elmaslar, doğal olanlardan ancak özel aygıtlarla ayırt edilebilir.
+* Diamonds produced in a laboratory can be distinguished from natural ones only with special instruments.
+- Diamonds produced in a laboratory can be distinguished from natural ones even without special instruments. | “Ancak … ile” tersine dönmüş. | “Only with” has been reversed.
+- Only diamonds produced in a laboratory can be distinguished from one another with special instruments. | *only* yanlış yerde; doğal elmaslar da kaybolmuş. | *only* is in the wrong place, and the natural diamonds have disappeared.
+- Natural diamonds can be produced in a laboratory only with the help of special instruments. | Doğal elmas üretilmez; ayırt etme kaybolmuş. | The idea of telling them apart has been lost.
+- Diamonds produced in a laboratory cannot be distinguished from natural ones even with special instruments. | Olanaksız olduğu söylenmiyor. | The sentence doesn't say that it is impossible.
+d gr_x5_participle_clauses
+e “Üretilen” = *produced*; “ancak … ile” = *only with*.
+n “Üretilen” is a passive participle: *produced*; “ancak” limits the way: *only with*.

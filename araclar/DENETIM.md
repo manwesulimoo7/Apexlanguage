@@ -2,7 +2,7 @@
 
 Bu dosyayı `node araclar/denetim.mjs` üretir; elle değiştirme. Sayılar depodaki gerçek sorulardan gelir. Denetim makineyle yapılır, insan editör onayı anlamına gelmez.
 
-Toplam **3770** soru. 0 hata, 122 uyarı.
+Toplam **3804** soru. 0 hata, 122 uyarı.
 
 "Metinden kanıt" yalnız metni ya da ses kaydı olan sorular için sayılır. "Anahtarsız çözüldü": soru, anahtar görülmeden yeniden çözüldü ve cevap anahtarla aynı çıktı.
 
@@ -56,7 +56,7 @@ Toplam **3770** soru. 0 hata, 122 uyarı.
 | YDS · kelime | 5 | 40 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
 | YDS · yapi | 5 | 40 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
 | YDS · cloze | 4 | 20 | 100% | 100% | 100% | 0% | 100% | 2026-12-26 |
-| YDS · tamamla | 3 | 24 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
+| YDS · tamamla | 5 | 40 | 100% | 100% | 100% | – | 60% | 2026-12-26 |
 | YDS · ceviri | 3 | 18 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
 | YDS · yakin | 4 | 20 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
 | YDS · diyalog | 3 | 15 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
@@ -69,9 +69,9 @@ Toplam **3770** soru. 0 hata, 122 uyarı.
 | YOKDIL · tamamla · fen | 3 | 24 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
 | YOKDIL · tamamla · saglik | 3 | 24 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
 | YOKDIL · tamamla · sosyal | 3 | 24 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
-| YOKDIL · ceviri · fen | 3 | 18 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
-| YOKDIL · ceviri · saglik | 3 | 18 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
-| YOKDIL · ceviri · sosyal | 3 | 18 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
+| YOKDIL · ceviri · fen | 4 | 24 | 100% | 100% | 100% | – | 75% | 2026-12-26 |
+| YOKDIL · ceviri · saglik | 4 | 24 | 100% | 100% | 100% | – | 75% | 2026-12-26 |
+| YOKDIL · ceviri · sosyal | 4 | 24 | 100% | 100% | 100% | – | 75% | 2026-12-26 |
 | YOKDIL · paragraf · fen | 2 | 10 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
 | YOKDIL · paragraf · saglik | 2 | 10 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
 | YOKDIL · paragraf · sosyal | 2 | 10 | 100% | 100% | 100% | – | 100% | 2026-12-26 |
@@ -150,7 +150,7 @@ Rastgele yazılmış dört şıklı bir sette doğru şık soruların dörtte bi
 | YDS kelime | 40 | 0% | 6 / 8 / 10 / 8 / 8 |
 | YDS yapi | 40 | 8% | 8 / 7 / 9 / 7 / 9 |
 | YDS cloze | 20 | 0% | 4 / 4 / 4 / 4 / 4 |
-| YDS tamamla | 24 | 33% | 5 / 5 / 6 / 4 / 4 |
+| YDS tamamla | 40 | 23% | 7 / 9 / 10 / 7 / 7 |
 | YDS ceviri | 18 | 67% | 4 / 3 / 4 / 4 / 3 |
 | YDS yakin | 20 | 20% | 4 / 4 / 4 / 4 / 4 |
 | YDS diyalog | 15 | 40% | 3 / 3 / 3 / 3 / 3 |
@@ -158,7 +158,7 @@ Rastgele yazılmış dört şıklı bir sette doğru şık soruların dörtte bi
 | YDS okuma | 20 | 35% | 4 / 5 / 3 / 4 / 4 |
 | YOKDIL kelime | 96 | 3% | 18 / 19 / 19 / 21 / 19 |
 | YOKDIL tamamla | 72 | 19% | 13 / 14 / 14 / 16 / 15 |
-| YOKDIL ceviri | 54 | 44% | 10 / 11 / 10 / 12 / 11 |
+| YOKDIL ceviri | 72 | 36% | 14 / 14 / 13 / 16 / 15 |
 | YOKDIL paragraf | 30 | 30% | 6 / 6 / 6 / 6 / 6 |
 | YOKDIL cloze | 45 | 0% | 9 / 9 / 9 / 9 / 9 |
 | YOKDIL okuma | 27 | 37% | 6 / 5 / 3 / 4 / 9 |

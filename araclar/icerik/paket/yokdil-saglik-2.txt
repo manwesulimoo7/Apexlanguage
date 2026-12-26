@@ -492,3 +492,60 @@ n *in whom* = in these babies.
 d gr_x2_gerund_infinitive
 e *encourage someone to do*; edilgeni *be encouraged to do*.
 n *be encouraged to do something*.
+
+@@ yokdil-ceviri_saglik-04 | YOKDIL | ceviri | B2 | saglik | 2026-YÖKDİL/2
+% WHO: Breastfeeding | https://www.who.int/health-topics/breastfeeding
+? mcq | It was not until the patient's family arrived that the doctors learned about the allergy.
+* Doktorlar alerjiyi ancak hastanın ailesi gelince öğrendi.
+- Doktorlar alerjiyi hastanın ailesi gelmeden önce öğrenmişti. | *not until* sırası ters çevrilmiş. | The order given by *not until* has been reversed.
+- Hastanın ailesi ancak doktorlar alerjiyi öğrenince geldi. | Olayların yeri değişmiş: önce aile geliyor. | The events have changed places: the family came first.
+- Doktorlar, hastanın ailesi gelmesine karşın alerjiyi öğrenemedi. | Öğrendiler; karşıtlık da yok. | They did learn about it, and there is no contrast.
+- Doktorlar alerjiyi hastanın ailesine ancak onlar gelince söyledi. | *learned* “öğrendi”; söyleyen doktorlar değil. | *learned* means they found out; the doctors didn't tell the family.
+d gr_x5_cleft_sentences
+e *It was not until … that …* = ancak … -ince.
+n *It was not until A that B* means that B happened only after A.
+? mcq | The pain may have been caused by a muscle rather than by the heart.
+* Ağrı, kalpten çok bir kastan kaynaklanmış olabilir.
+- Ağrı, bir kastan çok kalpten kaynaklanmış olabilir. | *rather than* iki yanı karıştırılmış. | The two sides of *rather than* have been swapped.
+- Ağrının kalpten değil, bir kastan kaynaklandığı kesin. | *may have been* olasılık bildirir, kesinlik değil. | *may have been* is a possibility, not a certainty.
+- Ağrı önce bir kasta başlayıp sonra kalbe yayılmış olabilir. | Yayılmadan söz edilmiyor. | Nothing is said about spreading.
+- Ağrı hem bir kastan hem de kalpten kaynaklanmış olabilir. | *rather than* “hem … hem” değil. | *rather than* isn't “both … and”.
+d gr_x6_past_modals
+e *may have been caused* = kaynaklanmış olabilir; *A rather than B* = B'den çok A.
+n *may have been caused* is a guess about the past; *A rather than B* prefers A.
+? mcq | Patients who are told exactly what to expect after an operation tend to recover sooner.
+* Ameliyattan sonra kendilerini neyin beklediği tam olarak anlatılan hastalar genellikle daha çabuk iyileşir.
+- Ameliyattan sonra daha çabuk iyileşen hastalara genellikle kendilerini neyin beklediği tam olarak anlatılır. | Neden ile sonuç yer değiştirmiş. | Cause and effect have changed places.
+- Ameliyattan sonra kendilerini neyin beklediği tam olarak anlatılan hastaların hepsi daha çabuk iyileşir. | *tend to* “genellikle”; “hepsi” değil. | *tend to* means usually, not always.
+- Ameliyattan sonra kendilerini neyin beklediğini doktora tam olarak anlatan hastalar daha çabuk iyileşir. | Anlatan hasta değil; *are told* edilgen. | The patients don't do the telling; *are told* is passive.
+- Hastalara, daha çabuk iyileşmek için ameliyattan sonra tam olarak ne yapmaları gerektiği anlatılır. | *what to expect* “ne yapacakları” değil. | *what to expect* isn't “what to do”.
+d gr_x2_relative_clauses
+e *who are told what to expect* = kendilerini neyin beklediği anlatılan; *tend to* = genellikle.
+n *are told* is passive: somebody informs the patients; *tend to* = usually.
+? mcq | Bebeklerin ilk altı ay yalnızca anne sütüyle beslenmesi önerilmektedir.
+* It is recommended that babies be fed only on breast milk for the first six months.
+- It is required that babies be fed only on breast milk for the first six months. | “Önerilmek” zorunluluk değildir. | A recommendation isn't a requirement.
+- It is recommended that babies be fed on breast milk only after the first six months. | *only* yer değiştirince “altı aydan sonra” olmuş. | With *only* in this place, it means “not before six months”.
+- It is recommended that babies not be fed on breast milk for the first six months. | Anlam tersine dönmüş. | The meaning has been reversed.
+- It is known that babies are fed only on breast milk for the first six months. | Öneri, bir bilgiye dönmüş. | The advice has become a statement of fact.
+d gr_x5_subjunctive
+e “Önerilmektedir” = *it is recommended that* + yalın fiil: *be fed*.
+n *It is recommended that* is followed by the base form: *be fed*.
+? mcq | Bu ilaç, aç karnına alınmadıkça beklenen etkiyi göstermez.
+* This medicine does not have the expected effect unless it is taken on an empty stomach.
+- This medicine does not have the expected effect even if it is taken on an empty stomach. | “-madıkça” *even if* değil. | “-madıkça” isn't *even if*.
+- This medicine should not be taken on an empty stomach, as it has an unexpected effect. | Tam tersi: aç karnına alınmalı. | The opposite is true: it has to be taken on an empty stomach.
+- This medicine does not have the expected effect if it is taken on an empty stomach. | *unless* yerine *if* gelince anlam tersine dönmüş. | With *if* instead of *unless*, the meaning is reversed.
+- This medicine has the expected effect whether or not it is taken on an empty stomach. | Koşul ortadan kalkmış. | The condition has disappeared.
+d gr_x6_conditional_alternatives
+e “Alınmadıkça” = *unless it is taken*.
+n “-madıkça” = *unless*: it works only under this condition.
+? mcq | Ateş düşmüş olsa da hastanın öksürüğü geçene kadar evde kalması gerekiyor.
+* Although the fever has gone down, the patient needs to stay at home until the cough has cleared up.
+- Although the cough has cleared up, the patient needs to stay at home until the fever has gone down. | Ateş ile öksürük yer değiştirmiş. | The fever and the cough have changed places.
+- Since the fever has gone down, the patient does not need to stay at home until the cough has cleared up. | Karşıtlık nedene, gereklilik gereksizliğe dönmüş. | The contrast has become a reason, and the need has disappeared.
+- Although the fever has gone down, the patient has stayed at home because of the cough. | “Gerekiyor” kaybolmuş; olmuş bir olay anlatılıyor. | “Needs to” has been lost; this describes what has happened.
+- If the fever goes down, the patient will be able to go out as soon as the cough has cleared up. | Ateş zaten düşmüş; koşul değil. | The fever has already gone down; it isn't a condition.
+d gr_x6_contrast_purpose
+e “-se de” = *although*; “geçene kadar” = *until … has cleared up*.
+n “-se de” = *although*; “-ene kadar” = *until* + present perfect.
