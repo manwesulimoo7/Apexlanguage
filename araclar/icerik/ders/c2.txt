@@ -1,0 +1,846 @@
+// C2 dersleri. Biçim: araclar/icerik/README.md
+
+@@ gr_x6_nominalisation | C2 | Nominalisation | Fiilden isme: akademik yoğunluk
+h Bir cümleyi isimleştirerek akademik hâle getirecek, yoğun cümleleri de geri açabileceksin. | You'll turn a sentence into academic style with nouns, and unpack dense sentences again.
+## Olay isme dönüşünce | When an event becomes a noun
+p “Fiyatlar hızla arttı ve insanlar şaşırdı.” Konuşurken böyle deriz. Akademik yazıda olay isme dönüşür ve cümlenin öznesi olur: ***The rapid increase** in prices surprised people.* Böylece bir cümlenin sonucu, sonraki cümlenin başlangıcı olabilir.
+q “Prices increased rapidly and people were surprised.” That's how we talk. In academic writing the event becomes a noun and the subject of the sentence: ***The rapid increase** in prices surprised people.* The result of one sentence can then start the next.
+T Fiil, sıfat // Verb, adjective | İsim // Noun
+r *discover* | *discovery (of)*
+r *grow* | *growth (in / of)*
+r *fail to agree* | *failure to agree*
+r *able* | *ability to*
+r *important* | *importance (of)*
+r *analyse* | *analysis (of)*
++ *The discovery of* gold changed the town. = Altının bulunması kasabayı değiştirdi.
++ *Their failure to* respond worried us. = Yanıt vermemeleri bizi endişelendirdi.
++ There was *a sharp fall in* demand. = Talepte sert bir düşüş oldu.
+## Zarf sıfata, özne iyelik ekine döner | Adverbs become adjectives, subjects become possessives
+p Dönüştürürken üç şey birlikte değişir: fiil isme, zarf sıfata (*rapidly → rapid*), özne ya iyeliğe (*she decided → her decision*) ya da *of / by* öbeğine geçer (*the arrival of the train*).
+q Three things change together: the verb becomes a noun, the adverb an adjective (*rapidly → rapid*), and the subject a possessive (*she decided → her decision*) or an *of / by* phrase (*the arrival of the train*).
++ *Her sudden resignation* led to an election. = Aniden istifa etmesi seçime yol açtı.
++ *The careful examination of* the bones took a year. = Kemiklerin dikkatle incelenmesi bir yıl sürdü.
+## Ne zaman yapma? | When not to do it
+p Çok fazla isim cümleyi ağırlaştırır ve işi kimin yaptığını gizler. *The implementation of the reduction of the use of paper* yerine *We cut our paper use* daha iyidir. Akademik yazı yoğun olabilir ama anlaşılmaz olmamalı.
+q Too many nouns make a sentence heavy and hide who did what. *We cut our paper use* beats *the implementation of the reduction of the use of paper*. Academic writing may be dense, but it shouldn't be unclear.
+!! The increase of prices was fast. => The increase in prices was rapid. | Artış ve azalış *in* ile: *an increase in*. *of* miktarla gelir: *an increase of 5%*. | Use *in* for what changed and *of* for the amount: *an increase of 5%*.
+!! The discover of the tomb was a surprise. => The discovery of the tomb was a surprise. | *the … of* arasında isim gerekir. | You need a noun between *the* and *of*.
+!! His refuse to pay caused problems. => His refusal to pay caused problems. | *refuse*ın ismi *refusal*. | The noun from *refuse* is *refusal*.
+== “The committee refused to publish the report, which angered journalists.” → “The committee's ____ angered journalists.”
+1 *'s* gördük: isim gerekiyor. | After *'s* we need a noun.
+2 *refuse → refusal*, yanındaki mastar kalır: *refusal to publish*. | *refuse → refusal*, and the infinitive stays: *refusal to publish*.
+3 Nesneyi ekle: *the report*. | Add the object: *the report*.
+c The committee's refusal to publish the report angered journalists.
+#1
+? fill | The population grew quickly. → The rapid ____ of the population created a housing problem.
+= growth
+i *grow* fiilinin ismi. *-th* ile biter. | The noun from *grow* ends in *-th*.
+e *grow → growth*.
+n *grow → growth*.
+? mcq | There has been a steady decline ____ the number of small farms.
+* in
+- of | *of* miktarla gelir: *a decline of 10%*. | *of* introduces the amount: *a decline of 10%*.
+- on | *decline* ile *on* kullanılmaz. | *decline* doesn't take *on*.
+- at | *at* bir noktayı gösterir. | *at* marks a point.
+i Neyde azalma? | A decline in what?
+e Değişen şey *in* ile: *decline in the number*.
+n What changes takes *in*: *decline in the number*.
+#2
+? mcq | Which is the best academic version? “Because the river flooded suddenly, the harvest was lost.”
+* The sudden flooding of the river resulted in the loss of the harvest.
+- The river's suddenly flood resulted the harvest lost. | Zarf sıfata dönmemiş ve *resulted* sonrasında *in* yok. | The adverb hasn't become an adjective and *in* is missing after *resulted*.
+- The harvest's loss resulted in the sudden flooding of the river. | Neden ve sonuç yer değiştirmiş. | Cause and effect are reversed.
+- The sudden flooding of the harvest resulted in the loss of the river. | Taşan ve kaybolan şeyler karışmış. | It mixes up what flooded and what was lost.
+e *suddenly → sudden*, *flooded → flooding*, *was lost → loss*; neden başta.
+n *suddenly → sudden*, *flooded → flooding*, *was lost → loss*, with the cause first.
+? fill | They were unable to agree. → Their ____ to agree delayed the project.
+= inability / failure
+e *unable → inability*. *failure to agree* de doğru.
+n *unable → inability*. *failure to agree* also works.
+? hata | [The government's] [decide] [to close the port] [caused protests].
+= 2 | decision
+e İyelikten sonra isim: *decision*.
+n A possessive needs a noun: *decision*.
+? dizi | Verilerin analizi üç ay sürdü.
+= The / analysis / of / the / data / took / three / months.
++ analyse; analysing
+e *analyse → analysis*.
+n *analyse → analysis*.
+? mcq | “The removal of the statue by the council without consultation provoked anger.” Who removed the statue?
+* the council
+- angry people | Onlar tepki gösterenler. | They're the ones who reacted.
+- the consultants | *without consultation* “danışılmadan” demek. | *without consultation* means nobody was asked.
+- The sentence doesn't say. | *by the council* söylüyor. | *by the council* tells us.
+e İsimleşmiş cümlede yapan *by* ile gelir.
+n In a nominalised phrase the doer comes after *by*.
+? mcq | Which sentence is clearer and still formal?
+* The team reduced its use of water by a third.
+- The achievement of the reduction of the use of water by the team was a third. | Üst üste isimler anlamı gömüyor. | The chain of nouns buries the meaning.
+- The team kind of used way less water. | *kind of, way less* konuşma dili. | *kind of* and *way less* are informal.
+- Water using reduction was done by team a third. | Dil bilgisi bozuk. | The grammar is broken.
+e Yoğunluk amaç değil araçtır.
+n Density is a tool, not a goal.
+#3
+M On 26 April 1956 a converted oil tanker, the Ideal X, left Newark for Houston with fifty-eight metal boxes on its deck. The replacement of loose cargo by standard containers looked like a small change, yet its effect on trade was enormous. The loading of a ship had once required days of heavy work; now it took hours. The fall in handling costs, from almost six dollars a ton to about sixteen cents, made distance far less important than before. It also brought the disappearance of thousands of jobs on the docks.
+? mcq | What made distance less important?
+* a drop in the cost of moving cargo on and off ships
+- faster ships | Gemi hızından söz edilmiyor. | Ship speed isn't mentioned.
+- the discovery of new routes | Yeni rota yok. | There are no new routes in the text.
+- cheaper oil | Gemi eski bir petrol tankeriydi, petrol fiyatı geçmiyor. | The ship was a former tanker; oil prices aren't mentioned.
+k The fall in handling costs, from almost six dollars a ton to about sixteen cents, made distance far less important than before.
+e *The fall in handling costs … made distance far less important*: özne isimleşmiş neden.
+n The nominalised subject *The fall in handling costs* is the cause.
+? mcq | Which sentence says the same as the last one in the text?
+* Thousands of dock workers lost their jobs because of it.
+- Thousands of new jobs appeared on the docks. | *disappearance* “yok olma” demek. | *disappearance* means they were lost.
+- Dock workers left their jobs because the work was heavy. | Ayrılma nedeni ağır iş değil, konteyner. | The cause is the container, not heavy work.
+- Dock workers stopped using containers. | Böyle bir bilgi yok. | The text doesn't say this.
+k It also brought the disappearance of thousands of jobs on the docks.
+e *the disappearance of jobs* → *jobs disappeared*. İsmi fiile açınca anlam netleşir.
+n Unpack the noun: *the disappearance of jobs* → *jobs disappeared*.
+? fill | Loading a ship took days. → The ____ of a ship took days.
+= loading
+k The loading of a ship had once required days of heavy work
+e *the loading of a ship*.
+n *the loading of a ship*.
+% Marc Levinson, The Box (Princeton University Press) | https://press.princeton.edu/books/paperback/9780691170817/the-box
+s YDS okuma sorularında uzun özneler çoğu zaman isimleşmiş cümledir: *The gradual disappearance of…* gördüğünde kafanda “… yavaş yavaş kayboldu” diye aç. | Long subjects in YDS reading are often nominalised clauses: unpack *The gradual disappearance of…* as “… gradually disappeared”.
+
+@@ gr_x6_conditional_inversion | C2 | Were it not for, had it not been for, should you | Olmasaydı: devrik koşullar
+h Resmî dilde *if* yerine geçen devrik kalıpları okuyup kullanacaksın. | You'll read and use the inverted patterns that replace *if* in formal English.
+## Üç devrik kapı | Three inverted openings
+p *if* düşünce yardımcı fiil başa geçer. Yalnız üç fiil bunu yapar: *should*, *were*, *had*. Her birinin anlamı bellidir.
+q When *if* disappears, the auxiliary moves to the front. Only three do this: *should*, *were*, *had*. Each has its own meaning.
+T Kalıp // Pattern | Anlam // Meaning
+r *Should you need help, …* | olur da // in case, perhaps
+r *Were he to resign, …* | uzak ihtimal // unlikely
+r *Had they known, …* | geçmiş, olmadı // past, it didn't happen
++ *Should* you *have* any questions, please contact us. = Sorunuz olursa lütfen bize ulaşın.
++ *Were* the ice *to melt*, sea levels would rise by metres. = Buz eriyecek olsa deniz seviyesi metrelerce yükselirdi.
+## Olmasaydı: not ayrı yazılır | If it weren't for: not stays separate
+p “O olmasaydı” için iki kalıp var: şimdi için *Were it not for*, geçmiş için *Had it not been for*. Olumsuzda *not* yerinde kalır, birleşmez: ~~Weren't it for~~ yanlıştır.
+q “O olmasaydı” has two forms: *Were it not for* for now and *Had it not been for* for the past. In negatives *not* stays where it is and never contracts: ~~Weren't it for~~ is wrong.
++ *Were it not for* the Gulf Stream, winters in Europe would be colder. = Gulf Stream olmasa Avrupa'nın kışları daha soğuk olurdu.
++ *Had it not been for* the rain, we would have won. = Yağmur olmasaydı kazanırdık.
++ *But for* your help, I would have failed. = Yardımın olmasaydı kalırdım.
+## Asıl cümle değişmez | The main clause stays the same
+p Devrik yapı yalnız koşul cümlesini değiştirir. Asıl cümlede *will / would / would have* aynı kurala uyar ve devrilmez.
+q Only the condition is inverted. The main clause keeps *will / would / would have* as usual and isn't inverted.
+!! Hadn't it been for him, we'd be lost. => Had it not been for him, we'd be lost. | *not* birleşmez. | *not* doesn't contract here.
+!! Should you will need a taxi, call us. => Should you need a taxi, call us. | *should* sonrasında yalın fiil. | Use the plain verb after *should*.
+!! Would I have known, I would have told you. => Had I known, I would have told you. | Koşul tarafında *would* olmaz. | There's no *would* in the condition.
+== ____ the warning, hundreds of people would have been on the beach. (Uyarı olmasaydı, geçmiş)
+1 Asıl cümle *would have been*: geçmiş ve gerçekleşmemiş. | The main clause is *would have been*: past and unreal.
+2 “… olmasaydı” + isim: *Had it not been for*. | “If it hadn't been for” + noun: *Had it not been for*.
+c Had it not been for the warning, hundreds of people would have been on the beach.
+#1
+? mcq | ____ you arrive after ten, please use the side door.
+* Should
+- Had | *Had* üçüncü hâl ister. | *Had* needs a third form.
+- Were | *Were* sonrasında *to* gerekirdi: *Were you to arrive*. | *Were* would need *to*.
+- Would | Koşul tarafında *would* kullanılmaz. | *would* isn't used in the condition.
+i Yalın fiil *arrive* ve kibar bir bilgi. | A plain verb and polite information.
+e *Should you arrive* = *If you (should) arrive*.
+n *Should you arrive* = *If you (should) arrive*.
+? fill | Had it ____ been for the dog, nobody would have noticed the fire.
+= not
+i Köpek vardı ve fark etti. | The dog was there and noticed it.
+e *Had it not been for*: “… olmasaydı”.
+n *Had it not been for* = if it hadn't been for.
+#2
+? mcq | “Were it not for tourism, the island's economy would collapse.” What do we know?
+* Tourism supports the island's economy.
+- The island has no tourists. | Kalıp, turizmin var olduğunu söyler. | The pattern means that tourism does exist.
+- The economy has already collapsed. | *would collapse* gerçekleşmemiş durum. | *would collapse* is unreal.
+- Tourism may destroy the economy. | Yön ters. | The direction is reversed.
+e “Turizm olmasa çökerdi”: demek ki turizm ayakta tutuyor.
+n Without it the economy would collapse, so tourism keeps it going.
+? fill | ____ the plan to fail, we would lose everything. (uzak ihtimal)
+= Were
+e *Were … to* + fiil: uzak ihtimal.
+n *Were … to* + verb: an unlikely case.
+? hata | [Had] [the pilot reacted] [a second later], [the plane would crash].
+= 4 | the plane would have crashed
+e Koşul geçmişte ve sonuç da geçmişte: *would have crashed*.
+n The condition and the result are both past: *would have crashed*.
+? dizi | Fikrinizi değiştirirseniz bize haber verin.
+= Should / you / change / your / mind, / let / us / know.
++ will; Would
+e Kibar koşul: *Should you change*.
+n A polite condition: *Should you change*.
+? mcq | Which sentence means the same as “But for the seat belt, she would have been killed”?
+* She survived because she was wearing a seat belt.
+- She was killed although she was wearing a seat belt. | *would have been killed* gerçekleşmedi. | *would have been killed* didn't happen.
+- She would have survived with a seat belt. | Kemer takılıydı. | She was wearing it.
+- She refused to wear a seat belt. | Kalıp kemerin var olduğunu söyler. | The pattern means that the belt was there.
+e *But for* + isim: “o olmasaydı”.
+n *But for* + noun: “without it”.
+? mcq | ____ I to tell you the whole story, you wouldn't believe me.
+* Were
+- Had | *Had I told* olurdu, *to* gelmez. | It would be *Had I told*, with no *to*.
+- Should | *Should* yalın fiil ister, *to* almaz. | *Should* takes a plain verb.
+- If | *If I to tell* eksik. | *If I to tell* is incomplete.
+e *Were I to tell you*: “anlatacak olsam”.
+n *Were I to tell you*: if I told you, which I probably won't.
+#3
+M Apollo 13 was launched on 11 April 1970. Two days later, on the way to the Moon, an oxygen tank exploded and the main spacecraft began to lose its power and air. The crew moved into the small lunar module, which had been built for two men and two days, and used it as a lifeboat for four. Had the explosion happened after the landing, with the lunar module already used and left behind, there would have been no lifeboat. Were it not for that small machine, the names of the three men would be remembered very differently.
+? mcq | Why did the timing of the explosion matter?
+* The lunar module was still available.
+- The crew had already landed on the Moon. | Patlama Ay'a giderken oldu. | It happened on the way to the Moon.
+- The spacecraft was close to Earth. | Metin uzaklıktan söz etmiyor. | The text doesn't mention distance.
+- The main spacecraft was repaired quickly. | Onarıldığı yazmıyor. | It doesn't say it was repaired.
+k Had the explosion happened after the landing, with the lunar module already used and left behind, there would have been no lifeboat.
+e “İnişten sonra olsaydı cankurtaran sandalı olmayacaktı” → inişten önce oldu, modül hâlâ oradaydı.
+n If it had happened after the landing, there'd have been no lifeboat, so the module was still there.
+? tfng | The lunar module was designed to support three people for four days.
+= F
+k the small lunar module, which had been built for two men and two days, and used it as a lifeboat for four
+e İki kişi ve iki gün için yapılmıştı, dört gün kullanıldı.
+n It was built for two men and two days and was used for four.
+? mcq | What does the last sentence suggest?
+* The three men survived.
+- The three men have been forgotten. | *would be remembered very differently* gerçekte öyle olmadığını söyler. | *would be* shows that it isn't the real situation.
+- The lunar module failed. | Modül kurtardı. | It saved them.
+- Two of the men died. | Böyle bir bilgi yok. | The text doesn't say this.
+k Were it not for that small machine, the names of the three men would be remembered very differently.
+e *Were it not for* gerçek dışı: modül vardı ve sonuç farklı oldu.
+n *Were it not for* is unreal: the module was there, so things ended well.
+% NASA: Apollo 13 | https://www.nasa.gov/mission/apollo-13/
+s YDS'de *Had it not been for, Were it not for, But for* cümle tamamlama ve yakın anlam sorularının sevdiği kalıplardır. Önce gerçekte ne olduğunu kendine söyle. | YDS likes *Had it not been for, Were it not for, But for* in completion and restatement. First say what really happened.
+
+@@ gr_x6_hedging | C2 | Hedging | Temkinli dil: may, suggest, tend to
+h Bir iddianın gücünü kanıta göre ayarlayacaksın. | You'll match the strength of a claim to the evidence.
+## Neden temkinli konuşulur? | Why hedge?
+p Akademik yazıda “kanıtlar gösterdi ki kesin böyle” cümlesi nadirdir. Yazar kanıtın gücü kadar konuşur. Türk öğrenciler çoğu zaman *prove* ve *always* yazar, sınav görevlisi ise *suggest* ve *tend to* görmek ister.
+q Academic writers rarely claim that something is certain. They say as much as the evidence allows. Turkish learners often write *prove* and *always*, while examiners look for *suggest* and *tend to*.
+T Güçlü // Strong | Orta // Medium | Zayıf // Weak
+r *prove, show* | *indicate, suggest* | *may point to*
+r *is* | *is likely to be, tends to be* | *might be, could be*
+r *all, always* | *most, usually* | *some, sometimes*
+r *clearly* | *probably, apparently* | *possibly, perhaps*
++ The results *suggest* that sleep *may* improve memory. = Sonuçlar uykunun belleği güçlendirebileceğini düşündürüyor.
++ Older drivers *tend to* have fewer accidents. = Yaşlı sürücüler genelde daha az kaza yapar.
++ This is *likely to be* the main cause. = Asıl neden büyük olasılıkla bu.
+## Kaynağı göstererek temkinli olmak | Hedging by naming the source
+p *According to*, *It is thought that*, *There is some evidence that*, *appears to* iddiayı yazardan uzaklaştırır. *some evidence* “kanıt var ama az” demektir; *little evidence* ise “neredeyse yok”.
+q *According to*, *It is thought that*, *There is some evidence that* and *appears to* move the claim away from the writer. *some evidence* means a limited amount; *little evidence* means almost none.
++ There is *some evidence that* music helps, but it is limited. = Müziğin yardım ettiğine dair bir miktar kanıt var ama sınırlı.
++ The drug *appears to* be safe. = İlaç güvenli görünüyor.
+## Fazlası da zarar | Too much hedging
+p Aynı cümlede üç temkin sözü (*It might possibly perhaps be…*) kararsız görünür. Bir iddiaya bir temkin yeter.
+q Three hedges in one sentence (*It might possibly perhaps be…*) sound unsure. One hedge per claim is enough.
+!! This proves that all children need sport. => This suggests that most children benefit from sport. | Tek bir çalışma “bütün çocuklar”ı kanıtlayamaz. | One study can't prove something about all children.
+!! It may be probably true. => It may be true. | İki temkin üst üste. | Two hedges for one claim.
+!! The study suggests to sleep more. => The study suggests sleeping more. | *suggest* mastar almaz. | *suggest* doesn't take an infinitive.
+== Veri: 200 öğrenciden 130'u müzikle daha hızlı okudu. Hangi cümle bu veriye uyar?
+1 130/200: çoğunluk, ama hepsi değil. | 130 out of 200 is most, not all.
+2 Tek çalışma: *prove* değil, *suggest*. | It's one study: *suggest*, not *prove*.
+3 “Okudu” kesin veri, genelleme temkinli olmalı. | The data are certain, but the general claim needs a hedge.
+c The results suggest that music may help some students to read faster.
+#1
+? mcq | We tested only twelve people, so the results ____ that the method works.
+* may suggest
+- prove | On iki kişi kanıtlamaya yetmez. | Twelve people can't prove it.
+- clearly show | *clearly* küçük bir örneklemle çelişir. | *clearly* doesn't fit a tiny sample.
+- guarantee | *guarantee* “garanti eder” demek. | *guarantee* is far too strong.
+i Örneklem ne kadar büyük? | How large is the sample?
+e Küçük örneklem, zayıf iddia.
+n Small sample, weak claim.
+? fill | Children ____ to learn languages quickly, but there are exceptions. (genelde … eğilimindedir)
+= tend
+i Dört harf, ardından *to* gelir. | Four letters, followed by *to*.
+e *tend to*: genelde böyle olur.
+n *tend to*: it's usually so.
+#2
+? mcq | Which claim is the strongest?
+* Coffee improves concentration.
+- Coffee may improve concentration. | *may* zayıflatır. | *may* weakens it.
+- Coffee appears to improve concentration. | *appears to* zayıflatır. | *appears to* weakens it.
+- There is some evidence that coffee improves concentration. | *some evidence* sınırlar. | *some evidence* limits it.
+e Temkin sözü olmayan düz şimdiki zaman en güçlü iddiadır.
+n A plain present tense with no hedge is the strongest.
+? mcq | “There is little evidence that the diet works.” What does the writer think?
+* It probably doesn't work.
+- It probably works. | *little* olumsuzdur; bunun için *some* gerekirdi. | *little* is negative; you'd need *some*.
+- It works a little. | *little* kanıtı niteliyor, etkiyi değil. | *little* describes the evidence, not the effect.
+- It has never been studied. | Az kanıt var, hiç çalışma yok denmiyor. | It doesn't say there are no studies.
+e *little evidence* neredeyse kanıt yok demektir.
+n *little evidence* means almost no evidence.
+? hata | [The findings] [suggest] [that exercise] [may to reduce] [stress].
+= 4 | may reduce
+e Kip fiilden sonra *to* gelmez.
+n No *to* after a modal.
+? dizi | Bunun nedeni büyük olasılıkla iklim.
+= The / climate / is / likely / to / be / the / cause.
++ probable; may be
+e *is likely to be*.
+n *is likely to be*.
+? mcq | Choose the version an examiner would prefer.
+* Social media may contribute to anxiety among some teenagers.
+- Social media always destroys every teenager's mind. | *always, every, destroys* kanıtlanamaz. | *always, every* and *destroys* can't be supported.
+- Social media might possibly perhaps be a bit bad maybe. | Dört temkin sözü ve konuşma dili. | Four hedges and informal words.
+- Everybody knows that social media is bad. | *Everybody knows* kanıt değildir. | *Everybody knows* isn't evidence.
+e Tek temkin (*may*), sınırlı grup (*some teenagers*), ölçülü fiil (*contribute to*).
+n One hedge, a limited group and a measured verb.
+? fill | It ____ thought that the wall was built by farmers. (sanılıyor)
+= is
+e *It is thought that*: iddiayı kaynağa bırakır.
+n *It is thought that* gives the claim to others.
+#3
+M Can a flower hear? In 2019 a team in Tel Aviv played recordings of flying bees to evening primroses. Within three minutes, the flowers' nectar contained more sugar than before; silence and high-pitched sounds had no such effect. The researchers suggest that the bowl-shaped flowers may act as ears, since flowers without petals did not respond. Whether this happens in a noisy field, and whether it brings more bees, remains to be shown. It would be too early to say that plants listen, but it is no longer quite so easy to laugh at the idea.
+? mcq | How certain are the researchers that flowers work like ears?
+* They think it is possible.
+- They have proved it. | *suggest … may* kanıt iddiası değil. | *suggest … may* isn't a claim of proof.
+- They reject the idea. | Fikri öne sürenler onlar. | They're the ones proposing it.
+- They don't mention it. | *may act as ears* diyorlar. | They say *may act as ears*.
+k The researchers suggest that the bowl-shaped flowers may act as ears
+e İki temkin sözü: *suggest* ve *may*.
+n Two signs of caution: *suggest* and *may*.
+? tfng | The experiment showed that sweeter nectar attracts more bees in the field.
+= F
+x NG | Metin bundan söz ediyor ve henüz gösterilmediğini söylüyor. | The text does mention it, and says it hasn't been shown yet.
+k Whether this happens in a noisy field, and whether it brings more bees, remains to be shown.
+e *remains to be shown*: “henüz gösterilmedi”. Deney bunu göstermedi.
+n *remains to be shown* means it hasn't been shown yet, so the experiment didn't show it.
+? mcq | What is the writer's attitude?
+* cautious but interested
+- completely convinced | *too early to say* diyor. | The writer says it's *too early to say*.
+- mocking | Artık gülmenin kolay olmadığını söylüyor. | The writer says it isn't so easy to laugh.
+- angry | Öfke belirten söz yok. | Nothing sounds angry.
+k It would be too early to say that plants listen, but it is no longer quite so easy to laugh at the idea.
+e “Dinliyor demek için erken ama gülmek de artık kolay değil”: temkinli ve meraklı.
+n It's too early to be sure, but the idea is worth taking seriously.
+% Veits et al. (2019), Ecology Letters | https://doi.org/10.1111/ele.13331
+s IELTS Writing Task 2'de *may, tend to, is likely to* genellemelerini savunulabilir yapar. Okumada aynı sözler YES/NO/NOT GIVEN cevabını değiştirir. | In IELTS Writing Task 2, *may, tend to, is likely to* make your generalisations defensible. In reading, the same words change YES/NO/NOT GIVEN answers.
+
+@@ gr_x6_collocations | C2 | Academic collocations | Birlikte yaşayan kelimeler: draw a conclusion, pose a threat
+h Akademik İngilizcede birlikte gelen kelimeleri tanıyıp doğru eşleştireceksin. | You'll recognise words that go together in academic English and pair them correctly.
+## Çeviri burada tutmaz | Translation doesn't work here
+p “Sonuç çıkarmak” İngilizcede *draw a conclusion*, yani “sonuç çizmek”. “Araştırma yapmak” *do a research* değil *do research / conduct a study*. Bu eşleşmeler mantıkla değil, bütün olarak öğrenilir.
+q In Turkish you “take out” a conclusion; in English you *draw* one. *Research* is uncountable: *do research*, or *conduct a study*. These pairs have to be learned as whole units.
+T Fiil // Verb | İsim // Noun
+r *draw* | *a conclusion, a distinction, attention to*
+r *pose* | *a threat, a risk, a question*
+r *reach* | *an agreement, a conclusion, a peak*
+r *conduct / carry out* | *a study, a survey, an experiment*
+r *play* | *a role, a part*
+r *raise* | *a question, awareness, concerns*
++ We cannot *draw a conclusion* from one case. = Tek bir olaydan sonuç çıkaramayız.
++ Plastic *poses a threat* to sea life. = Plastik deniz canlıları için tehdit oluşturuyor.
++ The talks *reached a deadlock*. = Görüşmeler çıkmaza girdi.
+## Sıfat ve zarf eşleri | Adjective and adverb partners
+p Derece sözleri de eşini seçer: *strong evidence*, *heavy rain*, *a steep rise*, *deeply rooted*, *widely accepted*, *highly unlikely*. *Powerful evidence* ya da *strong rain* kulağa yabancı gelir.
+q Words of degree also choose partners: *strong evidence*, *heavy rain*, *a steep rise*, *deeply rooted*, *widely accepted*, *highly unlikely*. *Strong rain* sounds foreign.
++ It is *highly unlikely* that they met. = Karşılaşmış olmaları çok düşük bir ihtimal.
++ There is *compelling evidence* of early trade. = Erken ticarete dair ikna edici kanıt var.
++ The theory is *widely accepted*. = Kuram yaygın olarak kabul görüyor.
+## İsimlerin edatı | Nouns and their prepositions
+p *an increase **in***, *a reason **for***, *an effect **on***, *a solution **to***, *the difference **between***, *access **to***. Edatı isimle birlikte ezberle.
+q *an increase **in***, *a reason **for***, *an effect **on***, *a solution **to***, *the difference **between***, *access **to***. Learn the noun with its preposition.
++ Rising prices had *an effect on* demand. = Yükselen fiyatların talep üzerinde etkisi oldu.
+!! We made a research about bees. => We did research on bees. | *research* sayılmaz ve *do / conduct* ile kullanılır. | *research* is uncountable and goes with *do* or *conduct*.
+!! an evidence, evidences => a piece of evidence, evidence | *evidence* sayılmaz. | *evidence* is uncountable.
+!! a solution for the problem => a solution to the problem | *solution* çoğu zaman *to* alır. | *solution* usually takes *to*.
+== Smoking ____ a serious risk to health. (oluşturur)
+1 Nesne *risk*. Hangi fiille yaşar? | The object is *risk*. Which verb lives with it?
+2 *make a risk* denmez; *pose a risk* denir. | We don't say *make a risk*; we say *pose a risk*.
+3 Özne tekil: *poses*. | The subject is singular: *poses*.
+c Smoking poses a serious risk to health.
+#1
+? mcq | The report ____ attention to the lack of clean water.
+* draws
+- pulls | “Dikkat çekmek” kelimesi kelimesine çevrilmez. | You can't translate this word for word from Turkish.
+- makes | *make attention* denmez. | We don't say *make attention*.
+- does | *do attention* denmez. | We don't say *do attention*.
+i “Sonuç çıkarmak” ile aynı fiil. | It's the same verb as with *a conclusion*.
+e *draw attention to*.
+n *draw attention to*.
+? fill | Bees play an important ____ in farming. (rol)
+= role / part
+i Tiyatrodan gelen kelime. | The word comes from the theatre.
+e *play a role in*.
+n *play a role in*.
+#2
+? mcq | Scientists have ____ a survey of 2,000 households.
+* conducted
+- made up | *make up* “uydurmak” anlamına gelir. | *make up* means to invent.
+- played | *play* rolle gelir. | *play* goes with *role*.
+- drawn | *draw* sonuç ya da ayrım ile gelir. | *draw* goes with *conclusion* or *distinction*.
+e *conduct / carry out a survey*.
+n *conduct / carry out a survey*.
+? hata | [They found] [many evidences] [that the wall] [was older].
+= 2 | a lot of evidence
+e *evidence* sayılmaz: *a lot of evidence*.
+n *evidence* is uncountable: *a lot of evidence*.
+? fill | There is no simple solution ____ this problem.
+= to
+e *a solution to*.
+n *a solution to*.
+? mcq | Which pair is natural?
+* a steep rise in prices
+- a heavy rise in prices | *heavy* yağmur ve trafikle gelir. | *heavy* goes with *rain* and *traffic*.
+- a strong rise of prices | *of* miktar ister, ayrıca *steep / sharp* daha doğal. | *of* needs an amount, and *steep / sharp* is more natural.
+- a deep rise in prices | *deep* aşağı yönü çağrıştırır. | *deep* suggests going down.
+e *a steep / sharp rise in*.
+n *a steep / sharp rise in*.
+? dizi | Bu bulgu önemli bir soru ortaya çıkarıyor.
+= This / finding / raises / an / important / question.
++ rises; makes
+e *raise a question*. *rise* nesne almaz.
+n *raise a question*. *rise* takes no object.
+? mcq | It is ____ unlikely that the two languages are related.
+* highly
+- strongly | *strongly* agree ve recommend ile gelir. | *strongly* goes with *agree* and *recommend*.
+- heavily | *heavily* rely ve depend ile gelir. | *heavily* goes with *rely* and *depend*.
+- deeply | *deeply* rooted ve moved ile gelir. | *deeply* goes with *rooted* and *moved*.
+e *highly unlikely* sabit bir eşleşme.
+n *highly unlikely* is a fixed pair.
+#3
+M In 1985 three British scientists published a short paper that raised the alarm around the world: every spring, the ozone layer above Antarctica was losing much of its strength. The evidence was compelling, and the gases in fridges and spray cans soon attracted the blame. Within two years governments had reached an agreement, the Montreal Protocol, to phase the gases out. The treaty is widely regarded as a success. The hole still opens each year, but scientists expect the layer over Antarctica to make a full recovery by about 2066.
+? mcq | What happened by 1987?
+* Countries agreed to stop using certain gases step by step.
+- The ozone hole closed. | Delik hâlâ her yıl açılıyor. | The hole still opens each year.
+- The scientists changed their conclusion. | Böyle bir bilgi yok. | The text doesn't say this.
+- Fridges were banned. | Yasaklanan gazlar, buzdolapları değil. | It was the gases, not fridges.
+k Within two years governments had reached an agreement, the Montreal Protocol, to phase the gases out.
+e *reached an agreement … to phase the gases out*: aşamalı olarak bırakma anlaşması.
+n *phase out* means to stop using something step by step.
+? fill | Bir fiil yaz: The paper ____ the alarm. (metindeki gibi)
+= raised
+k published a short paper that raised the alarm around the world
+e *raise the alarm*: tehlikeyi haber vermek.
+n *raise the alarm*: to warn people of danger.
+? tfng | Scientists believe the ozone layer over Antarctica has already recovered.
+= F
+k scientists expect the layer over Antarctica to make a full recovery by about 2066
+e İyileşme gelecekte bekleniyor, delik hâlâ açılıyor.
+n Recovery is expected in the future; the hole still opens.
+% Farman, Gardiner and Shanklin (1985), Nature | https://doi.org/10.1038/315207a0
+% WMO: Scientific Assessment of Ozone Depletion 2022 | https://ozone.unep.org/science/assessment/sap
+s YDS ve YÖKDİL'in ilk soruları büyük ölçüde eşdizim bilgisidir. Boşluğun iki yanındaki kelimeye bakıp “hangi fiil bu isimle yaşar?” diye sor. | The first YDS and YÖKDİL questions largely test collocation. Look at the words around the gap and ask which verb lives with this noun.
+
+@@ gr_x6_cohesion | C2 | Cohesion | Metni birbirine bağlayan ipler
+h Bir paragrafın cümlelerini bağlayan ipuçlarını görecek, kopukluğu fark edeceksin. | You'll see the threads that tie the sentences of a paragraph together, and notice when one is broken.
+## Dört ip | Four threads
+p Bir metin yalnız *however* ile bağlanmaz. Dört ip vardır: gönderim (*this, they, such*), tekrar ya da eşanlam (*the ship → the vessel*), bağlaç (*however, as a result*) ve bilinen → yeni sırası.
+q A text isn't held together only by *however*. There are four threads: reference (*this, they, such*), repetition or synonyms (*the ship → the vessel*), linkers (*however, as a result*), and the order known → new.
+T İp // Thread | Örnek // Example
+r gönderim // reference | *Prices rose. **This** worried people.*
+r özetleyen isim // summary noun | *Prices rose. **This increase** worried people.*
+r eşanlam // synonym | *a dog … **the animal***
+r bağlaç // linker | *…, but …; … However, …*
++ Many shops closed. *This trend* started in 2015. = Birçok dükkân kapandı. Bu eğilim 2015'te başladı.
++ He sold the farm. *The decision* surprised us. = Çiftliği sattı. Bu karar bizi şaşırttı.
++ The city built two bridges. *Neither* lasted long. = Şehir iki köprü yaptı. İkisi de uzun dayanmadı.
+## this tek başına tehlikeli | this alone is risky
+p *This* tek başına kaldığında “ne?” sorusunu açık bırakabilir. *This* + özetleyen isim yaz: *this idea, this problem, this approach, this finding*. İsim aynı zamanda yorumunu da gösterir: *this mistake, this achievement*.
+q *This* on its own can leave the reader asking “what?”. Write *this* + a summary noun: *this idea, this problem, this finding*. The noun can also show your opinion: *this mistake, this achievement*.
++ Sales doubled. *This achievement* was no accident. = Satışlar ikiye katlandı. Bu başarı tesadüf değildi.
+## Bilinen önce, yeni sonra | Known first, new last
+p Okur, cümle başında tanıdık bir şey bekler, yeni bilgi sona gelir: *The museum has a new room. **The room** shows maps.* Sıra bozulunca her cümle yeniden başlıyormuş gibi olur.
+q Readers expect something familiar at the start of a sentence and new information at the end: *The museum has a new room. **The room** shows maps.* Break the order and every sentence seems to start from zero.
++ We met a baker. *She* had a small shop. = Bir fırıncıyla tanıştık. Küçük bir dükkânı vardı.
+!! Many people lost their jobs. This reasons… => Many people lost their jobs. The reasons for this… | *this* tekil; çoğulda *these*. | *this* is singular; use *these* with plurals.
+!! There are two plans. The first one is cheap. The other one is also a second. => There are two plans. The first is cheap; the second is fast. | *the first … the second* paralel gitsin. | Keep the pair parallel: *the first … the second*.
+!! Moreover I agree. Moreover it's cheap. Moreover it's good. => It's cheap, and it also lasts longer. | Her cümleye bağlaç koymak bağdaşıklık değildir. | A linker in every sentence isn't cohesion.
+== Hangi cümle ikinci gelmeli? “In 1908 an explosion flattened a forest in Siberia.” (a) “The event was heard hundreds of kilometres away.” (b) “A forest in Siberia is very large.”
+1 İlk cümlenin yeni bilgisi: patlama. | The new information in the first sentence is the explosion.
+2 (a) *The event* ile ona dönüyor. | (a) goes back to it with *The event*.
+3 (b) ormanı baştan anlatıyor, patlamayı bırakıyor. | (b) starts again with the forest and drops the explosion.
+c (a) The event was heard hundreds of kilometres away.
+#1
+? mcq | The river froze in 1963. ____ had not happened for sixty years.
+* This
+- It is | Cümlede ikinci bir fiil olurdu. | That would give the sentence a second verb.
+- They | Önceki cümlede çoğul bir şey yok. | Nothing plural comes before.
+- What | *What* yeni bir yan cümle başlatır. | *What* would start a new clause.
+i Bütün bir olaya gönderme. | It refers to a whole event.
+e *This* bütün olayı karşılar.
+n *This* refers to the whole event.
+? mcq | The government cut the tax. This ____ was popular with drivers.
+* decision
+- problem | Sürücülerin sevdiği şey sorun değildir. | Something drivers liked isn't a problem.
+- increase | Vergi arttı değil, indi. | The tax went down, not up.
+- question | Bir soru sorulmadı. | Nobody asked a question.
+i Hükûmetin yaptığı şeyi hangi isim özetler? | Which noun sums up what the government did?
+e *This decision* önceki cümleyi özetler.
+n *This decision* sums up the sentence before.
+#2
+? mcq | Which sentence breaks the flow? (1) Salt was once very valuable. (2) It was used to keep meat fresh. (3) Pepper comes from India. (4) Towns near salt mines therefore grew rich.
+* 3
+- 1 | Konuyu kuran cümle bu. | It sets up the topic.
+- 2 | *It* tuza dönüyor. | *It* goes back to salt.
+- 4 | *therefore* 1 ve 2'nin sonucunu veriyor. | *therefore* gives the result of 1 and 2.
+e 3 tuzla ilgisiz: ne gönderim ne sonuç bağı var.
+n 3 has no link to salt.
+? fill | Two solutions were offered. ____ of them worked. (ikisi de işe yaramadı)
+= Neither
+e İki şey için olumsuz: *neither*.
+n Negative for two things: *neither*.
+? mcq | “The team tried heating the metal, cooling it and hitting it. None of these ____ worked.”
+* methods
+- metals | Tek bir metal var. | There's only one metal.
+- teams | Tek bir ekip var. | There's only one team.
+- results | Denenen şeyler sonuç değil yöntem. | What they tried were methods, not results.
+e Üç eylemi özetleyen isim: *methods*.
+n The noun that sums up the three actions is *methods*.
+? dizi | Bu bulgu herkesi şaşırttı.
+= This / finding / surprised / everyone.
++ These; was surprised
+e *This* + özetleyen isim.
+n *This* + summary noun.
+? mcq | Best next sentence? “Honey does not spoil easily.”
+* The main reason is that it contains very little water.
+- Bees are insects with six legs. | Balın bozulmamasıyla ilgisi yok. | It has nothing to do with honey keeping well.
+- However, honey does not spoil. | *However* karşıtlık ister, aynı şeyi söylüyor. | *However* needs a contrast; this says the same thing.
+- Therefore honey is yellow. | Sonuç bağı yok. | There's no cause and effect.
+e *The main reason* ilk cümledeki olguyu açıklar.
+n *The main reason* explains the fact in the first sentence.
+? hata | [Three laws were passed] [in 1990.] [This laws] [changed everything.]
+= 3 | These laws
+e Çoğul isim: *These laws*.
+n Plural noun: *These laws*.
+#3
+M In July 1799 French soldiers repairing a fort near Rashid, in Egypt, noticed a broken black stone in an old wall. It carried the same text in three scripts: hieroglyphs, a later Egyptian script and Greek. Since scholars could read the last of these, they hoped it would unlock the first. That hope took more than twenty years to come true. The breakthrough came in 1822, when Jean-François Champollion showed that many of the picture signs stood for sounds. His discovery gave a voice back to a civilisation that had been silent for fourteen centuries.
+? mcq | “the last of these” refers to
+* Greek
+- the broken stone | *these* üç yazıyı karşılıyor. | *these* refers to the three scripts.
+- hieroglyphs | Onlar ilk sayılan. | They're the first in the list.
+- French soldiers | Askerler okunmaz. | You can't read soldiers.
+k It carried the same text in three scripts: hieroglyphs, a later Egyptian script and Greek.
+e Listenin sonuncusu Yunanca.
+n The last item in the list is Greek.
+? mcq | What was “that hope”?
+* that the Greek text would help them read hieroglyphs
+- that they would find another stone | Başka taş umudu geçmiyor. | No second stone is mentioned.
+- that the fort would be repaired | Bu, askerlerin işi. | That was the soldiers' job.
+- that the stone was valuable | Değerinden söz edilmiyor. | Its value isn't mentioned.
+k they hoped it would unlock the first
+e *it* Yunancayı, *the first* hiyeroglifi karşılıyor.
+n *it* is the Greek text and *the first* is hieroglyphs.
+? tfng | Before 1822 nobody in the modern world could read ancient Greek.
+= F
+k Since scholars could read the last of these
+e Bilginler Yunanca okuyabiliyordu, anahtar buydu.
+n Scholars could read Greek; that was the key.
+% British Museum: Everything you ever wanted to know about the Rosetta Stone | https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone
+s Paragraf tamamlama ve akışı bozan cümle soruları bu ipleri sınar: boşluktan sonraki cümle *this, such, these methods* ile başlıyorsa cevap onun neyi karşıladığını taşır. | Paragraph completion and irrelevant-sentence questions test these threads: if the next sentence starts with *this, such, these methods*, the answer contains what it refers to.
+
+@@ gr_x6_ellipsis_substitution | C2 | Ellipsis and substitution | Tekrarı atmak: so do I, if so, the one
+h Aynı şeyi iki kez söylemeden konuşacak, eksik bırakılan parçayı metinde bulacaksın. | You'll avoid saying things twice, and find the missing part when a text leaves it out.
+## Ben de, ben de değil | Me too, me neither
+p “Ben de” olumluya *So do I*, olumsuza *Neither do I* olur. Yardımcı fiil ilk cümleden gelir: *She can swim. — So can I.* *He hasn't eaten. — Neither have I.*
+q Agree with a positive sentence using *So do I* and with a negative one using *Neither do I*. The auxiliary comes from the first sentence: *She can swim. — So can I.* *He hasn't eaten. — Neither have I.*
+T Cümle // Sentence | Ben de // Me too
+r *I'm tired.* | *So am I.*
+r *I like jazz.* | *So do I.*
+r *I didn't see it.* | *Neither did I.*
+r *I'd love to go.* | *So would I.*
++ Tigers can swim, and *so can* lions. = Kaplanlar yüzebilir, aslanlar da.
++ The first test didn't work, and *neither did* the second. = İlk deney işe yaramadı, ikincisi de.
+## Yerine geçen sözler | Words that stand in
+p *one / ones* sayılan ismin, *do so* bir eylemin, *so / not* bütün bir cümlenin yerine geçer: *I hope so. I'm afraid not. If so, call me.*
+q *one / ones* replace a countable noun, *do so* an action, and *so / not* a whole sentence: *I hope so. I'm afraid not. If so, call me.*
++ I need a pen. Have you got *one*? = Kaleme ihtiyacım var. Sende var mı?
++ Few people complained, but those who *did so* were heard. = Az kişi şikâyet etti ama edenler dinlendi.
++ Is it dangerous? *If so*, we should leave. = Tehlikeli mi? Öyleyse gitmeliyiz.
+## Söylenmeyen parça | The part left out
+p İkinci cümlede aynı fiil atılabilir: *Some students chose French, others Spanish.* (*chose* düştü.) *to* tek başına kalabilir: *You can stay if you want to.* Okurken boşluğu önceki cümleden doldur.
+q The same verb can be left out the second time: *Some students chose French, others Spanish.* (*chose* is missing.) *to* can stay alone: *You can stay if you want to.* When you read, fill the gap from the clause before.
++ She said she would call, but she *didn't*. = Arayacağını söyledi ama aramadı.
++ The north voted yes; the south, *no*. = Kuzey evet dedi, güney hayır.
+!! I like tea. — So I do. => I like tea. — So do I. | *So do I* “ben de”; *So I do* “evet, öyle yapıyorum” demek. | *So do I* means me too; *So I do* means yes, I do.
+!! I don't smoke. — So do I. => I don't smoke. — Neither do I. | Olumsuza *neither*. | Use *neither* after a negative.
+!! Do you think it's true? — I think. => I think so. | *think* tek başına kalmaz. | *think* needs *so*.
+== “Whales breathe air, and ____ dolphins.”
+1 Olumlu cümle: *so*. | The sentence is positive: *so*.
+2 Fiil *breathe*, geniş zaman, çoğul: *do*. | The verb is *breathe*, present and plural: *do*.
+3 Sıra: *so* + yardımcı + özne. | Order: *so* + auxiliary + subject.
+c Whales breathe air, and so do dolphins.
+#1
+? mcq | “I've never been to Rome.” “____”
+* Neither have I.
+- So have I. | *never* olumsuz anlam verir. | *never* makes it negative.
+- Neither did I. | Yardımcı fiil *have*. | The auxiliary is *have*.
+- Neither I have. | Yardımcı fiil özneden önce. | The auxiliary comes before the subject.
+i *never* olumlu mu, olumsuz mu? | Is *never* positive or negative?
+e Olumsuza *Neither* + *have* + *I*.
+n *Neither* + *have* + *I*.
+? fill | These shoes are too small. Do you have bigger ____?
+= ones
+i Çoğul bir ismin yerine geçiyor. | It replaces a plural noun.
+e Çoğul: *ones*.
+n Plural: *ones*.
+#2
+? mcq | “Will the museum be open tomorrow?” “I'm afraid ____.”
+* not
+- no | *I'm afraid* sonrasında *so / not* gelir. | *I'm afraid* takes *so / not*.
+- it isn't so | Kısa cevapta bu kalıp kullanılmaz. | This isn't the pattern for a short answer.
+- don't | Yardımcı fiil *will*. | The auxiliary is *will*.
+e *I'm afraid not*: maalesef hayır.
+n *I'm afraid not* = unfortunately no.
+? mcq | “Sweden has raised the age limit. Norway plans to do so next year.” What will Norway do?
+* raise the age limit
+- lower the age limit | *do so* aynı eylemi karşılar. | *do so* stands for the same action.
+- follow Sweden's elections | Seçimden söz yok. | There's nothing about elections.
+- nothing | *plans to do so*. | It *plans to do so*.
+e *do so* önceki eylemin yerine geçer.
+n *do so* replaces the earlier action.
+? fill | The first bridge was made of wood, the second ____ stone. (atılan kısmı düşün, tek kelime)
+= of
+e *was made* atıldı, *of* kaldı.
+n *was made* is left out, but *of* stays.
+? hata | [My sister] [doesn't eat meat], [and so do] [my parents].
+= 3 | and neither do
+e Olumsuz cümle: *neither do*.
+n The first clause is negative: *neither do*.
+? dizi | İstersen gelebilirsin.
+= You / can / come / if / you / want / to.
++ come it; so
+e *want to (come)*: fiil düşer, *to* kalır.
+n *want to (come)*: the verb goes, *to* stays.
+? mcq | “Some birds migrate at night, others by day.” What do “others” do?
+* migrate by day
+- sleep by day | Atılan fiil *migrate*. | The missing verb is *migrate*.
+- stay at home | Göç etmediklerini söylemiyor. | It doesn't say they stay.
+- migrate at night | Bu ilk grup. | That's the first group.
+e Atılan fiil önceki cümleden gelir: *others (migrate) by day*.
+n The missing verb comes from the first half.
+#3
+M Do dolphins have names? In a sense they do. Each bottlenose dolphin develops its own whistle in its first year and keeps it for life. In 2013 biologists played computer copies of these whistles to wild dolphins off Scotland. Animals that heard their own whistle answered; those that heard a stranger's mostly did not. Humans call each other by name, and so, it appears, do dolphins. Whether other species do so too is still an open question. Some researchers believe elephants might; others are not so sure.
+? mcq | “those that heard a stranger's mostly did not.” Did not what?
+* answer
+- hear | Yabancı ıslığı duydular. | They did hear a stranger's whistle.
+- swim | Yüzmekten söz edilmiyor. | Swimming isn't mentioned.
+- have a whistle | Her yunusun ıslığı var. | Every dolphin has one.
+k Animals that heard their own whistle answered; those that heard a stranger's mostly did not.
+e Atılan fiil *answer*.
+n The missing verb is *answer*.
+? mcq | What do some researchers believe about elephants?
+* They may use names.
+- They can copy dolphins. | Taklitten söz yok. | Copying isn't mentioned.
+- They have no names. | Bunu “emin olmayanlar” düşünebilir, metin öyle demiyor. | The text only says that others aren't sure.
+- They hear better than dolphins. | İşitme karşılaştırılmıyor. | Hearing isn't compared.
+k Some researchers believe elephants might; others are not so sure.
+e *might (do so)* → *might call each other by name*.
+n *might (do so)* → might call each other by name.
+? tfng | A dolphin's whistle changes several times during its life.
+= F
+k develops its own whistle in its first year and keeps it for life
+e *keeps it for life*: ömür boyu aynı kalıyor.
+n *keeps it for life* means it stays the same.
+% King and Janik (2013), PNAS | https://doi.org/10.1073/pnas.1304459110
+s Diyalog sorularında *I'm afraid not, So did I, If so* cevabı tek başına belirler. Okumada *those that did, others do not* gördüğünde atılan fiili geri koy. | In dialogue questions *I'm afraid not, So did I, If so* often decide the answer. In reading, put the missing verb back when you see *those that did, others do not*.
+
+@@ gr_x6_absolute_constructions | C2 | Absolute constructions | Bağımsız öbekler: with his eyes closed, weather permitting
+h Kendi öznesi olan kısa öbekleri çözecek ve anlatımda kullanacaksın. | You'll decode short phrases that have their own subject, and use them in description.
+## Kendi öznesi olan öbek | A phrase with its own subject
+p *Having finished the work, **we** went home.* Burada iki parçanın öznesi aynıdır. Bazen öbek kendi öznesini taşır: ***The work finished**, we went home.* (“İş bitince eve gittik.”) Burada çekimli fiil yoktur, bağlaç da yoktur.
+q In *Having finished the work, **we** went home*, both parts share a subject. Sometimes the phrase carries its own: ***The work finished**, we went home.* There's no finite verb and no conjunction.
+T Öbek // Phrase | Açılımı // Full version
+r *Weather permitting,* | *If the weather permits,*
+r *The meeting over,* | *When the meeting was over,*
+r *His hands shaking,* | *His hands were shaking, and*
+r *All things considered,* | *When you consider everything,*
++ *The rain having stopped*, the match continued. = Yağmur dinince maç devam etti.
++ *Weather permitting*, we will sail at six. = Hava izin verirse altıda denize açılacağız.
+## with + isim + durum | with + noun + state
+p Günlük ve akademik dilde en sık biçim *with* iledir: *with his eyes closed*, *with prices rising*, *with nobody watching*. Fiil etkense *-ing*, edilgense üçüncü hâl gelir.
+q The most common form uses *with*: *with his eyes closed*, *with prices rising*, *with nobody watching*. Use *-ing* for an active meaning and the third form for a passive one.
++ He slept *with the window open*. = Pencere açık uyudu.
++ *With demand falling*, the factory closed. = Talep düşerken fabrika kapandı.
++ She sat *with her legs crossed*. = Bacak bacak üstüne atmış oturuyordu.
+## Okurken çöz | Decode when you read
+p Uzun cümlede virgülden sonra *isim + -ing* ya da *isim + üçüncü hâl* görüp çekimli fiil bulamazsan bu bir bağımsız öbektir. Onu “… iken, … hâlde, … olmak üzere” diye oku.
+q In a long sentence, if you find *noun + -ing* or *noun + third form* after a comma and no finite verb, it's an absolute phrase. Read it as “while”, “with” or “and”.
++ Two ships were lost, *one of them carrying gold*. = İki gemi kayboldu, bunlardan biri altın taşıyordu.
+!! With his eyes were closed, he listened. => With his eyes closed, he listened. | *with* öbeğinde çekimli fiil olmaz. | No finite verb after *with*.
+!! With prices are rising, people save. => With prices rising, people save. | *are* düşer. | Drop *are*.
+!! The work being finish, they left. => The work finished, they left. | Edilgen anlam için üçüncü hâl. | Use the third form for a passive meaning.
+== The village was empty, ____ to the city for work.
+1 Virgülden sonra bağlaç yok, çekimli fiil de olamaz. | There's no conjunction after the comma, so no finite verb.
+2 Giden kişiler: *most of its people*. Eylem etken ve önce olmuş: *having gone*. | Those who left: *most of its people*. Active and earlier: *having gone*.
+c The village was empty, most of its people having gone to the city for work.
+#1
+? mcq | She walked home with the baby ____ in her arms.
+* sleeping
+- slept | *slept* çekimli geçmiş ya da edilgen olurdu. | *slept* would be a finite past.
+- was sleeping | *with* öbeğinde çekimli fiil olmaz. | There's no finite verb after *with*.
+- sleep | Yalın fiil gelmez. | The plain verb isn't used here.
+i Bebek uyuyor: etken. | The baby is sleeping: active.
+e *with* + isim + *-ing*.
+n *with* + noun + *-ing*.
+? fill | He stood at the door with his arms ____ (fold).
+= folded
+i Kollar kavuşturulmuş: edilgen. | The arms are folded: passive.
+e *with his arms folded*.
+n *with his arms folded*.
+#2
+? mcq | “All things considered, it was a good year.” What does the phrase mean?
+* when we think about everything
+- because we bought many things | *considered* “hesaba katıldığında” demek. | *considered* means taken into account.
+- although nobody thought about it | Tersi: her şey düşünüldüğünde. | It's the opposite.
+- before the year ended | Zaman bildirmiyor. | It doesn't give a time.
+e “Her şey hesaba katıldığında.”
+n When everything is taken into account.
+? hata | [With] [the roads] [are blocked by snow], [the school closed].
+= 3 | blocked by snow
+e *with* + isim + üçüncü hâl, *are* yok.
+n *with* + noun + third form, with no *are*.
+? mcq | The two teams shook hands, ____.
+* the match over
+- the match was over | İki tam cümle virgülle bağlanamaz. | Two full sentences can't be joined by a comma.
+- the match is over | Yine tam cümle, zaman da tutmuyor. | It's a full sentence, and the tense is wrong.
+- over the match | “Maçın üzerinde / maç yüzünden” anlamına kayar. | This would mean something different.
+e *the match over* = maç bitmişken.
+n *the match over* = when the match was over.
+? dizi | Hava izin verirse dışarıda yiyeceğiz.
+= Weather / permitting, / we / will / eat / outside.
++ permits; if
+e Kalıplaşmış öbek: *Weather permitting*.
+n A fixed phrase: *Weather permitting*.
+? mcq | “The report was published in May, its main findings having already appeared in the press.” Which came first?
+* The findings appeared in the press.
+- The report was published. | *having already appeared* daha önce olduğunu söyler. | *having already appeared* means it came earlier.
+- Both happened at the same time. | *already* öncelik bildirir. | *already* shows that one was earlier.
+- We can't tell. | *having already* açıkça söylüyor. | *having already* makes it clear.
+e *having + üçüncü hâl*: önce olan.
+n *having* + third form: the earlier event.
+? fill | With winter ____ (approach), the birds flew south.
+= approaching
+e Etken ve sürüyor: *approaching*.
+n Active and in progress: *approaching*.
+#3
+M In January 1915 Ernest Shackleton's ship Endurance became trapped in the ice of the Weddell Sea. For ten months the crew waited, the ship slowly drifting with the ice. In November, its sides crushed, it finally sank. With no radio and no hope of rescue, the men camped on the ice and then rowed to a small island. Shackleton and five others sailed on for help in an open boat, the rest waiting under two upturned ones. All twenty-eight survived. In March 2022 the wreck was found three kilometres down, its name still readable on the stern.
+? mcq | Why did the ship sink?
+* The ice broke its sides.
+- It hit an island. | Adaya sonra kürekle ulaştılar. | They rowed to the island later.
+- It caught fire. | Yangından söz yok. | There's no fire in the text.
+- The crew left it open. | Böyle bir şey yazmıyor. | The text doesn't say this.
+k In November, its sides crushed, it finally sank.
+e *its sides crushed* = yanları ezilince.
+n *its sides crushed* = after its sides had been crushed.
+? mcq | What did most of the men do while Shackleton went for help?
+* They stayed on the island under two boats.
+- They rowed behind him. | *the rest waiting* diyor. | It says *the rest waiting*.
+- They camped on the ship. | Gemi batmıştı. | The ship had sunk.
+- They called for help by radio. | *With no radio*. | They had *no radio*.
+k the rest waiting under two upturned ones
+e *ones* = *boats*. Geri kalanlar iki ters çevrilmiş sandalın altında bekledi.
+n *ones* = boats. The rest waited under two upturned boats.
+? tfng | The name of the ship can still be read.
+= T
+k its name still readable on the stern
+e *its name still readable*: adı hâlâ okunuyor.
+n *its name still readable* on the stern.
+% Wikipedia: Endurance (1912 ship) | https://en.wikipedia.org/wiki/Endurance_(1912_ship)
+s YDS çeviri sorularında *with … -ing* ve *isim + -ed* öbekleri “… iken, … hâlde, … olmak üzere” diye çevrilir. | In YDS translation, *with … -ing* and *noun + -ed* phrases become “… iken, … hâlde, … olmak üzere” in Turkish.
+
+@@ gr_x6_register_formality | C2 | Register and formality | Kime yazıyorsun? Resmî ve gündelik dil
+h Aynı bilgiyi arkadaşına, hocana ve bir rapora uygun dille yazacaksın. | You'll write the same information for a friend, a teacher and a report.
+## Üç kat | Three levels
+p İngilizcede “siz” yoktur; resmiyet kelime ve yapı seçimiyle verilir. Aynı istek: *Can you send it?* (arkadaş) → *Could you please send it?* (hoca) → *I would be grateful if you could send it.* (resmî yazı).
+q English has no polite *you*, so formality comes from words and structures. The same request: *Can you send it?* (friend) → *Could you please send it?* (teacher) → *I would be grateful if you could send it.* (formal letter).
+T Gündelik // Informal | Resmî // Formal
+r *get* | *obtain, receive*
+r *find out* | *discover, determine*
+r *a lot of* | *a great deal of, numerous*
+r *kids* | *children*
+r *but* (cümle başında // at the start) | *However,*
+r *I think* | *It could be argued that*
++ We *found out* why it broke. → The cause was *determined*. = Neden bozulduğunu öğrendik. → Neden belirlendi.
++ *Sorry I'm late.* → *I apologise for the delay.* = Geciktiğim için özür dilerim.
++ *Thanks for your mail.* → *Thank you for your email.* = E-postanız için teşekkür ederim.
+## Akademik yazıda uzak durulacaklar | What to avoid in academic writing
+p Kısaltma (*don't, it's*), soru sorma, *you* ile okura seslenme, *very / really / things*, abartı ve ünlem. Yerlerine tam biçim, düz cümle, belirli isim ve ölçülü sıfat.
+q Avoid contractions (*don't, it's*), questions to the reader, *you*, *very / really / things*, exaggeration and exclamation marks. Use full forms, statements, specific nouns and measured adjectives.
++ *You can see that things got really bad.* → *The situation deteriorated significantly.* = Durum belirgin biçimde kötüleşti.
+## Aşırı resmiyet de hatadır | Too formal is also wrong
+p Arkadaşına *I would be most grateful* yazmak soğuk ya da alaylı durur. TOEFL e-posta görevinde alıcıya göre ton seç: hocaya nazik, arkadaşa sıcak.
+q Writing *I would be most grateful* to a friend sounds cold or ironic. In the TOEFL email task choose the tone for the reader: polite for a professor, warm for a friend.
++ *Fancy a coffee?* (arkadaş) = Kahve içelim mi?
++ *Would you be available for a brief meeting?* (hoca, iş) = Kısa bir görüşme için uygun olur musunuz?
+!! Dear teacher, I want an extension. => Dear Dr Arslan, I am writing to ask whether I could have an extension. | *I want* resmî istekte sert durur. | *I want* sounds rude in a formal request.
+!! The experiment didn't work coz the kids were noisy. => The experiment was unsuccessful because the children were noisy. | *coz, kids* raporda olmaz. | *coz* and *kids* don't belong in a report.
+!! Hi professor!!! => Dear Professor Kaya, | Üç ünlem hocaya gitmez. | Three exclamation marks don't suit a professor.
+== Raporda hangi cümle yer alır? “We looked at loads of old maps and found out some cool stuff.”
+1 Gündelik sözleri bul: *looked at, loads of, found out, cool stuff*. | Find the informal words: *looked at, loads of, found out, cool stuff*.
+2 Karşılıklarını koy: *examined, numerous, revealed, several unexpected details*. | Replace them: *examined, numerous, revealed, several unexpected details*.
+3 *We* düşebilir, inceleme özne olur. | *We* can go, and the examination becomes the subject.
+c An examination of numerous historical maps revealed several unexpected details.
+#1
+? mcq | Which is the most formal way to say “Tell me more”?
+* I would appreciate further information.
+- Can you tell me more? | Kibar ama gündelik. | It's polite but everyday.
+- Give me more info. | *info* ve emir cümlesi gündelik. | *info* and the imperative are informal.
+- What else have you got? | Gündelik soru. | It's an informal question.
+i *further* ve *appreciate*. | Look for *further* and *appreciate*.
+e *I would appreciate* + isim, *further information*.
+n *I would appreciate* + *further information*.
+? mcq | In a report, “The number of accidents went up a lot” is better as
+* The number of accidents rose sharply.
+- Accidents went crazy. | Çok gündelik ve belirsiz. | It's very informal and vague.
+- The number of accidents got really big. | *got really big* gündelik. | *got really big* is informal.
+- Accidents, wow, so many! | Ünlem ve yorum. | It's an exclamation.
+i Tek fiil + zarf. | One verb + one adverb.
+e *rose sharply*: ölçülü ve kısa.
+n *rose sharply*: measured and short.
+#2
+? mcq | Choose the best line for a message to a close friend.
+* Sorry, I can't make it tonight!
+- I regret to inform you that I shall be unable to attend. | Yakın arkadaşa fazla resmî. | It's too formal for a close friend.
+- It has been determined that attendance is impossible. | Rapor dili. | This is report language.
+- The undersigned will be absent. | Hukuk dili. | This is legal language.
+e Arkadaşa kısa ve sıcak bir cümle yeter.
+n A short, warm line is right for a friend.
+? fill | “We got the results in May.” → “The results were ____ in May.” (resmî, *obtain*)
+= obtained
+e *get → obtain*, edilgen: *were obtained*.
+n *get → obtain*, in the passive.
+? mcq | Which sentence does NOT belong in an academic essay?
+* Kids nowadays are totally glued to their phones, right?
+- Children now spend more time on screens than a decade ago. | Ölçülü ve belirli. | It's measured and specific.
+- Screen time among children has increased. | Resmî ve yalın. | It's formal and plain.
+- Several studies report a rise in screen use. | Kaynağa dayanan düz cümle. | It's a plain statement based on studies.
+e *Kids, totally glued, right?* gündelik ve okura soru soruyor.
+n *Kids, totally glued, right?* is informal and asks the reader a question.
+? hata | [The results] [aren't] [consistent with] [previous research]. (akademik biçem)
+= 2 | are not
+e Akademik yazıda kısaltma kullanılmaz.
+n Avoid contractions in academic writing.
+? dizi | Yardımcı olabilirseniz minnettar olurum. (resmî)
+= I / would / be / grateful / if / you / could / help.
++ will; can
+e *I would be grateful if you could…*
+n *I would be grateful if you could…*
+? mcq | “It could be argued that…” is useful because it
+* introduces an opinion without saying “I think”
+- proves the argument | *could be argued* kanıt değil. | *could be argued* isn't proof.
+- makes the sentence friendly | Amacı mesafe koymak. | It creates distance.
+- shows that the writer is unsure of the grammar | Bilinçli bir akademik kalıp. | It's a deliberate academic pattern.
+e Görüşü kişisizleştirir ve temkinli sunar.
+n It presents a view impersonally and with caution.
+#3
+M (A) Hi Maya, bad news about the trip! The bus company's just told us their driver's ill, so we're going a day later. Same time, same place. Can you let the others know? (B) Dear students, Please note that the departure of the field trip has been postponed by one day owing to the illness of the driver. The time and meeting point remain unchanged. Those who are no longer able to attend are requested to inform the office by noon tomorrow.
+? mcq | What information is only in message B?
+* what to do if you can't go
+- the new day | İkisi de bir gün ertelendiğini söylüyor. | Both say it's a day later.
+- the reason for the change | İkisi de sürücünün hastalığını söylüyor. | Both mention the driver's illness.
+- the meeting place | İkisi de değişmediğini söylüyor. | Both say it's the same.
+k Those who are no longer able to attend are requested to inform the office by noon tomorrow.
+e Gelemeyenlerin ofise bildirmesi yalnız B'de.
+n Only B tells people who can't attend to inform the office.
+? mcq | Which phrase in B means “we're going a day later”?
+* has been postponed by one day
+- remain unchanged | Bu “aynı saat, aynı yer” demek. | This means the same time and place.
+- owing to the illness | Bu neden. | This gives the reason.
+- no longer able to attend | Bu gelemeyecekler. | This is about those who can't come.
+k the departure of the field trip has been postponed by one day
+e *going later → has been postponed*.
+n *going later → has been postponed*.
+? fill | A: “their driver's ill” → B: “owing to the ____ of the driver”
+= illness
+k owing to the illness of the driver
+e *ill → illness*: resmî dilde isimleşir.
+n *ill → illness*: formal language prefers the noun.
+s TOEFL e-posta görevinde puanın bir parçası alıcıya uygun tondur. IELTS Task 2'de gündelik söz (*kids, a lot of stuff*) kelime puanını düşürür. | Tone that suits the reader is part of the TOEFL email score. In IELTS Task 2 informal words (*kids, a lot of stuff*) lower your vocabulary score.

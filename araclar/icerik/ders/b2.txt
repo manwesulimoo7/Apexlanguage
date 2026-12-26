@@ -311,7 +311,6 @@ k said nothing to a second group
 x NG | Metin onlara ne söylendiğini açıkça veriyor: hiçbir şey. | The text is clear about what they were told: nothing.
 e İkinci gruba hiçbir şey söylenmedi.
 n The researcher said nothing to them.
-% kurgu
 s Paraphrase ve çeviri sorularında *he said that…* ile *he asked whether…* farkına bak: biri bilgi, öteki soru aktarır. | In restatement and translation questions, check *he said that…* (a statement) against *he asked whether…* (a question).
 
 @@ gr_x5_causatives | B2 | Causatives: have, get, make, let | Yaptırmak: have it done, make, let
