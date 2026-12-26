@@ -11,10 +11,10 @@ export const DUZEY = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
 /* ölçülen alt beceriler: [Türkçe ad, İngilizce ad, ilgili ders] */
 export const BECERI = {
-  "ana-fikir": ["Ana fikir", "Main idea"], ayrinti: ["Ayrıntı bulma", "Finding detail"], cikarim: ["Çıkarım", "Inference"], tutum: ["Yazarın görüşü", "Writer's view"],
-  kesinlik: ["Kesinlik derecesi", "Degree of certainty", "gr_x6_hedging"], verilmemis: ["Verilmemiş bilgi", "Not given"], gonderim: ["Zamir ve gönderim", "Reference", "gr_x6_cohesion"], "kelime-baglam": ["Bağlamda kelime", "Vocabulary in context"],
-  yapi: ["Metnin kuruluşu", "Text organisation"], "neden-sonuc": ["Neden ve sonuç", "Cause and effect"], karsilastirma: ["Karşılaştırma ve sayı", "Comparison and numbers"], amac: ["Amaç", "Purpose"], esanlam: ["Başka sözle anlatım", "Paraphrase"],
-  sira: ["Olayların sırası", "Sequence"], konusan: ["Konuşanın niyeti", "Speaker's intention"], "sayi-ad": ["Sayı, saat, ad yakalama", "Numbers, times, names"],
+  "ana-fikir": ["Ana fikir", "Main idea", "bc_anafikir"], ayrinti: ["Ayrıntı bulma", "Finding detail", "bc_kapsam"], cikarim: ["Çıkarım", "Inference", "bc_cikarim"], tutum: ["Yazarın görüşü", "Writer's view", "bc_ynng"],
+  kesinlik: ["Kesinlik derecesi", "Degree of certainty", "bc_kesinlik"], verilmemis: ["Verilmemiş bilgi", "Not given", "bc_tfng"], gonderim: ["Zamir ve gönderim", "Reference", "bc_gonderim"], "kelime-baglam": ["Bağlamda kelime", "Vocabulary in context", "bc_kelime"],
+  yapi: ["Metnin kuruluşu", "Text organisation", "bc_uzun"], "neden-sonuc": ["Neden ve sonuç", "Cause and effect", "bc_neden"], karsilastirma: ["Karşılaştırma ve sayı", "Comparison and numbers", "bc_sayi"], amac: ["Amaç", "Purpose", "bc_anafikir"], esanlam: ["Başka sözle anlatım", "Paraphrase", "bc_esanlam"],
+  sira: ["Olayların sırası", "Sequence", "gr_x2_perfect_tenses"], konusan: ["Konuşanın niyeti", "Speaker's intention", "bc_cikarim"], "sayi-ad": ["Sayı, saat, ad yakalama", "Numbers, times, names", "bc_sayi"],
 };
 export const KONU = {
   gunluk: ["Günlük hayat", "Daily life"], egitim: ["Eğitim ve kampüs", "Education and campus"], doga: ["Doğa ve çevre", "Nature and environment"], bilim: ["Bilim", "Science"], saglik: ["Sağlık", "Health"], teknoloji: ["Teknoloji", "Technology"],
