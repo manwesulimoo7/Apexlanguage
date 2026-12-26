@@ -61,7 +61,7 @@ export function sorular(satirlar, { id, ps = null, beceri = null, nerede = "p", 
     if (!s) throw new Hata(`${no} sorudan önce ${i} satırı`);
     if (i === "*" || i === "-") { const [t, tr, en] = bol(v); s.op.push({ t, dogru: i === "*", tr, en }); }
     else if (i === "=") s.a = v; else if (i === "+") s.ek = v.split(/\s*;\s*/);
-    else if (i === "x") { const [h, tr, en] = bol(v); s.x[h] = en ? [tr, en] : [tr]; }
+    else if (i === "x") { const [h, tr, en] = bol(v); if (!tr) throw new Hata(`${no} x satırı "seçenek | neden | why" olmalı`); s.x[h] = en ? [tr, en] : [tr]; }
     else if (i === "k") s.k = v.split(" // ").map((z) => z.trim()); else if (i === "e") s.e = v; else if (i === "n") s.n = v;
     else if (i === "p") s.pt = (s.pt ? s.pt + "\n" : "") + v;             // sorunun kendi kısa metni
     else if (i === "i") s.i = bol(v); else if (i === "b") s.b = v; else if (i === "d") s.ders = v; else if (i === "v") s.m = +v;
@@ -85,6 +85,7 @@ function soruKur(s, id, j, blok, ps, nerede, liste) {
     for (const h of Object.keys(s.x)) if (!iz.includes(h) || h === s.a) hata("x satırı yanlış bir şıkkı açıklamalı"); if (Object.keys(s.x).length) q.x = s.x;
   } else if (s.tur === "fill") {
     if (!s.a) hata("cevap yok"); q.a = s.a.split(" / ").map((x) => x.trim()); if (!s.q.includes("____")) hata("boşluk (____) yok");
+    const x = {}; for (const h of Object.keys(s.x)) { if (q.a.some((c) => c.toLowerCase() === h.toLowerCase())) hata("x satırı doğru cevabı açıklıyor"); x[h.toLowerCase()] = s.x[h]; } if (Object.keys(x).length) q.x = x;   // beklenen yanlış yazımlar
   } else if (s.tur === "dizi") {
     if (!s.a) hata("cümle yok"); const hepsi = s.a.split(" // ").map((x) => x.trim()), parca = hepsi[0].includes(" / ") ? hepsi[0].split(" / ") : hepsi[0].split(" ");
     q.a = hepsi.map((x) => x.replace(/ \/ /g, " ")); const o = [...parca.map((x, k) => (k === parca.length - 1 ? x.replace(/[.?!]$/, "") : x)), ...(s.ek || [])];
