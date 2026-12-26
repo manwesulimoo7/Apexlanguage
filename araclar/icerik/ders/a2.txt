@@ -1,0 +1,1202 @@
+// A2 dersleri
+@@ gr_x6_past_simple | A2 | Past simple | Geçmiş zaman | eski:g_past_simple
+h Dün, geçen yıl ya da çok önce olup biten bir olayı sırasıyla anlatacaksın. | You'll tell a story about yesterday, last year or long ago, in order.
+## Bitmiş zaman | A finished time
+p Olay bitti ve **zamanı belli** ise bu zaman kullanılır: *yesterday, last week, in 2019, two days ago*. Düzenli fiiller *-ed* alır: *worked, opened*. Çok kullanılan fiillerin çoğu düzensizdir ve ezberlenir.
+q Use it when the event is over and the **time is clear**: *yesterday, last week, in 2019, two days ago*. Regular verbs add *-ed*: *worked, opened*. Many common verbs are irregular and must be learned.
+T Fiil // Verb | Geçmiş // Past | Kural // Rule
+r *work, open* | *worked, opened* | -ed
+r *live, close* | *lived, closed* | e ile bitiyorsa -d // ends in e: -d
+r *stop, plan* | *stopped, planned* | kısa ünlü + ünsüz: ikilenir // short vowel + consonant: double it
+r *study, carry* | *studied, carried* | ünsüz + y → -ied // consonant + y → -ied
+r *go, see, buy, take* | *went, saw, bought, took* | düzensiz // irregular
+r *be* | *was, were* | *I, he, she, it* → *was*
++ We *arrived* at midnight. = Gece yarısı vardık.
++ She *bought* this lamp in Antakya. = Bu lambayı Antakya'dan aldı.
++ I *was* tired, so I *went* to bed. = Yorgundum, o yüzden yattım.
+## did gelince fiil yalın kalır | After did, the verb is plain
+p Olumsuz ve soruda *did* gelir ve geçmişi o taşır. Asıl fiil yalın hâline döner: *She didn't go. Did you see it?* *was / were* ise *did* istemez: *Were you there? I wasn't ready.*
+q Negatives and questions use *did*, which carries the past. The main verb goes back to its plain form: *She didn't go. Did you see it?* *was / were* don't need *did*: *Were you there? I wasn't ready.*
++ They *didn't call* us. = Bizi aramadılar.
++ Where *did* you *find* it? = Onu nerede buldun?
++ *Were* the shops open? = Dükkânlar açık mıydı?
+## “-dı” ile “-mış” aynı kapıdan geçer | “-dı” and “-mış” both use it
+p Türkçede gördüğümüz olayı “geldi”, duyduğumuzu “gelmiş” diye ayırırız. İngilizcede fiil ikisinde de *came* olur. “Duyduğuma göre” demek istersen bir kelime eklersin: *Apparently, he came late.*
+q Turkish separates what you saw (“geldi”) from what you heard (“gelmiş”). English uses *came* for both. To show you only heard it, add a word: *Apparently, he came late.*
++ *Apparently*, she *left* early. = Erken çıkmış.
+!! I didn't went there. => I didn't go there. | Geçmişi *didn't* taşır, fiil yalın kalır. | *didn't* carries the past, so the verb stays plain.
+!! Did you was at home? => Were you at home? | *was / were* kendisi öne geçer, *did* gelmez. | *was / were* moves to the front itself.
+!! We was happy. => We were happy. | *we, you, they* ile *were*. | Use *were* with *we, you, they*.
+!! I have seen him yesterday. => I saw him yesterday. | *yesterday* gibi bitmiş bir zaman varsa *have* kullanılmaz. | With a finished time such as *yesterday*, don't use *have*.
+== Ancient people ____ (not / have) paper, so they ____ (write) on clay.
+1 Çok eski bir zaman, bitmiş: geçmiş zaman gerekir. | It's a finished time long ago, so we need the past.
+2 İlk fiil olumsuz: *didn't* + yalın fiil. | The first verb is negative: *didn't* + plain verb.
+3 İkinci fiil olumlu ve düzensiz: *write, wrote*. | The second is positive and irregular: *write, wrote*.
+c Ancient people didn't have paper, so they wrote on clay.
+#1
+? fill | We ____ (see) a great film last night.
+= saw
+i *last night* bitmiş bir zaman. *see* düzensiz. | *last night* is finished, and *see* is irregular.
+e *see* fiilinin geçmişi *saw*.
+n The past of *see* is *saw*.
+? dizi | Dün işe gitmedim.
+= I / didn't / go / to / work / yesterday.
++ went; wasn't
+i Geçmişi hangi kelime taşıyor? | Which word carries the past?
+e *didn't* + yalın fiil: *didn't go*.
+n *didn't* + plain verb: *didn't go*.
+#2
+? mcq | What time ____ the train leave this morning?
+* did
+- was | *leave* fiili var, *was* ile yalın fiil gelmez. | There's a verb, *leave*, so *was* doesn't fit.
+- does | *this morning* geçti, geniş zaman olmaz. | *this morning* is over, so the present doesn't fit.
+- has | *has* ile *left* gerekirdi, üstelik saat soruluyor. | *has* would need *left*, and we're asking for a finished time.
+e Bitmiş bir olay ve *leave* fiili: *did the train leave*.
+n A finished event with the verb *leave*: *did the train leave*.
+? fill | My grandparents ____ (be) teachers in the 1970s.
+= were
+e Çoğul özne: *were*.
+n Plural subject: *were*.
+? hata | [The bus] [stoped] [near the bridge] [and we got off].
+= 2 | stopped
+e *stop* kısa ünlü ve tek ünsüzle biter, *p* ikilenir.
+n *stop* ends in a short vowel + one consonant, so double the *p*.
+? fill | Who ____ (break) the window? – It was the cat!
+= broke
+e *Who* işi yapanı soruyor, *did* gelmez. *break, broke*.
+n *Who* is the subject, so there's no *did*. *break, broke*.
+? mcq | “Emre evlenmiş, duydun mu?” Which sentence fits best?
+* Apparently, Emre got married. Did you hear?
+- Emre was getting married. Did you hear? | Bu “evleniyordu” demek olur, iş bitmemiş görünür. | This says it was in progress.
+- Emre gets married. Did you hear? | Geniş zaman burada olayı anlatmaz. | The present simple doesn't report this event.
+- Emre had to get married. Did you hear? | Bu “evlenmek zorunda kaldı” demek. | This means he was forced to.
+e “-mış” duyulan haberdir. İngilizcede *Apparently* ile verilir, fiil *got* olur.
+n “-mış” is news you heard. English adds *Apparently* and uses *got*.
+? dizi | Bu fotoğrafı nerede çektin?
+= Where / did / you / take / this / photo?
++ took; were
+e Soru kelimesi + *did* + özne + yalın fiil.
+n Question word + *did* + subject + plain verb.
+#3
+M In 1974, some farmers in China wanted water, so they started to dig a well. They didn't find any water. Instead, they found a head made of clay. The farmers told the museum, and a team of archaeologists came to the field. Under the ground there were thousands of clay soldiers. Nobody knew about them before that day.
+? mcq | Why did the farmers dig?
+* They needed water.
+- They were looking for clay soldiers. | Askerlerden kimsenin haberi yoktu. | Nobody knew about the soldiers.
+- A museum asked them to. | Müzeye haberi çiftçiler verdi, istek müzeden gelmedi. | The farmers told the museum, not the other way round.
+- They wanted to sell clay. | Metinde satıştan söz edilmiyor. | The text says nothing about selling.
+k some farmers in China wanted water, so they started to dig a well
+e *so* amacı bağlar: su istedikleri için kazdılar.
+n *so* gives the reason: they wanted water.
+? tfng | The farmers found water after they found the head.
+= NG
+x T | Metin o gün su bulmadıklarını söylüyor, sonrası için bilgi vermiyor. | It says they didn't find water in the well, and nothing about later.
+x F | *They didn't find any water* kuyuyu kazdıkları ânı anlatıyor. Sonradan bulup bulmadıkları yazmıyor. | *They didn't find any water* is about digging the well. What happened later isn't told.
+k They didn't find any water. Instead, they found a head made of clay.
+e Baş bulunduktan sonra su bulunup bulunmadığına dair bilgi yok.
+n There's no information about water after they found the head.
+? fill | The archaeologists ____ (come) to the field after that.
+= came
+k a team of archaeologists came to the field
+e *come* fiilinin geçmişi *came*.
+n The past of *come* is *came*.
+% UNESCO: Mausoleum of the First Qin Emperor | https://whc.unesco.org/en/list/441
+s YDS'de *yesterday, in 1974, ago* varsa *have done* seçeneklerini hemen ele. | In YDS, if you see *yesterday, in 1974, ago*, cross out the *have done* options.
+
+@@ gr_x6_past_continuous | A2 | Past continuous | Geçmişte sürüyordu: was / were + -ing
+h Bir olay olduğu sırada arka planda neyin sürdüğünü anlatacaksın. | You'll describe what was in progress when something happened.
+## Arka plan ve olay | Background and event
+p “Uyu**yor**du” Türkçedeki gibi süren işi anlatır: *was sleeping*. Uzun süren arka plan *was / were + -ing*, onu kesen kısa olay geçmiş zaman (*-ed*) olur.
+q It works like Turkish “uyuyordu”: *was sleeping*. The long background action takes *was / were + -ing*; the short event that interrupts takes the past simple.
+T Arka plan (uzun) // Background (long) | Olay (kısa) // Event (short)
+r *I was cooking* | *when the phone rang.*
+r *While they were waiting,* | *it started to rain.*
++ She *was reading* when I came in. = Ben girdiğimde kitap okuyordu.
++ What *were* you *doing* at eight? = Saat sekizde ne yapıyordun?
+## when ve while | when and while
+p *while* süren işin önüne gelir: *while I was driving*. *when* çoğu zaman kısa olayın önüne gelir: *when I heard the noise*. İki uzun iş aynı anda sürüyorsa ikisi de *-ing* olur.
+q *while* goes before the long action: *while I was driving*. *when* usually goes before the short event: *when I heard the noise*. If two long actions happen together, both take *-ing*.
++ *While* I *was studying*, my brother *was playing* games. = Ben ders çalışırken kardeşim oyun oynuyordu.
++ *When* the lights *went* out, we *were having* dinner. = Işıklar gittiğinde yemek yiyorduk.
+## Sıralı olaylarda kullanma | Not for a list of events
+p Olaylar peş peşe geliyorsa hepsi geçmiş zaman olur: *I got up, had a shower and left.* “Kalkıyordum, duş alıyordum” gibi bir sıra kurulmaz.
+q If the events come one after another, use the past simple for all: *I got up, had a shower and left.*
++ He *opened* the door and *looked* outside. = Kapıyı açtı ve dışarı baktı.
+!! When I was arriving, they left. => When I arrived, they left. | Varmak kısa bir andır, *-ing* gerekmez. | Arriving is one short moment.
+!! I was knowing the answer. => I knew the answer. | *know* gibi durum fiilleri *-ing* almaz. | State verbs like *know* don't take *-ing*.
+!! They was talking. => They were talking. | Çoğulda *were*. | Use *were* for plurals.
+== While she ____ (walk) home, she ____ (find) a wallet.
+1 *While* süren işi gösterir: *was walking*. | *While* shows the long action: *was walking*.
+2 Cüzdanı bulmak bir anda oldu: *found*. | Finding the wallet took a moment: *found*.
+3 Kontrol: uzun iş arka plan, kısa iş olay. | Check: long action = background, short one = event.
+c While she was walking home, she found a wallet.
+#1
+? mcq | I ____ TV when the lights went out.
+* was watching
+- watched | Işıklar söndüğü sırada izleme sürüyordu, bitmiş gibi söylenmez. | Watching was in progress at that moment.
+- am watching | *went* geçmişte, şimdiki zaman uymaz. | *went* is past, so the present doesn't fit.
+- were watching | *I* ile *was* gerekir. | *I* takes *was*.
+i Işıklar sönmeden önce başlamış, hâlâ sürüyordu. | It started before and was still going on.
+e Süren arka plan: *was watching*.
+n Background in progress: *was watching*.
+? fill | While we were waiting, it ____ (start) to snow.
+= started
+i Kar başlaması uzun mu, bir an mı? | Is the start of the snow long, or one moment?
+e Beklemeyi kesen kısa olay: *started*.
+n The short event: *started*.
+#2
+? fill | What ____ you doing at ten o'clock last night?
+= were
+e *you* ile *were*, saatte süren iş soruluyor.
+n *you* takes *were*; it asks about an action in progress.
+? hata | [While] [the teacher] [was explaining], [Ali was falling asleep] and dropped his pen.
+= 4 | Ali fell asleep
+e Uyuyakalmak ve kalemi düşürmek peş peşe gelen kısa olaylar: *fell asleep and dropped*.
+n Falling asleep and dropping the pen are short events in a row: *fell asleep and dropped*.
+? mcq | She got on the bus, ____ a ticket and sat down.
+* bought
+- was buying | Peş peşe gelen olaylarda *-ing* kullanılmaz. | Events in a row don't take *-ing*.
+- buys | Öbür fiiller geçmişte. | The other verbs are past.
+- buying | Yardımcı olmadan *-ing* yüklem olmaz. | *-ing* alone can't be the verb.
+e *got, bought, sat*: sıralı üç olay.
+n *got, bought, sat*: three events in order.
+? dizi | Kapı çaldığında duş alıyordum.
+= I / was / having / a / shower / when / the / doorbell / rang.
++ were; ringing
+e Uzun iş *was having a shower*, kesen olay *rang*.
+n The long action is *was having a shower*; the event is *rang*.
+? mcq | ____ my mother was cooking, my father was setting the table.
+* While
+- After | İki iş aynı anda sürüyor, biri bitince öteki başlamıyor. | Both actions happen together, not one after the other.
+- Until | *Until* “…e kadar” demektir. | *Until* means up to a time.
+- Because | Sebep değil, aynı anda oluş anlatılıyor. | It isn't a reason; it's the same time.
+e Aynı anda süren iki iş: *While*.
+n Two actions in progress together: *While*.
+? fill | It ____ (rain) hard, so we stayed at home.
+= was raining
+e Evde kalma kararının arkasındaki süren durum: *was raining*.
+n The background situation: *was raining*.
+#3
+M On 9 August 1928 a girl was playing near a river when she saw something shining in the mud. She called her father, who was fixing his boat. It was a small gold ring. While they were cleaning it, they read a name on the inside. They took the ring to the village, and an old woman began to cry. It was her wedding ring; she lost it in the flood ten years earlier.
+? mcq | What was the father doing when the girl called him?
+* repairing his boat
+- cleaning a ring | Yüzüğü çağrıldıktan sonra temizlediler. | They cleaned the ring after she called him.
+- playing near the river | Oynayan kız. | The girl was playing.
+- reading a name | İsmi yüzüğü temizlerken okudular. | They read the name while they were cleaning the ring.
+k She called her father, who was fixing his boat
+e *was fixing* o sırada süren işi anlatır. *fix* ile *repair* aynı anlamda.
+n *was fixing* shows the action in progress; *repair* means the same.
+? mcq! | What happened first?
+* The old woman lost her ring in a flood.
+- The girl saw something in the mud.
+- They read the name on the ring.
+- They took the ring to the village.
+k she lost it in the flood ten years earlier
+e *ten years earlier* “on yıl önce” demektir, bütün öbür olaylardan önce.
+n *ten years earlier* puts the loss before everything else.
+? fill | While they ____ (clean) the ring, they read a name.
+= were cleaning
+k While they were cleaning it, they read a name on the inside
+e *While* + süren iş, çoğul özne: *were cleaning*.
+n *While* + action in progress with a plural subject: *were cleaning*.
+s Boşluktan önce *while* görürsen seçenekler içinde *was / were -ing* ara, *when* görürsen hangisinin kısa olduğuna bak. | After *while*, look for *was / were -ing*. After *when*, decide which action is short.
+
+@@ gr_x6_future_will_going | A2 | will and going to | Gelecek: will, going to
+h Planını, o an verdiğin kararı ve tahminini doğru biçimle söyleyeceksin. | You'll use the right form for plans, instant decisions and predictions.
+## “-ecek” iki yere ayrılır | “-ecek” splits in two
+p “Yarın dişçiye gideceğim” dediğinde bunu daha önce mi planladın, yoksa şimdi mi karar verdin? Türkçede ikisi de “-eceğim”. İngilizcede **önceden verilmiş karar** *going to*, **şu an verilen karar, söz ve teklif** *will* ile söylenir.
+q Turkish “-eceğim” doesn't show whether you planned it or just decided. English does: *going to* for a decision you **already made**, *will* for one you make **now**, and for promises and offers.
+T Durum // Situation | Biçim // Form | Örnek // Example
+r Önceden plan // plan made before | *going to* | *I'm going to see the dentist tomorrow.*
+r O anda karar // decision now | *will* | *The phone's ringing. I'll get it.*
+r Söz, teklif // promise, offer | *will* | *I'll help you with that bag.*
+r Kanıta bakan tahmin // prediction from evidence | *going to* | *Look at those clouds! It's going to rain.*
+r Kendi görüşün // your opinion | *will* | *I think you'll like this film.*
++ We*'re going to* move house in May. = Mayısta taşınacağız. (karar verildi)
++ Don't worry, I*'ll tell* her. = Merak etme, ben ona söylerim. (şimdi karar)
+## Kurallar | The forms
+p *will* değişmez, olumsuzu *won't*: *She won't come.* *going to* ise *to be* ile çekilir: *He isn't going to come.* İkisinden sonra da yalın fiil gelir.
+q *will* never changes; its negative is *won't*: *She won't come.* *going to* changes with *to be*: *He isn't going to come.* Both are followed by the plain verb.
++ *Are* you *going to* sell the car? = Arabayı satacak mısın?
++ It *won't take* long. = Uzun sürmez.
+## Ayarlanmış işler: -ing | Arrangements: -ing
+p Yeri ve saati belli, başkasıyla ayarlanmış işlerde şimdiki zaman da gelecek anlatır: *I'm meeting Can at six.* Türkçede de “Altıda Can'la buluşuyorum” deriz.
+q For arrangements with a time and place, use the present continuous: *I'm meeting Can at six.* Turkish does the same: “Altıda Can'la buluşuyorum.”
++ We*'re flying* to Rome on Friday. = Cuma günü Roma'ya uçuyoruz.
+!! I will to call you. => I will call you. | *will*'den sonra *to* gelmez. | No *to* after *will*.
+!! I going to buy a car. => I'm going to buy a car. | *going to* öncesinde *am / is / are* gerekir. | You need *am / is / are* before *going to*.
+!! When I will arrive, I'll call you. => When I arrive, I'll call you. | *when, if, before, after* cümlesinde *will* kullanılmaz. Türkçede de “varınca” deriz, “varacağım zaman” değil. | Don't use *will* after *when, if, before, after*.
+== A: There's no milk. B: Oh! I ____ (get) some from the shop.
+1 B sütün bittiğini şimdi öğreniyor: *Oh!* | B has just found out: *Oh!*
+2 Demek ki önceden plan yok, karar şu anda veriliyor. | So there was no plan; the decision is made now.
+3 O anda verilen karar: *I'll get*. | A decision made now: *I'll get*.
+c I'll get some from the shop.
+#1
+? mcq | Look at that boy on the wall! He ____ fall.
+* is going to
+- will | Gördüğün bir kanıta dayanan tahminde *going to* kullanılır. | With evidence you can see, use *going to*.
+- falls | Geniş zaman olacak bir kazayı anlatmaz. | The present simple doesn't describe this.
+- going to | *is* eksik. | *is* is missing.
+i Kanıt gözünün önünde mi, yoksa yalnız görüşün mü? | Can you see the evidence, or is it only your opinion?
+e Çocuğun duvarda olduğunu görüyorsun: *is going to fall*.
+n You can see the danger: *is going to fall*.
+? dizi | Bu yaz İspanyolca öğreneceğim. (karar verdim)
+= I'm / going / to / learn / Spanish / this / summer.
++ will; learning
+i Karar önceden verilmiş. | The decision is already made.
+e Önceden verilen karar: *going to*.
+n A decision made before: *going to*.
+#2
+? mcq | A: This box is very heavy.\nB: Wait, I ____ you.
+* 'll help
+- 'm going to help | Yardım etmeye şimdi karar verdi, önceden plan yoktu. | B decided just now; it wasn't a plan.
+- help | Teklif geniş zamanla yapılmaz. | Offers don't use the present simple.
+- helped | Geçmişte olan bir iş değil. | It isn't in the past.
+e O anda yapılan teklif: *I'll help you*.
+n An offer made now: *I'll help you*.
+? fill | We'll have dinner when Dad ____ (come) home.
+= comes
+e *when* cümlesinde *will* olmaz, geniş zaman gelir.
+n No *will* after *when*; use the present simple.
+? hata | [She has] [a ticket]. [She will] [see the match tomorrow night].
+= 3 | She's going to
+e Bileti var, demek ki plan önceden yapılmış: *She's going to see*.
+n She has a ticket, so it's already planned: *She's going to see*.
+? fill | I'm sure they ____ (not / be) late. They're never late.
+= won't be / will not be
+e *I'm sure* kendi görüşünü gösterir: *won't be*.
+n *I'm sure* shows an opinion: *won't be*.
+? mcq | I ____ my dentist at 3.15 on Thursday. I've got the card here.
+* am seeing
+- see | Tek seferlik bir randevu alışkanlık değildir. | One appointment isn't a habit.
+- saw | Randevu gelecekte. | The appointment is in the future.
+- will seeing | *will*'den sonra yalın fiil gelir. | After *will* use the plain verb.
+e Günü ve saati belli randevu: *am seeing*.
+n An arrangement with a day and time: *am seeing*.
+? dizi | Söz veriyorum, kimseye söylemeyeceğim.
+= I / promise / I / won't / tell / anyone.
++ don't; to
+e Söz verirken *will / won't*.
+n Promises use *will / won't*.
+#3
+M Hi Mert, good news: the museum gave us the evening tour! We're meeting the guide at seven by the main door. It's going to be cold, because they don't heat the big hall at night, so bring a jacket. I haven't got the tickets yet, but I'll print them now. If you're late, the guide won't wait. See you there, Lara
+? mcq | Why does Lara say “I'll print them now”?
+* She decides to do it while she is writing.
+- She printed them yesterday. | *I haven't got the tickets yet* henüz basmadığını söyler. | *I haven't got the tickets yet* says it isn't done.
+- The guide will print them. | Özne *I*, yani Lara. | The subject is *I*: Lara.
+- She planned it last week. | Önceden plan olsaydı *I'm going to print* derdi. | For an earlier plan she would write *I'm going to print*.
+k I haven't got the tickets yet, but I'll print them now
+e *I'll … now* yazarken verilmiş bir karar.
+n *I'll … now* is a decision she makes as she writes.
+? tfng | The big hall is heated in the evening.
+= F
+k they don't heat the big hall at night
+e *they don't heat* ısıtılmadığını söylüyor.
+n *they don't heat* says it isn't heated.
+? fill | They ____ (meet) the guide at seven. It's all arranged.
+= are meeting / 're meeting
+k We're meeting the guide at seven by the main door
+e Saati ve yeri belli bir ayarlama: *are meeting*.
+n Arranged with a time and place: *are meeting*.
+s *When, as soon as, until, before* ile başlayan yan cümlede gelecek anlatılsa da *will* olmaz. YDS bunu her yıl sorar. | After *when, as soon as, until, before*, don't use *will* even for the future. YDS tests this often.
+
+@@ ds_a2_simple_vs_continuous | A2 | Present simple or continuous? | Geniş zaman mı, şimdiki zaman mı?
+h “-iyor” gördüğünde İngilizcede hangi zamanın gerektiğine karar vereceksin. | When Turkish has “-iyor”, you'll decide which English tense you need.
+## Tek ek, iki zaman | One ending, two tenses
+p “Çay iç**iyor**um” cümlesi şu anı da, her sabahı da anlatabilir. İngilizcede karar vermek zorundasın. Kendine sor: **Şu anda mı, bugünlerde mi? Yoksa genelde mi?**
+q “Çay içiyorum” can mean now or every morning. In English you must choose. Ask: **now or these days, or in general?**
+T Soru // Ask yourself | Zaman // Tense | İpucu kelimeler // Signal words
+r Genelde, düzenli mi? // in general, regularly? | *I drink* | *always, often, every day, on Sundays*
+r Şu anda mı? // right now? | *I'm drinking* | *now, at the moment, Look!, Listen!*
+r Geçici mi? // temporary? | *I'm staying with a friend* | *this week, these days, for now*
++ She *lives* in Adana, but this month she*'s staying* with her aunt. = Adana'da yaşıyor ama bu ay teyzesinde kalıyor.
++ He usually *walks*, but today he*'s taking* a taxi. = Genelde yürüyor ama bugün taksiye biniyor.
+## Durum fiilleri: “-iyor”a kanma | State verbs: don't be fooled
+p Düşünce, duygu, sahiplik ve duyu fiilleri *-ing* almaz: *know, believe, understand, want, need, like, prefer, belong, cost, mean, seem*. Türkçede bunların çoğunu “-iyor” ile söyleriz: “biliyorum, istiyorum, inanıyorum”.
+q Verbs of thinking, feeling, owning and sensing don't take *-ing*: *know, believe, understand, want, need, like, prefer, belong, cost, mean, seem*. Turkish uses “-iyor” with most of them.
++ This word *means* “bridge”. = Bu kelime “köprü” anlamına geliyor.
++ I *don't believe* him. = Ona inanmıyorum.
+## Anlam değiştirenler: think, have, see | Verbs with two meanings
+p *I think* “bence” demektir, durumdur. *I'm thinking* “düşünüp taşınıyorum” demektir, eylemdir. *have* sahiplikte *-ing* almaz ama *having lunch* olur.
+q *I think* means “in my opinion”: a state. *I'm thinking* means the action of thinking. *have* takes no *-ing* for possession, but *having lunch* is fine.
++ I *think* it's a good idea. = Bence iyi bir fikir.
++ We*'re thinking* of moving. = Taşınmayı düşünüyoruz.
++ They*'re having* lunch now. = Şu an öğle yemeği yiyorlar.
+!! I am believing you. => I believe you. | İnanmak bir durumdur. | Believing is a state.
+!! She is working in a school for ten years old children. => She works in a school for ten-year-old children. | Kalıcı iş geniş zamanla anlatılır. | A permanent job takes the present simple.
+!! What are you doing? – I'm a nurse. => What do you do? – I'm a nurse. | Meslek *What do you do?* ile sorulur. *What are you doing?* şu anı sorar. | Ask about a job with *What do you do?*
+== “Bu dizi hangi kanalda oynuyor?”
+1 “Oynuyor” diyoruz ama şu ana mı bakıyoruz? Hayır, dizinin düzenli yayınını soruyoruz. | Is it about this moment? No, it's about the regular schedule.
+2 Düzenli olan için geniş zaman gerekir. | Something regular needs the present simple.
+3 Yayınlanmak burada *be on* ile söylenir: *is on*. | For TV we say *be on*.
+c Which channel is this series on?
+#1
+? mcq | Water ____ at 100°C at sea level.
+* boils
+- is boiling | Tenceredeki suya bakmıyorsun, genel bir gerçek söylüyorsun. | This is a general fact, not a pot you're watching.
+- boil | *Water* tekildir, *-s* gerekir. | *Water* is singular and needs *-s*.
+- are boiling | *Water* çoğul değil ve bu genel bir bilgi. | *Water* isn't plural, and this is a fact.
+i Şu an kaynayan bir su mu, yoksa her zaman doğru olan bilgi mi? | Is it one pot now, or always true?
+e Bilimsel gerçek: geniş zaman.
+n A scientific fact takes the present simple.
+? fill | Turn the TV down, please. The baby ____ (sleep).
+= is sleeping / 's sleeping
+i Neden sesi kısmanı istiyor? | Why does the speaker want it quieter now?
+e Şu anda uyuyor: *is sleeping*.
+n It's happening now: *is sleeping*.
+#2
+? mcq | This phone ____ to my sister.
+* belongs
+- is belonging | *belong* sahiplik bildirir, *-ing* almaz. | *belong* is about owning, so no *-ing*.
+- belong | Tekil özne *-s* ister. | A singular subject needs *-s*.
+- is belong | *is* ile yalın fiil yan yana gelmez. | *is* doesn't go with a plain verb.
+e Türkçede “ait” deriz, İngilizcede *belongs to*.
+n Possession is a state: *belongs to*.
+? fill | We ____ (stay) in a hotel this week because our kitchen is full of water.
+= are staying / 're staying
+e Geçici bir durum: *this week*.
+n A temporary situation: *this week*.
+? hata | [My brother is] [an engineer]. [He is designing] [bridges for a big company], and he loves his job.
+= 3 | He designs
+e Bir hafta sonu işi değil, mesleği. Kalıcı iş: *He designs*.
+n It's his permanent job: *He designs*.
+? mcq | A: What ____ ?\nB: I'm a pharmacist.
+* do you do
+- are you doing | Bu soru şu anda ne yaptığını sorar. | This asks about this moment.
+- you do | Soru sırası için *do* öne gelmeli. | A question needs *do* before the subject.
+- are you do | *are* ile yalın fiil gelmez. | *are* doesn't take a plain verb.
+e Meslek geniş zamanla sorulur.
+n Ask about jobs with the present simple.
+? fill | I ____ (think) of buying a bike. What's your opinion?
+= am thinking / 'm thinking
+e “Düşünüyorum, henüz karar vermedim” anlamında eylem: *am thinking of*.
+n The action of considering: *am thinking of*.
+? dizi | Şu an seni duyamıyorum, tren geçiyor.
+= I / can't / hear / you / now, / a / train / is / passing.
++ passes; am
+e Olay şu anda: *is passing*. Duymak için *can't hear* denir, *-ing* almaz.
+n The train is passing now. With *hear*, use *can't hear*.
+#3
+M Dr Inci studies birds. She normally works at a university in Istanbul, but this spring she is living in a tent beside a lake. Every morning she gets up at four and counts the birds on the water. This year fewer birds are coming to the lake. She thinks the summers are getting drier, and she wants to find out why the birds are choosing other places.
+? mcq | Which sentence about Dr Inci is true?
+* She is living by the lake only for a time.
+- She always lives in a tent. | *normally* ve *this spring* geçici olduğunu gösterir. | *normally* and *this spring* show it's temporary.
+- She has left her university job. | Metin ayrıldığını söylemiyor, normalde orada çalıştığını söylüyor. | The text doesn't say she left; she normally works there.
+- She counts the birds at night. | Sabah dörtte kalkıp sayıyor. | She does it every morning.
+k She normally works at a university in Istanbul, but this spring she is living in a tent beside a lake
+e *normally … but this spring …* kalıcı ile geçici durumu ayırıyor.
+n *normally … but this spring …* separates the permanent and the temporary.
+? tfng | More birds are coming to the lake this year.
+= F
+k This year fewer birds are coming to the lake
+e *fewer* “daha az” demektir.
+n *fewer* means a smaller number.
+? fill | She ____ (think) the summers are getting drier.
+= thinks
+k She thinks the summers are getting drier
+e “Kanısında” anlamında *think* durum fiilidir: *thinks*.
+n Here *think* is an opinion, a state: *thinks*.
+s Paragraf boşluklarında tek cümleye değil, *normally … but this year* gibi karşıtlıklara bak. | In gap-fill texts look for contrasts like *normally … but this year*, not only one sentence.
+
+@@ gr_x6_adverbs_frequency | A2 | Adverbs of frequency | Ne sıklıkta: always, often, never
+h Bir işi ne sıklıkta yaptığını doğru yerde duran kelimeyle anlatacaksın. | You'll say how often you do things, with the word in the right place.
+## Yeri: fiilden önce, be'den sonra | Position: before the verb, after be
+p Türkçede “genelde” kelimesi cümlenin başında da ortasında da durabilir. İngilizcede yeri bellidir. Asıl fiilden **önce**, *am / is / are* kelimesinden **sonra** gelir. Yardımcı varsa yardımcı ile fiilin arasına girer: *I can never remember names.*
+q Turkish lets “genelde” move around. English has a fixed place: **before** the main verb, **after** *am / is / are*, and between a helper and the verb: *I can never remember names.*
+T Sıklık // How often | Kelime // Word | Örnek // Example
+r %100 | *always* | *She always locks the door.*
+r %80 | *usually* | *We usually eat at home.*
+r %60 | *often* | *He is often late.*
+r %40 | *sometimes* | *I sometimes read at night.*
+r %10 | *rarely, hardly ever* | *They hardly ever go out.*
+r %0 | *never* | *I never drink coffee.*
++ The office *is usually* empty at six. = Ofis altıda genelde boş olur.
++ I *don't often* watch TV. = Sık televizyon izlemem.
++ *Sometimes* the lift stops. = Bazen asansör durur. (*sometimes* ve *usually* başta da olur)
+## Sayıyla söylemek | Saying it with a number
+p “Haftada iki kez” ifadesi cümlenin sonunda durur: *twice a week, once a month, every two days*. *Haftada* için *in a week* değil *a week* denir. Sormak için *How often…?* kullanılır.
+q Phrases such as *twice a week, once a month, every two days* go at the end. Say *a week*, not *in a week*. Ask with *How often…?*
++ I visit my grandmother *once a week*. = Büyükannemi haftada bir ziyaret ederim.
++ *How often* do you go to the dentist? = Dişçiye ne sıklıkta gidersin?
+## never zaten olumsuzdur | never is already negative
+p Türkçede “Asla kahve iç**me**m” derken iki olumsuz birlikte gelir. İngilizcede *never, rarely, hardly ever* zaten olumsuzdur, fiil olumlu kalır: *I never drink coffee.*
+q Turkish uses two negatives: “Asla kahve içmem”. In English *never, rarely, hardly ever* are already negative, so the verb stays positive: *I never drink coffee.*
++ He *hardly ever* cooks. = Neredeyse hiç yemek yapmaz.
+!! I don't never eat fish. => I never eat fish. | Olumsuzluk iki kez söylenmez. | Don't say the negative twice.
+!! Always she is late. => She is always late. | *always* cümle başına gelmez, *is* sonrasına gelir. | *always* doesn't start a sentence; it goes after *is*.
+!! I go to the gym two times in a week. => I go to the gym twice a week. | “Haftada” burada *a week* olur. | “Haftada” is *a week* here.
+== He (hardly ever) is wrong. Is the order right?
+1 Cümlenin fiili *is*. | The verb of the sentence is *is*.
+2 Sıklık kelimesi *is*'ten önce değil sonra gelir. | The adverb goes after *is*, not before it.
+3 Anlamı: neredeyse hiç yanılmaz. *hardly ever* olumsuz olduğu için *isn't* yazılmaz. | It means almost never. *hardly ever* is negative, so don't write *isn't*.
+c He is hardly ever wrong.
+#1
+? dizi | Akşamları genelde erken yatarım.
+= I / usually / go / to / bed / early / in / the / evening.
++ am; at
+i “Genelde” fiilin hangi yanında durur? | Which side of the verb does the adverb go?
+e *go* asıl fiil, *usually* önüne gelir.
+n *go* is the main verb, so *usually* goes before it.
+? mcq | The trains ____ on time in this city.
+* are always
+- always are | *are* varsa sıklık kelimesi ondan sonra gelir. | With *are*, the adverb comes after it.
+- always | Cümlenin fiili eksik kalır. | The sentence would have no verb.
+- are never always | İki sıklık kelimesi birbirini yalanlıyor. | The two adverbs contradict each other.
+i Cümlede *are* var. | There is *are* in the sentence.
+e *be* fiilinden sonra: *are always*.
+n After *be*: *are always*.
+#2
+? mcq | I ____ drink coffee at night because I can't sleep after it.
+* never
+- always | Uyuyamıyorsa her gece içmez. | If it stops the sleep, it isn't every night.
+- don't never | *never* zaten olumsuz, *don't* ile kullanılmaz. | *never* is already negative.
+- am never | *drink* fiili var, *am* gelmez. | *drink* is the verb, so no *am*.
+e *because I can't sleep after it* nedenini veriyor: hiç içmiyor.
+n The reason shows the speaker never does it.
+? fill | How ____ do you see your cousins? – Once a month.
+= often
+e Cevap sıklık veriyor: *How often*.
+n The answer gives a frequency: *How often*.
+? hata | [My uncle] [goes fishing] [three times] [in a month].
+= 4 | a month
+e “Ayda üç kez”: *three times a month*.
+n Say *three times a month*, without *in*.
+? dizi | Asla yalan söylemez.
+= She / never / tells / lies.
++ doesn't; tell
+e *never* olumsuzluğu taşır, fiil olumlu ve *-s*'lidir.
+n *never* carries the negative; the verb stays positive with *-s*.
+? mcq | “They hardly ever eat out.” What does it mean?
+* They almost always eat at home.
+- They eat out with difficulty. | *hardly* burada “zor” anlamında değil, “neredeyse hiç” demek. | *hardly* here means almost not, not “with difficulty”.
+- They often eat out. | Tam tersi: neredeyse hiç. | It's the opposite: almost never.
+- They work hard and eat out. | *hard* ile *hardly* farklı kelimelerdir. | *hard* and *hardly* are different words.
+e *hardly ever* “neredeyse hiç” demektir.
+n *hardly ever* means almost never.
+? fill | Take this medicine three times ____ day.
+= a / per / each / every
+e “Günde üç kez”: *three times a day*. *per day* ve *each day* de olur.
+n *three times a day*; *per day* and *each day* are also correct.
+#3
+M Our survey asked 200 students at one college how they travel. Most of them usually take the bus. About thirty students always walk, and they are hardly ever late. Only five students sometimes come by boat! Nobody in the survey cycles every day, but twenty students cycle once or twice a week, mainly in summer.
+? tfng | The students who always walk are often late.
+= F
+k About thirty students always walk, and they are hardly ever late
+e *hardly ever late* “neredeyse hiç geç kalmazlar” demektir, *often* ile çelişir.
+n *hardly ever late* means almost never late, the opposite of *often*.
+? mcq | What do we learn about cycling?
+* No student in the survey does it daily.
+- Nobody likes it. | Metin sevip sevmediklerini söylemiyor. | The text doesn't say whether they like it.
+- Twenty students do it every day. | *once or twice a week*, her gün değil. | It's *once or twice a week*, not every day.
+- It is more popular in winter. | *mainly in summer* yazıyor. | The text says *mainly in summer*.
+k Nobody in the survey cycles every day, but twenty students cycle once or twice a week
+e *Nobody … every day* “hiçbiri her gün değil” demektir.
+n *Nobody … every day* means no one does it daily.
+? fill | Most of the students ____ take the bus.
+= usually
+k Most of them usually take the bus
+e Metindeki sıklık kelimesi *usually*, fiilden önce durur.
+n The text uses *usually*, before the verb.
+s *hardly, rarely, seldom* olumsuzdur ama *not* içermez. T/F/NG ve YDS'de en çok gözden kaçan kelimelerdendir. | *hardly, rarely, seldom* are negative without *not*. They are easy to miss in T/F/NG and YDS.
+
+@@ gr_x6_countable_uncountable | A2 | Countable and uncountable nouns | Sayılan, sayılmayan: some, any, much, many | eski:g_some_any
+h Neyin sayıldığını bilecek, *some, any, much, many, a few, a little* arasında seçim yapacaksın. | You'll know what can be counted and choose between *some, any, much, many, a few, a little*.
+## İngilizce bazı şeyleri saymaz | English doesn't count some things
+p Türkçede “iki ekmek, bir bilgi, üç haber” diyebiliriz. İngilizcede *bread, information, news, advice, furniture, luggage, money, homework, research* sayılmaz: *-s* almaz, *a* almaz, fiili tekildir. Saymak istersen parça eklersin: *a piece of advice, two loaves of bread*.
+q Turkish can count these: “bir bilgi, üç haber”. In English *bread, information, news, advice, furniture, luggage, money, homework, research* are uncountable: no *-s*, no *a*, singular verb. To count them, add a unit: *a piece of advice, two loaves of bread*.
++ The news *is* good. = Haberler iyi.
++ Can I give you *a piece of advice*? = Sana bir tavsiye verebilir miyim?
+## Miktar kelimeleri | Words for amounts
+p *some* genelde olumlu cümlede, *any* olumsuz ve soruda gelir. Rica ve ikramda soruda da *some* denir: *Would you like some tea?*
+q *some* is usual in positive sentences, *any* in negatives and questions. In offers and requests use *some*: *Would you like some tea?*
+T Sayılan (çoğul) // Countable (plural) | Sayılmayan // Uncountable | Anlam // Meaning
+r *many eggs* | *much milk* | çok (olumsuz ve soruda) // a lot (negatives, questions)
+r *a lot of eggs* | *a lot of milk* | çok (her cümlede) // a lot (any sentence)
+r *a few eggs* | *a little milk* | birkaç, biraz (yeter) // some (enough)
+r *few eggs* | *little milk* | çok az (yetmez) // almost none (not enough)
++ There isn't *much* time. = Çok zaman yok.
++ I've got *a few* questions. = Birkaç sorum var.
+## a little ile little: tek harf, ters duygu | One small word changes the feeling
+p *a little* “biraz var, idare eder”, *little* ise “çok az, neredeyse yok” demektir. *a few / few* de aynıdır. Yazarın iyimser mi kötümser mi olduğunu bu küçük *a* gösterir.
+q *a little* means some, enough to manage. *little* means almost none. The same goes for *a few / few*. The small *a* shows whether the writer sees it positively.
++ I have *a little* money, so we can get a taxi. = Biraz param var, taksiye binebiliriz.
++ I have *little* money, so we have to walk. = Param çok az, yürümemiz gerek.
+!! I need an information. => I need some information. | *information* sayılmaz, *an* almaz. | *information* is uncountable and can't take *an*.
+!! She gave me good advices. => She gave me good advice. | *advice* çoğul olmaz. | *advice* has no plural.
+!! How much people came? => How many people came? | *people* çoğuldur ve sayılır. | *people* is plural and countable.
+!! The furnitures are old. => The furniture is old. | Türkçedeki “mobilyalar” seni yanıltmasın: *furniture* tekildir. | Turkish says “mobilyalar”, but *furniture* is singular.
+== We have ____ eggs, so we can make an omelette.
+1 *eggs* sayılır ve çoğul: *a few* ya da *few*. | *eggs* is a countable plural: *a few* or *few*.
+2 *so we can make* olumlu bir sonuç: yumurta yetiyor. | *so we can make* is a positive result: there are enough.
+3 Yeten miktar *a* ile söylenir: *a few*. | An amount that is enough takes *a*: *a few*.
+c We have a few eggs, so we can make an omelette.
+#1
+? mcq | How ____ sugar do you take in your tea?
+* much
+- many | Şeker sayılmaz (kaşığı sayarsın, şekeri değil). | You can count spoons, but not sugar.
+- few | *few* çoğul isim ister ve soru kurmaz. | *few* needs a plural noun and doesn't make a question.
+- a lot | *How* ile *a lot* gelmez. | *How* doesn't go with *a lot*.
+i Şekerin çoğulunu yapabilir misin? | Can you make *sugar* plural here?
+e *sugar* sayılmaz: *How much*.
+n *sugar* is uncountable: *How much*.
+? fill | Could you give me some ____ (advice / advices)?
+= advice
+i Bu isim çoğul olur mu? | Can this noun be plural?
+e *advice* sayılmaz ve *-s* almaz.
+n *advice* is uncountable and takes no *-s*.
+#2
+? mcq | There are only ____ seats left. Hurry up!
+* a few
+- a little | *seats* sayılır, *a little* sayılmayanla gelir. | *seats* are countable; *a little* is for uncountable nouns.
+- much | *much* sayılmayan isim ister. | *much* needs an uncountable noun.
+- any | *only* ile olumlu cümlede *any* gelmez. | *any* doesn't fit a positive sentence with *only*.
+e Sayılan çoğul isim: *a few seats*.
+n A countable plural: *a few seats*.
+? hata | [The luggages] [are] [already] [on the plane].
+= 1 | The luggage
+e *luggage* sayılmaz: *The luggage is already on the plane.* Fiil de *is* olur.
+n *luggage* is uncountable, so *The luggage*, and the verb becomes *is*.
+? fill | We don't have ____ milk. Can you buy some?
+= any / much
+e Olumsuz cümlede *any* gelir. *much* da olur: “çok süt yok”.
+n In a negative use *any*. *much* is also possible.
+? mcq | “Few people understood the lecture.” What does it mean?
+* Almost nobody understood it.
+- Some people understood it. | Bu *a few people* olurdu. | That would be *a few people*.
+- Many people understood it. | *few* azlık bildirir. | *few* shows a small number.
+- Nobody was at the lecture. | Dinleyici vardı ama anlayan azdı. | There were listeners, but few understood.
+e *a* olmadan *few* “çok az, neredeyse hiç” demektir.
+n Without *a*, *few* means almost none.
+? dizi | Bu haberler çok iyi.
+= This / news / is / very / good.
++ These; are; newses
+e *news* *-s* ile bitse de tekildir: *This news is*.
+n *news* ends in *-s* but is singular: *This news is*.
+? fill | Would you like ____ soup?
+= some
+e İkramda soruda da *some* kullanılır.
+n In offers use *some*, even in a question.
+#3
+M How to help a dry plant. Take the plant out of the sun. Put the pot in a bowl with a little water for twenty minutes. Don't give it much water at once: the roots need some air too. Cut off a few brown leaves. After a day, move the plant to a place with a lot of light. Few plants die if you do this in time.
+? mcq | Why shouldn't you give the plant much water at once?
+* The roots also need air.
+- Water is expensive. | Metin paradan söz etmiyor. | The text says nothing about cost.
+- The leaves are brown. | Kahverengi yapraklar kesilir, su nedeni değildir. | Brown leaves are cut off; they aren't the reason.
+- The pot is too small. | Saksının boyu söylenmiyor. | The size of the pot isn't given.
+k Don't give it much water at once: the roots need some air too
+e İki nokta üst üste nedeni bağlar: köklerin havaya ihtiyacı var.
+n The colon introduces the reason: roots need air.
+? tfng | Most plants survive if you act quickly.
+= T
+k Few plants die if you do this in time
+x F | *Few plants die* “çok azı ölür” demek. Buradaki *few* olumsuz bir haber değil, ölenlerin az olduğunu söylüyor. | *Few plants die* means very few die, so most live.
+e Çok azı ölüyorsa çoğu yaşıyor demektir.
+n If few die, most survive.
+? fill | Put the pot in a bowl with ____ little water.
+= a
+k Put the pot in a bowl with a little water for twenty minutes
+e *a little water* “biraz su” demektir. *a* olmasaydı “neredeyse hiç su” anlamı çıkardı.
+n *a little water* means some water; without *a* it would mean almost none.
+s *few / little* (olumsuz) ile *a few / a little* (olumlu) farkı YDS kelime ve anlamca en yakın cümle sorularında sık sorulur. | The difference between *few / little* and *a few / a little* is common in YDS vocabulary and restatement items.
+
+@@ gr_x6_prepositions_time | A2 | Prepositions of time | Zaman: in, on, at, for, since, ago
+h Bir olayın saatini, gününü, yılını ve ne kadar sürdüğünü doğru kelimeyle söyleyeceksin. | You'll give times, dates and lengths of time with the right word.
+## Büyükten küçüğe: in, on, at | From big to small: in, on, at
+p Uzun zaman *in*: *in 2024, in May, in winter, in the morning*. Gün *on*: *on Monday, on 5 June, on my birthday*. Nokta *at*: *at 7.30, at noon, at night*. Zaman küçüldükçe *in* → *on* → *at* diye daralır.
+q A long period takes *in*: *in 2024, in May, in winter, in the morning*. A day takes *on*: *on Monday, on 5 June*. A point takes *at*: *at 7.30, at noon, at night*. As time gets smaller: *in* → *on* → *at*.
+T in | on | at
+r *in 1998, in the 1990s* | *on Friday* | *at six o'clock*
+r *in August, in spring* | *on 14 March* | *at midnight*
+r *in the afternoon* | *on Friday afternoon* | *at the weekend*
+r *in ten minutes* (10 dakika sonra) // *in ten minutes* (from now) | *on New Year's Day* | *at the moment*
++ I was born *in* 2004, *on* 12 May. = 2004'te, 12 Mayıs'ta doğdum.
++ The exam starts *at* 10.15. = Sınav 10.15'te başlıyor.
+## Edat almayanlar | No preposition
+p *last, next, this, every* ile başlayan zamanlar edat almaz: *next week, last summer, every day*. Türkçede de “gelecek hafta” deriz, “gelecek haftada” demeyiz.
+q Phrases with *last, next, this, every* take no preposition: *next week, last summer, every day*.
++ We're getting a new car *next month*. = Gelecek ay yeni araba alıyoruz.
+## Ne kadar süre: for, since, ago | How long: for, since, ago
+p *for* sürenin uzunluğunu verir: *for two hours*. *since* başlangıç noktasını verir: *since Monday*. *ago* şu andan geriye sayar ve geçmiş zamanla gelir: *two years ago*.
+q *for* gives the length: *for two hours*. *since* gives the starting point: *since Monday*. *ago* counts back from now and goes with the past simple: *two years ago*.
++ I waited *for* an hour. = Bir saat bekledim.
++ She's been here *since* March. = Mart'tan beri burada.
++ They got married *ten years ago*. = On yıl önce evlendiler.
+!! I'll see you in Monday. => I'll see you on Monday. | Günler *on* alır. | Days take *on*.
+!! I go there in every summer. => I go there every summer. | *every* varsa edat yok. | No preposition with *every*.
+!! I live here since five years. => I've lived here for five years. | *five years* sürenin uzunluğudur, *for* gerekir. | *five years* is a length, so use *for*.
+!! before two years => two years ago | “İki yıl önce” *before* ile değil *ago* ile söylenir ve sona gelir. | “İki yıl önce” is *two years ago*, with *ago* at the end.
+== The museum opened ____ 3 May 1998, ____ nine o'clock.
+1 İlk boşluktan sonra gün var: *3 May 1998*. Yıl da olsa gün varsa *on*. | The first gap comes before a day. Even with a year, a day takes *on*.
+2 İkincisinden sonra saat var: *at*. | The second comes before a clock time: *at*.
+3 *in 1998* yalnız yılı söyleseydik olurdu. | *in 1998* would work only for the year alone.
+c The museum opened on 3 May 1998, at nine o'clock.
+#1
+? mcq | My sister's wedding is ____ September.
+* in
+- on | *on* gün için kullanılır, burada yalnız ay var. | *on* is for days; here we only have a month.
+- at | *at* saat gibi noktalar içindir. | *at* is for points such as clock times.
+- since | *since* geçmişte başlayan bir şey ister. | *since* needs something that began in the past.
+i Ay uzun mu, kısa mı bir süre? | Is a month a long period or a day?
+e Aylar *in* alır.
+n Months take *in*.
+? fill | We lived in that flat ____ three years.
+= for
+i *three years* başlangıç noktası mı, uzunluk mu? | Is *three years* a starting point or a length?
+e Sürenin uzunluğu: *for three years*.
+n The length of time: *for three years*.
+#2
+? mcq | I finished school ____.
+* four years ago
+- before four years | “Dört yıl önce” için *ago* kullanılır ve sona gelir. | For “dört yıl önce” we use *ago*, at the end.
+- since four years | *since* başlangıç noktası ister ve bitmiş olayla gelmez. | *since* needs a starting point and doesn't go with a finished event.
+- for four years ago | *for* ile *ago* birlikte kullanılmaz. | *for* and *ago* don't go together.
+e Şu andan geriye sayma: *four years ago*.
+n Counting back from now: *four years ago*.
+? fill | The shop is closed ____ Sundays.
+= on
+e Günler çoğul olsa da *on* alır.
+n Days take *on*, even in the plural.
+? hata | [She started work here] [in last month], [on a Tuesday], [at nine].
+= 2 | last month
+e *last* ile başlayan zamanda edat olmaz.
+n There's no preposition with *last*.
+? mcq | It's 2.00 now. The bus leaves in ten minutes. What time does it leave?
+* 2.10
+- 1.50 | *in ten minutes* geriye değil ileriye sayar. | *in ten minutes* counts forward.
+- 10.00 | *ten* burada saat değil, dakika. | *ten* is minutes, not the hour.
+- 2.00 | On dakika daha var. | There are ten more minutes.
+e *in ten minutes* “on dakika sonra” demektir.
+n *in ten minutes* means ten minutes from now.
+? fill | He's had the same car ____ 2015.
+= since
+e 2015 başlangıç noktası: *since 2015*.
+n 2015 is the starting point: *since 2015*.
+? dizi | Cuma akşamı saat sekizde buluşalım.
+= Let's / meet / at / eight / on / Friday / evening. // Let's / meet / on / Friday / evening / at / eight.
++ in; the
+e *evening* tek başına *in the evening* olurdu ama başında gün var: *on Friday evening*.
+n *evening* alone takes *in the*, but with a day it's *on Friday evening*.
+#3
+M The old theatre was built in 1889 and stood empty for thirty years. It opened again on 2 October 2019. There are concerts every Thursday at eight, and free tours at the weekend. The café closes for two weeks in August. To get cheap tickets, come in the morning: they usually sell out by noon.
+? tfng | The theatre was in use without a break after 1889.
+= F
+k stood empty for thirty years
+e *stood empty for thirty years*: otuz yıl boş durdu.
+n It *stood empty for thirty years*, so it wasn't always in use.
+? mcq | When is the best time to buy cheap tickets?
+* before midday
+- on Thursday evening | Konserler perşembe akşamı, ucuz bilet sabah. | Concerts are on Thursday evening; cheap tickets are in the morning.
+- in August | Ağustosta kafe iki hafta kapalı. | In August the café closes for two weeks.
+- at the weekend | Hafta sonu ücretsiz turlar var. | At the weekend there are free tours.
+k come in the morning: they usually sell out by noon
+e *by noon* “öğleye kadar”: biletler o saate kadar bitiyor, demek ki öğleden önce gel.
+n *by noon* means not later than midday, so come before then.
+? fill | The theatre opened again ____ 2 October 2019.
+= on
+k It opened again on 2 October 2019
+e Gün belli: *on*.
+n A specific day takes *on*.
+s *by noon* (en geç öğlen) ile *until noon* (öğlene kadar sürer) farkı YDS'de ayrı bir sorudur. | YDS also tests *by noon* (not later than) against *until noon* (up to that time).
+
+@@ gr_x6_possessives | A2 | Possessive 's and of | Kimin: 's ve of
+h Bir şeyin kime ya da neye ait olduğunu anlatacaksın. | You'll say who or what something belongs to.
+## Kişide 's | 's for people
+p “Ali'**nin** araba**sı**” derken Türkçe iki ek kullanır. İngilizcede tek ek yeter, sahibe gelir: *Ali's car*. Sıra Türkçedeki gibidir: önce sahip, sonra eşya. Eşyaya bir şey eklenmez.
+q Turkish uses two endings: “Ali'nin arabası”. English needs one, on the owner: *Ali's car*. The order is the same: owner first, then the thing.
+T Sahip // Owner | Kural // Rule | Örnek // Example
+r tekil // singular | 's | *my friend's house*
+r *-s* ile biten çoğul // plural ending in *-s* | ' | *my friends' house*
+r düzensiz çoğul // irregular plural | 's | *the children's room*
+r iki sahip, tek eşya // two owners, one thing | son isme // on the last name | *Ece and Can's flat*
++ This is my *sister's* bike. = Bu, kız kardeşimin bisikleti.
++ The *students'* bags are on the floor. = Öğrencilerin çantaları yerde.
+## Nesnede of | of for things
+p Nesne ve soyut şeylerde *of* kullanılır ve sıra **tersine** döner: “evin kapısı” → *the door of the house*. Kısa ve yaygın olanlar yan yana iki isimle söylenir: *the kitchen door, a coffee cup*.
+q For things and ideas use *of*, and the order **reverses**: “evin kapısı” → *the door of the house*. Common short ones use two nouns side by side: *the kitchen door, a coffee cup*.
++ What's *the name of this street*? = Bu sokağın adı ne?
++ *The end of the film* was sad. = Filmin sonu üzücüydü.
+## Zaman ifadelerinde 's | 's with time
+p Zamanla da *'s* gelir: *today's paper, last year's prices, two weeks' holiday*.
+q Time expressions also take *'s*: *today's paper, last year's prices, two weeks' holiday*.
++ Have you seen *yesterday's* news? = Dünkü haberleri gördün mü?
+!! the car of Ali => Ali's car | Kişide *of* yerine *'s* daha doğaldır. | With people, *'s* is more natural.
+!! my parents's house => my parents' house | Çoğul *-s* varsa yalnız kesme işareti gelir. | After a plural *-s* add only the apostrophe.
+!! Who's bag is this? => Whose bag is this? | *Who's* “kim o” demektir (*Who is*). “Kimin” için *Whose*. | *Who's* means *who is*. For “kimin” use *Whose*.
+!! the sister's my husband => my husband's sister | Önce sahip gelir: kocamın kız kardeşi. | The owner comes first.
+== “Çocukların odası”
+1 Sahip *children*, düzensiz çoğul. | The owner is *children*, an irregular plural.
+2 *-s* ile bitmiyor, bu yüzden *'s* eklenir: *children's*. | It doesn't end in *-s*, so add *'s*: *children's*.
+3 Sonra eşya: *room*. | Then the thing: *room*.
+c the children's room
+#1
+? mcq | That's ____ office. (müdürün)
+* the manager's
+- the managers | Bu yalnız çoğul: “müdürler”. | This is only a plural.
+- of the manager | *of* eşyadan sonra gelir: *the office of the manager*. | *of* comes after the thing.
+- the manager | Sahiplik ekini kaybettin. | The possessive ending is missing.
+i Tek bir müdür var. Kesme işareti nereye gelir? | There's one manager. Where does the apostrophe go?
+e Tekil sahip + *'s*.
+n Singular owner + *'s*.
+? dizi | Bu kitabın yazarı kim?
+= Who / is / the / author / of / this / book?
++ book's; whose
+i Kitap bir nesne: hangi yapı? | A book is a thing. Which pattern?
+e Nesnede sıra ters döner: *the author of this book*.
+n With things, the order reverses: *the author of this book*.
+#2
+? fill | (kimin) ____ glasses are these?
+= Whose
+e “Kimin” *Whose*, *Who's* ise “kim …dır”.
+n *Whose* asks about the owner; *Who's* means *who is*.
+? mcq | My two ____ names are Ece and Defne.
+* sisters'
+- sister's | Bu tek kız kardeşin adı demek, oysa iki kişi var. | This means one sister, but there are two.
+- sisters | Sahiplik işareti eksik. | The possessive mark is missing.
+- sisters's | Çoğul *-s* sonrası ikinci *s* yazılmaz. | Don't add a second *s* after a plural *-s*.
+e Çoğul *-s* + kesme işareti: *sisters'*.
+n Plural *-s* + apostrophe: *sisters'*.
+? hata | [The capital] [of] [Portugal's] [is Lisbon].
+= 3 | Portugal
+e Ya *of* ya *'s*, ikisi birden olmaz: *the capital of Portugal*.
+n Use *of* or *'s*, not both: *the capital of Portugal*.
+? fill | We sat in the ____ (women) waiting room.
+= women's
+e *women* *-s* ile bitmez, *'s* alır.
+n *women* doesn't end in *-s*, so add *'s*.
+? mcq | “Emre and Selin's car is outside.” How many cars are there?
+* one
+- two | İki araba için *Emre's and Selin's cars* denir. | For two cars you'd say *Emre's and Selin's cars*.
+- We can't know. | Ek yalnız son isimde ve *car* tekil. | The ending is only on the last name and *car* is singular.
+e *'s* yalnız son isimde ise eşya ortaktır.
+n *'s* only on the last name means they share it.
+? dizi | Bugünün gazetesi nerede?
+= Where / is / today's / newspaper?
++ of; today
+e Zaman ifadesi *'s* alır: *today's newspaper*.
+n Time words take *'s*: *today's newspaper*.
+#3
+M Lost property. We found a child's red coat at the end of the corridor and two students' notebooks in the library. The name on the first notebook is Mina's; the second has no name. A teacher's keys are at the front desk too. If something is yours, tell us the colour of it before you take it. We keep things until the end of the month.
+? mcq | How many notebooks did they find?
+* two, from two students
+- two, from one student | *two students'* iki öğrenciyi gösterir. | *two students'* shows two students.
+- one, from two students | Metin *the first … the second* diye iki defter sayıyor. | The text counts a first and a second.
+- We don't know. | Metinde sayı açıkça veriliyor. | The number is given.
+k two students' notebooks in the library. The name on the first notebook is Mina's; the second has no name
+e *students'* çoğul sahiptir, defterler de *first* ve *second* diye sayılıyor.
+n *students'* is a plural owner, and the text mentions a first and a second notebook.
+? tfng | The coat belongs to an adult.
+= F
+k We found a child's red coat
+e *a child's red coat*: mont bir çocuğun.
+n It's *a child's* coat.
+? fill | You must say the colour ____ the thing before you take it.
+= of
+k tell us the colour of it before you take it
+e Nesnenin rengi: *the colour of it*.
+n The colour belongs to a thing: *the colour of it*.
+s Kesme işaretinin yeri sayıyı değiştirir: *the student's* bir öğrenci, *the students'* birden çok. Okuma sorularında ayrıntı buradan gelir. | The place of the apostrophe changes the number: *the student's* is one, *the students'* is more than one.
+
+@@ gr_x6_should_advice | A2 | should, must, have to | Tavsiye, zorunluluk, yasak
+h Tavsiye ile zorunluluğu, yasak ile “gerek yok”u birbirinden ayıracaksın. | You'll tell advice from obligation, and “not allowed” from “not necessary”.
+## “-meli” iki derecedir | Two degrees of “-meli”
+p “Doktora gitmelisin” bazen dostça bir öneri, bazen kesin bir zorunluluktur. İngilizcede kelime değişir: *should* tavsiye (karar senin), *must* ve *have to* zorunluluk (seçenek yok).
+q “Doktora gitmelisin” can be friendly advice or a strong order. English changes the word: *should* for advice (your choice), *must* and *have to* for obligation (no choice).
+T Anlam // Meaning | Kelime // Word | Örnek // Example
+r tavsiye // advice | *should* | *You should drink more water.*
+r olmaması iyi // not a good idea | *shouldn't* | *You shouldn't skip breakfast.*
+r kural, zorunluluk // rule, obligation | *must, have to* | *You have to wear a helmet.*
+r **yasak** // **not allowed** | *mustn't* | *You mustn't touch this.*
+r **gerek yok** // **not necessary** | *don't have to* | *You don't have to pay. It's free.*
++ You *should see* that film. = O filmi izlemelisin. (öneri)
++ Nurses *have to* work at night. = Hemşireler gece çalışmak zorundadır.
+## mustn't ile don't have to: tam ters | mustn't and don't have to are opposites
+p *You mustn't come* “gelmen yasak” demektir. *You don't have to come* “gelmesen de olur” demektir. Türkçede “gelmek zorunda değilsin” ile “gelmemelisin” arasındaki farktır.
+q *You mustn't come* means you're not allowed to. *You don't have to come* means you can stay at home if you like.
++ You *mustn't* feed the bears. = Ayıları beslemek yasak.
++ You *don't have to* bring anything. = Bir şey getirmene gerek yok.
+## Biçim | The form
+p *should* ve *must* hiç değişmez, sonrasında yalın fiil gelir. *have to* ise normal fiil gibi çekilir: *she has to, do you have to, didn't have to*. Geçmişte *must* yerine *had to* kullanılır.
+q *should* and *must* never change and are followed by the plain verb. *have to* works like a normal verb: *she has to, do you have to, didn't have to*. For the past, use *had to*, not *must*.
++ We *had to* wait for two hours. = İki saat beklemek zorunda kaldık.
++ *Does* he *have to* work on Saturday? = Cumartesi çalışmak zorunda mı?
+!! You should to rest. => You should rest. | *should*'dan sonra *to* gelmez. | No *to* after *should*.
+!! Yesterday I must go to the bank. => Yesterday I had to go to the bank. | *must* geçmişte kullanılmaz. | *must* has no past form.
+!! You mustn't pay, it's free. => You don't have to pay, it's free. | Ücretsizse ödemek yasak değildir, yalnız gerekmez. | If it's free, paying isn't forbidden; it's just not necessary.
+== The exam starts at 9.00, but the doors open at 8.00. You ____ come at 8.00, but you can.
+1 Son kısma bak: *but you can*, yani gelmek serbest. | Look at the end: *but you can*, so it's allowed.
+2 Yasak değilse *mustn't* olmaz. | If it isn't forbidden, *mustn't* is wrong.
+3 Gerekli değil ama mümkün: *don't have to*. | Not necessary but possible: *don't have to*.
+c You don't have to come at 8.00, but you can.
+#1
+? mcq | You look tired. You ____ go to bed early tonight.
+* should
+- mustn't | Yorgun birine erken yatmayı yasaklamazsın. | You wouldn't forbid a tired person to sleep.
+- don't have to | “Gerek yok” anlamı yorgun olmasıyla çelişir. | “Not necessary” doesn't fit someone who is tired.
+- shouldn't | Bu “yatmasan iyi olur” demektir. | This would be the opposite advice.
+i Bir arkadaşa öneri veriyorsun. | You're giving a friend advice.
+e Dostça tavsiye: *should*.
+n Friendly advice: *should*.
+? fill | In the museum: “You ____ touch the paintings.” (yasak)
+= mustn't / must not / can't / cannot
+i Bu bir yasak. | It's not allowed.
+e Yasak *mustn't* ile söylenir. *can't* de olur.
+n Something forbidden: *mustn't*, or *can't*.
+#2
+? mcq | Tomorrow is a holiday, so I ____ get up early.
+* don't have to
+- mustn't | Erken kalkmak yasak değil, yalnız gerekmiyor. | It isn't forbidden to get up early.
+- have to | Tatilde zorunluluk kalkar. | A holiday removes the obligation.
+- shouldn't to | *should*'dan sonra *to* gelmez. | No *to* after *should*.
+e Tatil olduğu için gerek yok: *don't have to*.
+n It isn't necessary on a holiday: *don't have to*.
+? fill | Last night the car broke down and we ____ (must) walk home.
+= had to
+e *must* geçmişte *had to* olur.
+n The past of *must* is *had to*.
+? hata | [My brother] [have to wear] [a suit] [at work].
+= 2 | has to wear
+e *My brother* yani *he*: *has to*.
+n *My brother* is *he*: *has to*.
+? mcq | Which sentence is advice, not a rule?
+* You should take a photo of your passport.
+- You must show your passport at the border. | Sınırda pasaport göstermek zorunludur. | Showing it at the border is a rule.
+- You have to be eighteen to vote. | Yaş sınırı bir kuraldır. | An age limit is a rule.
+- You mustn't park in front of the hospital. | Bu bir yasak. | This is forbidden.
+e *should* öneridir, uyup uymamak sana kalmış.
+n *should* gives advice; the choice is yours.
+? dizi | Yarın çalışmak zorunda mısın?
+= Do / you / have / to / work / tomorrow?
++ must; are
+e *have to* normal fiil gibi soru kurar: *Do you have to…?*
+n *have to* makes questions like a normal verb.
+? fill | You ____ eat so much sugar. It's bad for your teeth. (tavsiye)
+= shouldn't / should not
+e Yapılmaması iyi olan şey: *shouldn't*.
+n Something that isn't a good idea: *shouldn't*.
+#3
+M Night walk in the National Park. You must stay on the path because some plants are very rare. You mustn't use a flash: the light hurts the animals' eyes. You don't have to bring a map, as every group has a guide, but you should wear warm shoes. Children under ten have to walk with an adult.
+? tfng | Visitors are not allowed to bring a map.
+= F
+k You don't have to bring a map, as every group has a guide
+e *don't have to* “gerek yok” demektir. Yasak olsaydı *mustn't* yazardı.
+n *don't have to* means it isn't necessary. If it were forbidden, it would say *mustn't*.
+? mcq | Which of these is only advice?
+* wearing warm shoes
+- staying on the path | *must* ile verilen kural. | A rule with *must*.
+- not using a flash | *mustn't* ile verilen yasak. | Forbidden with *mustn't*.
+- walking with an adult if you are nine | *have to* ile verilen kural. | A rule with *have to*.
+k but you should wear warm shoes
+e *should* yalnız ayakkabı cümlesinde var.
+n Only the sentence about shoes uses *should*.
+? mcq | Why is flash photography forbidden?
+* It harms the animals' eyes.
+- It breaks the path. | Yolda kalmanın nedeni nadir bitkiler. | The reason for the path is the rare plants.
+- The guide doesn't like photos. | Rehberin düşüncesi yazmıyor. | The guide's opinion isn't given.
+- The plants are rare. | Bu, yolda kalma kuralının nedeni. | That is the reason for staying on the path.
+k You mustn't use a flash: the light hurts the animals' eyes
+e İki nokta üst üste nedeni veriyor.
+n The colon gives the reason.
+s “Zorunda değil” ile “yasak” karışması YDS çevirilerinde en sık çeldiricidir. *don't have to* ≠ *mustn't*. | In YDS translations the classic trap is confusing *don't have to* with *mustn't*.
+
+@@ gr_x2_comparatives | A2 | Comparatives and superlatives | Karşılaştırma: daha, en, kadar
+h İki şeyi karşılaştıracak, grubun en iyisini ve en kötüsünü söyleyeceksin. | You'll compare two things and name the best and worst of a group.
+## Kısa kelimeye ek, uzun kelimeye more | Short words take an ending, long words take more
+p Türkçede hep “daha” ve “en” deriz. İngilizcede kelimenin boyuna bakılır. Tek hecelilere *-er / -est*, uzunlara *more / the most* gelir. “-den” yerine *than* kullanılır.
+q Turkish always uses “daha” and “en”. English looks at the length of the word. One-syllable words take *-er / -est*; long ones take *more / the most*. Use *than* for “-den”.
+T Sıfat // Adjective | daha // comparative | en // superlative
+r *cheap* | *cheaper* | *the cheapest*
+r *big, hot* | *bigger, hotter* | *the biggest, the hottest*
+r *easy, happy* | *easier, happier* | *the easiest, the happiest*
+r *useful, expensive* | *more useful* | *the most expensive*
+r *good* | *better* | *the best*
+r *bad* | *worse* | *the worst*
+r *far* | *further* | *the furthest*
++ This room is *bigger than* mine. = Bu oda benimkinden büyük.
++ It was *the worst* day of the week. = Haftanın en kötü günüydü.
+## Kadar: as … as | Equal: as … as
+p “Onun kadar uzun” demek için *as tall as* kullanılır, kelime ek almaz. *not as … as* ise “o kadar değil” demektir ve “daha az” yerine sıkça kullanılır.
+q For “as tall as”, the adjective takes no ending. *not as … as* means less, and it's more natural than *less* with short words.
++ My coffee isn't *as hot as* yours. = Benim kahvem seninki kadar sıcak değil.
++ She works *as hard as* her sister. = Kardeşi kadar çok çalışır.
+## Farkın büyüklüğü | How big the difference is
+p “Çok daha” için *very* değil *much* ya da *a lot*, “biraz daha” için *a bit* kullanılır: *much cheaper, a bit older*. “Giderek daha” için kelime iki kez söylenir: *colder and colder*.
+q For a big difference use *much* or *a lot*, not *very*: *much cheaper*. For a small one use *a bit*. For a change over time repeat the word: *colder and colder*.
++ Trains are *much faster* now. = Trenler artık çok daha hızlı.
++ It's getting *more and more* expensive. = Giderek daha pahalı oluyor.
+!! more cheaper => cheaper | “Daha” zaten *-er* ekinde, ikinci kez *more* gelmez. | *-er* already means “more”.
+!! She is taller from me. => She is taller than me. | Türkçedeki “-den” *from* değil *than* olur. | Turkish “-den” is *than* here, not *from*.
+!! the most big city in Turkey => the biggest city in Turkey | Kısa kelime *-est* alır. | Short words take *-est*.
+!! very better => much better | Karşılaştırmada *very* kullanılmaz. | Don't use *very* with comparatives.
+== Of the three lakes, this one is ____ (deep).
+1 Üç göl var, ikiden fazla: “en” gerekiyor. | There are three lakes, more than two: use the superlative.
+2 *deep* kısa: *-est*. | *deep* is short: *-est*.
+3 “En”den önce *the*: *the deepest*. | Superlatives take *the*.
+c Of the three lakes, this one is the deepest.
+#1
+? fill | Today is ____ (hot) than yesterday.
+= hotter
+i Kısa kelime, kısa ünlü ve tek ünsüz. | A short word with a short vowel and one consonant.
+e *hot* kısa, *t* ikilenir: *hotter*.
+n *hot* is short, so double the *t*: *hotter*.
+? mcq | This exercise is ____ the last one.
+* easier than
+- more easy than | *easy* iki heceli ve *y* ile biter: *easier*. | *easy* ends in *y*: *easier*.
+- easier from | “-den” için *than* gerekir. | Use *than*, not *from*.
+- the easiest than | *the easiest* “en kolay” demek, *than* ile gelmez. | *the easiest* doesn't go with *than*.
+i *y* ile biten sıfat ne olur? | What happens to an adjective ending in *y*?
+e *easy* → *easier*, karşılaştırılan şeyden önce *than*.
+n *easy* → *easier* + *than*.
+#2
+? mcq | Istanbul is ____ city in Turkey.
+* the biggest
+- bigger | Bütün şehirlerle karşılaştırılıyor, “en” gerekir. | It's compared with all cities, so use the superlative.
+- the most big | Kısa kelime *-est* alır. | Short words take *-est*.
+- biggest | “En” anlamında *the* unutulmaz. | The superlative needs *the*.
+e Bir grubun birincisi: *the biggest*.
+n Number one in a group: *the biggest*.
+? fill | My brother is not as ____ (patient) as my father.
+= patient
+e *as … as* içinde sıfat ek almaz.
+n In *as … as* the adjective has no ending.
+? hata | [This phone] [is] [very cheaper] [than the old one].
+= 3 | much cheaper
+e Karşılaştırmada “çok” *much* olur.
+n With comparatives use *much*, not *very*.
+? mcq | “The blue coat isn't as expensive as the red one.” Which is true?
+* The red coat costs more.
+- The blue coat costs more. | *isn't as expensive* mavi montun daha ucuz olduğunu söyler. | *isn't as expensive* says the blue one is cheaper.
+- They cost the same. | Aynı olsa *as expensive as* denirdi, *not* olmazdı. | For the same price there would be no *not*.
+- Both coats are cheap. | Cümle fiyatların düşük olduğunu değil, farkını söylüyor. | The sentence gives the difference, not that they're cheap.
+e *not as … as* birincinin ikinciden az olduğunu söyler.
+n *not as … as* means the first is less than the second.
+? fill | Her English is getting ____ and better.
+= better
+e “Giderek daha iyi”: *better and better*.
+n A change over time: *better and better*.
+? dizi | Bu, şehrin en eski binası.
+= This / is / the / oldest / building / in / the / city.
++ most; old
+e *old* kısa: *the oldest*. “Şehrin” burada *in the city*.
+n *old* is short: *the oldest*. Use *in* with places.
+#3
+M Three friends compared their trips to work. Pelin's bus takes 40 minutes, Onur's train takes 25, and Jale's bike ride takes 15. The bus is the cheapest, but it is also the slowest. The train is much more comfortable than the bus. Jale says her ride isn't as easy as it was in summer, because the mornings are getting darker and darker.
+? mcq | Who has the longest trip?
+* Pelin
+- Onur | 25 dakika, otobüsten kısa. | 25 minutes is shorter than the bus.
+- Jale | 15 dakika ile en kısa yol onun. | At 15 minutes hers is the shortest.
+- They are the same. | Üç farklı süre verilmiş. | Three different times are given.
+k Pelin's bus takes 40 minutes, Onur's train takes 25, and Jale's bike ride takes 15 // it is also the slowest
+e 40 dakika en uzunu. Metin ayrıca otobüse *the slowest* diyor.
+n 40 minutes is the longest, and the text calls the bus *the slowest*.
+? tfng | The train is more expensive than cycling.
+= NG
+x T | Mantıklı görünebilir ama metin yalnız otobüsün en ucuz olduğunu söylüyor, bisikletin maliyetini vermiyor. | It may sound logical, but the text doesn't give the cost of cycling.
+x F | Bunu çürüten bir cümle de yok. | Nothing in the text contradicts it either.
+k The bus is the cheapest, but it is also the slowest
+e Tren ile bisikletin fiyatı karşılaştırılmıyor.
+n The text doesn't compare the cost of the train and the bike.
+? fill | Jale's ride was ____ (easy) in summer than it is now.
+= easier
+k her ride isn't as easy as it was in summer
+e “Yazın olduğu kadar kolay değil” demek, yazın daha kolaydı demektir: *easier*.
+n Not as easy as in summer means it was *easier* in summer.
+s IELTS Task 1'de *much higher than, slightly lower than, the highest* kalıpları veriyi anlatmanın temelidir. | In IELTS Task 1, *much higher than, slightly lower than, the highest* are the basic tools for describing data.
+
+@@ ds_a2_adverbs_adjectives | A2 | Adjectives and adverbs | Sıfat mı, zarf mı: slow, slowly
+h Bir şeyin nasıl olduğunu ve bir işin nasıl yapıldığını doğru kelimeyle anlatacaksın. | You'll describe how something is and how it is done with the right form.
+## Türkçede aynı, İngilizcede farklı | Same in Turkish, different in English
+p “Yavaş araba” ve “yavaş sürüyor” derken Türkçede kelime değişmez. İngilizcede ismi anlatan **sıfat** (*a slow car*), fiili anlatan **zarf** (*She drives slowly*) farklıdır. Zarfların çoğu sıfata *-ly* ekleyerek yapılır.
+q Turkish uses “yavaş” for both “a slow car” and “drives slowly”. English has an **adjective** for nouns (*a slow car*) and an **adverb** for verbs (*She drives slowly*). Most adverbs are adjective + *-ly*.
+T Sıfat // Adjective | Zarf // Adverb | Kural // Rule
+r *quiet* | *quietly* | -ly
+r *easy* | *easily* | y → -ily
+r *good* | *well* | düzensiz // irregular
+r *fast, hard, late, early* | *fast, hard, late, early* | aynı kalır // no change
++ He's a *careful* driver. He drives *carefully*. = Dikkatli bir sürücüdür. Dikkatli sürer.
++ She speaks English *well*. = İngilizceyi iyi konuşur.
+## be, look, feel sonrasında sıfat | Adjectives after be, look, feel
+p *be, look, feel, sound, smell, taste, seem* bir işi değil, durumu anlatır. Bunlardan sonra zarf değil sıfat gelir: *It smells good*, *You look happy*.
+q *be, look, feel, sound, smell, taste, seem* describe a state, not an action, so an adjective follows: *It smells good*, *You look happy*.
++ This soup *tastes strange*. = Bu çorbanın tadı tuhaf.
++ You *look tired* today. = Bugün yorgun görünüyorsun.
+## hard ile hardly, late ile lately | hard and hardly, late and lately
+p *hardly* “sıkı” değil, “neredeyse hiç” demektir. *lately* “geç” değil, “son zamanlarda” demektir.
+q *hardly* means almost not, and *lately* means recently. They aren't the adverbs of *hard* and *late*.
++ She works *hard*. / She *hardly* works. = Çok çalışır. / Neredeyse hiç çalışmaz.
+!! He plays the guitar good. => He plays the guitar well. | *play* bir fiil, onu zarf anlatır: *well*. | *play* is a verb, so it needs the adverb *well*.
+!! The flowers smell nicely. => The flowers smell nice. | *smell* burada durum fiilidir, sıfat ister. | *smell* describes a state here, so it takes an adjective.
+!! I studied hardly for the exam. => I studied hard for the exam. | *hardly* tam ters anlam verir. | *hardly* gives the opposite meaning.
+== The children were very ____ , so the baby slept ____ . (quiet / good)
+1 İlk boşluk *were*'den sonra: durum anlatıyor, sıfat: *quiet*. | The first gap follows *were*, a state: adjective *quiet*.
+2 İkinci boşluk *slept* fiilini anlatıyor: zarf. | The second describes the verb *slept*: adverb.
+3 *good* zarf olunca *well*. | The adverb of *good* is *well*.
+c The children were very quiet, so the baby slept well.
+#1
+? mcq | Please speak ____ . My grandfather can't hear you.
+* loudly
+- loud voice | *speak* ile isim kullanmak için *in a loud voice* gerekir. | With a noun you need *in a loud voice*.
+- louding | Böyle bir kelime yok. | This word doesn't exist.
+- quiet | Duymuyorsa sessiz konuşmak işe yaramaz. | If he can't hear, speaking quietly won't help.
+i *speak* fiilini anlatan kelime hangi biçimde olur? | Which form describes the verb *speak*?
+e Fiili zarf anlatır: *speak loudly*.
+n The verb needs an adverb: *speak loudly*.
+? fill | The bread smells ____ (good).
+= good
+i *smell* burada iş mi, durum mu? | Is *smell* an action or a state here?
+e *smell* sonrası sıfat gelir: *smells good*.
+n After *smell* use an adjective: *smells good*.
+#2
+? mcq | My uncle is a ____ cook. He cooks ____ .
+* good / well
+- well / good | Sıra ters: *cook* burada isim, sıfat ister. | The order is reversed: the noun *cook* needs an adjective.
+- good / good | İkinci boşluk fiili anlatıyor. | The second gap describes the verb.
+- well / well | *well* isimden önce gelmez. | *well* can't go before the noun.
+e İlk *cook* isim: *good*. İkincisi fiil: *well*.
+n The first *cook* is a noun, the second a verb.
+? fill | She solved the puzzle ____ (easy).
+= easily
+e *solved* fiilini anlatır. *y* → *-ily*: *easily*.
+n It describes *solved*, and *y* becomes *-ily*.
+? hata | [The athletes] [train] [hardly] [every morning], so they win often.
+= 3 | hard
+e Çok kazandıklarına göre sıkı çalışıyorlar: *hard*. *hardly* “neredeyse hiç” demek.
+n They win often, so they train *hard*. *hardly* means almost not.
+? mcq | “I've hardly seen Ali this month.” What does it mean?
+* I've seen him almost never.
+- I've seen him with difficulty. | *hardly* burada zorluk anlatmaz. | *hardly* isn't about difficulty here.
+- I've seen him many times. | Tam tersi. | It's the opposite.
+- I've worked hard with him. | *hard* ile *hardly* farklı kelimelerdir. | *hard* and *hardly* are different words.
+e *hardly* “neredeyse hiç” demektir.
+n *hardly* means almost not.
+? dizi | Bu fikir ilginç geliyor.
+= This / idea / sounds / interesting.
++ interestingly; is
+e *sound* durum anlatır, ardından sıfat gelir.
+n *sound* describes a state, so an adjective follows.
+? fill | The bus arrived ____ (late), so we missed the start.
+= late
+e *late* zarf olunca değişmez. *lately* “son zamanlarda” demektir.
+n *late* doesn't change as an adverb. *lately* means recently.
+#3
+M How to train a young dog. Speak clearly and use one short word for each action. A nervous dog learns slowly, so be patient and stay calm. When it does something well, give it food immediately. If you sound angry, the dog will feel afraid and hardly learn anything. Ten good minutes a day work better than one long hour.
+? mcq | What happens if your voice sounds angry?
+* The dog learns very little.
+- The dog learns quickly. | Metin korkan köpeğin neredeyse hiç öğrenmediğini söylüyor. | The text says a frightened dog hardly learns.
+- The dog works hard. | *hardly learn* “çok çalışır” değil, “neredeyse hiç öğrenmez” demek. | *hardly learn* means learn almost nothing, not work hard.
+- The dog becomes angry too. | *feel afraid* yazıyor, kızgın değil. | It says *feel afraid*, not angry.
+k the dog will feel afraid and hardly learn anything
+e *hardly learn anything* neredeyse hiçbir şey öğrenmez demektir.
+n *hardly learn anything* means learn almost nothing.
+? fill | A nervous dog learns ____ (slow).
+= slowly
+k A nervous dog learns slowly
+e *learns* fiilini anlatır: *slowly*.
+n It describes the verb *learns*: *slowly*.
+? tfng | The writer recommends one long lesson every day.
+= F
+k Ten good minutes a day work better than one long hour
+e Günde on dakika, bir uzun saatten daha iyi diyor.
+n It says ten minutes a day is better than one long hour.
+s Kelime türü soruları (sıfat mı zarf mı) YDS ve YÖKDİL'de boşluğun yanındaki kelimeye bakarak çözülür: isim varsa sıfat, fiil varsa zarf. | Word-form questions are solved by the neighbour: a noun needs an adjective, a verb needs an adverb.
+
+@@ gr_x5_linking_devices | A2 | Linking ideas: and, but, so, because, although | Cümle bağlamak: çünkü, bu yüzden, ama, rağmen
+h İki cümleyi neden, sonuç ve karşıtlıkla birleştireceksin. | You'll join two sentences with reason, result and contrast.
+## Neden ve sonuç: yönü karıştırma | Reason and result: mind the direction
+p *because* **nedeni** getirir: *I stayed at home because I was ill.* *so* **sonucu** getirir: *I was ill, so I stayed at home.* Türkçede “hastaydım, evde kaldım” demek yeter, İngilizcede bağ kurmak gerekir.
+q *because* brings the **reason**: *I stayed at home because I was ill.* *so* brings the **result**: *I was ill, so I stayed at home.* Turkish can leave the link out; English usually needs it.
+T Bağ // Link | Ardından ne gelir // What follows | Örnek // Example
+r *because* | neden (cümle) // reason (sentence) | *because it was late*
+r *because of* | neden (isim) // reason (noun) | *because of the rain*
+r *so* | sonuç // result | *so we left early*
+r *but* | karşıtlık // contrast | *but nobody came*
+r *although* | beklenmeyen durum (cümle) // surprising fact (sentence) | *although it was cold*
++ The shop was closed, *so* we went home. = Dükkân kapalıydı, bu yüzden eve gittik.
++ The match stopped *because of* the snow. = Maç kar yüzünden durdu.
+## although ve but birlikte olmaz | Don't use although and but together
+p “Yorgun olmasına **rağmen ama** çalıştı” demezsin. İngilizcede de bir karşıtlık için tek bağ yeter: ya *although* ya *but*. *although* yarım cümle başlatır, ardından ana cümle gelir.
+q One contrast needs one link: *although* or *but*, not both. *although* starts the dependent part, and the main sentence follows.
++ *Although* he was tired, he finished the race. = Yorgun olmasına rağmen yarışı bitirdi.
++ He was tired, *but* he finished the race. = Yorgundu ama yarışı bitirdi.
+## Ayrı cümleler: However, Also, Then | Separate sentences
+p Bağı yeni cümlenin başına koymak istersen *However* (ancak), *Also* (ayrıca), *Then* (sonra), *For example* (örneğin) kullanılır ve genelde virgül alır.
+q To link a new sentence, use *However*, *Also*, *Then*, *For example*, usually with a comma.
++ The hotel is cheap. *However*, it's far from the centre. = Otel ucuz. Ancak merkeze uzak.
+!! Although it was raining, but we went out. => Although it was raining, we went out. | Karşıtlık iki kez kurulmaz. | Don't mark the contrast twice.
+!! because of I was late => because I was late | *because of*'tan sonra isim, *because*'ten sonra cümle gelir. | *because of* + noun; *because* + sentence.
+!! I was hungry because I ate two sandwiches. => I was hungry, so I ate two sandwiches. | Sandviç yemek sonuç, neden değil. | Eating is the result, not the reason.
+== The road was icy, ____ we drove slowly.
+1 İki parça arasındaki ilişkiyi sor: Buzlu yol yavaş gitmenin nedeni mi, sonucu mu? | Ask about the relation: is the icy road the reason or the result?
+2 Buz neden, yavaş gitmek sonuç. | Ice is the reason; driving slowly is the result.
+3 Boşluktan sonra sonuç geliyor: *so*. | The result comes after the gap: *so*.
+c The road was icy, so we drove slowly.
+#1
+? mcq | We didn't swim ____ the water was too cold.
+* because
+- so | Suyun soğukluğu sonuç değil, neden. | Cold water is the reason, not the result.
+- because of | Ardından cümle geliyor, isim değil. | A full sentence follows, not a noun.
+- although | Soğuk su yüzmemekle çelişmiyor, onu açıklıyor. | Cold water explains it; it isn't a surprise.
+i Boşluktan sonraki parça neden mi, sonuç mu? | Is the part after the gap a reason or a result?
+e Yüzmemenin nedeni: *because the water was too cold*.
+n The reason follows: *because*.
+? fill | ____ it was late, nobody was tired.
+= Although / Though / Even though
+i Geç saatte yorgun olmamak beklenen bir şey mi? | Is it expected that nobody is tired when it's late?
+e Beklenmeyen bir durum: *Although*.
+n It's a surprising fact: *Although*.
+#2
+? mcq | The flight was cancelled ____ the storm.
+* because of
+- because | *the storm* bir isim, cümle değil. | *the storm* is a noun, not a sentence.
+- so | Fırtına iptalin nedeni, sonucu değil. | The storm is the reason, not the result.
+- although | *although* cümle ister. | *although* needs a sentence.
+e İsimden önce *because of*.
+n Before a noun use *because of*.
+? hata | [Although] [the test was difficult], [but most students] [passed].
+= 3 | most students
+e *Although* varken *but* fazladır.
+n With *Although* there is no *but*.
+? mcq | The museum is small. ____, it has a famous painting by Rembrandt.
+* However
+- So | Ünlü tablo müzenin küçük olmasının sonucu değil. | The painting isn't a result of the size.
+- Because | Yarım cümle kalır ve neden anlamı uymaz. | It would be an unfinished sentence.
+- For example | Küçük olmaya örnek verilmiyor. | It isn't an example of being small.
+e Küçük ama değerli: karşıtlık.
+n Small but important: a contrast.
+? dizi | Param yoktu, bu yüzden yürüdüm.
+= I / didn't / have / any / money, / so / I / walked.
++ because; but
+e Yürümek sonuç: *so*.
+n Walking is the result: *so*.
+? fill | She speaks four languages. ____ example, she speaks Arabic and Dutch.
+= For
+e Örnek verirken *For example*.
+n To give examples: *For example*.
+? mcq | Which sentence is correct?
+* Because the lift was broken, we used the stairs.
+- Because of the lift was broken, we used the stairs. | *because of* sonrasında cümle gelmez. | A sentence can't follow *because of*.
+- The lift was broken, because we used the stairs. | Neden ile sonuç yer değiştirmiş. | The reason and result are swapped.
+- So the lift was broken, we used the stairs. | *so* sonucun önüne gelir. | *so* goes before the result.
+e Neden önce söylenirse araya virgül girer.
+n When the reason comes first, use a comma.
+#3
+M The first pencils came from England. In the 1560s, people found a strange black material in the hills of Borrowdale. It looked like metal, but it wasn't. Because it was very soft, it broke easily, so people put it inside pieces of wood. They thought it was a kind of lead. Although scientists later showed that it was carbon, we still say “lead” when we talk about pencils.
+? mcq | Why did people put the material inside wood?
+* It broke easily.
+- It looked like metal. | Görünüşü ile tahta arasında bağ kurulmuyor. | Its look isn't linked to the wood.
+- It was made of lead. | Kurşun olduğunu sandılar, tahtanın nedeni bu değil. | They thought it was lead, but that isn't the reason for the wood.
+- It was very expensive. | Fiyattan söz edilmiyor. | The price isn't mentioned.
+k Because it was very soft, it broke easily, so people put it inside pieces of wood
+e *so* sonucu gösteriyor: kolay kırıldığı için tahtanın içine koydular.
+n *so* shows the result: it broke easily, so they used wood.
+? tfng | Pencil “lead” is really lead.
+= F
+k scientists later showed that it was carbon
+x T | Bugün hâlâ *lead* dediğimiz için doğru sanılabilir, ama bilim insanları karbon olduğunu gösterdi. | We still say *lead*, but scientists showed it was carbon.
+e Malzeme karbon. *Although* bu gerçekle günlük dilin çeliştiğini gösteriyor.
+n It is carbon. *Although* contrasts this fact with everyday language.
+? fill | ____ it wasn't lead, people still use the word “lead”.
+= Although / Though / Even though
+k Although scientists later showed that it was carbon, we still say “lead”
+e Gerçek ile alışkanlık çelişiyor: *Although*.
+n The fact and the habit don't match: *Although*.
+% Encyclopaedia Britannica: Pencil | https://www.britannica.com/technology/pencil-writing-implement
+s Bağlaç sorusunda önce boşluğun iki yanını oku ve ilişkiyi tek kelimeyle söyle: neden, sonuç, karşıtlık. Sonra seçeneklere bak. | In linker questions, read both sides first and name the relation in one word: reason, result or contrast. Then look at the options.

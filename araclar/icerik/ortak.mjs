@@ -38,7 +38,7 @@ export function bloklar({ ad, metin }) {
   const out = []; let b = null;
   metin.split("\n").forEach((ham, j) => {
     const s = ham.trimEnd(); if (!s.trim() || s.startsWith("//")) return;
-    const m = /^(@@|@=|##|#[123]|!!|==|\?\d*|[%PDWTMphqrsenikxcbdwva]|[*\-+=]|\d)(?: (.*))?$/.exec(s);
+    const m = /^(@@|@=|##|#[123]|!!|==|\?\d*|[%PDWTMOphqrsenikxcbdwva]|[*\-+=]|\d)(?: (.*))?$/.exec(s);
     if (!m) throw new Hata(`${ad}:${j + 1} anlaşılmayan satır: ${s.slice(0, 70)}`);
     if (m[1] === "@@" || m[1] === "@=") { b = { tur: m[1], ust: bol(m[2] || ""), l: [], yer: `${ad}:${j + 1}` }; out.push(b); return; }
     if (!b) throw new Hata(`${ad}:${j + 1} başlıktan önce satır var`);
@@ -49,8 +49,8 @@ export function bloklar({ ad, metin }) {
 
 /* ---------- soru ----------
    ? tür beceri | soru metni       tür: mcq, mcq! (şık sırası sabit), tfng, ynng, fill, dizi, hata, par (hangi paragraf) */
-const TUR = ["mcq", "tfng", "ynng", "fill", "dizi", "hata", "par"];
-export function sorular(satirlar, { id, ps = null, beceri = null, nerede = "p" }) {
+const TUR = ["mcq", "tfng", "ynng", "fill", "dizi", "hata", "par", "sec"];   // sec: ortak listeden (O satırı) seçme, cevap sıra numarası
+export function sorular(satirlar, { id, ps = null, beceri = null, nerede = "p", liste = null }) {
   const out = []; let s = null;
   for (const { i, v, no } of satirlar) {
     if (i === "?") {
@@ -63,15 +63,17 @@ export function sorular(satirlar, { id, ps = null, beceri = null, nerede = "p" }
     else if (i === "=") s.a = v; else if (i === "+") s.ek = v.split(/\s*;\s*/);
     else if (i === "x") { const [h, tr, en] = bol(v); s.x[h] = en ? [tr, en] : [tr]; }
     else if (i === "k") s.k = v.split(" // ").map((z) => z.trim()); else if (i === "e") s.e = v; else if (i === "n") s.n = v;
+    else if (i === "p") s.pt = (s.pt ? s.pt + "\n" : "") + v;             // sorunun kendi kısa metni
     else if (i === "i") s.i = bol(v); else if (i === "b") s.b = v; else if (i === "d") s.ders = v; else if (i === "v") s.m = +v;
     else throw new Hata(`${no} soruda beklenmeyen işaret: ${i}`);
   }
-  return out.map((s, j) => soruKur(s, id + "." + (j + 1), j, id, ps, nerede));
+  return out.map((s, j) => soruKur(s, id + "." + (j + 1), j, id, ps, nerede, liste));
 }
 /* doğru şıkkın yeri: her dörtlüde (beşlide) her harf bir kez; bloğun sonuna soru eklenince öncekiler oynamaz */
 const yerSec = (blok, j, n) => karistir([...Array(n).keys()], blok + ":" + Math.floor(j / n))[j % n];
-function soruKur(s, id, j, blok, ps, nerede) {
-  const hata = (m) => { throw new Hata(`${s.no} ${m}`); }, q = { tur: s.tur, b: s.b || undefined, q: s.q };
+function soruKur(s, id, j, blok, ps, nerede, liste) {
+  const hata = (m) => { throw new Hata(`${s.no} ${m}`); }, q = { tur: s.tur, b: s.b || undefined, q: s.q.replace(/\\n/g, "\n") };
+  if (s.pt) q.pt = s.pt;
   if (!s.e) hata("Türkçe açıklama (e) yok"); if (!s.n) hata("İngilizce açıklama (n) yok");
   if (s.tur === "mcq") {
     const d = s.op.filter((x) => x.dogru); if (d.length !== 1) hata("tek doğru şık olmalı"); if (s.op.length < 3) hata("en az üç şık");
@@ -90,11 +92,14 @@ function soruKur(s, id, j, blok, ps, nerede) {
   } else if (s.tur === "hata") {
     const o = [...s.q.matchAll(/\[([^\]]+)\]/g)].map((m) => m[1]), [n, d] = bol(s.a || ""); if (o.length < 3 || !(+n >= 1 && +n <= o.length) || !d) hata("hata sorusu: en az üç [parça], '= sıra | düzeltme'");
     q.o = o; q.a = +n - 1; q.d = d;
+  } else if (s.tur === "sec") {
+    if (!liste || liste.length < 3) hata("ortak liste (O satırı) yok"); q.tur = "mcq"; q.o = liste; q.a = +s.a - 1; if (!(q.a >= 0 && q.a < liste.length)) hata("liste sırası hatalı");
+    const x = {}; for (const h of Object.keys(s.x)) { if (!(+h >= 1 && +h <= liste.length) || +h - 1 === q.a) hata("x satırı yanlış bir seçeneği açıklamalı"); x[+h - 1] = s.x[h]; } if (Object.keys(x).length) q.x = x;
   } else if (s.tur === "par") {
     if (!ps || ps.length < 3) hata("paragraf sorusu için en az üç paragraf"); q.tur = "mcq"; q.par = 1; q.o = ps.map((_, k) => String.fromCharCode(65 + k)); q.a = s.a.charCodeAt(0) - 65; if (!(q.a >= 0 && q.a < ps.length)) hata("paragraf harfi hatalı");
     const x = {}; for (const h of Object.keys(s.x)) x[h.charCodeAt(0) - 65] = s.x[h]; if (Object.keys(x).length) q.x = x;
   }
-  if (s.k) q.k = s.k.map((t) => { if (!ps) return [-1, t]; const y = ps.map((p, k) => (p.includes(t) ? k : -1)).filter((k) => k >= 0); if (!y.length) hata(`kanıt metinde yok: "${t.slice(0, 60)}"`); return [y[0], t]; });
+  if (s.k) q.k = s.k.map((t) => { if (s.pt && s.pt.includes(t)) return [-1, t]; if (!ps) { if (s.pt || nerede === "paket") hata(`kanıt metinde yok: "${t.slice(0, 60)}"`); return [-1, t]; } const y = ps.map((p, k) => (p.includes(t) ? k : -1)).filter((k) => k >= 0); if (!y.length) hata(`kanıt metinde yok: "${t.slice(0, 60)}"`); return [y[0], t]; });
   q.e = s.e; q.n = s.n; if (s.i) q.i = s.i; if (s.ders) q.ds = s.ders; if (s.m != null) q.m = s.m;
   if (!q.b) delete q.b; else if (!BECERI[q.b] && nerede === "p") hata("bilinmeyen beceri: " + q.b);
   return q;

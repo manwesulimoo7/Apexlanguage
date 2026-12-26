@@ -1,0 +1,1144 @@
+// A1 dersleri. Biçim: ../README.md
+@@ gr_x6_verb_to_be | A1 | The verb to be | To be: am, is, are | eski:g_tobe
+h Kim olduğunu, nereli olduğunu ve nasıl olduğunu *am, is, are* ile söyleyeceksin. | You'll say who you are, where you're from and how you feel with *am, is, are*.
+## Türkçede ek, İngilizcede ayrı kelime | A suffix in Turkish, a separate word in English
+p Türkçede “öğrenciyim” deriz: “-im” eki kelimeye yapışır. İngilizcede bu ekin işini ayrı bir kelime yapar: *I am a student.* Bu kelimeyi atlarsan cümle yüklemsiz kalır.
+p Kime ait olduğu kelimenin kendisinden belli olur: *I* ile *am*, tek kişi ya da nesne ile *is*, *you* ve çoğul ile *are*.
+q Turkish adds a suffix to the noun: “öğrenciyim”. English uses a separate word for that job: *I am a student.* Without it, the sentence has no verb.
+q Choose the form by the subject: *am* with *I*, *is* with one person or thing, *are* with *you* and all plurals.
+T Özne // Subject | Uzun // Full | Kısa // Short | Türkçe // Turkish
+r *I* | *I am* | *I'm* | -im
+r *he, she, it* | *she is* | *she's* | -dir ya da ek yok // -dir or no suffix
+r *you, we, they* | *they are* | *they're* | -sin, -iz, -ler
++ I *am* from Izmir. = İzmirliyim.
++ My brother *is* a nurse. = Kardeşim hemşire.
++ The shops *are* closed today. = Dükkânlar bugün kapalı.
+## Olumsuz ve soru | Negatives and questions
+p Olumsuz için *not* kelimesini hemen arkasına koy: *She is not tired.* Konuşurken kısalır: *isn't, aren't*. *am not* kısalmaz, *I'm not* denir.
+p Soru için yerleri değiştir: *You are ready.* cümlesi *Are you ready?* olur. Kısa cevapta isim tekrarlanmaz: *Yes, I am. / No, I'm not.*
+q For a negative, put *not* right after it: *She is not tired.* In speech this becomes *isn't* or *aren't*. *am not* has no such form, so we say *I'm not*.
+q For a question, swap the two words: *You are ready.* becomes *Are you ready?* Short answers don't repeat the noun: *Yes, I am. / No, I'm not.*
++ It *isn't* cold in here. = Burası soğuk değil.
++ *Are* your parents at home? = Annenle baban evde mi?
++ We *aren't* late. = Geç kalmadık.
+## Yaş, hâl ve hava | Age, feelings and weather
+p Türkçede “yirmi yaşındayım”, “açım”, “üşüyorum” derken farklı yapılar kullanırız. İngilizcede üçü de *to be* ile kurulur: *I am twenty. I am hungry. I am cold.*
+q Turkish uses different patterns for age, hunger and feeling cold. English uses *to be* for all three: *I am twenty. I am hungry. I am cold.*
++ She *is* nineteen years old. = O on dokuz yaşında.
++ I *am* hungry. = Acıktım.
+!! She doctor. => She is a doctor. | Türkçede “O doktor” tam cümledir. İngilizcede *is* olmadan yüklem yoktur. | “O doktor” is a full sentence in Turkish. In English there is no verb without *is*.
+!! I have 20 years old. => I am 20 years old. | Yaş sahip olunan bir şey gibi değil, bir durum gibi söylenir. | Age is a state in English, not something you have.
+!! My friends is here. => My friends are here. | *friends* çoğuldur, bu yüzden *are* gelir. Türkçede yüklem tekil kalabildiği için bu hata sık yapılır. | *friends* is plural, so it takes *are*. Turkish can keep the verb singular here, which causes the slip.
+== My sister and I ____ students.
+1 Önce özneyi bul: *My sister and I*. Bu tek kişi değil, iki kişi. | Find the subject first: *My sister and I*. That's two people, not one.
+2 Yerine tek kelime koy: ablam ve ben, yani *we*. | Replace it with one word: my sister and I = *we*.
+3 *we* ile *are* kullanılır. Cümlede *I* görünce *am* yazma, çünkü özne yalnız *I* değil. | *we* takes *are*. Don't write *am* because you see *I*: the subject isn't only *I*.
+c My sister and I are students.
+#1
+? mcq | My name ____ Deniz.
+* is
+- are | *are* çoğul içindir. *My name* tek bir şeydir. | *are* is for plurals. *My name* is one thing.
+- am | *am* yalnız *I* ile gelir. Burada özne *I* değil, *my name*. | *am* only goes with *I*. The subject here is *my name*, not *I*.
+i Özne kim ya da ne? *My name* yerine *it* koyup dene. | Who or what is the subject? Try putting *it* in place of *My name*.
+e *My name* tekildir, *it* gibi davranır: *My name is Deniz.*
+n *My name* is singular and works like *it*: *My name is Deniz.*
+? dizi | Üşümüyorum.
+= I'm / not / cold.
++ don't; am
+i Önce olumlusunu düşün: *I'm cold.* Olumsuz kelime hemen arkaya gelir. | Think of the positive first: *I'm cold.* The negative word goes right after *I'm*.
+e *to be* olumsuz olurken *don't* almaz, yalnız *not* alır: *I'm not cold.*
+n *to be* never takes *don't*. It only takes *not*: *I'm not cold.*
+#2
+? fill | They ____ at school. It's Sunday.
+= aren't / are not / 're not
+e Pazar günü okul yok, bu yüzden olumsuz gerekir. *They* ile *are not* ya da *aren't*.
+n There's no school on Sunday, so the sentence must be negative: *They aren't at school.*
+? mcq | ____ your brother a teacher?
+* Is
+- Are | *your brother* tek kişidir, *are* çoğul ister. | *your brother* is one person, but *are* needs a plural.
+- Does | *Does* başka bir fiil ister, örneğin *Does he teach?* Burada başka fiil yok. | *Does* needs another verb, as in *Does he teach?* There's no other verb here.
+- Do | *Do* da başka bir fiil ister ve *your brother* ile uyuşmaz. | *Do* also needs another verb, and it doesn't match *your brother*.
+e Cümlede başka fiil yok, “öğretmen mi?” diye soruluyor. Tekil özneyle *Is* öne geçer.
+n There is no other verb. With a singular subject, *Is* moves to the front.
+? hata | [My parents] [is] [from] [Trabzon].
+= 2 | are
+e *My parents* iki kişidir, çoğul özne *are* ister.
+n *My parents* means two people. A plural subject needs *are*.
+? dizi | Kaç yaşındasın?
+= How / old / are / you?
++ is; have
+e Yaş *to be* ile sorulur: *How old are you?* *have* kullanılmaz.
+n Age questions use *to be*: *How old are you?* We don't use *have*.
+? mcq | A: Are you tired?\nB: No, ____.
+* I'm not
+- I amn't | *am not* bu şekilde kısalmaz. | *am not* doesn't shorten this way.
+- I don't | Soru *Are* ile başladığı için cevapta da *to be* kullanılır. | The question starts with *Are*, so the answer also uses *to be*.
+- you aren't | Soru sana soruluyor, cevapta *I* olmalı. | The question is to you, so the answer needs *I*.
+e *Are you…?* sorusuna kısa olumsuz cevap *No, I'm not.* olur.
+n The short negative answer to *Are you…?* is *No, I'm not.*
+? fill | I ____ hungry. Can we eat now?
+= am / 'm
+e Acıkmak İngilizcede bir hâldir: *I am hungry.*
+n Being hungry is a state in English: *I am hungry.*
+#3
+M Hi! I'm Lena and this is my flatmate, Marco. We're students in Izmir. Marco is from Italy and he's twenty-one. Our flat isn't big, but it's near the sea. The buses are cheap, so we aren't worried about money. Are you new in the city too?
+? mcq | Which sentence is true?
+* Lena and Marco live in the same flat.
+- Marco and Lena are from Italy. | Metin yalnız Marco için İtalya diyor, Lena'nın ülkesi yazmıyor. | The text says Italy only for Marco. It doesn't give Lena's country.
+- Their flat is far from the sea. | *near the sea* denize yakın demektir. | *near the sea* means close to it.
+- The flat is big and cheap. | Ev için *isn't big* deniyor, *cheap* olan otobüsler. | The flat *isn't big*, and it's the buses that are *cheap*.
+k this is my flatmate, Marco // Our flat isn't big
+e *flatmate* ev arkadaşıdır, *our flat* da “bizim ev” demektir. İkisi aynı evde kalıyor.
+n A *flatmate* shares your flat, and *our flat* means the flat they both live in.
+? fill | Lena: “We ____ worried about money.”
+= aren't / are not / 're not
+k so we aren't worried about money
+e Otobüsler ucuz olduğu için para konusunda endişeli değiller: *We aren't worried.*
+n The buses are cheap, so they are not worried: *We aren't worried.*
+? dizi | Marco Türk değil, İtalyan.
+= Marco / isn't / Turkish. / He's / Italian.
++ hasn't; is
+k Marco is from Italy
+e İlk cümle olumsuz: *isn't*. İkincisi olumlu: *He's Italian.* Aynı kişiyi ikinci kez anlatırken *He* deriz.
+n The first sentence is negative (*isn't*), the second positive (*He's*). We use *He* the second time.
+s Sınavlarda boşluktan önceki özneyi bulup tekil mi çoğul mu diye bakmak, *is / are* sorularının tamamını çözer. | In tests, find the subject before the gap and ask whether it is singular or plural. That solves every *is / are* question.
+
+@@ ds_a1_pronouns | A1 | Subject, object and possessive words | Ben, beni, benim: zamirler
+h Aynı kişiyi cümlenin farklı yerlerinde doğru kelimeyle anlatacaksın: *I, me, my, mine*. | You'll use the right word for the same person in each part of a sentence: *I, me, my, mine*.
+## Kelime yerine göre değişir | The word changes with its place
+p Türkçede “ben” kelimesi ek alır: beni, bana, benim. İngilizcede ek yok, kelimenin kendisi değişir. İşi yapan kişi fiilden önce gelir: *I, he, she, we, they*. İşten etkilenen kişi fiilden ya da edattan sonra gelir: *me, him, her, us, them*.
+q Turkish adds endings to “ben”: beni, bana, benim. English changes the word itself. The doer comes before the verb: *I, he, she, we, they*. The other person comes after a verb or preposition: *me, him, her, us, them*.
+T Yapan // Doer | Etkilenen // After a verb | Kimin (isimle) // Whose (+ noun) | Kiminki // Whose (alone)
+r *I* | *me* | *my* | *mine*
+r *you* | *you* | *your* | *yours*
+r *he* | *him* | *his* | *his*
+r *she* | *her* | *her* | *hers*
+r *it* | *it* | *its* | -
+r *we* | *us* | *our* | *ours*
+r *they* | *them* | *their* | *theirs*
++ *I* know *her*, but *she* doesn't know *me*. = Ben onu tanıyorum ama o beni tanımıyor.
++ This present is for *them*. = Bu hediye onlar için.
+## O: he, she, it | One Turkish word, three English words
+p Türkçede tek bir “o” var. İngilizcede erkek için *he*, kadın için *she*, eşya ve durum için *it* kullanılır. Birinden söz etmeye *she* ile başladıysan sonuna kadar *she, her* ile devam et. Cinsiyetini bilmediğin tek kişi için *they* denebilir.
+q Turkish has one word, “o”. English uses *he* for a man, *she* for a woman and *it* for things and situations. If you start with *she*, keep *she* and *her* to the end. For one person whose gender you don't know, you can use *they*.
++ Ayşe is a nurse. *She* works at night. = Ayşe hemşire. Gece çalışıyor.
++ I like this bag, but *it* is expensive. = Bu çantayı beğendim ama pahalı.
+## my ile mine | my and mine
+p *my, your, her* isimden önce gelir: *my phone*. İsim yoksa *mine, yours, hers* tek başına durur: *This phone is mine.* İkisi yan yana kullanılmaz.
+q *my, your, her* come before a noun: *my phone*. With no noun, use *mine, yours, hers* alone: *This phone is mine.* Never use both together.
++ Is this *your* coat? No, it's *hers*. = Bu senin monton mu? Hayır, onunki.
++ *Our* house is old, *theirs* is new. = Bizim evimiz eski, onlarınki yeni.
+!! Me and my friend we go to school. => My friend and I go to school. | Özne yerinde *I* gerekir, özne de iki kez söylenmez. | The subject needs *I*, and you say the subject only once.
+!! I love she. => I love her. | Fiilden sonra *she* değil *her* gelir. Türkçedeki “onu” burada *her* olur. | After a verb use *her*, not *she*.
+!! This is mine book. => This is my book. | Arkasında isim varsa *my* kullanılır. *mine* tek başına durur. | Use *my* before a noun. *mine* stands alone.
+!! Its Ali's bag. => It's Ali's bag. | *It's* “o …dır” demektir, *its* ise “onun”. Kesme işareti anlamı değiştirir. | *It's* means *it is*; *its* shows belonging. The apostrophe changes the meaning.
+== This is Emre. I play football with ____.
+1 Boşluğun önündeki kelimeye bak: *with*, yani “ile”. Bu bir edat. | Look at the word before the gap: *with*. It's a preposition.
+2 Edattan sonra işi yapan değil, öteki kişi gelir: *me, him, her, us, them*. | After a preposition we need the object form: *me, him, her, us, them*.
+3 Emre erkek adı ve tek kişi, bu yüzden *him*. | Emre is one man here, so *him*.
+c I play football with him.
+#1
+? mcq | My sister is a dentist. ____ works in Bursa.
+* She
+- Her | *Her* fiilden sonra ya da isimden önce gelir. Burada işi yapan kişi gerekiyor. | *Her* comes after a verb or before a noun. Here we need the doer.
+- He | *My sister* kadındır, Türkçedeki “o” gibi tek kelime yoktur. | *My sister* is a woman. English doesn't have one word for both.
+i Boşluk fiilden önce, yani işi yapan kişi lazım. | The gap is before the verb, so you need the doer.
+e *My sister* yerine özne olarak *She* geçer.
+n *She* replaces *My sister* as the subject.
+? mcq | Can you help ____? We can't open the door.
+* us
+- we | *we* özne yerinde kullanılır, burada fiilden sonra geliyor. | *we* is for the subject place, but here it comes after a verb.
+- our | *our* arkasında isim ister: *our door*. | *our* needs a noun after it: *our door*.
+i “Bize yardım et”: *help* fiilinden sonraki yer. | “Help” + who? This is the place after the verb.
+e *help* fiilinden sonra *us* gelir: *Can you help us?*
+n After the verb *help* we use *us*.
+#2
+? fill | This isn't my umbrella. It's black, and ____ is blue.
+= mine
+e Arkasında isim yok, “benimki” demek gerekiyor: *mine is blue*.
+n There is no noun after the gap, so we need *mine*.
+? mcq | Tom and Eda are late. Let's wait for ____.
+* them
+- they | *for* bir edattır, ardından *they* gelmez. | *for* is a preposition, so *they* can't follow it.
+- their | *their* arkasında isim ister: *their bus*. | *their* needs a noun: *their bus*.
+- him | İki kişiden söz ediliyor, *him* tek erkek içindir. | There are two people; *him* is for one man.
+e İki kişi ve edattan sonra: *wait for them*.
+n Two people after a preposition: *wait for them*.
+? hata | [Our teacher] [is great]. [We like] [he] very much.
+= 4 | him
+e *like* fiilinden sonra *he* değil *him* gelir.
+n After the verb *like* we need *him*, not *he*.
+? dizi | Bu onun (kadın) arabası, benimki değil.
+= This / is / her / car, / not / mine.
++ my; hers
+e İsimden önce *her car*, isim yoksa *mine*.
+n Before a noun we say *her car*; without a noun, *mine*.
+? fill | The cat is hungry. Can you give ____ some food?
+= it / him / her
+e “Ona yemek ver”: fiilden sonra *it*. Kendi kedisinden söz eden biri *him* ya da *her* de diyebilir.
+n After the verb we use *it*. People also say *him* or *her* for their own pet.
+? mcq | A: Whose keys are these?\nB: They're ____.
+* hers
+- her | *her* arkasında isim ister: *her keys*. | *her* needs a noun: *her keys*.
+- she | *she* yalnız özne olur. | *she* can only be a subject.
+- her's | Bu kelimede kesme işareti kullanılmaz. | This word never has an apostrophe.
+e Cevapta isim tekrarlanmıyor, bu yüzden *hers*.
+n The noun isn't repeated in the answer, so we use *hers*.
+#3
+M Selin has a small dog, Pati. Every morning she takes him to the park. Her neighbour, Mr Kaya, has two cats. They never go out, so he plays with them at home. Selin and her neighbour often have tea together. “Your cats are very quiet,” she tells him. “Mine is never quiet!”
+? mcq | “Mine is never quiet!” What does Selin mean by *mine*?
+* her dog
+- her neighbour | Komşusu sessiz mi değil mi diye konuşulmuyor, hayvanlar karşılaştırılıyor. | They're comparing pets, not talking about the neighbour.
+- her cats | Kediler komşunun: *Your cats*. | The cats belong to the neighbour: *Your cats*.
+- her tea | Çay sessiz ya da gürültülü olmaz, söz hayvanlardan açıldı. | Tea can't be quiet. They're talking about pets.
+k Selin has a small dog // Your cats are very quiet
+e *mine* “benimki” demektir. Selin'in hayvanı köpeği, yani *my dog*.
+n *mine* means *my pet*, and Selin's pet is the dog.
+? mcq | “They never go out.” Who are *they*?
+* the two cats
+- Selin and Pati | Selin ile Pati her sabah parka gidiyor, yani dışarı çıkıyorlar. | Selin and Pati go to the park every morning, so they do go out.
+- Selin and Mr Kaya | Hemen önceki cümle kedilerden söz ediyor. | The sentence just before is about the cats.
+k Mr Kaya, has two cats. They never go out
+e *They* hemen önceki çoğul isme gider: *two cats*.
+n *They* points back to the nearest plural noun: *two cats*.
+? fill | Mr Kaya likes his cats. He plays with ____ every day.
+= them
+e *with* edatından sonra çoğul için *them* gelir.
+n After *with*, the plural form is *them*.
+s Okuma sorularında “*it* / *they* neyin yerini tutuyor?” diye sorulur. Bir önceki cümledeki tekil ya da çoğul isme bak. | Reading tests ask what *it* or *they* refers to. Check the singular or plural noun in the sentence before.
+
+@@ ds_a1_articles_plurals | A1 | a, an, the and plurals | a, an, the ve çoğullar
+h Bir şeyden ilk kez söz ederken *a / an*, ikinci kez *the* diyeceksin; çoğulları doğru yazacaksın. | You'll use *a / an* the first time and *the* the second time, and spell plurals correctly.
+## a ve an: “bir” ama atlanmaz | a and an: you can't skip them
+p Türkçede “Kediyim var” değil “kedim var” deriz ve çoğu zaman “bir” kelimesini söylemeyiz: “Öğretmenim.” İngilizcede sayılabilen tek bir şeyden söz ederken *a* ya da *an* zorunludur: *I'm a teacher.*
+p *a* mı *an* mı olduğuna harf değil **ses** karar verir. Ünlü sesten önce *an*: *an apple, an hour* (h okunmaz). Ünsüz sesten önce *a*: *a book, a university* (“yu” sesiyle başlar).
+q Turkish often drops “bir”: “Öğretmenim.” In English, one countable thing must have *a* or *an*: *I'm a teacher.*
+q The **sound** decides, not the letter. Before a vowel sound use *an*: *an apple, an hour* (silent h). Before a consonant sound use *a*: *a book, a university* (it starts with a “yu” sound).
++ She has *an* old car. = Eski bir arabası var.
++ I need *a* uniform and *an* umbrella. = Bir üniforma, bir de şemsiye lazım.
+## the: ikimiz de hangisi olduğunu biliyoruz | the: we both know which one
+p İlk kez söylerken *a*, dinleyen artık hangisi olduğunu biliyorsa *the* kullan. Türkçede bu farkı çoğu zaman ek gösterir: “bir film izledim” ama “film**i** beğendim”. Tek olan şeyler de *the* alır: *the sun, the kitchen* (evin mutfağı).
+q Use *a* the first time. Use *the* when the listener knows which one. Turkish often shows this with an ending: “bir film izledim” but “film**i** beğendim”. Things that are the only one also take *the*: *the sun, the kitchen*.
++ I watched *a* film yesterday. *The* film was very long. = Dün bir film izledim. Film çok uzundu.
++ Where is *the* bathroom? = Banyo nerede?
+## Çoğullar | Plurals
+p Çoğuna *-s* eklenir. *-s, -sh, -ch, -x* ile bitenlere *-es*, ünsüz + *y* ile bitenlere *-ies* gelir. Birkaç kelime baştan değişir: *man, men*. Dikkat: Türkçede sayıdan sonra isim tekil kalır (“üç kitap”), İngilizcede çoğul olur: *three books*.
+q Most nouns add *-s*. After *-s, -sh, -ch, -x* add *-es*; consonant + *y* becomes *-ies*. A few change completely: *man, men*. Note: Turkish keeps the noun singular after a number (“üç kitap”), but English makes it plural: *three books*.
+T Tekil // Singular | Çoğul // Plural | Kural // Rule
+r *book* | *books* | -s
+r *bus, watch, box* | *buses, watches, boxes* | -es
+r *city* | *cities* | ünsüz + y → -ies // consonant + y → -ies
+r *day* | *days* | ünlü + y → -s // vowel + y → -s
+r *man, woman, child, person* | *men, women, children, people* | düzensiz // irregular
+r *foot, tooth* | *feet, teeth* | düzensiz // irregular
++ Two *women* and three *children* are at the bus stop. = Durakta iki kadın ve üç çocuk var.
+!! I am student. => I am a student. | Meslek söylerken Türkçede “bir” yoktur, İngilizcede *a* zorunludur. | Turkish has no “bir” with jobs, but English needs *a*.
+!! I have three brother. => I have three brothers. | Sayıdan sonra Türkçe tekil, İngilizce çoğul kullanır. | After a number Turkish uses the singular and English the plural.
+!! She is a honest person. => She is an honest person. | *honest* kelimesinde h okunmaz, ünlü sesle başlar. | The h in *honest* is silent, so it starts with a vowel sound.
+!! There are many peoples here. => There are many people here. | *people* zaten *person* kelimesinin çoğuludur. | *people* is already the plural of *person*.
+== I have ____ idea. ____ idea is very simple.
+1 İlk cümlede fikir yeni: dinleyen henüz bilmiyor, *a* ya da *an* gerekir. | In the first sentence the idea is new, so we need *a* or *an*.
+2 *idea* ünlü sesle başlıyor: *an idea*. | *idea* starts with a vowel sound: *an idea*.
+3 İkinci cümlede aynı fikirden söz ediyoruz, artık belli: *The idea*. | The second sentence is about the same idea, so it's known: *The idea*.
+c I have an idea. The idea is very simple.
+#1
+? mcq | My mother is ____ engineer.
+* an
+- a | *engineer* ünlü sesle başlar, *a* burada iki ünlüyü yan yana getirir. | *engineer* starts with a vowel sound, so *a* doesn't work.
+- the | *the* “hangi mühendis olduğu belli” demektir. Burada yalnız mesleğini söylüyoruz. | *the* means a known engineer. Here we only name her job.
+- (no word) | Türkçede “Annem mühendis” deriz ama İngilizcede meslekten önce *a / an* gerekir. | Turkish leaves it out, but English needs *a / an* before a job.
+i Kelimenin ilk **sesini** söyle: “en-ci-niir”. | Say the first **sound** of the word.
+e Tek kişinin mesleği *a / an* alır, ünlü sesten önce *an* gelir.
+n One person's job takes *a / an*, and before a vowel sound it's *an*.
+? fill | There are five ____ (child) in the park.
+= children
+i Bu kelimenin çoğulu *-s* ile yapılmaz. | This word doesn't make its plural with *-s*.
+e *child* düzensizdir: *children*.
+n *child* is irregular: *children*.
+#2
+? mcq | I bought a shirt and a hat. ____ hat was cheap.
+* The
+- A | Şapkadan ikinci kez söz ediliyor, artık hangisi olduğu belli. | This is the second mention, so we know which hat.
+- An | *hat* ünsüz sesle başlar, üstelik şapka artık belli. | *hat* starts with a consonant sound, and it's a known hat.
+- (no word) | Sayılabilen tekil isim önünde bir kelime ister. | A singular countable noun needs a word before it.
+e İlk cümlede *a hat* dendi, ikinci kez *the hat* olur.
+n It was *a hat* the first time, so it's *the hat* the second time.
+? fill | London and Paris are big ____ (city).
+= cities
+e Ünsüz + *y* ile biten isimde *y* gider, *-ies* gelir.
+n Consonant + *y* becomes *-ies*.
+? hata | [We have] [two] [exam] [this week].
+= 3 | exams
+e İngilizcede sayıdan sonra isim çoğul olur: *two exams*. Türkçede “iki sınav” deriz, hata buradan gelir.
+n After a number the noun is plural in English: *two exams*.
+? mcq | He studies at ____ university in Ankara.
+* a
+- an | Harf ünlü görünür ama ses “yu” ile başlar, yani ünsüzdür. | The letter is a vowel, but the sound is “yu”, a consonant.
+- (no word) | Sayılabilen tekil isim *a / an / the* ister. | A singular countable noun needs *a / an / the*.
+e *university* “yu” sesiyle başlar, bu yüzden *a university*.
+n *university* starts with a “yu” sound, so we say *a university*.
+? dizi | Mutfakta iki kadın var.
+= Two / women / are / in / the / kitchen.
++ woman; is; a
+e *woman* kelimesinin çoğulu *women*. Evin tek mutfağı belli olduğu için *the kitchen*.
+n The plural of *woman* is *women*. The house has one kitchen, so *the kitchen*.
+? fill | I can meet you in ____ hour.
+= an
+e *hour* kelimesinde *h* okunmaz, ünlü sesle başlar: *an hour*.
+n The *h* in *hour* is silent, so it starts with a vowel sound: *an hour*.
+#3
+M There is a small café near my school. The café has only four tables, but the cakes are fantastic. An old man and two women work there. The man makes the coffee and the women bake. On Fridays they give the children from my school free biscuits.
+? mcq | Why does the writer say “*The* café” in the second sentence?
+* Because the reader now knows which café it is.
+- Because it is the only café in the city. | Metin şehirdeki öbür kafelerden söz etmiyor. | The text says nothing about other cafés in the city.
+- Because *café* starts with a vowel sound. | *café* “k” sesiyle başlar, ses *the* seçimini etkilemez. | *café* starts with a “k” sound, and sound doesn't decide *the*.
+k There is a small café near my school. The café has only four tables
+e İlk cümlede *a small café* ile tanıtıldı, ikinci cümlede aynı kafe *The café* oldu.
+n The first sentence introduces *a small café*; the second talks about the same one.
+? fill | Three ____ (person) work in the café.
+= people
+k An old man and two women work there
+e Bir adam ve iki kadın, toplam üç kişi: *three people*.
+n One man and two women make three *people*.
+? mcq | “____ man makes the coffee.” Which word is right, and why?
+* The, because we already met him.
+- A, because there is one man. | Tek olması yetmez, metin onu daha önce tanıttı. | Being one isn't enough: the text has already introduced him.
+- An, because *man* is singular. | *an* yalnız ünlü sesten önce gelir. | *an* is only for vowel sounds.
+k An old man and two women work there. The man makes the coffee
+e *An old man* ile tanıtıldı, sonra *The man* olarak geri geldi.
+n He was introduced as *an old man* and comes back as *the man*.
+s Boşluk doldurma metinlerinde aynı isim ikinci kez geçiyorsa büyük olasılıkla *the* aranıyordur. | In gap-fill texts, if the noun appears for the second time, the answer is very likely *the*.
+
+@@ ds_a1_have_got | A1 | have and have got | Sahip olmak: have, have got
+h Neyin olduğunu, neyin olmadığını söyleyecek ve karşındakine soracaksın. | You'll say what you have and don't have, and ask others.
+## “Var” demenin yolu: sahibi başa al | Put the owner first
+p Türkçede “Benim bir kardeşim var” derken yüklem “var”dır. İngilizcede cümle sahibiyle başlar ve fiil *have* olur: *I have a brother.* *he, she, it* ile *has* kullanılır.
+p İngiliz İngilizcesinde konuşurken *have got* da çok duyarsın. Anlamı aynıdır: *I've got a brother.*
+q Turkish says “Benim bir kardeşim var”, with “var” as the main word. English starts with the owner and uses *have*: *I have a brother.* With *he, she, it* use *has*.
+q In spoken British English you'll often hear *have got*. The meaning is the same: *I've got a brother.*
+T Özne // Subject | have | have got
+r *I, you, we, they* | *I have a car.* | *I've got a car.*
+r *he, she, it* | *She has a car.* | *She's got a car.*
+r Olumsuz // Negative | *I don't have a car.* | *I haven't got a car.*
+r Olumsuz // Negative | *She doesn't have a car.* | *She hasn't got a car.*
+r Soru // Question | *Do you have a car?* | *Have you got a car?*
++ My flat *has* two bedrooms. = Evimin iki yatak odası var.
++ They*'ve got* a new teacher. = Yeni bir öğretmenleri var.
+## Olumsuz ve soru: iki yolu karıştırma | Don't mix the two patterns
+p *have* kullanıyorsan *do / does* yardıma gelir: *Do you have…? She doesn't have…* *have got* kullanıyorsan *have / has* kendisi öne geçer: *Have you got…? She hasn't got…* İkisini tek cümlede karıştırma.
+q With *have*, use *do / does*: *Do you have…? She doesn't have…* With *have got*, *have / has* moves: *Have you got…? She hasn't got…* Don't mix the two in one sentence.
++ *Does* he *have* any sisters? = Kız kardeşi var mı?
++ I *haven't got* any money with me. = Yanımda hiç param yok.
+## “Almak, yemek, yapmak” anlamında have | have for actions
+p *have* bazı isimlerle “yemek, içmek, yapmak” anlamına gelir: *have breakfast, have a shower, have a break*. Bu anlamda *have got* kullanılmaz.
+q With some nouns *have* means eat, drink or do: *have breakfast, have a shower, have a break*. You can't use *have got* for these.
++ We *have* lunch at twelve. = Öğle yemeğini on ikide yeriz.
++ I *have* a shower in the morning. = Sabahları duş alırım.
+!! There is a brother me. => I have a brother. | “Var” görünce *there is* yazma. Sahip olunan şey için cümleye sahibiyle başla. | Don't use *there is* for “var” when someone owns something. Start with the owner.
+!! She doesn't has a car. => She doesn't have a car. | *does* zaten *-s* işini üstlenir, fiil yalın kalır. | *does* already carries the *-s*, so the verb stays plain.
+!! Do you have got a pen? => Have you got a pen? | *do* ile *have got* aynı cümlede olmaz. | *do* and *have got* don't go together.
+!! I've got breakfast at eight. => I have breakfast at eight. | Yemek yemek anlamında *have got* kullanılmaz. | *have got* isn't used for eating.
+== My cousin ____ a new phone. (sahip)
+1 Özne *My cousin*, yani *he* ya da *she*. | The subject is *My cousin*: *he* or *she*.
+2 *he / she* ile *have* değil *has* gelir. | With *he / she* we need *has*, not *have*.
+3 *has got* da olurdu, anlam değişmez. | *has got* would also work with the same meaning.
+c My cousin has a new phone.
+#1
+? mcq | We ____ two dogs and a cat.
+* have
+- has | *has* yalnız *he, she, it* ile gelir. | *has* only goes with *he, she, it*.
+- are | *We are two dogs* “Biz iki köpeğiz” demek olur. | *We are two dogs* would mean you are dogs!
+- there are | Cümlenin öznesi *We*, ardından fiil gerekir. | The subject is *We*, so a verb must follow.
+i Sahibi kim? *We*. Tabloda ilk satıra bak. | Who is the owner? *We*. Look at the first row of the table.
+e *We* ile *have* kullanılır: *We have two dogs.*
+n *We* takes *have*.
+? dizi | Kalemin var mı?
+= Do / you / have / a / pen?
++ got; are
+i *have* kullanıyorsan soruyu *Do* başlatır. | With *have*, the question starts with *Do*.
+e *Do you have a pen?* Burada *got* eklersen kalıp karışır.
+n *Do you have a pen?* Adding *got* would mix the two patterns.
+#2
+? fill | My grandmother ____ (not / have) a computer.
+= doesn't have / does not have
+e *My grandmother* yani *she*: *doesn't have*. *does* geldiği için *has* yazılmaz.
+n *She* needs *doesn't have*. After *does* we don't write *has*.
+? hata | [Has you] [got] [any] [questions]?
+= 1 | Have you
+e *you* ile *have* gelir: *Have you got any questions?*
+n *you* takes *have*: *Have you got any questions?*
+? mcq | A: Has he got a job?\nB: Yes, he ____.
+* has
+- does | Soru *Has* ile başladı, cevap da *has* ile biter. | The question starts with *Has*, so the answer ends with *has*.
+- have | *he* ile *has* gerekir. | *he* needs *has*.
+- got | Kısa cevapta *got* söylenmez. | We don't say *got* in short answers.
+e Kısa cevap sorunun ilk kelimesini tekrarlar: *Has he…? Yes, he has.*
+n The short answer repeats the first word of the question.
+? mcq | What time do you ____ breakfast?
+* have
+- have got | Kahvaltı etmek bir eylemdir, *have got* yalnız sahiplik anlatır. | Eating breakfast is an action; *have got* only shows possession.
+- make you | Cümlede özne zaten var, tekrar edilmez. | The subject is already there.
+e “Kahvaltı etmek” *have breakfast* demektir.
+n *have breakfast* means to eat breakfast.
+? fill | It's a nice house, but it ____ got a garden.
+= hasn't / has not
+e *but* karşıtlık kurar: ev güzel ama bahçesi yok. *it* ile *hasn't got*.
+n *but* shows contrast: nice house, no garden. *it* takes *hasn't got*.
+? dizi | Emre'nin iki kız kardeşi var.
+= Emre / has / two / sisters.
++ have; sister; there are
+e Sahibi başta: *Emre has…* Sayıdan sonra çoğul: *two sisters*.
+n The owner comes first: *Emre has…*, and after a number the noun is plural.
+#3
+M Room 12 in our hostel has four beds and a big window. It hasn't got a bathroom, but there is one next door. Every bed has got its own light. We have breakfast at eight in the garden. The hostel doesn't have a restaurant, so guests cook in the kitchen in the evening.
+? tfng | Room 12 has its own bathroom.
+= F
+k It hasn't got a bathroom, but there is one next door
+x NG | Metin banyoyu açıkça anlatıyor: odada yok, yan tarafta var. | The text is clear: it isn't in the room, it's next door.
+e *hasn't got a bathroom* odada banyo olmadığını söylüyor.
+n *hasn't got a bathroom* says there isn't one in the room.
+? tfng | The hostel has got a kitchen.
+= T
+k guests cook in the kitchen in the evening
+e Konuklar akşam mutfakta yemek yapıyor, demek ki mutfak var.
+n Guests cook in the kitchen, so there is one.
+? mcq | “We *have* breakfast at eight.” In which sentence does *have* mean the same thing?
+* They have a coffee after lunch.
+- They have a coffee machine. | Burada bir makineye sahip olmak anlatılıyor. | This is about owning a machine.
+- They have two children. | Burada da sahiplik var. | This is also possession.
+- They have a big garden. | Bahçeye sahip olmak anlatılıyor. | This is about owning a garden.
+e Metindeki *have* “yemek” demek. *have a coffee* da “kahve içmek”, yani eylem.
+n In the text *have* means eat. *have a coffee* means drink one: both are actions.
+s Dinleme sorularında *She's got* ile *She's* karışır. *got* duyarsan sahiplik, duymazsan “…dır” anlamı vardır. | In listening, *She's got* and *She's* sound alike. If you hear *got*, it's about possession.
+
+@@ gr_x6_there_is_are | A1 | there is and there are | Var, yok: there is, there are
+h Bir yerde ne olduğunu ve ne olmadığını anlatacaksın. | You'll say what there is and isn't in a place.
+## “Var” iki türlü çevrilir | Two ways to translate “var”
+p “Masada kitap **var**” ile “Kitab**ım** var” aynı kelimeyi kullanır. İngilizcede ayrılırlar. Bir **yerde** bir şey olduğunu söylüyorsan *there is / there are*, birinin bir şeye **sahip** olduğunu söylüyorsan *have* kullan.
+q Turkish uses “var” both for “there is a book on the table” and for “I have a book”. English separates them: *there is / there are* for something in a **place**, *have* for something you **own**.
+T Türkçe // Turkish | İngilizce // English
+r Masada bir kitap var. (yer) // a book on the table (place) | *There is a book on the table.*
+r Bir kitabım var. (sahip) // my book (owner) | *I have a book.*
++ *There is* a park near my house. = Evimin yakınında bir park var.
++ *There are* three rooms upstairs. = Üst katta üç oda var.
+## Tekil mi çoğul mu: arkasından gelene bak | Look at the noun after it
+p *is* mi *are* mı olduğuna *there* değil, arkasındaki isim karar verir. Listede ilk sıradaki isme bakılır: *There is a sofa and two chairs.*
+p Olumsuzda *there isn't a…* ve *there aren't any…*, soruda *Is there a…?* ve *Are there any…?* denir. Sayılamayanlarda *there isn't any milk* olur.
+q The noun after it decides between *is* and *are*. In a list, look at the first noun: *There is a sofa and two chairs.*
+q Negatives: *there isn't a…*, *there aren't any…*. Questions: *Is there a…?*, *Are there any…?* With uncountable nouns say *there isn't any milk*.
+T Kaç tane // How many | Olumlu // Positive | Olumsuz // Negative | Soru // Question
+r tek // one | *There's a bank.* | *There isn't a bank.* | *Is there a bank?*
+r çok // many | *There are two banks.* | *There aren't any banks.* | *Are there any banks?*
+r sayılmaz // uncountable | *There's some milk.* | *There isn't any milk.* | *Is there any milk?*
++ *Are there* any buses at night? = Gece otobüs var mı?
++ *There isn't* any sugar in my tea. = Çayımda şeker yok.
+## there ile it | there and it
+p Bir şeyi ilk kez *there is* ile tanıtırsın, sonra onu *it / they* ile anlatırsın: *There's a café on this street. It's very quiet.*
+q First introduce something with *there is*, then talk about it with *it / they*: *There's a café on this street. It's very quiet.*
++ There's a letter for you. *It's* on the desk. = Sana bir mektup var. Masanın üstünde.
+!! In my city has a big museum. => There is a big museum in my city. | “Şehrimde büyük bir müze var” cümlesinde sahip yok, yer var. | The sentence is about a place, not an owner.
+!! There is two problems. => There are two problems. | *two problems* çoğuldur. Türkçede “iki sorun var” derken bu fark görünmez. | *two problems* is plural. Turkish “var” doesn't show this.
+!! There isn't some bread. => There isn't any bread. | Olumsuzda *some* yerine *any* gelir. | In negatives use *any*, not *some*.
+== ____ any chairs in the garden? (var mı?)
+1 Bir yerden, bahçeden söz ediyoruz. Sahip yok, öyleyse *there*. | We're talking about a place, the garden, so we need *there*.
+2 Arkadaki isim *chairs*, yani çoğul: *are*. | The noun is *chairs*, a plural: *are*.
+3 Cümle soru, bu yüzden *are* öne geçer: *Are there*. | It's a question, so *are* moves to the front.
+c Are there any chairs in the garden?
+#1
+? mcq | ____ a pharmacy next to the school.
+* There is
+- There are | Arkadaki isim tek: *a pharmacy*. | The noun is singular: *a pharmacy*.
+- It has | Neyin sahip olduğu belli değil, burada yalnız yer söyleniyor. | There is no owner here, only a place.
+- Have | Fiil öznesiz başlamaz. | A sentence can't start with the verb alone.
+i Bir yer anlatılıyor. Arkadaki isim kaç tane? | It's about a place. How many things come after?
+e Bir yerde tek bir şey var: *There is a pharmacy*.
+n One thing in a place: *There is a pharmacy*.
+? dizi | Buzdolabında süt yok.
+= There / isn't / any / milk / in / the / fridge.
++ aren't; some
+i Süt sayılamaz, yani tekil gibi davranır. | Milk is uncountable, so it works like a singular.
+e *milk* sayılamaz: *There isn't any milk*.
+n *milk* is uncountable: *There isn't any milk*.
+#2
+? fill | ____ there a lift in this building?
+= Is
+e *a lift* tekildir ve cümle sorudur: *Is there a lift?*
+n *a lift* is singular and this is a question: *Is there a lift?*
+? mcq | My aunt ____ a house in Çeşme. (sahip)
+* has
+- there is | Burada bir sahip var: *My aunt*. Yer değil sahiplik anlatılıyor. | There is an owner here: *My aunt*.
+- there has | Böyle bir kalıp yoktur. | This pattern doesn't exist.
+- have | *My aunt* yani *she*, *has* ister. | *My aunt* is *she*, so we need *has*.
+e Teyzenin evi var, yani sahiplik: *She has a house*.
+n The aunt owns it, so we use *has*.
+? hata | [There is] [some eggs] [in the box] [on the table].
+= 1 | There are
+e *some eggs* çoğul olduğu için *There are* gerekir.
+n *some eggs* is plural, so we need *There are*.
+? fill | There aren't ____ taxis here at night.
+= any
+e Olumsuz cümlede çoğul isimden önce *any* gelir.
+n In a negative sentence, use *any* before a plural noun.
+? mcq | A: Is there a cash machine here?\nB: Yes, ____ next to the café.
+* there's one
+- it has | Bir sahiplik yok, yer anlatılıyor. | There's no owner, only a place.
+- there are one | *one* tekildir, *are* ile uymaz. | *one* is singular and doesn't match *are*.
+- is there one | Cevap soru sırasıyla söylenmez. | An answer doesn't use question order.
+e *one*, *a cash machine* yerine geçiyor: *There's one next to the café.*
+n *one* stands for *a cash machine*.
+? dizi | Mahallemde iki park var.
+= There / are / two / parks / in / my / neighbourhood.
++ is; have; park
+e Yer anlatılıyor ve *two parks* çoğul: *There are two parks*.
+n It's about a place, and *two parks* is plural.
+#3
+M Our village is small, but there are two schools and a health centre. There isn't a cinema, so on Fridays the library shows films. There's a bus to the city every hour. In summer there are a lot of visitors, because there is a lake with clean, warm water nearby.
+? tfng | There is a cinema in the village.
+= F
+k There isn't a cinema, so on Fridays the library shows films
+x T | Film gösteriliyor ama kütüphanede. Metin sinemanın olmadığını açıkça söylüyor. | Films are shown, but in the library. The text clearly says there is no cinema.
+e *There isn't a cinema*: sinema yok, filmleri kütüphane gösteriyor.
+n *There isn't a cinema*: the library shows the films.
+? mcq | Why do many visitors come in summer?
+* There is a lake near the village.
+- There are two schools. | Okullar ziyaretçi nedeni olarak verilmiyor. | The schools aren't given as a reason.
+- The buses are cheap. | Metin otobüsün sıklığını söylüyor, fiyatını söylemiyor. | The text says how often the bus runs, not what it costs.
+- There is a film festival. | Yalnız cuma günleri film gösteriliyor, festival yok. | There are films on Fridays, but no festival.
+k because there is a lake with clean, warm water nearby
+e *because* nedeni verir: yakında temiz, ılık bir göl var.
+n *because* gives the reason: a clean, warm lake nearby.
+? fill | ____ a bus to the city every hour.
+= There is / There's
+k There's a bus to the city every hour
+e Belli bir yerde var olan tek otobüs seferi: *There is / There's a bus*.
+n It says something exists: *There is / There's a bus*.
+s Çeviri sorularında “var” görünce önce sor: yer mi, sahip mi? Yer ise *there is / are*, sahip ise *have / has*. | In translation questions, when you see “var”, ask: a place or an owner? Place: *there is / are*. Owner: *have / has*.
+
+@@ gr_x6_prepositions_place | A1 | Prepositions of place | Nerede? in, on, at ve komşuları
+h Bir şeyin yerini tam söyleyeceksin: içinde, üstünde, yanında, arasında. | You'll say exactly where something is: in, on, next to, between.
+## Türkçede tek ek, İngilizcede üç kelime | One Turkish ending, three English words
+p Türkçede “okul**da**, masa**da**, durak**ta**” derken hep aynı eki kullanırız. İngilizcede ise yere nasıl baktığın önemlidir.
+p *in*: bir şeyin **içi** (*in the box, in Turkey*). *on*: bir **yüzeyin üstü** (*on the table, on the wall*). *at*: haritadaki bir **nokta**, buluşma yeri (*at the bus stop, at school*).
+q Turkish uses one ending for all of these: “okulda, masada, durakta”. English looks at the place in different ways.
+q *in*: **inside** something (*in the box, in Turkey*). *on*: **on a surface** (*on the table, on the wall*). *at*: a **point** on the map (*at the bus stop, at school*).
+T in | on | at
+r *in a room* | *on the floor* | *at the door*
+r *in a city, in Spain* | *on the second floor* | *at 12 Park Street*
+r *in a car, in a taxi* | *on a bus, on a train* | *at the airport*
+r *in bed, in hospital* | *on the left* | *at home, at work*
++ The keys are *in* my pocket. = Anahtarlar cebimde.
++ There's a clock *on* the wall. = Duvarda bir saat var.
++ Let's meet *at* the station. = İstasyonda buluşalım.
+## Yan, arka, ara | Beside, behind, between
+p Bu edatlar iki şeyin birbirine göre yerini söyler. Türkçede sıra “okulun arkasında”, İngilizcede tersidir: önce edat, sonra yer: *behind the school*.
+q These words show how two things stand to each other. Turkish says “okulun arkasında”; English puts the preposition first: *behind the school*.
+T İngilizce // English | Türkçe // Turkish
+r *next to the bank* | bankanın yanında // beside it
+r *in front of the bank* | bankanın önünde // before it
+r *opposite the bank* | bankanın karşısında // on the other side of the street
+r *behind the bank* | bankanın arkasında // at its back
+r *between the bank and the café* | banka ile kafenin arasında // in the middle of two
+r *under the table* | masanın altında // below it
++ The cat is *under* the bed. = Kedi yatağın altında.
++ My house is *between* a bakery and a park. = Evim bir fırınla parkın arasında.
+## Karşısında mı, önünde mi? | Opposite or in front of?
+p *in front of* aynı tarafta, hemen önünde demektir. *opposite* ise yolun öbür tarafında, yüz yüze demektir. Türkçede ikisi de bazen “önünde” diye söylenir.
+q *in front of* means directly before it on the same side. *opposite* means across the street, face to face.
++ There's a tree *in front of* our house. = Evimizin önünde bir ağaç var.
++ The bank is *opposite* the post office. = Banka postanenin karşısında.
+!! I'm in home. => I'm at home. | *home, school, work* birer nokta gibi görülür ve *at* alır. | *home, school, work* are seen as points, so they take *at*.
+!! We are in the bus. => We are on the bus. | İçinde yürüyebildiğin otobüs ve trende *on*, arabada ve takside *in* kullanılır. | Use *on* for a bus or train, where you can walk around, and *in* for a car or taxi.
+!! The picture is at the wall. => The picture is on the wall. | Duvar bir yüzeydir. | A wall is a surface.
+!! The shop is the bank next to. => The shop is next to the bank. | İngilizcede edat isimden önce gelir. | In English the preposition comes before the noun.
+== The café is ____ the third floor.
+1 Yer nedir? Bir binanın katı. | What kind of place is it? A floor in a building.
+2 Kat, üzerinde durduğun bir yüzeydir. | A floor is a surface you stand on.
+3 Yüzey için *on* kullanılır. | For a surface we use *on*.
+c The café is on the third floor.
+#1
+? mcq | My phone is ____ my bag.
+* in
+- on | *on* olsaydı telefon çantanın üstünde durur, içinde olmazdı. | *on* would mean on top of the bag, not inside.
+- at | Çanta haritadaki bir nokta değil, içi olan bir şey. | A bag isn't a point on a map; it has an inside.
+- under | *under* altında demektir. Telefon genelde çantanın içinde olur. | *under* means below it. A phone is usually inside the bag.
+i Telefon çantanın neresinde durur? | Where in the bag does a phone go?
+e Çantanın içinde: *in my bag*.
+n Inside the bag: *in my bag*.
+? dizi | Postane bankanın yanında.
+= The / post office / is / next to / the / bank.
++ next; at
+i Önce ne var, sonra nerede: edat bankadan önce gelir. | First the thing, then the preposition, then the bank.
+e İngilizcede “yanında” isimden önce söylenir: *next to the bank*.
+n In English the preposition comes before the noun: *next to the bank*.
+#2
+? mcq | I'm waiting ____ the bus stop.
+* at
+- in | Durak kapalı bir yer değil, bir buluşma noktasıdır. | A bus stop is a point, not a closed space.
+- on | Durağın üstünde değil, orada bekliyorsun. | You're not on top of it.
+- between | *between* iki şey ister. | *between* needs two things.
+e Durak haritadaki bir noktadır: *at the bus stop*.
+n A bus stop is a point: *at the bus stop*.
+? fill | The library is ____ the bank and the school. (arasında)
+= between
+e İki yerin ortasında: *between … and …*
+n In the middle of two places: *between … and …*
+? hata | [My friends] [are] [on] [a taxi] now.
+= 3 | in
+e Taksi ve araba küçüktür, içine oturulur: *in a taxi*.
+n A taxi or car is small, so we sit *in* it.
+? mcq | The park is across the street from the school. So the park is ____ the school.
+* opposite
+- behind | *behind* arkasında demektir. | *behind* means at the back.
+- next to | *next to* aynı sırada, yanında demektir. | *next to* means beside it.
+- in front of | Yolun öbür tarafı *opposite* ile anlatılır. *in front of* hemen önü demektir. | Across the street is *opposite*. *in front of* means directly before it.
+e *across the street* yolun karşı tarafı demektir: *opposite*.
+n *across the street from* means *opposite*.
+? fill | She lives ____ Germany, but now she is at work in Izmir.
+= in
+e Ülke ve şehirler *in* alır: *in Germany*.
+n Countries and cities take *in*.
+? dizi | Köpek arabanın altında.
+= The / dog / is / under / the / car.
++ in; at
+e “Altında” *under* ile söylenir ve isimden önce gelir.
+n *under* comes before the noun.
+#3
+M My room is on the first floor. There's a desk next to the window, and my bed is between the desk and the door. My guitar is behind the door. The bus stop is in front of our building, and there is a bakery opposite it, so the street smells of bread in the morning.
+? mcq | Where is the bed?
+* between the desk and the door
+- next to the window | Pencerenin yanında olan masa. | The desk is next to the window.
+- behind the door | Kapının arkasında olan gitar. | The guitar is behind the door.
+- opposite the desk | Metin yatağın karşısında ne olduğunu söylemiyor. | The text doesn't say what is opposite the bed.
+k my bed is between the desk and the door
+e Metin açıkça söylüyor: masa ile kapının arasında.
+n The text says it directly: between the desk and the door.
+? fill | The guitar is ____ the door.
+= behind
+k My guitar is behind the door
+e *behind* arkasında demektir.
+n *behind* means at the back of something.
+? mcq | You are at the bus stop. What can you see on the other side of the street?
+* a bakery
+- the building | Durak binanın hemen önünde, aynı tarafta. | The stop is in front of the building, on the same side.
+- a school | Metinde okul geçmiyor. | There is no school in the text.
+- a window | Pencere yazarın odasında. | The window is in the writer's room.
+k there is a bakery opposite it
+e *opposite* yolun karşı tarafını anlatır, orada fırın var.
+n *opposite* means on the other side of the street.
+s IELTS dinlemede harita sorusu vardır. *opposite, next to, between, behind* kelimelerini kulağınla tanıman gerekir. | IELTS Listening has map questions. Learn to catch *opposite, next to, between, behind* by ear.
+
+@@ gr_x6_present_simple | A1 | Present simple | Geniş zaman | eski:g_pres_simple
+h Her gün ne yaptığını, neyi sevdiğini ve neyin hep doğru olduğunu anlatacaksın. | You'll talk about routines, likes and things that are always true.
+## Alışkanlık ve genel gerçek | Habits and facts
+p Türkçede “Her gün işe **gidiyorum**” diyebiliriz. İngilizcede her gün tekrarlanan iş *-ing* ile değil, geniş zamanla anlatılır: *I go to work every day.* Hep doğru olan bilgiler de böyledir: *Water boils at 100°C.*
+q Turkish can say “Her gün işe gidiyorum” with the “-iyor” tense. English doesn't use *-ing* for routines: *I go to work every day.* The same tense is used for facts: *Water boils at 100°C.*
++ I *get up* at seven. = Yedide kalkarım.
++ Shops *close* early on Sundays. = Dükkânlar pazar günleri erken kapanır.
+## he, she, it: -s unutulmaz | Don't forget the -s
+p Özne *he, she, it* ya da tek bir kişi ise fiil *-s* alır. *-ch, -sh, -s, -x, -o* ile bitenler *-es*, ünsüz + *y* ile bitenler *-ies* olur. *have* ise *has* olur.
+q With *he, she, it* or one person, the verb takes *-s*. After *-ch, -sh, -s, -x, -o* add *-es*; consonant + *y* becomes *-ies*. *have* becomes *has*.
+T I, you, we, they | he, she, it | Kural // Rule
+r *work* | *works* | -s
+r *watch, go* | *watches, goes* | -es
+r *study* | *studies* | ünsüz + y → -ies // consonant + y → -ies
+r *play* | *plays* | ünlü + y → -s // vowel + y → -s
+r *have* | *has* | düzensiz // irregular
++ My father *drives* a bus. = Babam otobüs sürer.
++ Ece *studies* at night. = Ece geceleri çalışır.
+## Olumsuz ve soru: do ve does | Negatives and questions: do and does
+p Olumsuz ve soruda yardımcı gelir: *don't / do* ve *he, she, it* için *doesn't / does*. *-s* yardımcıya geçtiği için asıl fiil yalın kalır: *She doesn't work.*
+q Negatives and questions need a helper: *don't / do*, and *doesn't / does* for *he, she, it*. The helper carries the *-s*, so the main verb stays plain: *She doesn't work.*
++ I *don't eat* meat. = Et yemem.
++ *Does* your brother *speak* German? = Kardeşin Almanca konuşur mu?
++ Where *do* they *live*? = Nerede yaşıyorlar?
+!! She work in a bank. => She works in a bank. | Türkçede de “çalışır” ile “çalışırlar” farklıdır, ama İngilizcede ek tam tersine **tekil** kişiye gelir. | In English the ending goes on the **singular** person.
+!! He doesn't likes tea. => He doesn't like tea. | *-s* zaten *doesn't* içinde, iki kez yazılmaz. | The *-s* is already in *doesn't*.
+!! I am go to school every day. => I go to school every day. | Başka fiil varsa *am* gelmez. *am* yalnız *I am tired* gibi cümlelerde olur. | Don't add *am* when there is another verb.
+!! You like coffee? => Do you like coffee? | Konuşmada duyulsa da soru *Do* ile kurulur. | The question needs *Do*.
+== My sister ____ (watch) football, but she ____ (not / play) it.
+1 Özne *My sister*, yani *she*. İlk fiil olumlu, *-s* alacak. | The subject is *she*. The first verb is positive and needs an ending.
+2 *watch* “ch” ile biter, bu yüzden *-es*: *watches*. | *watch* ends in “ch”, so add *-es*: *watches*.
+3 İkinci fiil olumsuz: *doesn't* gelir ve fiil yalın kalır: *doesn't play*. | The second is negative: *doesn't* + the plain verb.
+c My sister watches football, but she doesn't play it.
+#1
+? fill | My uncle ____ (teach) maths.
+= teaches
+i *teach* hangi harflerle bitiyor? | Which letters does *teach* end in?
+e *he* için ek gerekir, “ch”den sonra *-es*: *teaches*.
+n *he* needs an ending, and after “ch” it's *-es*.
+? dizi | Annem et yemez.
+= My / mother / doesn't / eat / meat.
++ don't; eats
+i Anne tek kişi. Olumsuzda *-s* nereye gider? | Mother is one person. Where does the *-s* go in the negative?
+e *doesn't* geldiği için *eat* yalın kalır.
+n After *doesn't* the verb stays plain: *eat*.
+#2
+? mcq | ____ your parents live in Ankara?
+* Do
+- Does | *your parents* iki kişidir, *does* yalnız tekil içindir. | *your parents* means two people; *does* is only for one.
+- Are | *live* fiili var, *are* ile yan yana gelmez. | *live* is already the verb, so *are* doesn't fit.
+- Is | *Is* tekil içindir ve burada başka bir fiil var. | *Is* is singular, and there's another verb here.
+e Çoğul özne ve *live* fiili: *Do your parents live…?*
+n A plural subject with the verb *live*: *Do your parents live…?*
+? fill | He ____ (not / drink) coffee in the evening.
+= doesn't drink / does not drink
+e *he* ile *doesn't*, ardından yalın fiil.
+n *he* takes *doesn't* + the plain verb.
+? hata | [The train] [arrive] [at nine] [every morning].
+= 2 | arrives
+e *The train* yani *it*: *arrives*.
+n *The train* is *it*, so we need *arrives*.
+? mcq | Which sentence is about a habit?
+* She walks to work on Mondays.
+- She is walking to work now. | *is walking* ve *now* şu anı anlatır. | *is walking* and *now* describe this moment.
+- She is at work today. | Bu bir durum bildiriyor, alışkanlık değil. | This gives a state, not a habit.
+- She can walk to work. | *can* yapabildiğini söyler, her zaman yaptığını değil. | *can* says it's possible, not that she does it.
+e *on Mondays* “pazartesileri” demektir, tekrar eden bir alışkanlık.
+n *on Mondays* shows a repeated habit.
+? fill | What time ____ the film start?
+= does
+e *the film* yani *it*, soru *does* ile kurulur, fiil yalın kalır: *start*.
+n *the film* is *it*, so the question needs *does*, and *start* stays plain.
+? dizi | Kardeşim hafta sonları nerede çalışır?
+= Where / does / my / brother / work / at / weekends?
++ do; works; is
+e Soru kelimesi + *does* + özne + yalın fiil.
+n Question word + *does* + subject + plain verb.
+#3
+M Kemal is a night guard at a museum. He starts work at ten in the evening and goes home at six. He doesn't sleep in the morning; he takes his daughter to school first. “I like the quiet rooms,” he says, “but I don't like the old clocks. They never stop!”
+? mcq | What does Kemal do after work?
+* He takes his daughter to school.
+- He sleeps immediately. | *He doesn't sleep in the morning* diyor. | The text says *He doesn't sleep in the morning*.
+- He goes to school. | Okula giden kızı, o yalnız götürüyor. | His daughter goes to school; he only takes her there.
+- He opens the museum. | Metinde müzeyi açtığı yazmıyor. | The text doesn't say he opens the museum.
+k He doesn't sleep in the morning; he takes his daughter to school first
+e *first* “önce” demektir: sabah önce kızını okula götürüyor.
+n *first* shows what he does before anything else.
+? tfng | Kemal has two daughters.
+= NG
+x F | Metin tek bir kızından söz ediyor ama başka çocuğu olup olmadığını söylemiyor. Yanlış diyebilmek için “tek çocuğu var” gibi bir cümle gerekirdi. | The text mentions one daughter but doesn't say she is the only one. To choose False you'd need a sentence such as “he has one child”.
+e *his daughter* deniyor ama kaç kızı olduğu yazmıyor.
+n It says *his daughter*, but not how many he has.
+? fill | Kemal ____ (not / like) the old clocks.
+= doesn't like / does not like
+k I don't like the old clocks
+e Kemal “I don't like” diyor; biz ondan söz ederken *He doesn't like* deriz.
+n He says “I don't like”; when we talk about him it becomes *He doesn't like*.
+s “Every, usually, always, on Mondays” gibi kelimeler geniş zamanı gösterir. Boşluktan önce bunları ara. | Words like *every, usually, always, on Mondays* point to the present simple. Look for them first.
+
+@@ gr_x6_present_continuous | A1 | Present continuous | Şimdiki zaman: am / is / are + -ing
+h Şu anda ne olduğunu ve bugünlerde neyle uğraştığını anlatacaksın. | You'll describe what is happening now and what you're busy with these days.
+## İki parça birden gerekir | You need both parts
+p “Okuyorum” derken tek kelime yeter. İngilizcede iki parça gerekir: *am / is / are* ve fiilin *-ing* hâli. Birini atlarsan cümle bozulur: *I am reading.*
+q Turkish needs one word: “okuyorum”. English needs two parts: *am / is / are* and the *-ing* form. Leave one out and the sentence breaks: *I am reading.*
+T Fiil // Verb | -ing | Yazım kuralı // Spelling
+r *work* | *working* | doğrudan // just add it
+r *make, write* | *making, writing* | sondaki e düşer // drop the final e
+r *sit, run, swim* | *sitting, running, swimming* | kısa ünlü + tek ünsüz: ünsüz ikilenir // short vowel + one consonant: double it
+r *lie* | *lying* | ie → y
++ The baby *is sleeping*. = Bebek uyuyor.
++ We *aren't watching* TV. = Televizyon izlemiyoruz.
++ What *are* you *doing*? = Ne yapıyorsun?
+## Şimdi mi, her gün mü? | Now or every day?
+p Türkçedeki “-iyor” hem şu an hem her gün için kullanılır. İngilizcede ayrılır: şu an ve bugünlerde için *-ing*, alışkanlık için geniş zaman.
+q Turkish “-iyor” covers both now and every day. English separates them: *-ing* for now and these days, present simple for habits.
+T Şu an, bugünlerde // Now, these days | Her zaman, sık sık // Always, often
+r *I'm drinking tea now.* | *I drink tea every morning.*
+r *She's working from home this week.* | *She works in an office.*
++ Be quiet, please. I*'m talking* on the phone. = Sessiz ol lütfen. Telefonda konuşuyorum.
++ She*'s learning* to drive this month. = Bu ay araba kullanmayı öğreniyor.
+## -ing almayan fiiller | Verbs without -ing
+p “Biliyorum, istiyorum, seviyorum” Türkçede “-iyor” alır. İngilizcede bilmek, istemek, sevmek, anlamak gibi durum fiilleri *-ing* almaz: *I know, I want, I like, I understand, I need*.
+q Turkish says “biliyorum, istiyorum” with “-iyor”. In English, state verbs don't take *-ing*: *I know, I want, I like, I understand, I need*.
++ I *want* a new bag. = Yeni bir çanta istiyorum.
++ *Do* you *understand*? = Anlıyor musun?
+!! I reading a book. => I'm reading a book. | *-ing* tek başına yüklem olmaz, *am* gerekir. | *-ing* alone can't be the verb; you need *am*.
+!! I am knowing the answer. => I know the answer. | *know* bir durumdur, *-ing* almaz. | *know* is a state, so no *-ing*.
+!! She is work now. => She is working now. | *is* geldiyse fiil *-ing* olmalı. | After *is* the verb needs *-ing*.
+!! I am going to school every day. => I go to school every day. | Her gün tekrarlanıyorsa geniş zaman gerekir. | For something repeated every day, use the present simple.
+== Look! The children ____ (run) in the garden.
+1 *Look!* “bak” demek: olay şu anda oluyor. | *Look!* tells us it is happening now.
+2 Özne *The children* çoğul: *are*. | *The children* is plural: *are*.
+3 *run* kısa ünlü ve tek ünsüzle biter, n ikilenir: *running*. | *run* ends in a short vowel + one consonant, so double the n: *running*.
+c Look! The children are running in the garden.
+#1
+? fill | I can't come now. I ____ (cook) dinner.
+= am cooking / 'm cooking
+i *now* var. İki parça gerekiyor. | There is *now*. You need two parts.
+e Şu anda olan iş: *I am cooking*.
+n Something happening now: *I am cooking*.
+? mcq | She ____ the answer.
+* knows
+- is knowing | *know* bir durum fiilidir, *-ing* almaz. | *know* is a state verb and takes no *-ing*.
+- know | *She* ile *-s* gerekir. | *She* needs an *-s*.
+- knowing | Yanında *is* olsa bile bu fiil *-ing* almaz. | Even with *is*, this verb doesn't take *-ing*.
+i “Biliyor” Türkçede -iyor alır, peki İngilizcede? | Turkish uses “-iyor” here. Does English?
+e Bilmek bir durumdur: *She knows*.
+n Knowing is a state: *She knows*.
+#2
+? mcq | Listen! Someone ____ the piano.
+* is playing
+- plays | *Listen!* sesin şu an geldiğini gösterir. Geniş zaman alışkanlık anlatır. | *Listen!* shows the sound is happening now; present simple is for habits.
+- play | *Someone* tekildir ve olay şu anda oluyor. | *Someone* is singular, and it's happening now.
+- playing | *is* eksik, yüklem tamamlanmıyor. | *is* is missing, so there's no full verb.
+e *Listen!* şu anı gösterir: *is playing*.
+n *Listen!* points to now: *is playing*.
+? fill | Where ____ (you / go)? The shop is closed!
+= are you going
+e Şu anda yolda olan birine soruluyor. Soruda *are* öne geçer.
+n You're asking someone on the way now. *are* moves in front of *you*.
+? hata | [My brother] [is studying] [medicine], and [he studies] for an exam right now.
+= 4 | he is studying
+e *right now* şu anı gösterir, *is studying* gerekir. Tıp okuması uzun süren bir dönem olduğu için ilk kısım doğru.
+n *right now* needs *is studying*. The first part is fine because studying medicine is a longer present period.
+? fill | They usually ____ (take) the bus, but today they are walking.
+= take
+e *usually* alışkanlığı gösterir, geniş zaman gerekir. *today* ise değişikliği anlatır.
+n *usually* shows a habit, so use the present simple. *today* shows the change.
+? dizi | Bu hafta evden çalışıyorum.
+= I'm / working / from / home / this / week.
++ work; am
+e *this week* bugünleri kapsayan geçici bir durum: *I'm working*.
+n *this week* is a temporary situation: *I'm working*.
+? mcq | A: Is it raining?\nB: Yes, it ____.
+* is
+- rains | Kısa cevapta asıl fiil tekrarlanmaz. | Short answers don't repeat the main verb.
+- does | Soru *Is* ile başladı. | The question starts with *Is*.
+- raining | *-ing* tek başına cevap olmaz. | *-ing* can't stand alone.
+e Kısa cevap sorudaki yardımcıyla biter: *Yes, it is.*
+n A short answer ends with the helper from the question.
+#3
+M It's Saturday morning. Usually Nil works on Saturdays, but today she is sitting in a café by the river. She is writing postcards to her friends. At the next table two boys are playing chess. An old waiter is watching them, and he isn't bringing Nil's tea! She doesn't mind. She likes the sun.
+? mcq | What is different about today?
+* Nil isn't at work.
+- Nil is playing chess. | Satranç oynayanlar yan masadaki iki çocuk. | The two boys at the next table are playing chess.
+- The café is closed. | Nil kafede oturuyor, demek ki açık. | Nil is sitting in the café, so it's open.
+- It is raining. | *She likes the sun* güneşli olduğunu gösterir. | *She likes the sun* tells us it's sunny.
+k Usually Nil works on Saturdays, but today she is sitting in a café
+e *Usually … but today …* alışkanlıkla bugünü karşılaştırır: normalde cumartesi çalışır, bugün çalışmıyor.
+n *Usually … but today …* compares the habit with today.
+? mcq | Why doesn't Nil have her tea?
+* The waiter is watching the game.
+- The waiter is writing postcards. | Kart yazan Nil. | It's Nil who is writing postcards.
+- The café has no tea. | Metin böyle bir şey söylemiyor. | The text doesn't say this.
+- She doesn't like tea. | *She doesn't mind* “umursamıyor” demek, çayı sevmediğini söylemez. | *She doesn't mind* means it isn't a problem for her.
+k An old waiter is watching them, and he isn't bringing Nil's tea
+e Garson satranç oynayanları izliyor, bu yüzden çayı getirmiyor.
+n The waiter is watching the players, so he isn't bringing the tea.
+? fill | Usually Nil ____ (work) on Saturdays.
+= works
+k Usually Nil works on Saturdays
+e *Usually* alışkanlık gösterir: *works*. Şu an olsaydı *is working* derdik.
+n *Usually* shows a habit: *works*.
+s YDS'de zaman sorusunda önce cümledeki zaman ifadesini bul: *now, at the moment, these days* ise *-ing*, *usually, every* ise geniş zaman. | In YDS tense questions find the time phrase first: *now, at the moment, these days* need *-ing*; *usually, every* need the present simple.
+
+@@ gr_x6_can_ability | A1 | can: ability, permission, requests | can: yapabilmek, izin, rica
+h Neyi yapabildiğini söyleyecek, izin isteyecek ve rica edeceksin. | You'll talk about ability, ask for permission and make requests.
+## can hiç değişmez | can never changes
+p Türkçede “yüz**ebilir**im” derken ek fiilin içine girer. İngilizcede *can* ayrı durur ve arkasından **yalın** fiil gelir. *can* kişiye göre değişmez: *She can swim* (*cans* yok, *to* yok).
+q Turkish puts the ending inside the verb: “yüzebilirim”. In English *can* stands alone, followed by the **plain** verb. It never changes: *She can swim* (no *cans*, no *to*).
+T Olumlu // Positive | Olumsuz // Negative | Soru // Question
+r *I can drive.* | *I can't drive.* | *Can you drive?*
+r *She can drive.* | *She can't drive.* | *Can she drive?*
++ My grandfather *can speak* three languages. = Dedem üç dil konuşabilir.
++ I *can't find* my glasses. = Gözlüğümü bulamıyorum.
+## İzin ve rica | Permission and requests
+p Aynı kelime izin istemek için de kullanılır: *Can I open the window?* Rica için: *Can you help me?* Daha kibar olmak istersen *Could you…?* de. Yasak olan şey *can't* ile söylenir: *You can't park here.*
+q The same word asks for permission: *Can I open the window?* It also makes requests: *Can you help me?* *Could you…?* is more polite. *can't* says something isn't allowed: *You can't park here.*
++ *Can I* sit here? = Buraya oturabilir miyim?
++ *Could you* repeat that, please? = Tekrar eder misiniz, lütfen?
++ You *can't* use your phone in the exam. = Sınavda telefonunu kullanamazsın.
+## İyi yapmak: good at | Doing something well
+p Bir şeyi ne kadar iyi yaptığını sonuna eklersin: *I can cook well. I can't sing at all.* “… konusunda iyiyim” demek için *good at* + *-ing*: *I'm good at cooking.*
+q Add how well at the end: *I can cook well. I can't sing at all.* Or use *good at* + *-ing*: *I'm good at cooking.*
++ She can type *very fast*. = Çok hızlı yazı yazabilir.
++ He's *good at* drawing. = Çizimde iyidir.
+!! She can to swim. => She can swim. | *can*'den sonra *to* gelmez. | No *to* after *can*.
+!! He cans play the piano. => He can play the piano. | *can* kişiye göre ek almaz. | *can* never takes *-s*.
+!! Do you can drive? => Can you drive? | *can* kendisi öne geçer, *do* istemez. | *can* moves to the front itself; no *do*.
+!! Can you help to me? => Can you help me? | Türkçedeki “bana” seni yanıltmasın, *help*'ten sonra edat gelmez. | Turkish says “bana yardım et”, but *help* takes no preposition.
+== “Arabayı buraya park edemezsin.” How do you say it?
+1 “Edemezsin” burada beceri değil yasak anlatıyor. Yine *can't* kullanılır. | It's about a rule, not ability. We still use *can't*.
+2 *can't*'ten sonra yalın fiil: *park*. | After *can't* use the plain verb: *park*.
+3 Yer en sona: *here*. | The place goes at the end: *here*.
+c You can't park your car here.
+#1
+? mcq | My brother ____ four languages.
+* can speak
+- can speaks | *can*'den sonra fiil ek almaz. | The verb takes no ending after *can*.
+- cans speak | *can* hiç değişmez. | *can* never changes.
+- can to speak | Araya *to* girmez. | There's no *to* here.
+i *can* ve ardından fiilin en yalın hâli. | *can* + the plainest form of the verb.
+e *can* + yalın fiil: *can speak*.
+n *can* + plain verb: *can speak*.
+? dizi | Pencereyi açabilir miyim?
+= Can / I / open / the / window?
++ do; to
+i Soruda hangi kelime başa geçer? | Which word moves to the front?
+e İzin isterken *Can I* + yalın fiil.
+n To ask permission: *Can I* + plain verb.
+#2
+? fill | I'm sorry, I ____ hear you. It's too loud here.
+= can't / cannot / can not
+e Gürültü yüzünden duyamıyor: *can't hear*.
+n It's too loud, so the speaker *can't hear*.
+? mcq | Which word starts the question?
+* Can
+- Do | *Do you play…?* sorusunun cevabı *Yes, I do* olurdu. Burada cevap *Yes, I can*. | The answer to *Do you play…?* would be *Yes, I do*. Here it is *Yes, I can*.
+- Are | *play* yalın fiil, *Are* ile *playing* gerekirdi. | With *Are* you would need *playing*.
+- Does | *you* ile *does* kullanılmaz. | *you* doesn't take *does*.
+p A: ____ you play the guitar?\nB: Yes, I can, but not very well.
+e Cevap *Yes, I can* ile veriliyor, demek ki soru da *Can* ile kuruldu.
+n The answer is *Yes, I can*, so the question starts with *Can*.
+? hata | [Can your sister] [drives] [a bus] [or a lorry]?
+= 2 | drive
+e *Can* soruda bile fiili yalın ister: *Can your sister drive?*
+n Even in a question, the verb stays plain after *can*.
+? mcq | You ____ smoke in the hospital. It's a rule.
+* can't
+- don't can | *can* olumsuzu *do* ile yapılmaz. | *can* doesn't use *do*.
+- aren't | *smoke* yalın fiil, *aren't* ile *smoking* gerekir. | *aren't* would need *smoking*.
+- not can | *not*, *can*'den sonra gelir ve birleşir: *can't*. | *not* comes after *can*: *can't*.
+e Kural bir şeyi yasaklıyor: *can't*.
+n The rule doesn't allow it: *can't*.
+? fill | She's very good at ____ (paint).
+= painting
+e *at* edatından sonra fiil *-ing* alır: *good at painting*.
+n After the preposition *at*, the verb takes *-ing*.
+? dizi | Bana yardım edebilir misiniz, lütfen?
+= Could / you / help / me, / please?
++ to; do
+e Kibar rica: *Could you help me?* *help* ile *me* arasına *to* girmez.
+n A polite request. No *to* between *help* and *me*.
+#3
+M Welcome to the City Pool! Children under eight can't swim here without an adult. You can rent a towel at the front desk, but you can't bring glass bottles to the pool. Can't you swim yet? Our teachers can help you on Tuesday evenings. The first lesson is free.
+? mcq | Who is this text for?
+* visitors to a swimming pool
+- teachers looking for a job | Öğretmenler havuzda çalışıyor, iş ilanı değil. | The teachers already work there; it isn't a job advert.
+- shop customers | Havlu kiralanıyor ama metin havuz kurallarını anlatıyor. | You can rent a towel, but the text is about pool rules.
+- adults without children | Metin çocuklara ve yetişkinlere de sesleniyor. | It's for everyone, including children with adults.
+k Welcome to the City Pool!
+e *Welcome to the City Pool* havuza gelenlere seslenir.
+n *Welcome to the City Pool* speaks to visitors.
+? tfng | A six-year-old child can swim here alone.
+= F
+k Children under eight can't swim here without an adult
+e Altı, sekizden küçüktür. Yanında bir yetişkin olmadan yüzemez.
+n Six is under eight, so the child needs an adult.
+? fill | You ____ bring glass bottles to the pool.
+= can't / cannot / can not
+k you can't bring glass bottles to the pool
+e Cam şişe yasak: *can't*.
+n Glass bottles aren't allowed: *can't*.
+s *can* ve *can't* dinlemede çok benzer duyulur. *can* kısa ve zayıf, *can't* uzun ve vurgulu söylenir. | In listening, *can* and *can't* sound close. *can* is short and weak; *can't* is long and stressed.
+
+@@ ds_a1_questions | A1 | Asking questions | Soru kurmak
+h Karşındakine ne, nerede, ne zaman, kim ve kaç diye soracaksın. | You'll ask what, where, when, who and how many.
+## İki ayrı kalıp | Two patterns
+p Türkçede sonuna “mi” eklemek ya da soru kelimesini koymak yeter, sıra değişmez. İngilizcede **sıra** değişir. Cümlede *am / is / are* ya da *can* varsa o öne geçer. Başka fiil varsa *do / does* gelir ve öne geçer.
+q Turkish adds “mi” or a question word and keeps the order. English changes the **order**. If there is *am / is / are* or *can*, it moves forward. With any other verb, *do / does* comes in at the front.
+T Cümle // Sentence | Soru // Question
+r *She is at home.* | *Is she at home?*
+r *They can swim.* | *Can they swim?*
+r *You live here.* | *Do you live here?*
+r *He works here.* | *Does he work here?*
++ *Is* this seat free? = Bu koltuk boş mu?
++ *Does* the bus *stop* here? = Otobüs burada durur mu?
+## Soru kelimesi en başa | The question word goes first
+p Soru kelimesi başa gelir, sonra yardımcı, sonra özne, sonra fiil: *Where do you live?* Türkçede “Nerede oturuyorsun?” ile “Sen nerede oturuyorsun?” ikisi de olur, İngilizcede tek sıra vardır.
+q The order is: question word + helper + subject + verb: *Where do you live?* Turkish allows different orders, English only this one.
+T Soru // Word | Neyi sorar // Asks about | Örnek // Example
+r *what* | ne // a thing | *What do you do?*
+r *where* | nerede, nereye // a place | *Where is the exit?*
+r *when, what time* | ne zaman, saat kaçta // a time | *What time does it open?*
+r *who* | kim // a person | *Who is your teacher?*
+r *why* | neden // a reason | *Why are you late?*
+r *how* | nasıl // a way or state | *How do you go to work?*
+r *how many, how much* | kaç, ne kadar // a number or price | *How much is this?*
++ *Where are* you from? = Nerelisin?
++ *How much does* a ticket *cost*? = Bir bilet ne kadar?
+## Kim yaptı: do yok | When who is the subject
+p *who* ya da *what* işi yapan kişinin kendisini soruyorsa sıra değişmez ve *do* gelmez: *Who lives here?* (Burada kim yaşıyor?) Cevap özne olacak.
+q When *who* or *what* asks about the doer, the order doesn't change and there is no *do*: *Who lives here?* The answer will be the subject.
++ *Who wants* coffee? = Kim kahve ister?
++ *What makes* this noise? = Bu sesi ne çıkarıyor?
+!! Where you live? => Where do you live? | Soru kelimesi tek başına yetmez, *do* gerekir. | A question word isn't enough; you need *do*.
+!! What is do you want? => What do you want? | *is* ve *do* aynı soruda olmaz. | *is* and *do* don't go together.
+!! How many years old are you? => How old are you? | Yaş *how old* ile sorulur. | Ask about age with *how old*.
+!! Who does teach you? => Who teaches you? | *Who* işi yapanı soruyor, *does* gerekmez. | *Who* is the subject here, so there's no *does*.
+== “Kardeşin nerede çalışıyor?”
+1 Soru kelimesi başa: *Where*. | Start with the question word: *Where*.
+2 Fiil *work* ve özne tek kişi: *does*. | The verb is *work* and the subject is one person: *does*.
+3 Sonra özne ve yalın fiil: *your brother work*. | Then the subject and the plain verb: *your brother work*.
+c Where does your brother work?
+#1
+? dizi | Saat kaçta kalkarsın?
+= What / time / do / you / get up?
++ are; does
+i Sıra: soru kelimesi, yardımcı, özne, fiil. | Order: question word, helper, subject, verb.
+e *get up* fiili var, bu yüzden *do* gelir.
+n There is a verb, *get up*, so we need *do*.
+? mcq | ____ is your birthday? – It's in May.
+* When
+- Where | Cevap bir ay, yer değil. | The answer is a month, not a place.
+- Who | Cevap kişi değil. | The answer isn't a person.
+- Why | Cevap neden vermiyor. | The answer gives no reason.
+i Cevaba bak: *in May* neyi söylüyor? | Look at the answer: what does *in May* tell you?
+e *in May* zaman bildirir: *When*.
+n *in May* is a time: *When*.
+#2
+? fill | How ____ brothers do you have? – Two.
+= many
+e Sayılabilen isimle *how many*, sayılamayanla *how much*.
+n Use *how many* with things you can count.
+? mcq | Who ____ next door?
+* lives
+- does live | *Who* işi yapanı soruyor, *does* gerekmez. | *Who* is the subject, so no *does*.
+- live | *Who* tekil sayılır, *-s* ister. | *Who* is treated as singular and needs *-s*.
+- is live | *is* ile yalın fiil yan yana gelmez. | *is* can't go with a plain verb.
+e Yan evde oturan kişi soruluyor. *Who* özne: *Who lives…?*
+n The question asks for the person living there; *Who* is the subject.
+? hata | [Why] [does your parents] [work] [on Sundays]?
+= 2 | do your parents
+e *your parents* çoğul: *do*.
+n *your parents* is plural: *do*.
+? dizi | Bu çanta ne kadar?
+= How / much / is / this / bag?
++ many; does
+e Fiyat *How much is…?* ile sorulur.
+n Ask about a price with *How much is…?*
+? mcq | A: ____ do you go to school?\nB: By bus.
+* How
+- Where | Yer zaten soruda söylenmiş: *to school*. | The place is already in the question: *to school*.
+- What | *By bus* bir nesne değil, bir yol. | *By bus* is a way, not a thing.
+- When | Cevap zaman söylemiyor. | The answer gives no time.
+e *By bus* nasıl gittiğini söyler: *How*.
+n *By bus* tells the way: *How*.
+? fill | Where ____ your sister from?
+= is / 's
+e Cümlede başka fiil yok ve özne tekil: *Where is your sister from?*
+n There's no other verb and the subject is singular: *is*.
+#3
+M New student? Answer five short questions at the desk on the ground floor. What is your name? Where are you from? Which language do you speak at home? When do you want to start? How many hours can you study every week? The desk opens at nine and closes at four. Bring a photo, please.
+? mcq | What doesn't the desk ask about?
+* your job
+- your country | *Where are you from?* ülkeyi sorar. | *Where are you from?* asks this.
+- your home language | *Which language do you speak at home?* bunu sorar. | *Which language do you speak at home?* asks this.
+- your study time | *How many hours can you study?* bunu sorar. | *How many hours can you study?* asks this.
+k What is your name? Where are you from? Which language do you speak at home?
+e Beş soru var: ad, ülke, evde konuşulan dil, başlama zamanı, haftalık saat. İş sorulmuyor.
+n The five questions are name, country, home language, start date and weekly hours. There's no job question.
+? dizi | Masa saat kaçta kapanıyor?
+= What / time / does / the / desk / close?
++ closes; is
+k The desk opens at nine and closes at four
+e *does* geldiği için *close* yalın kalır.
+n With *does*, the verb is plain: *close*.
+? mcq | “I can study six hours a week.” Which question is this an answer to?
+* the fifth
+- the second | İkinci soru nereli olduğunu soruyor. | The second asks where you're from.
+- the third | Üçüncü soru evde konuşulan dili soruyor. | The third asks about your home language.
+- the fourth | Dördüncü soru başlangıç zamanını soruyor. | The fourth asks when you want to start.
+k How many hours can you study every week?
+e *six hours* bir sayıdır, *How many hours…?* sorusunun cevabıdır.
+n *six hours* answers *How many hours…?*, the fifth question.
+s Konuşma sınavında soruyu yanlış anlamamak için ilk kelimeye odaklan: *when* zaman, *why* neden ister. | In speaking tests listen for the first word: *when* wants a time, *why* wants a reason.
+
+@@ ds_a1_like_want | A1 | like, want, would like | Sevmek ve istemek: like, want, would like
+h Neyi sevdiğini, ne istediğini söyleyecek ve kibarca sipariş vereceksin. | You'll say what you like and want, and order politely.
+## like + -ing, want + to | like + -ing, want + to
+p Türkçede “yüzme**yi** severim” ve “yüz**mek** isterim” deriz. İngilizcede de iki fiil farklı biçim ister: *I like swimming*, *I want to swim*.
+q Turkish uses “yüzmeyi severim” but “yüzmek isterim”. English also uses two forms: *I like swimming*, *I want to swim*.
+T Fiil // Verb | İsimle // With a noun | Fiille // With a verb
+r *like, love, hate* | *I like music.* | *I like dancing.*
+r *want* | *I want a coffee.* | *I want to go home.*
+r *would like* | *I'd like a coffee.* | *I'd like to go home.*
++ She *loves cooking*. = Yemek yapmayı çok sever.
++ I *want to learn* French. = Fransızca öğrenmek istiyorum.
+## like ile would like | like and would like
+p *I like tea* her zaman çay sevdiğini söyler. *I'd like a tea* şimdi bir çay istediğini söyler ve *I want*'tan daha kibardır. Garson *Would you like…?* diye sorar, *Do you like…?* ise zevkini sorar.
+q *I like tea* is about your taste in general. *I'd like a tea* means you want one now, and it's more polite than *I want*. A waiter asks *Would you like…?*; *Do you like…?* asks about your taste.
++ *Would you like* some water? = Biraz su ister misiniz?
++ *I'd like* two tickets, please. = İki bilet rica ediyorum.
+## Birine bir şey yaptırmak istemek | Wanting someone to do something
+p “Gelmeni istiyorum” cümlesini *I want that you come* diye kurma. İngilizcede kişi araya girer: *I want you to come.*
+q Don't say *I want that you come*. The person goes in the middle: *I want you to come.*
++ My mother *wants me to call* her. = Annem onu aramamı istiyor.
+!! I want go home. => I want to go home. | *want* ile fiil arasında *to* zorunludur. | You need *to* between *want* and a verb.
+!! Do you like a tea? => Would you like a tea? | Şu an ikram ediyorsan *Would you like* gerekir. | To offer something now, use *Would you like*.
+!! I am wanting a sandwich. => I want a sandwich. | *want* bir durumdur, *-ing* almaz. | *want* is a state, so no *-ing*.
+!! I very like it. => I like it very much. | “Çok” sona gider: *very much, a lot*. | *very much* or *a lot* goes at the end.
+== In a café: “____ a glass of lemonade, please.”
+1 Bir şey sipariş ediyorsun: zevkini değil, şu anki isteğini söylüyorsun. | You're ordering, so it's about what you want now, not your taste.
+2 *please* kibar bir durum olduğunu gösteriyor. | *please* shows it should be polite.
+3 Kibar istek: *I'd like*. | A polite wish: *I'd like*.
+c I'd like a glass of lemonade, please.
+#1
+? fill | We want ____ (visit) the old town.
+= to visit
+i *want* arkasından fiil gelirse araya bir kelime girer. | A small word goes between *want* and a verb.
+e *want* + *to* + yalın fiil.
+n *want* + *to* + plain verb.
+? mcq | (At a party) ____ something to drink?
+* Would you like
+- Do you like | Bu genel zevkini sorar, ikram etmez. | This asks about taste in general; it isn't an offer.
+- Are you like | *like* burada fiil, *are* ile gelmez. | *like* is a verb here and doesn't go with *are*.
+- Do you want to | *to* arkasından fiil ister, oysa *something* geliyor. | *to* needs a verb, but *something* follows.
+i Şu an bir şey ikram ediyorsun. | You're offering something now.
+e İkram için *Would you like…?*
+n For an offer: *Would you like…?*
+#2
+? fill | My son likes ____ (swim) in the sea.
+= swimming / to swim
+e *like* sonrasında *-ing* en yaygın biçimdir. *to swim* de doğru sayılır. Yazarken *m* ikilenir: *swimming*.
+n *-ing* is the most common after *like*, and *to swim* is also accepted. Double the *m*: *swimming*.
+? mcq | My teacher wants ____ more.
+* me to read
+- that I read | Türkçedeki gibi “okumamı” yan cümle yapma, *want* böyle kullanılmaz. | *want* isn't followed by *that*.
+- I read | Fiilden sonra *I* değil *me* gelir, ardından *to*. | After a verb use *me*, then *to*.
+- me reading | *want* burada *to* ister. | *want* takes *to* here.
+e *want* + kişi + *to* + fiil.
+n *want* + person + *to* + verb.
+? hata | [I'd like] [visit] [Rome] [next summer].
+= 2 | to visit
+e *I'd like* + *to* + fiil: *I'd like to visit*.
+n *I'd like* + *to* + verb.
+? dizi | Bir fincan kahve istiyorum, lütfen.
+= I'd / like / a / cup / of / coffee, / please.
++ I; to
+e Sipariş verirken en kibar yol *I'd like*.
+n *I'd like* is the polite way to order.
+? mcq | “I like chocolate.” What does this mean?
+* I enjoy chocolate in general.
+- I want some chocolate now. | Bunun için *I'd like some chocolate* denir. | For this you say *I'd like some chocolate*.
+- I look like chocolate. | “…e benzemek” *look like* ile söylenir. | That would be *look like*.
+- I have some chocolate. | Sahiplik *have* ile söylenir. | Possession uses *have*.
+e *like* genel zevki anlatır, o an istemeyi değil.
+n *like* is about general taste, not a wish now.
+? fill | She doesn't ____ to go out tonight. She's tired.
+= want
+e *doesn't* sonrası yalın fiil, ardından *to go* geliyor: *want to go*.
+n After *doesn't* use the plain verb, and *to go* follows: *want to go*.
+#3
+M Dear Eda, thank you for your letter. I'd like to come to Izmir in June, but I don't like very hot weather, so I want to travel in the first week. I love walking and I'd like to see the old market. My sister wants me to bring her some soap. Would you like anything from Vienna? Love, Anna
+? mcq | Why does Anna choose the first week of June?
+* She doesn't like very hot weather.
+- Her sister wants to come. | Kız kardeşi gelmek değil, sabun istiyor. | Her sister wants soap, not a trip.
+- The old market is open then. | Metin pazarın ne zaman açık olduğunu söylemiyor. | The text doesn't say when the market is open.
+- She has a letter from Eda. | Mektup teşekkür nedeni, tarih nedeni değil. | The letter is why she says thank you, not why she picks the date.
+k I don't like very hot weather, so I want to travel in the first week
+e *so* sonucu bağlar: sıcağı sevmiyor, bu yüzden ilk hafta.
+n *so* links the reason and the result.
+? tfng | Anna's sister is coming to Izmir too.
+= NG
+x F | Metin kardeşin gelmeyeceğini söylemiyor. Yalnız sabun istediğini biliyoruz. Yanlış diyebilmek için “kardeşim gelmiyor” gibi bir bilgi gerekirdi. | The text doesn't say she isn't coming. We only know she wants soap. For False you'd need “my sister isn't coming”.
+x T | Kardeşten söz ediliyor diye geldiğini düşünme, böyle bir bilgi yok. | She is mentioned, but nothing says she is coming.
+k My sister wants me to bring her some soap
+e Kardeşin yolculuğu hakkında bilgi yok.
+n There's no information about the sister travelling.
+? fill | Anna asks Eda: “Would you ____ anything from Vienna?”
+= like
+k Would you like anything from Vienna?
+e Bir şey getirmeyi teklif ediyor: *Would you like…?*
+n She is offering to bring something: *Would you like…?*
+s TOEFL'daki e-posta yazma görevinde rica ederken *I want* yerine *I'd like to* yaz, ton hemen kibarlaşır. | In the TOEFL email task, write *I'd like to* instead of *I want* for a polite tone.

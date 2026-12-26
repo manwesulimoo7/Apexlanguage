@@ -72,16 +72,18 @@ function dinleme() {
   return out;
 }
 
-/* ---------- ders: @@ id | düzey | Title | Başlık | eski:id,id ---------- */
+/* ---------- ders: @@ id | düzey | Title | Başlık | eski:id,id | bec:beceri (soru tekniği dersiyse) ---------- */
 function ders() {
   const out = [];
   for (const d of dosyalar("ders")) for (const b of dene(() => bloklar(d)) || []) dene(() => {
-    const [id, lv, ad, tr, eskiler] = b.ust; kimlik(id, b.yer); if (!DUZEY.includes(lv) || !tr) throw new Hata(`${b.yer} başlık hatalı`);
-    const D = { id, lv, ad, tr, eski: eskiler ? eskiler.replace("eski:", "").split(",") : [], h: null, bol: [], tuz: [], ornek: null, s1: [], s2: [], s3: [] };
+    const [id, lv, ad, tr, ...diger] = b.ust, alan = (k) => (diger.find((x) => x.startsWith(k + ":")) || "").slice(k.length + 1); kimlik(id, b.yer); if (!DUZEY.includes(lv) || !tr) throw new Hata(`${b.yer} başlık hatalı`);
+    const bec = alan("bec"); if (bec && !BECERI[bec]) throw new Hata(`${b.yer} bilinmeyen beceri: ${bec}`);
+    const D = { id, lv, ad, tr, eski: alan("eski") ? alan("eski").split(",") : [], ...(bec ? { bec } : {}), h: null, bol: [], tuz: [], ornek: null, s1: [], s2: [], s3: [] };
     let bo = null, evre = 0; const ev = { 1: [], 2: [], 3: [] }; let m3 = [];
     for (const x of b.l) {
       const { i, v, no } = x;
       if (/^#[123]$/.test(i)) { evre = +i[1]; continue; }
+      if (i === "%") { (D.kaynak = D.kaynak || []).push(bol(v)); continue; }
       if (evre && i === "M") { m3.push(v); continue; } if (evre && i === "s") { D.sinav = bol(v); continue; }
       if (evre) { ev[evre].push(x); continue; }
       if (i === "h") D.h = bol(v);
@@ -93,7 +95,7 @@ function ders() {
       else if (i === "==") D.ornek = { q: v, a: [], c: "" }; else if (/^\d$/.test(i)) D.ornek.a.push(bol(v)); else if (i === "c") D.ornek.c = v;
       else throw new Hata(`${no} derste beklenmeyen işaret: ${i}`);
     }
-    for (const n of [1, 2, 3]) D["s" + n] = sorular(ev[n], { id: id + ".s" + n, beceri: id, nerede: "ders" }); if (m3.length) D.m3 = m3;
+    for (const n of [1, 2, 3]) D["s" + n] = sorular(ev[n], { id: id + ".s" + n, beceri: id, nerede: "ders", ps: n === 3 && m3.length ? m3 : null }); if (m3.length) D.m3 = m3;
     const eksik = [["hedef", D.h && D.h.length === 2], ["bölüm", D.bol.length >= 2 && D.bol.every((x) => x.p && x.q && x.b.length === 2)], ["örnek cümle", D.bol.reduce((a, x) => a + x.o.length, 0) >= 5], ["tuzak", D.tuz.length >= 2], ["çözümlü örnek", D.ornek && D.ornek.a.length >= 2 && D.ornek.c], ["birlikte", D.s1.length >= 2 && D.s1.every((q) => q.i)], ["kendin", D.s2.length >= 5], ["yeni bağlam", D.s3.length >= 2 && D.m3]].filter((x) => !x[1]).map((x) => x[0]);
     if (eksik.length) throw new Hata(`${b.yer} ${id}: eksik ${eksik.join(", ")}`);
     for (const k of ["s1", "s2", "s3"]) for (const q of D[k]) delete q.b;
@@ -101,18 +103,22 @@ function ders() {
   });
   if (!out.length) return out;
   const g = grupla(out, (x) => x.lv); for (const lv of DUZEY) if (g[lv]) yaz(`ders/${lv.toLowerCase()}.json`, { d: g[lv] });
-  yaz("ders/dizin.json", { d: DUZEY.flatMap((lv) => (g[lv] || []).map((x) => ({ id: x.id, lv, ad: x.ad, tr: x.tr, eski: x.eski, q: x.s1.length + x.s2.length + x.s3.length }))) });
+  yaz("ders/dizin.json", { d: DUZEY.flatMap((lv) => (g[lv] || []).map((x) => ({ id: x.id, lv, ad: x.ad, tr: x.tr, eski: x.eski, ...(x.bec ? { bec: x.bec } : {}), q: x.s1.length + x.s2.length + x.s3.length }))) });
   return out;
 }
 
-/* ---------- paket: @@ id | SINAV | tür | düzey | alan | biçim sürümü ---------- */
+/* ---------- paket: @@ sinav-tur[_alan]-NN | SINAV | tür | düzey | alan ya da genel | biçim sürümü ---------- */
 function paket() {
   const out = [];
   for (const d of dosyalar("paket")) for (const b of dene(() => bloklar(d)) || []) dene(() => {
     const [id, sinav, tur, lv, alan, surum] = b.ust; kimlik(id, b.yer); if (!DUZEY.includes(lv) || !surum) throw new Hata(`${b.yer} başlık hatalı`);
-    const [bas, son] = soruBol(b.l), p = alt(bas, "P").map((x) => x.v), s = sorular(son, { id, ps: p.length ? p : null, nerede: "paket" }), bes = sinav === "YDS" || sinav === "YOKDIL";
-    for (const q of s) { if (bes && q.tur === "mcq" && q.o.length !== 5) throw new Hata(`${b.yer} beş şık olmalı: ${q.q.slice(0, 50)}`); if (q.tur === "mcq" && Object.keys(q.x || {}).length !== q.o.length - 1) throw new Hata(`${b.yer} her yanlış şıkkın gerekçesi olmalı: ${q.q.slice(0, 50)}`); }
-    const o = { id, sinav, tur, lv, alan: alan === "genel" ? undefined : alan, surum, s }; if (p.length) o.p = p; const y = tek(bas, "h"); if (y) o.y = bol(y); const w = tek(bas, "W"); if (w) o.w = sozluk(w); out.push(o);
+    const on = sinav.toLowerCase() + "-" + tur + (alan === "genel" ? "" : "_" + alan) + "-"; if (!id.startsWith(on)) throw new Hata(`${b.yer} kimlik ${on} ile başlamalı: ${id}`);
+    const [bas, son] = soruBol(b.l), p = alt(bas, "P").map((x) => x.v), liste = tek(bas, "O"), s = sorular(son, { id, ps: p.length ? p : null, nerede: "paket", liste: liste ? liste.split(/\s*;\s*/) : null }), bes = sinav === "YDS" || sinav === "YOKDIL";
+    for (const q of s) { if (bes && q.tur === "mcq" && q.o.length !== 5) throw new Hata(`${b.yer} beş şık olmalı: ${q.q.slice(0, 50)}`); if (q.tur === "mcq" && !liste && !q.par && Object.keys(q.x || {}).length !== q.o.length - 1) throw new Hata(`${b.yer} her yanlış şıkkın gerekçesi olmalı: ${q.q.slice(0, 50)}`); }
+    const o = { id, sinav, tur, lv, alan: alan === "genel" ? undefined : alan, surum, s }; if (p.length) o.p = p; const y = tek(bas, "h"); if (y) o.y = bol(y); const w = tek(bas, "W"); if (w) o.w = sozluk(w);
+    const kay = kaynakSatir(bas).filter(([k]) => k !== "kurgu"); if (kay.length) o.kaynak = kay; else if (p.length) o.kur = 1;
+    for (const [k] of o.w || []) if (!p.join(" ").toLowerCase().includes(k.toLowerCase())) throw new Hata(`${b.yer} sözlükçe kelimesi metinde yok: ${k}`);
+    out.push(o);
   });
   if (!out.length) return out;
   const g = grupla(out, (x) => x.sinav.toLowerCase() + "-" + x.tur); for (const k of Object.keys(g)) yaz(`paket/${k}.json`, { t: g[k] });
