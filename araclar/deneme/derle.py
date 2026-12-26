@@ -6,12 +6,14 @@ Metin biçimi (satır başındaki harf ne olduğunu söyler):
   Q soru      P k1 (sorunun parçası)      - yanlış seçenek      * doğru seçenek
   E Türkçe açıklama       N İngilizce açıklama       X C | çeldirici gerekçesi | reason
   K kanıt // kanıt        T beceri                   D ders kimliği
+IELTS ve TOEFL denemelerinin biçimi bolumlu.py'de anlatılır.
 E ve N, "bicim" yazan denemelerde zorunludur. K parçada harfi harfine geçmelidir.
 """
-import re,json,glob,os,collections,sys
+import re,json,glob,os,collections,sys,bolumlu
 D=os.path.dirname(os.path.abspath(__file__)); KOK=os.path.join(D,"..","..","kaynak"); K=os.path.join(KOK,"deneme"); os.makedirs(K,exist_ok=True)
 DAG={"YDS":[6,10,10,10,6,20,5,4,4,5],"YOKDIL":[6,14,10,11,12,6,6,15]}   # gerçek sınavların soru dağılımı
 BECERI={"ana-fikir","ayrinti","cikarim","tutum","kesinlik","verilmemis","gonderim","kelime-baglam","yapi","neden-sonuc","karsilastirma","amac","esanlam","sira"}
+sys.dont_write_bytecode=True
 def oku(f):
     d=None; p=None; q=None
     for no,l in enumerate(open(f,encoding="utf-8"),1):
@@ -57,6 +59,12 @@ if __name__=="__main__":
     for f in sorted(glob.glob(D+"/yds*.txt"))+sorted(glob.glob(D+"/yokdil*.txt")):
         d=oku(f); d.setdefault("en",d["ad"].replace("Sosyal Denemesi","Social Sciences Mock Test").replace("Denemesi","Mock Test")); print(d["id"],denetle(d,80,DAG[d["sinav"]],dersler)); yaz(d["id"],d)
         dizin.append({"id":d["id"],"sinav":d["sinav"],"ad":d["ad"],"en":d["en"],"n":len(d["s"]),"sure":d["sure"],**({"alan":d["alan"]} if "alan" in d else {})})
-    for f in sorted(glob.glob(D+"/ielts*.json"))+[f"{D}/toefl-{x}{n}.json" for n in range(1,9) for x in ("r","l","w") if os.path.exists(f"{D}/toefl-{x}{n}.json")]:
-        d=json.load(open(f,encoding="utf-8")); yaz(d["id"],d); dizin.append({"id":d["id"],"sinav":d["sinav"],"ad":d["ad"],"n":sum(len(g["s"]) for p in d["bolum"] for g in p["g"]),"sure":d["sure"],"tur":d["tur"]}); print(d["id"],dizin[-1]["n"])
+    # bölümlü denemeler: ilk setler betikle (json), sonrakiler metinle (txt) yazıldı
+    for s in ("ielts-r","ielts-l","toefl-r","toefl-l","toefl-w"):
+        for n in range(1,20):
+            t,j=f"{D}/{s}{n}.txt",f"{D}/{s}{n}.json"
+            if os.path.exists(t): d=bolumlu.oku(t); say=bolumlu.denetle(d,bolumlu.SAYI[d["sinav"],d["tur"]],dersler,BECERI)
+            elif os.path.exists(j): d=json.load(open(j,encoding="utf-8")); say=""
+            else: continue
+            yaz(d["id"],d); dizin.append({"id":d["id"],"sinav":d["sinav"],"ad":d["ad"],"n":sum(len(g["s"]) for p in d["bolum"] for g in p["g"]),"sure":d["sure"],"tur":d["tur"]}); print(d["id"],dizin[-1]["n"],say)
     yaz("dizin",{"d":dizin})

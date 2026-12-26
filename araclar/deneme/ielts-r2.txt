@@ -1,0 +1,316 @@
+@ ielts-r2 | IELTS | reading | IELTS Academic Reading 2 | 3600 | bicim=IELTS Academic 2026
+## Reading Passage 1 | The Lines on the Packet
+. In 1948 the manager of a supermarket visited the Drexel Institute of Technology in Philadelphia with an unusual request. Queues at his checkouts were costing him money, and he begged one of the deans to find a way of recording purchases automatically. The dean was not interested. However, a young postgraduate named Bernard Silver happened to overhear the conversation, and he described it to his friend Norman Joseph Woodland. Woodland became so absorbed in the problem that he gave up his studies, sold some shares that he owned and moved into his grandfather's flat in Miami Beach in order to think.
+. What he needed was a code that a machine could read. The only code Woodland knew was Morse, which he had learned as a boy scout. One day in January 1949, while he was sitting on the beach and turning dots and dashes over in his mind, he pushed four fingers into the sand and, for no particular reason, pulled them towards him. Looking at the four lines, he realised that information could be carried by wide lines and narrow ones instead of by dots and dashes. A moment later he swept his fingers round into a circle. He and Silver preferred the circular version, which looked like the target in an archery competition, because it could be read accurately from any angle, and this was the design described in the patent they were granted in 1952.
+. An idea is not yet a product, however. The machine that the two men built to read their symbol was the size of a desk and depended on a powerful light bulb. An independent assessment concluded that the invention was twenty years ahead of its time: there was no light source bright enough to read the symbols reliably, and no computer small enough to make use of the information. Both gaps were filled in the 1960s. The laser, first demonstrated in 1960, provided the light, although Theodore Maiman, who built it, wrote later that he had not foreseen its use at the supermarket checkout. Computers, meanwhile, were becoming smaller and cheaper every year.
+. The first industry to try scanning was not the grocery trade at all. About fifteen years after the patent, American railways began to put coded labels on their freight wagons so that scanners beside the track could identify them. The system was a failure, because the wagons shook as they passed and the readings could not be trusted. The supermarkets faced a different obstacle. A scanner was of no use to a shop unless most of its goods carried a symbol, while manufacturers saw no reason to print symbols that no shop could read. The solution was to bring both sides together. A committee of manufacturers and retailers was set up, and computer companies were invited to compete for the design of a single symbol that would appear on everything.
+. The circular design had a head start, and in 1972 it was tested in a supermarket in Cincinnati, where sales compared well with those of other branches. Yet it had a weakness that the beach had not revealed. If the ink smudged even slightly during printing, the whole symbol became useless. George Laurer, an engineer at IBM, had been asked by his managers to support the circle, but he refused to recommend something in which he did not believe. Instead he designed a rectangle made up of vertical bars, which fitted more information into less space. To convince his superiors, his team asked a colleague who was an excellent softball pitcher to throw small ashtrays, with symbols on the bottom, over the scanner as fast as he could. The machine read them without difficulty, and in 1973 the committee chose the rectangle.
+. The first real test came at eight o'clock on the morning of 26 June 1974, in the small town of Troy, Ohio, where a cashier passed a pack of chewing gum over the glass. The customer was in fact a manager of the supermarket company. He later explained that he had picked the gum to show that a symbol could be printed on something so small.
+. The revolution that followed was a slow one. Some manufacturers feared that the symbol would spoil the appearance of their packets. Consumer groups suspected that shops would raise prices without anyone noticing, and they campaigned for laws obliging shops to mark the price on every item; eighteen states passed one. The enormous savings that had been forecast did not appear when they were expected. Scanning spread rapidly only in the 1980s, once large discount stores had adopted it, and by 1989 it was used for more than half of American grocery sales. Its inventors had imagined a quicker queue. What shopkeepers valued most in the end was knowledge, since a till that recognises every product also knows, at any moment, what has been sold and what must be ordered. Those who developed the code had expected fewer than ten thousand companies to use it. By the beginning of this century it was being scanned more than five billion times a day.
+#G tfng | Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN. | İfade parçayla uyuşuyorsa TRUE, çelişiyorsa FALSE, bilgi yoksa NOT GIVEN.
+? The dean of the institute asked Bernard Silver to help the supermarket manager.
+= F
+e Dekan konuyla ilgilenmedi; Silver konuşmaya kulak misafiri oldu. Kimse ondan yardım istemedi.
+n The dean was not interested. Silver only overheard the conversation; nobody asked him to help.
+k The dean was not interested. // happened to overhear the conversation
+t ayrinti
+d bc_tfng
+? Woodland was already familiar with Morse code when he went to Miami Beach.
+= T
+e Mors alfabesini çocukken, izciyken öğrenmişti; plaja sonra gitti.
+n He had learned Morse as a boy scout, long before he moved to Miami Beach.
+k which he had learned as a boy scout
+t ayrinti
+d gr_x6_past_perfect
+? Woodland and Silver became wealthy as a result of their patent.
+= NG
+e Patentin 1952'de verildiği yazıyor. Bundan para kazanıp kazanmadıkları hiç söylenmiyor.
+n The passage says that the patent was granted in 1952. It never says whether they earned money from it.
+t verilmemis
+d bc_tfng
+? Theodore Maiman expected the laser to be used in supermarkets.
+= F
+e Maiman, süpermarket kasasındaki kullanımı öngörmediğini kendisi yazmış.
+n Maiman himself wrote that he had not foreseen its use at the checkout.
+k he had not foreseen its use at the supermarket checkout
+t ayrinti
+? On the railways, the movement of the wagons made scanning unreliable.
+= T
+e Vagonlar geçerken sarsılıyordu, okunan değerlere güvenilemiyordu: "unreliable" bunun karşılığı.
+n The wagons shook as they passed, so the readings "could not be trusted", which is what "unreliable" means.
+k the wagons shook as they passed and the readings could not be trusted
+t esanlam
+d bc_esanlam
+? The supermarket in Cincinnati was larger than the company's other branches.
+= NG
+e Satışlar öteki şubelerle karşılaştırılıyor ama mağazanın büyüklüğünden söz edilmiyor.
+n Its sales are compared with those of other branches, but nothing is said about its size.
+t verilmemis
+d bc_tfng
+? The first item to be scanned was chosen because of its size.
+= T
+e Yönetici sakızı, sembolün o kadar küçük bir şeye bile basılabildiğini göstermek için seçtiğini anlatmış.
+n The manager picked the gum to show that a symbol could be printed on something so small.
+k he had picked the gum to show that a symbol could be printed on something so small
+t amac
+#G fill | Complete the notes below. Choose ONE WORD ONLY from the passage for each answer. | Notları tamamlayın. Her yanıt parçadan yalnız bir sözcük.
+? The circular symbol could not be read if the ____ had smudged.
+= ink
+e Mürekkep azıcık yayılsa bütün sembol işe yaramaz hâle geliyordu.
+n If the ink smudged even slightly, the whole symbol became useless.
+k If the ink smudged even slightly during printing, the whole symbol became useless.
+t ayrinti
+? Laurer's design: a rectangle that consisted of vertical ____
+= bars
+e Dikdörtgen, dikey çubuklardan oluşuyordu.
+n The rectangle was made up of vertical bars.
+k a rectangle made up of vertical bars
+t ayrinti
+? Demonstration: symbols on the bottom of ____ were read while they were flying past.
+= ashtrays
+e Küllükler tarayıcının üstünden olabildiğince hızlı fırlatıldı ve makine hepsini okudu.
+n Small ashtrays were thrown over the scanner as fast as possible, and the machine read them.
+k throw small ashtrays, with symbols on the bottom, over the scanner
+t ayrinti
+? Consumer groups wanted shops to show the ____ on every item.
+= price
+e Fiyatların fark ettirilmeden artırılacağından kuşkulanıp her ürüne fiyat yazılmasını istediler.
+n They suspected hidden increases and campaigned for laws obliging shops to mark the price on every item.
+k laws obliging shops to mark the price on every item
+t ayrinti
+? In the 1980s, scanning was taken up by large ____ stores.
+= discount
+e "adopted" = benimsedi; "taken up" aynı anlamda. Büyük indirim mağazaları benimseyince yayıldı.
+n "Taken up" means "adopted": scanning spread once large discount stores had adopted it.
+k once large discount stores had adopted it
+t esanlam
+? For shopkeepers, the greatest benefit turned out to be ____ rather than speed.
+= knowledge
+e Mucitler daha hızlı bir kuyruk düşlemişti; dükkâncıların en çok değer verdiği şey bilgi oldu.
+n The inventors had imagined a quicker queue; what shopkeepers valued most was knowledge.
+k What shopkeepers valued most in the end was knowledge
+t karsilastirma
+## Reading Passage 2 | The Vanishing Night
+A. For almost the whole of human history, nightfall brought darkness, and with it a sky crowded with stars. The Milky Way, the pale band formed by the light of our own galaxy, was a sight as ordinary as the moon. Today people travel long distances to see it. According to a world atlas of night-sky brightness published in 2016, more than 80 per cent of the world's population lives under skies that are polluted by artificial light, and more than a third cannot see the Milky Way from where they live. In Europe the proportion is 60 per cent. A generation is growing up without knowing that anything is missing.
+B. How quickly is the night disappearing? For years the best answer came from satellites, which suggested that lit areas were growing brighter by about 2 per cent a year. In 2023 a team led by the physicist Christopher Kyba published a different kind of measurement. Between 2011 and 2022, volunteers around the world had gone outside, looked up at a constellation and compared it with a set of star maps, reporting on a website which map came closest to what they could see. More than 51,000 such observations told a worrying story: the sky was becoming brighter by between 7 and 10 per cent a year. At that rate, a child born where 250 stars can be seen will be able to count only about 100 at the age of eighteen. Part of the explanation for the difference is that satellites are almost blind to blue light, which modern lamps produce in large amounts, whereas the human eye is not.
+C. For creatures that travel at night, the effects can be dramatic. Every September, two columns of light are projected into the sky above New York in memory of the attacks of 2001. Using radar and microphones, researchers found that in just seven nights, spread over seven years, the beams had affected about 1.1 million migrating birds. Instead of continuing on their way, the birds gathered in the light in extraordinary numbers, flew in circles, slowed down and called to one another again and again. Whenever the lamps were switched off, this behaviour stopped. Volunteers now count the birds in the beams throughout the night, and when there are more than a thousand the lights are put out for up to twenty minutes.
+D. The moth that cannot leave a lamp alone is a much older puzzle, and there has never been a shortage of explanations. One of the best known holds that moths steer by the moon and mistake the lamp for it. In 2024 a group of scientists who had filmed insects with high-speed cameras offered a better one. The animals, they noticed, were not flying towards the lamp at all. They were turning their backs to it. Until very recently the brightest thing in an insect's night was the sky, so an insect that kept its back to the light stayed the right way up. Beside a lamp, the same reflex makes it tilt, turn and tilt again, circling without end. The light does not attract the insect, in other words; it holds it prisoner.
+E. Such disturbances do not end at dawn. In Switzerland, the ecologist Eva Knop and her colleagues put up street lamps in five dark meadows and compared them with five others that were left as they were. At night, flowers in the lit meadows received 62 per cent fewer visits from insects. The scientists then examined one plant, the cabbage thistle, and found that it produced 13 per cent fewer fruits, although bees and other insects continued to visit it in large numbers after sunrise. The day shift, it seems, cannot make up for the work that the night shift leaves undone.
+F. It was hoped that new technology would solve the problem. Light-emitting diodes, or LEDs, need far less electricity than the lamps they replace, and they can be aimed precisely and dimmed. Economists have long known, however, that when something becomes cheaper, people tend to use more of it. Between 2012 and 2016, while towns everywhere were changing their lamps, the lit surface of the planet continued to grow by more than 2 per cent a year, and only a few countries kept their level of light stable or reduced it. What was saved on each lamp seems to have been lost through the installation of new ones.
+G. There is nevertheless an important difference between light and other kinds of pollution. Oil can remain on a coast for years after a ship has sunk; light is gone a moment after the switch is pressed. The remedies are well known: shades that stop light from escaping upwards, warmer colours, and sensors that brighten a street only when somebody is walking along it. Tucson, in Arizona, replaced nearly 18,000 street lamps with LEDs that were shielded and dimmed, and the light detected by a satellite above the city fell by about 7 per cent. Measurements made from the ground were less clear, which is a reminder that street lamps are only one source among many. Still, those who studied the change believe that similar projects can bring back some of the darkness, provided that cities resist the temptation to light more simply because light has become cheap.
+#G match | The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. | Parçada A–G yedi paragraf var. Her paragrafa listeden uygun başlığı seçin.
+/ i  A solution that added to the problem
+/ ii  The loss of a familiar sight
+/ iii  Work that cannot be done by day
+/ iv  The cost of lighting a modern city
+/ v  A difference between two ways of measuring
+/ vi  Travellers delayed by a memorial
+/ vii  Why some animals prefer artificial light
+/ viii  A useful reflex that becomes a trap
+/ ix  Pollution that can be switched off
+? Paragraph A
+= B
+e Samanyolu eskiden ay kadar sıradandı; bugün insanların üçte birinden çoğu göremiyor.
+n The Milky Way was once as ordinary as the moon; today more than a third of people cannot see it.
+k was a sight as ordinary as the moon // more than a third cannot see the Milky Way from where they live
+t ana-fikir
+d bc_anafikir
+? Paragraph B
+= E
+e Paragrafın özü, uyduların bulduğu yüzde 2 ile gönüllülerin bulduğu yüzde 7-10 arasındaki fark ve nedeni.
+n The point is the gap between the satellites' 2 per cent and the volunteers' 7 to 10 per cent, and the reason for it.
+k Part of the explanation for the difference
+t ana-fikir
+d bc_anafikir
+? Paragraph C
+= F
+e Anma ışıkları göçmen kuşları yollarından alıkoyuyor: gezginler kuşlar, anıt ise New York'taki ışık sütunları.
+n The travellers are migrating birds; the memorial is the two columns of light above New York.
+k in memory of the attacks of 2001 // Instead of continuing on their way
+t ana-fikir
+? Paragraph D
+= H
+e Sırtını ışığa dönme refleksi gökyüzünün altında işe yarıyordu, lambanın yanında tuzağa dönüşüyor. "vii" yanıltıcı: metin böceğin ışığı seçtiğini açıkça reddediyor.
+n Keeping its back to the light once kept the insect upright; beside a lamp it becomes a trap. Heading vii is wrong: the text denies that the light attracts the insect.
+k the same reflex makes it tilt, turn and tilt again // it holds it prisoner
+t ana-fikir
+? Paragraph E
+= C
+e Gündüz gelen böcekler, gece yapılmayan tozlaşmanın yerini dolduramıyor.
+n Insects that come by day cannot make up for the pollination that is missed at night.
+k cannot make up for the work that the night shift leaves undone
+t ana-fikir
+? Paragraph F
+= A
+e LED'in sorunu çözmesi beklendi ama ışık ucuzlayınca daha çok lamba takıldı.
+n LEDs were expected to solve the problem, but cheaper light led to more lamps.
+k It was hoped that new technology would solve the problem. // lost through the installation of new ones
+t ana-fikir
+d bc_neden
+? Paragraph G
+= I
+e Işık, düğmeye basılınca yok olan tek kirlilik; paragraf çareleri sıralıyor.
+n Light disappears as soon as the switch is pressed; the paragraph goes on to list the remedies.
+k light is gone a moment after the switch is pressed
+t ana-fikir
+#G fill | Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer. | Cümleleri tamamlayın. Her yanıt parçadan en çok iki sözcük.
+? Volunteers judged the brightness of the sky by comparing it with a number of ____.
+= star maps / maps
+e Bir takımyıldıza bakıp gördüklerini yıldız haritalarıyla karşılaştırdılar.
+n They looked at a constellation and compared it with a set of star maps.
+k compared it with a set of star maps
+t ayrinti
+? Satellites do not easily detect light that is ____.
+= blue
+e "almost blind to" = neredeyse göremiyor: uydular mavi ışığı kaçırıyor.
+n "Almost blind to blue light" means that satellites hardly detect it.
+k satellites are almost blind to blue light
+t esanlam
+d bc_esanlam
+? In New York the birds were followed with the help of microphones and ____.
+= radar
+e Araştırmacılar radar ve mikrofon kullandı.
+n The researchers used radar and microphones.
+k Using radar and microphones
+t ayrinti
+? According to an older theory, moths confuse a lamp with the ____.
+= moon
+e "mistake … for" = … sanmak: güveler yönlerini aya göre bulur ve lambayı ay sanır diye düşünülüyordu.
+n "Mistake the lamp for it": the theory says that moths steer by the moon and take the lamp for the moon.
+k moths steer by the moon and mistake the lamp for it
+t gonderim
+d bc_gonderim
+? In the lit meadows, the cabbage thistle produced fewer ____.
+= fruits / fruit
+e Bitki yüzde 13 daha az meyve verdi.
+n The plant produced 13 per cent fewer fruits.
+k it produced 13 per cent fewer fruits
+t ayrinti
+? Some streets could be lit only when they are needed, by means of ____ that react to people.
+= sensors
+e Algılayıcılar, sokağı yalnız biri yürürken aydınlatır.
+n Sensors brighten a street only when somebody is walking along it.
+k sensors that brighten a street only when somebody is walking along it
+t ayrinti
+## Reading Passage 3 | Pen, Keyboard and the Trouble with Simple Advice
+. Few pieces of research have reached the lecture hall as quickly as the one published by Pam Mueller and Daniel Oppenheimer in 2014. In their first experiment, students watched recorded talks and took notes, some of them with a pen and others on a laptop. When they were tested, the two groups remembered facts about equally well, but those who had written by hand did better on questions that required them to understand and apply ideas. The explanation offered was as attractive as the result. Typing is fast, so the laptop users tended to copy down what they heard word for word. Writing is slow, so the others were forced to select and rephrase, and in doing so they learned.
+. The story was irresistible. It appeared in newspapers all over the world; teachers quoted it, and some professors used it to justify banning laptops from their classes. It also had a pleasing moral: the old way is best, and effort is rewarded. I confess that I repeated it to my own students for several years. What I did not do, and should have done, was to ask whether anybody had checked it.
+. Somebody had. In 2019 three psychologists at Kent State University repeated the experiment and added two further groups: one wrote by hand on an electronic tablet, and another took no notes at all. No group did consistently better than the others, and this included the people who had simply sat and listened. Two years later a much larger team at Tufts University published a second repetition, with 142 participants. Once again, the laptop users wrote more words and copied more of them directly from the talk. There the similarity ended: in the test there was no difference worth speaking of. When the team combined the results of similar studies, eight in all, the supposed advantage of the pen did not return.
+. Does this prove that the original researchers were careless? Not at all. Their experiments were well designed, and they described their methods in enough detail for others to repeat them, which is exactly how science is supposed to work. A single study, however good, is a first word and not a last one. The mistake lay in the hurry with which a modest result, obtained in a laboratory, was turned into a rule for millions of students.
+. There is also a deeper problem, which few of the headlines mentioned. In most of these experiments the test came shortly after the talk, and the participants were not allowed to look at what they had written. Nobody in real life takes notes in order to throw them away half an hour later. Psychologists who study note-taking have long distinguished between two benefits: the effort of writing things down, and the possession of a record to which one can return. The debate about pens and keyboards has been almost entirely about the first. Yet for a student with an examination in May on a lecture given in October, it is surely the second that counts, and here a complete and legible set of notes has obvious attractions, however it was produced.
+. None of this is a defence of the open laptop as we usually meet it. A laptop is not just a typewriter; it is also a cinema, a shop and a letterbox. In a Canadian study, students who were asked to carry out other tasks on their computers during a lecture scored lower in the test that followed. So did others who were taking notes on paper but were sitting where they could see the screen of somebody who was doing so. That is a good argument for a rule about distraction. It is not an argument about handwriting, and it does no one a service to confuse the two.
+. What, then, should we tell students? Something less exciting, I am afraid, but more honest. Choose the tool that allows you to keep up with the speaker and that you will be able to read in six months. Whichever you choose, do not mistake copying for thinking: go back to your notes within a few days, close them, and try to explain the lecture in your own words. And before you support a ban on laptops, remember that a student who needs one because of a disability would then be forced to reveal the fact to everybody in the room. The pen, we are told, is mightier than the sword. Whether it is mightier than the keyboard is a question that the evidence has so far refused to settle.
+#G ynng | Do the following statements agree with the claims of the writer? Write YES, NO or NOT GIVEN. | İfade yazarın görüşüyle uyuşuyorsa YES, çelişiyorsa NO, bilgi yoksa NOT GIVEN.
+? Mueller and Oppenheimer's explanation of their result was an appealing one.
+= Y
+e Yazar açıklamanın sonuç kadar çekici olduğunu söylüyor: "attractive" = "appealing".
+n The writer says that the explanation was as attractive as the result; "appealing" means the same.
+k The explanation offered was as attractive as the result.
+t tutum
+d bc_ynng
+? The writer had doubts about the 2014 study from the beginning.
+= N
+e Tersine: yıllarca öğrencilerine aktardığını itiraf ediyor.
+n On the contrary, the writer confesses to having repeated it to students for several years.
+k I confess that I repeated it to my own students for several years.
+t tutum
+d bc_ynng
+? The original experiments were poorly planned.
+= N
+e Yazar deneylerin iyi tasarlandığını söylüyor; eleştirisi acele çıkarılan kurala.
+n The writer calls the experiments well designed; the criticism is of the rule that was drawn from them.
+k Their experiments were well designed
+t tutum
+? The students at Tufts University were more experienced note-takers than those at Kent State.
+= NG
+e İki üniversite de anılıyor ama öğrencilerin not alma deneyimi karşılaştırılmıyor.
+n Both universities are mentioned, but the students' experience of note-taking is never compared.
+t verilmemis
+d bc_ynng
+? Having notes to return to matters more to students than the act of writing them.
+= Y
+e İki yarardan ikincisi, yani dönüp bakılabilecek bir kayda sahip olmak, asıl önemli olan.
+n Of the two benefits, the second, the possession of a record, is "surely" the one that counts.
+k the possession of a record to which one can return // it is surely the second that counts
+t gonderim
+d bc_gonderim
+#G mcq | Choose the correct letter, A, B, C or D. | Doğru seçeneği bulun.
+? What do we learn about the Kent State participants who took no notes?
+* Their results were similar to those of the other groups.
+- They had volunteered to listen without writing. | Kimin gönüllü olduğu söylenmiyor; bu grubu araştırmacılar eklemiş. | Nothing is said about volunteering; the researchers added this group.
+- They did better than those who had used a laptop. | "No group did consistently better": hiçbir grup öne geçmedi. | "No group did consistently better than the others."
+- They were allowed to study the talk afterwards. | Sonradan çalışma izninden söz edilmiyor; tersine sınav konuşmanın hemen ardından geliyordu. | Studying afterwards is not mentioned; in most experiments the test came shortly after the talk.
+e Hiçbir grup tutarlı biçimde daha iyi değildi; yalnızca oturup dinleyenler de buna dahil.
+n No group did consistently better, and this included those who had simply sat and listened.
+k No group did consistently better than the others, and this included the people who had simply sat and listened.
+t ayrinti
+? In the fourth paragraph, the writer's criticism is directed at
+* the speed with which one finding became general advice.
+- the way in which the original experiments were carried out. | Yazar deneylerin iyi tasarlandığını söylüyor. | The writer says that the experiments were well designed.
+- the failure of the original researchers to explain their methods. | Tam tersi: yöntemlerini başkalarının yineleyebileceği kadar ayrıntılı anlatmışlar. | The opposite is true: they described their methods in detail.
+- scientists who repeat the experiments of other people. | Yineleme övülüyor: bilim böyle işlemeli. | Repetition is praised: it is "how science is supposed to work".
+e Hata, laboratuvardaki mütevazı bir sonucun aceleyle milyonlarca öğrenci için kurala dönüştürülmesinde.
+n The mistake lay in the hurry with which a modest result was turned into a rule for millions of students.
+k The mistake lay in the hurry with which a modest result, obtained in a laboratory, was turned into a rule
+t tutum
+d bc_cikarim
+? Why does the writer compare a laptop to "a cinema, a shop and a letterbox"?
+* To suggest that it offers many distractions
+- To show how useful it has become to students | Benzetme övgü için değil; hemen ardından dikkat dağınıklığı deneyi geliyor. | The comparison is not praise; a study of distraction follows at once.
+- To explain why it costs more than a typewriter | Fiyattan söz edilmiyor. | Price is not mentioned.
+- To argue that lectures should be more entertaining | Derslerin eğlenceli olması gerektiği söylenmiyor. | The writer does not say that lectures should entertain.
+e Film, alışveriş ve ileti: dersle ilgisi olmayan her şey aynı ekranda. Ardından gelen Kanada çalışması dikkat dağılmasını ölçüyor.
+n Films, shopping and messages are all on the same screen, and the Canadian study that follows measures distraction.
+k That is a good argument for a rule about distraction.
+t amac
+? What does the writer imply about a ban on laptops?
+* It could reveal something that a student wished to keep private.
+- It would improve the results of most students. | Yazar böyle bir kanıt olmadığını söylüyor: soru henüz yanıtlanmadı. | The writer says that the evidence has not settled the question.
+- It should apply only to students who sit at the front. | Oturma yeri, başkasının ekranını görenler için anılıyor; böyle bir öneri yok. | Seating is mentioned only in the Canadian study; no such rule is suggested.
+- It would be difficult for teachers to enforce. | Uygulamanın zorluğundan söz edilmiyor. | Nothing is said about enforcing a ban.
+e Engeli yüzünden bilgisayar kullanması gereken öğrenci, yasak gelirse bunu bütün sınıfa açıklamak zorunda kalır.
+n A student who needs a laptop because of a disability would be forced to reveal the fact to everybody.
+k would then be forced to reveal the fact to everybody in the room
+t cikarim
+d bc_cikarim
+#G match | Complete the summary using the list of words, A–I, below. | Özeti, aşağıdaki A–I listesindeki sözcüklerle tamamlayın.
+/ speed
+/ copied
+/ difference
+/ missing
+/ effort
+/ tool
+/ record
+/ memory
+/ subject
+? In all of the studies, laptop users wrote more words, many of them ____ directly from the talk.
+= B
+e "word for word" ve "copied more of them directly from the talk": konuşmadan aynen alınmış sözcükler.
+n "Word for word" and "copied more of them directly from the talk" both point to "copied".
+k copied more of them directly from the talk
+t esanlam
+? The later studies, however, found no real ____ between the groups in the test.
+= C
+e "there was no difference worth speaking of": sözü edilmeye değer bir fark yoktu.
+n "There was no difference worth speaking of" means no real difference.
+k in the test there was no difference worth speaking of
+t esanlam
+d bc_esanlam
+? Such experiments examine only the value of the ____ that writing requires.
+= E
+e Tartışma iki yarardan yalnız birincisiyle, yazma çabasıyla ilgili.
+n The debate has been about the first benefit only: the effort of writing things down.
+k the effort of writing things down // The debate about pens and keyboards has been almost entirely about the first.
+t gonderim
+? A student who will be examined months later needs a complete ____ of the lecture.
+= G
+e Aylar sonra sınava girecek öğrenciye gereken, dönüp bakabileceği bir kayıttır.
+n Months later, what the student needs is a record to which he or she can return.
+k the possession of a record to which one can return
+t cikarim
+? The writer's advice is to choose whichever ____ allows the student to keep up.
+= F
+e "Choose the tool that allows you to keep up": konuşmacıya yetişmeni sağlayan aracı seç.
+n The writer says: "Choose the tool that allows you to keep up with the speaker."
+k Choose the tool that allows you to keep up with the speaker
+t ayrinti
