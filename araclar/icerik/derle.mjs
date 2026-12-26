@@ -107,15 +107,18 @@ function ders() {
   return out;
 }
 
+/* **koyu** yazılan yerler metinden ayrılır: [paragraf, baş, son] */
+function koyu(v, i, kal) { let o = ""; v.split("**").forEach((x, k) => { if (k % 2) kal.push([i, o.length, o.length + x.length]); o += x; }); return o; }
+
 /* ---------- paket: @@ sinav-tur[_alan]-NN | SINAV | tür | düzey | alan ya da genel | biçim sürümü ---------- */
 function paket() {
   const out = [];
   for (const d of dosyalar("paket")) for (const b of dene(() => bloklar(d)) || []) dene(() => {
     const [id, sinav, tur, lv, alan, surum] = b.ust; kimlik(id, b.yer); if (!DUZEY.includes(lv) || !surum) throw new Hata(`${b.yer} başlık hatalı`);
     const on = sinav.toLowerCase() + "-" + tur + (alan === "genel" ? "" : "_" + alan) + "-"; if (!id.startsWith(on)) throw new Hata(`${b.yer} kimlik ${on} ile başlamalı: ${id}`);
-    const [bas, son] = soruBol(b.l), p = alt(bas, "P").map((x) => x.v), liste = tek(bas, "O"), s = sorular(son, { id, ps: p.length ? p : null, nerede: "paket", liste: liste ? liste.split(/\s*;\s*/) : null }), bes = sinav === "YDS" || sinav === "YOKDIL";
+    const [bas, son] = soruBol(b.l), kal = [], p = alt(bas, "P").map((x, i) => koyu(x.v, i, kal)), liste = tek(bas, "O"), s = sorular(son, { id, ps: p.length ? p : null, nerede: "paket", liste: liste ? liste.split(/\s*;\s*/) : null }), bes = sinav === "YDS" || sinav === "YOKDIL";
     for (const q of s) { if (bes && q.tur === "mcq" && q.o.length !== 5) throw new Hata(`${b.yer} beş şık olmalı: ${q.q.slice(0, 50)}`); if (q.tur === "mcq" && !liste && !q.par && Object.keys(q.x || {}).length !== q.o.length - 1) throw new Hata(`${b.yer} her yanlış şıkkın gerekçesi olmalı: ${q.q.slice(0, 50)}`); }
-    const o = { id, sinav, tur, lv, alan: alan === "genel" ? undefined : alan, surum, s }; if (p.length) o.p = p; if (tur === "baslik" || tur === "bilgi") o.harf = 1; const y = tek(bas, "h"); if (y) o.y = bol(y); const w = tek(bas, "W"); if (w) o.w = sozluk(w);
+    const o = { id, sinav, tur, lv, alan: alan === "genel" ? undefined : alan, surum, s }; if (p.length) o.p = p; if (kal.length) o.kal = kal; if (tur === "baslik" || tur === "bilgi") o.harf = 1; const y = tek(bas, "h"); if (y) o.y = bol(y); const w = tek(bas, "W"); if (w) o.w = sozluk(w);
     const kay = kaynakSatir(bas).filter(([k]) => k !== "kurgu"); if (kay.length) o.kaynak = kay; else if (p.length) o.kur = 1;
     for (const [k] of o.w || []) if (!p.join(" ").toLowerCase().includes(k.toLowerCase())) throw new Hata(`${b.yer} sözlükçe kelimesi metinde yok: ${k}`);
     out.push(o);
