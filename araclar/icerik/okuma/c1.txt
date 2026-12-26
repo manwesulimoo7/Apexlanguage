@@ -1,0 +1,555 @@
+// C1 okuma parçaları
+
+@@ o_c1_crispr | C1 | saglik | g | A Line in the Genome | Genomda Bir Çizgi | YOKDIL,YDS,IELTS
+P In November 2018 a Chinese scientist, He Jiankui, told an astonished conference in Hong Kong that twin girls had been born from embryos he had edited. He had tried to disable a gene that HIV uses as a door into human cells. He seems to have expected applause. What he got was a prison sentence, and a question that no court could settle: had he done something that must never be done, or something that should one day be done properly?
+P The tool he used was then six years old. CRISPR began as a curiosity: bacteria keep short pieces of the DNA of viruses that have attacked them, rather like photographs of wanted criminals, and use them to recognise and cut the invader next time. In 2012 Emmanuelle Charpentier and Jennifer Doudna showed that the system could be reprogrammed to cut any stretch of DNA that a researcher chose. What had taken months now took days. The two shared a Nobel Prize in 2020.
+P Most of what has followed is uncontroversial. In late 2023 regulators in Britain and the United States approved the first treatment based on CRISPR, for sickle cell disease. Doctors remove blood-forming cells from the patient, edit them in the laboratory and return them. The change stays in the patient and will die with the patient. Biologists call this somatic editing, and the main objection to it is not ethical but financial: in the United States the treatment was priced at about two million dollars.
+P Editing an embryo is a different matter, since the change enters every cell, including those that will become eggs or sperm. It is inherited. Those who will live with it have not been born and cannot be asked. Critics add that the technique can make cuts in the wrong place, and that an embryo may end up as a patchwork of edited and unedited cells, as at least one of the twins apparently did. These are arguments about safety, and arguments about safety have a habit of expiring. The day may come when the cuts are perfect.
+P The harder arguments do not depend on technical progress. One concerns need. Couples who carry a serious genetic disease can usually have healthy children already, by testing several embryos and choosing one without the faulty gene. The father of the twins had HIV, but simple and well-tested methods could have protected the children without touching a single gene. Another concerns fairness. If the technique moves from preventing disease to improving healthy children, it will hardly be offered to everyone at the same time.
+P Against this stands an argument that is rarely stated comfortably. If a terrible illness could be removed from a family for ever, safely and cheaply, on what grounds would we tell them no? Most countries currently forbid the practice, and a committee of the World Health Organization has called for a global register of all such research. Neither measure answers the question. They buy time, and that may be exactly what is needed. The most troubling thing about the announcement in Hong Kong was not that a line had been crossed, but that so few people had agreed beforehand where it was.
+W astonished=şaşkına dönmüş; embryos=embriyolar; disable=devre dışı bırakmak; sentence=ceza; settle=çözüme bağlamak; bacteria=bakteriler; invader=istilacı; reprogrammed=yeniden programlanmış; regulators=düzenleyici kurumlar; somatic=bedensel (kalıtılmayan); objection=itiraz; inherited=kalıtılır; patchwork=yamalı bohça; expiring=süresi dolma; faulty=kusurlu; on what grounds=hangi gerekçeyle; register=kayıt sistemi; beforehand=önceden
+% The Nobel Prize in Chemistry 2020: press release | https://www.nobelprize.org/prizes/chemistry/2020/press-release/
+% U.S. FDA: First gene therapies to treat patients with sickle cell disease (2023) | https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease
+% WHO: Human genome editing, a framework for governance (2021) | https://www.who.int/publications/i/item/9789240030060
+? mcq amac | Why does the writer compare pieces of viral DNA to photographs of wanted criminals?
+* to explain how bacteria recognise a virus that has attacked before
+- to suggest that viruses break the law | Benzetme suçla değil tanımayla ilgili. | The comparison is about recognition, not crime.
+- to criticise the work of He Jiankui | Bu paragraf bakterilerle ilgili. | This paragraph is about bacteria.
+- to show that bacteria are dangerous | Tehlikeden değil savunmadan söz ediliyor. | It's about defence, not danger.
+k rather like photographs of wanted criminals, and use them to recognise and cut the invader next time
+e Aranan kişinin fotoğrafı gibi: bir dahaki sefere tanımak için.
+n Like a photograph, the stored piece helps them to recognise the attacker.
+? mcq karsilastirma | What is the key difference between treating sickle cell disease and editing an embryo?
+* Only the second change can be passed on to children.
+- Only the first uses CRISPR. | İkisi de CRISPR kullanıyor. | Both use CRISPR.
+- The first is illegal in most countries. | Yasak olan embriyo düzenleme. | It's embryo editing that is forbidden.
+- The second is far more expensive. | Fiyatı verilen somatik tedavi. | The price given is for the somatic treatment.
+k The change stays in the patient and will die with the patient. // It is inherited.
+e Biri hastayla biter, öteki kalıtılır.
+n One ends with the patient; the other is inherited.
+? mcq esanlam | “arguments about safety have a habit of expiring” means that such arguments
+* may lose their force as the technology improves
+- are usually wrong from the start | Bugün geçerliler, zamanla geçersizleşebilirler. | They're valid now but may not stay so.
+- are repeated too often | *habit* burada “sık sık olur” demek ama tekrar edilmek değil. | It isn't about repetition.
+- are more important than ethical ones | Yazar zor olanın ötekiler olduğunu söylüyor. | The writer calls the others harder.
+k The day may come when the cuts are perfect.
+e Kesimler kusursuzlaşınca güvenlik itirazı düşer.
+n If the cuts become perfect, the safety objection disappears.
+? mcq cikarim | Why does the writer mention that the father had HIV?
+* to show that the editing was not medically necessary
+- to show that the editing saved the twins' lives | Basit yöntemler zaten koruyabilirdi. | Simple methods could have protected them.
+- to explain why the experiment failed | Başarısızlıkla ilgisi yok. | It isn't linked to failure.
+- to suggest that he should have been punished | Babanın cezasından söz edilmiyor. | Nothing suggests this.
+k simple and well-tested methods could have protected the children without touching a single gene
+e Gen düzenlemeden de korunabilirlerdi: gerek yoktu.
+n The children could have been protected without editing.
+? ynng tutum | The main problem with somatic editing is that it is unethical.
+= N
+k the main objection to it is not ethical but financial
+e *not ethical but financial*: asıl itiraz para.
+n *not ethical but financial*.
+? ynng tutum | A ban and a register of research solve the ethical problem of embryo editing.
+= N
+k Neither measure answers the question. They buy time
+e İkisi de soruyu yanıtlamıyor, zaman kazandırıyor.
+n Neither answers the question; they only buy time.
+? tfng verilmemis | The twins have had health problems because of the editing.
+= NG
+x T | Hücrelerin karışık olduğu söyleniyor, hastalık değil. | It says the cells were mixed, not that the girls are ill.
+x F | Sağlıklı oldukları da söylenmiyor. | It doesn't say that they're healthy either.
+k an embryo may end up as a patchwork of edited and unedited cells, as at least one of the twins apparently did
+e Çocukların sağlığı hakkında bilgi yok.
+n The text gives no information about their health.
+? mcq ana-fikir | What troubles the writer most?
+* The limits had not been agreed in advance.
+- The scientist expected applause. | Bu bir ayrıntı. | That's a detail.
+- The technique is slow. | Tersine, işi aylardan günlere indirdi. | It made the work faster.
+- The conference took place in Hong Kong. | Yalnız olayın yeri. | That's only the place.
+k not that a line had been crossed, but that so few people had agreed beforehand where it was
+e *not that … but that …*: çizginin yerinin önceden belirlenmemiş olması.
+n *not that … but that …*: nobody had agreed where the line was.
+
+@@ o_c1_forest | C1 | doga | g | Do Trees Really Talk? | Ağaçlar Gerçekten Konuşur mu? | YOKDIL,IELTS,TOEFL
+P It is one of the loveliest scientific stories of our time. Beneath the forest floor, we are told, trees are joined by a web of fungi through which they feed their young, warn their neighbours and keep the dying alive a little longer. The oldest among them, the “mother trees”, recognise their own children and send them more. The story has inspired bestsellers, a scene in one of the highest-earning films in history and countless school projects. There is only one difficulty. We do not actually know whether most of it is true.
+P The foundation is solid. Nearly all trees live in partnership with fungi whose threads, finer than hair, enter or surround their roots. The fungus delivers water and minerals; the tree pays in sugar. Since one fungus can be attached to several roots, it is reasonable to ask whether something might travel from tree to tree. In 1997 the Canadian ecologist Suzanne Simard gave a famous answer. She put two kinds of carbon, each with its own label, into young birches and firs growing side by side, and later found carbon from one in the other. The journal Nature put the study on its cover with an irresistible phrase: the wood-wide web.
+P The phrase travelled faster than the evidence. In 2023 three researchers, Justine Karst, Melanie Jones and Jason Hoeksema, all of whom had worked on such networks themselves, went back to the original field studies and asked what each of them had really shown. Their conclusions were sobering. Networks of this kind have been mapped in only a handful of forests, because it is extremely difficult to trace a thread through living soil without destroying it. Carbon can indeed appear in a neighbour, but in most experiments it might equally well have moved through the soil water. As for mother trees that favour their own seedlings, the authors could not find a single published field study that supported the claim.
+P More uncomfortable still was what they discovered about their own profession. They followed the most influential papers through the literature and checked how other scientists had quoted them. Unsupported statements had doubled in twenty-five years. Studies with positive results were cited far more often than those that had found nothing. No one had lied. Each author had simply rounded the last one up a little, “may” becoming “can”, and “can” becoming “do”.
+P Does it matter, if the story makes people care about forests? Karst and her colleagues think it does. Forests are managed on the basis of what we believe about them, and a rule designed for trees that nurse their young may be a poor rule for trees that compete with them. There is also a risk to trust. A public that has been told a fairy tale as science may, when it learns the truth, stop listening to both.
+P Simard has defended her work and argues that the forest cannot be understood by looking at one thread at a time. The debate is healthy, and it is far from over. Perhaps the most interesting question, though, concerns us rather than the trees. Fungi that trade, cheat, connect and compete in the dark are strange enough. Why did we need them to be a family?
+W fungi=mantarlar; dying=ölmekte olan; bestsellers=çok satanlar; threads=iplikçikler; minerals=mineraller; birches=huş ağaçları; firs=köknarlar; irresistible=karşı konulmaz; sobering=ayıltıcı, düşündürücü; handful=bir avuç; trace=izini sürmek; seedlings=fidanlar; cited=atıf yapıldı; rounded the last one up=bir öncekini yukarı yuvarlamıştı; nurse=beslemek, bakmak; fairy tale=masal; cheat=hile yapmak
+% Karst, Jones and Hoeksema (2023), Nature Ecology & Evolution | https://doi.org/10.1038/s41559-023-01986-1
+% Simard et al. (1997), Nature | https://doi.org/10.1038/41557
+? mcq ana-fikir | What is the main point of the text?
+* A popular idea about forests goes well beyond the evidence.
+- Trees and fungi have no real relationship. | Ortaklık “sağlam temel” olarak anlatılıyor. | The partnership is described as solid.
+- Suzanne Simard invented her results. | “Kimse yalan söylemedi.” | *No one had lied.*
+- Forests should be left completely alone. | Böyle bir öneri yok. | There's no such advice.
+k We do not actually know whether most of it is true.
+e Hikâye güzel ama kanıt o kadar ileri gitmiyor.
+n The story is lovely, but the evidence doesn't go that far.
+? mcq cikarim | What can be inferred about the three researchers?
+* They were not outsiders who disliked the field.
+- They were jealous of Simard. | Kıskançlığa dair bir ipucu yok. | Nothing suggests jealousy.
+- They had never worked in a forest. | *all of whom had worked on such networks themselves*. | They had worked on these networks.
+- They wanted to write a bestseller. | Dayanağı yok. | Nothing supports this.
+k all of whom had worked on such networks themselves
+e Kendileri de bu ağlar üzerinde çalışmış kişiler.
+n They had worked on such networks themselves.
+? mcq kesinlik | What do the authors say about carbon found in a neighbouring tree?
+* It could have reached the tree in another way.
+- It proves that trees feed each other. | *might equally well have moved through the soil water*. | It might have moved through soil water.
+- It was a mistake in the measurements. | Ölçüm hatası denmiyor. | They don't call it an error.
+- It was never found at all. | *Carbon can indeed appear in a neighbour*. | It can indeed appear.
+k in most experiments it might equally well have moved through the soil water
+e Karbon geçiyor ama yolu belli değil.
+n Carbon does move, but the route isn't certain.
+? fill esanlam | In twenty-five years the share of unsupported claims became ____ as large. (tek kelime)
+= twice
+k Unsupported statements had doubled in twenty-five years.
+e *doubled = became twice as large*.
+n *doubled* = became twice as large.
+? mcq esanlam | “Each author had simply rounded the last one up a little” describes how
+* small exaggerations added up over time
+- scientists copied each other's numbers incorrectly | Sayılar değil, kesinlik sözleri değişti. | It's about certainty, not numbers.
+- papers became longer | Uzunluktan söz edilmiyor. | Length isn't mentioned.
+- one person changed the results | Bir kişi değil, zincirleme. | It was a chain, not one person.
+k “may” becoming “can”, and “can” becoming “do”
+e *may → can → do*: her adımda biraz daha kesin.
+n Each step made the claim a little stronger.
+? mcq neden-sonuc | Why do Karst and her colleagues think that accuracy matters here?
+* Wrong beliefs may lead to wrong decisions about forests.
+- Fungi will die if people misunderstand them. | Böyle bir neden verilmiyor. | That isn't given as a reason.
+- School projects are based on them. | Yalnız popülerliğin örneği. | That's only an example of popularity.
+- Forests make a lot of money. | Paradan söz edilmiyor. | Money isn't mentioned.
+k Forests are managed on the basis of what we believe about them
+e Ormanlar inandıklarımıza göre yönetiliyor.
+n Forests are managed according to what we believe.
+? ynng tutum | The writer finds the real behaviour of fungi uninteresting.
+= N
+k Fungi that trade, cheat, connect and compete in the dark are strange enough.
+e *strange enough*: gerçek hâli de yeterince şaşırtıcı.
+n *strange enough* means that the truth is already fascinating.
+? par yapi | Which paragraph describes how scientists quoted earlier studies?
+= D
+k They followed the most influential papers through the literature and checked how other scientists had quoted them.
+e D paragrafı atıfların izini sürüyor.
+n Paragraph D follows the papers through the literature.
+
+@@ o_c1_heat | C1 | toplum | g | Alone Among Millions | Milyonların İçinde Yalnız | YOKDIL,YDS,IELTS
+P In July 1995 a wave of heat settled over Chicago and stayed for a week. At night the bricks gave back what they had taken in by day. By the time it ended, more than seven hundred people had died who would otherwise have lived. Many were found alone, behind doors that had been locked from the inside. In some cases nobody came to claim the body.
+P The sociologist Eric Klinenberg wanted to know why the heat had killed so selectively. Poverty and age explained a good deal, but not everything. Two neighbouring districts, North Lawndale and South Lawndale, had almost the same climate, similar numbers of old people living alone and similar levels of poverty. In the north the death rate was ten times higher.
+P The answer was not to be found in the flats. It was in the street. North Lawndale had once been full of factories. When they closed, so did the shops, the cafés and the banks, and those who could leave did. What remained were empty plots, broken pavements and a drug trade that made people afraid to step outside. South Lawndale, by contrast, was crowded, noisy and busy with Mexican immigrants. An elderly widow there had a reason to go out and somewhere to go. When it became dangerously hot, she walked to an air-conditioned shop, or somebody noticed that she had not been seen that morning. Neither district had been designed to save lives. One of them did.
+P That modern cities make people strangers is hardly a new complaint. In 1903 Georg Simmel described how the city dweller, attacked by impressions from every side, grows a protective skin of indifference. For him it was a price worth paying, for the same distance that makes us lonely also sets us free. In a village everyone knows your business. What Simmel could not foresee was a city that kept the distance and lost the crowd. Factories were hard places, but they provided a rhythm, a canteen, a trade union and a hundred people who would notice if you failed to appear. The service jobs that followed them offer flexible hours and changing colleagues, and a good deal less of everything else.
+P It is tempting to blame technology, and tempting to prescribe friendship. Both miss the point. In 2025 a commission of the World Health Organization estimated that one person in six is affected by loneliness, and its report does not treat this as a personal failure. It speaks of parks, libraries, transport and working hours. The American writer Ray Oldenburg used to call such surroundings third places: neither home nor work, but the barber's, the bakery, the bench. They ask nothing of us except that we turn up. Their value is easy to overlook, because on an ordinary day they appear to do nothing at all.
+P Chicago learned from its disaster. In the next great heatwave, in 1999, the city sent people to knock on doors, and far fewer died. Knocking on doors is an excellent emergency measure. The question that North Lawndale leaves behind is what a city has to look like for the knock to be unnecessary.
+W selectively=seçerek; districts=semtler; plots=arsalar; by contrast=buna karşılık; indifference=kayıtsızlık; dweller=sakin, oturan; foresee=öngörmek; trade union=sendika; flexible=esnek; tempting=cazip; prescribe=reçete etmek; overlook=gözden kaçırmak; surroundings=ortamlar; turn up=çıkagelmek; emergency measure=acil önlem
+% Klinenberg, Heat Wave (University of Chicago Press), interview with the author | https://press.uchicago.edu/Misc/Chicago/443213in.html
+% WHO Commission on Social Connection (2025) | https://www.who.int/groups/commission-on-social-connection
+? mcq karsilastirma | How were the two districts different, according to Klinenberg?
+* in the life on their streets
+- in their temperature | İklim neredeyse aynıydı. | The climate was almost the same.
+- in the number of old people | Benzer sayıda yaşlı vardı. | The numbers were similar.
+- in their level of poverty | Yoksulluk da benzerdi. | Poverty was similar too.
+k The answer was not to be found in the flats. It was in the street.
+e İklim, yaş, yoksulluk benzer; fark sokakta.
+n Climate, age and poverty were similar; the street wasn't.
+? mcq neden-sonuc | How did a busy street help an elderly person in the heat?
+* She had places to go and people who would miss her.
+- She had better air conditioning at home. | Klimalı olan dükkân. | It was the shop that was air-conditioned.
+- She had been trained for emergencies. | Eğitimden söz edilmiyor. | Training isn't mentioned.
+- The city sent her a doctor. | Doktordan söz edilmiyor. | A doctor isn't mentioned.
+k she walked to an air-conditioned shop, or somebody noticed that she had not been seen that morning
+e Gidecek yeri ve yokluğunu fark edecek insanlar vardı.
+n She could go to a cool shop, or somebody would notice.
+? mcq tutum | What was Simmel's attitude to distance between people in cities?
+* It has a cost, but it also gives freedom.
+- It should be ended by the state. | Böyle bir öneri yok. | There's no such suggestion.
+- It exists only in villages. | Köyde herkes herkesi biliyor. | In a village everyone knows you.
+- It is caused by factories. | Fabrikaları anlatan yazar, Simmel değil. | The factories are the writer's point, not Simmel's.
+k the same distance that makes us lonely also sets us free
+e Yalnızlaştıran mesafe aynı zamanda özgürleştiriyor.
+n The same distance makes us lonely and sets us free.
+? mcq esanlam | “a city that kept the distance and lost the crowd” suggests a place where people
+* are strangers but no longer meet
+- live closer together than before | Kalabalık kaybolmuş. | The crowd has gone.
+- moved back to the villages | Köye dönüşten söz edilmiyor. | Nothing says so.
+- know each other too well | Mesafe korunmuş. | The distance has remained.
+k What Simmel could not foresee was a city that kept the distance and lost the crowd.
+e Mesafe duruyor, kalabalık yok: hem yabancı hem yalnız.
+n People are still strangers, but the crowd around them has gone.
+? ynng tutum | Technology is the main cause of loneliness in cities.
+= N
+k It is tempting to blame technology, and tempting to prescribe friendship. Both miss the point.
+e *Both miss the point*: ikisi de asıl noktayı kaçırıyor.
+n *Both miss the point.*
+? mcq ayrinti | What is typical of a “third place”?
+* You can simply be there.
+- You must pay to enter. | *They ask nothing of us except that we turn up.* | They ask only that we turn up.
+- You work there. | *neither home nor work*. | It's *neither home nor work*.
+- You need an invitation. | Yalnız gelmek yeterli. | Turning up is enough.
+k They ask nothing of us except that we turn up.
+e Gelmekten başka bir şey istemiyorlar.
+n They ask only that we turn up.
+? mcq cikarim | What does the last sentence imply?
+* It is better to build cities where people naturally notice each other.
+- Knocking on doors was a mistake. | *an excellent emergency measure*. | The writer calls it excellent.
+- North Lawndale has now been rebuilt. | Böyle bir bilgi yok. | The text doesn't say this.
+- Heatwaves will soon stop. | Dayanağı yok. | Nothing supports this.
+k what a city has to look like for the knock to be unnecessary
+e Kapı çalmaya gerek kalmayan bir şehir: insanların birbirini zaten gördüğü bir yer.
+n A city where the knock isn't needed is one where people already see each other.
+? tfng ayrinti | More people died in the heatwave of 1999 than in 1995.
+= F
+k In the next great heatwave, in 1999, the city sent people to knock on doors, and far fewer died.
+e *far fewer died*: çok daha az.
+n *far fewer died*.
+
+@@ o_c1_models | C1 | saglik | g | How to Be Usefully Wrong | Yararlı Biçimde Yanılmak | YOKDIL,IELTS
+P In the middle of March 2020 a team at Imperial College London published a number: 510,000. That many people, it calculated, might die in Great Britain in the first wave of the new epidemic. A year later, when the official total stood at a little over a quarter of that, the number was regularly produced as proof that scientists had been hopelessly wrong. It proved nothing of the kind. The sentence in which it appeared had begun with a condition: if nothing were done.
+P The confusion is easy to understand. We are used to weather forecasts, and a forecast is supposed to come true. But the rain does not change its plans because it has been announced. People do. A model of an epidemic is read by the very population that it describes, and if it frightens them enough, they stay at home and spoil it. The better a warning works, the more foolish it will look afterwards.
+P The machinery behind such numbers is almost a century old. In 1927 two researchers in Edinburgh, William Kermack and Anderson McKendrick, divided a population into three boxes: those who can catch the disease, those who have it, and those who have recovered or died. Everyone moves from the first box to the third, and the speed depends on how often people meet and how easily the infection passes. From these few assumptions they obtained a surprising result. An epidemic does not end because everybody has been ill. It ends when so many people have been ill that each patient infects, on average, fewer than one other. The disease does not run out of people. It runs out of chances.
+P The famous R number expresses the same thought. It is often discussed as if it belonged to the virus, like its shape. It does not. It belongs to a virus in a particular place, among people who have particular habits. In one large outbreak most patients may infect nobody, while a few infect dozens, and the average hides both.
+P Any modeller will tell you what is wrong with the three boxes. People do not mix like gas in a bottle; they have families, jobs and favourite cafés. So the boxes multiply. There are boxes for age, for region and for school holidays, and each new box needs a number that somebody has to measure or guess. Here lies the real art. A model that leaves out too much describes nothing, but a model that includes everything cannot be checked, and its precision is a kind of theatre. “All models are wrong,” the statistician George Box used to say, “but some are useful.”
+P How, then, should the rest of us read them? Not by asking whether the number came true, but by asking what it was conditional on. Good modellers publish a range, not a figure, and several independent teams are more reliable than one brilliant one. Above all, a model is a tool for comparing decisions. It cannot tell us how many people will die. It can tell us that closing schools a week earlier matters more than closing the borders, or the reverse, and where our ignorance is most expensive. That is less than we want from it. It is a great deal more than we would have without it.
+W epidemic=salgın; hopelessly=umutsuzca; condition=koşul; forecasts=tahminler; announced=duyuruldu; spoil=bozmak; assumptions=varsayımlar; obtained=elde etti; infects=hastalık bulaştırır; outbreak=salgın, çıkış; multiply=çoğalır; precision=kesinlik, ince ayrıntı; conditional on=… koşuluna bağlı; range=aralık; reliable=güvenilir; ignorance=bilgisizlik
+% Kermack and McKendrick (1927), Proceedings of the Royal Society A | https://doi.org/10.1098/rspa.1927.0118
+% Imperial College London, Report 9 (16 March 2020) | https://doi.org/10.25561/77482
+? mcq ayrinti | Why was the number 510,000 not simply “wrong”?
+* It described what would happen without any measures.
+- It was calculated a year later. | Mart 2020'de yayımlandı. | It was published in March 2020.
+- It was the official total. | Resmî toplam bunun dörtte birinden biraz fazlaydı. | The official total was much lower.
+- It was about the whole world. | Yalnız Büyük Britanya. | It was for Great Britain only.
+k The sentence in which it appeared had begun with a condition: if nothing were done.
+e Koşullu bir hesap: hiçbir şey yapılmazsa.
+n It was conditional: *if nothing were done*.
+? mcq karsilastirma | How does an epidemic model differ from a weather forecast?
+* People may react to it and change the result.
+- It is always less accurate. | Doğruluk karşılaştırılmıyor. | Accuracy isn't compared.
+- It is not based on numbers. | Bütünüyle sayılara dayanıyor. | It's based on numbers.
+- It describes the past. | Olası bir gelecek hesaplıyor. | It calculates a possible future.
+k But the rain does not change its plans because it has been announced. People do.
+e *People do*: insanlar planlarını değiştirir.
+n *People do* change their plans when they hear the news.
+? mcq esanlam | “The better a warning works, the more foolish it will look afterwards.” Why?
+* The disaster it warned about does not happen.
+- Good warnings are badly written. | Yazımdan söz edilmiyor. | It isn't about writing.
+- People forget the warning. | Unutmaktan değil, sonucun değişmesinden söz ediliyor. | It isn't about forgetting.
+- Scientists change their minds. | Fikir değiştirmekten söz edilmiyor. | Nothing says so.
+k if it frightens them enough, they stay at home and spoil it
+e Uyarı işe yararsa felaket olmaz ve uyarı abartılı görünür.
+n If it works, the disaster is avoided and the warning seems exaggerated.
+? mcq neden-sonuc | When does an epidemic end, according to the 1927 model?
+* when each patient infects fewer than one person on average
+- when everyone has been ill | Metin bunu açıkça reddediyor. | The text clearly rejects this.
+- when a vaccine is found | Aşıdan söz edilmiyor. | Vaccines aren't mentioned.
+- when the virus changes its shape | Şekil yalnız R sayısı için benzetme. | The shape is only a comparison.
+k It ends when so many people have been ill that each patient infects, on average, fewer than one other.
+e Her hasta birden az kişiye bulaştırınca biter.
+n It ends when each patient infects fewer than one other.
+? tfng ayrinti | The R number is a fixed property of a virus.
+= F
+k It belongs to a virus in a particular place, among people who have particular habits.
+e Yere ve alışkanlıklara göre değişiyor.
+n It depends on the place and on people's habits.
+? mcq kelime-baglam | “its precision is a kind of theatre” means that the precision is
+* impressive but not real
+- entertaining for the public | *theatre* burada gösteriş. | *theatre* here means show, not fun.
+- the best part of the model | Yazar eleştiriyor. | The writer is being critical.
+- based on careful measurement | Tersine, denetlenemiyor. | It can't be checked.
+k a model that includes everything cannot be checked, and its precision is a kind of theatre
+e Kesin görünüyor ama denetlenemiyor: gösteri.
+n It looks exact but can't be checked, so it's only for show.
+? mcq amac | What is a model best used for, in the writer's view?
+* comparing different decisions
+- predicting the exact number of deaths | *It cannot tell us how many people will die.* | It can't tell us that.
+- replacing measurements | Ölçüme ihtiyaç duyuyor. | It needs measurements.
+- frightening the population | Korkutmak bir yan etki. | That's a side effect.
+k Above all, a model is a tool for comparing decisions.
+e *Above all*: her şeyden önce kararları karşılaştırma aracı.
+n *Above all, a model is a tool for comparing decisions.*
+? ynng tutum | One excellent team is more trustworthy than several independent teams.
+= N
+k several independent teams are more reliable than one brilliant one
+e Tam tersini söylüyor.
+n The writer says the opposite.
+
+@@ o_c1_ox | C1 | psikoloji | g | The Weight of an Ox | Bir Öküzün Ağırlığı | YOKDIL,TOEFL,YDS
+P In 1906 visitors to a country fair in Plymouth could pay sixpence to guess how much an ox would weigh once it had been killed and prepared by the butcher. Nearly eight hundred did so, among them farmers, butchers and people who had never been near an ox. The best guesses won prizes. When it was over, an elderly scientist asked if he could keep the tickets.
+P Francis Galton did not think much of ordinary people. He believed that ability was inherited and rare, and he expected the tickets to show how little the average voter could be trusted. Instead he found something that he had the honesty to publish in Nature. The middle guess, the one with as many people above it as below, was 1,207 pounds. The ox weighed 1,198. The crowd had been wrong by less than one per cent, and it had done better than almost all of its members, including the experts.
+P The explanation is less mysterious than it sounds. Every guess contains a little information and a good deal of error. If the errors are independent, some will be too high and others too low, and when many guesses are combined they cancel each other out. What is left is the information. The same principle is now used by companies that forecast sales and by meteorologists who average several models.
+P Everything depends, however, on one small word: independent. In 2011 a team in Zurich asked groups of students questions such as how many murders had been recorded in Switzerland in a certain year. When the participants answered alone, the average was fairly good. Then they were shown what the others had said and allowed to change their minds. They moved towards one another, as polite people do. The range of opinion shrank, but the average did not come any closer to the truth. What did grow was confidence. The students were now surer of answers that were no better than before.
+P Eleven years before Galton's ox, the French writer Gustave Le Bon had argued in a bestselling book that individuals lose their reason as soon as they become part of a crowd. The two men are often presented as opposites, the pessimist and the reluctant optimist. In fact they were looking at two different animals. The visitors in Plymouth were a crowd only on paper. They wrote their guesses down in silence and put them into a box. Le Bon's crowd stood in one square, heard one speaker and saw one another's faces.
+P Much of modern life resembles the square more closely than the box. We see the number of stars before we taste the food, and the number of likes before we have an opinion. Each of these signals is useful by itself, and each of them quietly removes the condition that makes crowds wise. A committee that wants to profit from its members should ask them to write down what they think before anyone speaks, above all before the most senior person does. It costs five minutes and it feels unnatural. So, presumably, did asking eight hundred strangers about an ox.
+W fair=panayır; butcher=kasap; inherited=kalıtsal; honesty=dürüstlük; mysterious=gizemli; error=hata; cancel each other out=birbirini götürür; principle=ilke; participants=katılımcılar; shrank=daraldı; confidence=özgüven; pessimist=kötümser; reluctant=gönülsüz; resembles=benzer; signals=işaretler; committee=kurul; senior=kıdemli; presumably=herhâlde
+% Galton (1907), Vox Populi, Nature | https://doi.org/10.1038/075450a0
+% Lorenz et al. (2011), PNAS | https://doi.org/10.1073/pnas.1008636108
+? mcq cikarim | Why did Galton want the tickets?
+* He expected them to show that ordinary people judge badly.
+- He wanted to win the prize. | Yarışma bitmişti. | The competition was over.
+- He was interested in farming. | Çiftçiliğe ilgisi söylenmiyor. | Farming wasn't his interest.
+- He believed in the wisdom of crowds. | Tersini bekliyordu. | He expected the opposite.
+k he expected the tickets to show how little the average voter could be trusted
+e Sıradan insanın yargısına güvenilmeyeceğini göstermeyi umuyordu.
+n He expected to show how little the average voter could be trusted.
+? mcq neden-sonuc | Why was the crowd's middle guess so accurate?
+* Errors in opposite directions cancelled out.
+- Most visitors were experts. | Öküz görmemiş insanlar da vardı. | Some had never been near an ox.
+- People discussed their guesses. | Sessizce yazıp kutuya attılar. | They wrote them down in silence.
+- The ox had been weighed before. | Böyle bir bilgi yok. | The text doesn't say this.
+k some will be too high and others too low, and when many guesses are combined they cancel each other out
+e Yüksek ve düşük hatalar birbirini götürüyor.
+n Guesses that are too high and too low cancel each other out.
+? mcq ayrinti | What changed when the students in Zurich saw the others' answers?
+* They became more certain but not more accurate.
+- They became more accurate. | *did not come any closer to the truth*. | The average came no closer to the truth.
+- They disagreed more. | Aralık daraldı. | The range of opinion shrank.
+- They refused to change their answers. | Birbirlerine yaklaştılar. | They moved towards one another.
+k What did grow was confidence. The students were now surer of answers that were no better than before.
+e Özgüven arttı, doğruluk artmadı.
+n Confidence grew, but accuracy didn't.
+? mcq gonderim | “two different animals” refers to
+* two kinds of crowd
+- the ox and another animal | Mecaz; gerçek hayvan değil. | It's a metaphor, not real animals.
+- Galton and Le Bon | Bakanlar onlar, bakılan şey kalabalıklar. | They were looking at the crowds.
+- farmers and butchers | Bu iki gruptan söz edilmiyor. | It isn't about these two groups.
+k The visitors in Plymouth were a crowd only on paper. // Le Bon's crowd stood in one square, heard one speaker and saw one another's faces.
+e Kâğıt üzerindeki kalabalık ile meydandaki kalabalık.
+n A crowd on paper and a crowd in a square.
+? mcq cikarim | Why does the writer mention stars and likes?
+* They make our judgements less independent.
+- They are always dishonest. | *Each of these signals is useful by itself*. | The writer says they can be useful.
+- They help crowds to become wiser. | Tersine, koşulu ortadan kaldırıyorlar. | They remove the condition for wisdom.
+- They were used in Plymouth. | 1906'da böyle bir şey yok. | Not in 1906.
+k each of them quietly removes the condition that makes crowds wise
+e Koşul: bağımsızlık.
+n The condition is independence.
+? ynng tutum | In a meeting the most senior person should speak first.
+= N
+k write down what they think before anyone speaks, above all before the most senior person does
+e Kıdemli kişi konuşmadan önce herkes yazmalı.
+n People should write their views down before the senior person speaks.
+? fill karsilastirma | The middle guess was ____ pounds too high. (rakamla)
+= 9
+k was 1,207 pounds. The ox weighed 1,198.
+e 1.207 − 1.198 = 9.
+n 1,207 − 1,198 = 9.
+? mcq kelime-baglam | Galton is called a “reluctant optimist” because he
+* had to accept good news about crowds that he had not wanted
+- was cheerful by nature | *reluctant* gönülsüz demek. | *reluctant* means unwilling.
+- refused to publish his results | Yayımladı. | He did publish them.
+- agreed with Le Bon | Karşıt sayılıyorlar. | They're presented as opposites.
+k Instead he found something that he had the honesty to publish in Nature.
+e Beklentisinin tersini buldu ve dürüstçe yayımladı.
+n He found the opposite of what he expected and was honest enough to publish it.
+
+@@ o_c1_planet | C1 | uzay | g | How to Build a Planet | Bir Gezegen Nasıl Yapılır? | YOKDIL,TOEFL
+P Take a cloud of gas and dust, wait until its own weight makes it collapse, and let it spin. The centre becomes a star. What is left over flattens into a disc, like dough in the hands of a pizza cook, and somewhere in that disc, within a few million years, there will be planets. The idea goes back to the eighteenth century. The outline has survived. The details have been a source of embarrassment ever since.
+P The first step is easy enough. Grains of dust, no larger than the particles in cigarette smoke, drift together and stick, just as fluff gathers under a bed. They grow into pebbles. At the other end of the story there is no mystery either. Once a body is about a kilometre across, its gravity begins to pull in its neighbours, and the larger it gets, the faster it grows.
+P The trouble lies in between. When two pebbles meet, they do not stick; they bounce. When two rocks the size of a football meet at speed, they shatter. Worse still, an object about a metre across feels the gas around it as a wind in its face. It loses speed, and within a few centuries, a blink in astronomical terms, it spirals into the star. Theorists call this the metre-size barrier. According to their equations, there should have been no Earth on which to write them.
+P One promising way around the barrier is not to climb it but to jump over it. In computer simulations pebbles in a disc behave rather like cyclists in a race. Those who ride behind a group are protected from the wind, so they catch up; the group grows, slows the gas around it and attracts still more. If the crowd becomes dense enough, its gravity takes over, and thousands of tons of pebbles collapse into a solid body hundreds of kilometres wide without ever having been a metre across. The process is known as the streaming instability. It works beautifully in computers. Whether it is how nature usually does it is still under investigation, although some small, double objects at the edge of our solar system look very much as though they had formed in this way.
+P Meanwhile, telescopes have begun to show us the building site. In 2014 a group of antennas in the Chilean desert took a picture of HL Tauri, a star about 450 light years away. The astronomers had expected a blurred disc. They saw bright rings separated by dark gaps, as sharp as the grooves on a record. The gaps are thought to be the paths of young planets clearing their way, and that was a shock, because the star is less than a million years old. According to the textbooks nothing should have been finished so early.
+P Nor do the finished products obey the rules. The theory had been designed to explain our own solar system: small rocky planets near the Sun and giants far away. In 1995 the first planet found around another Sun-like star turned out to be a giant that raced around it in four days. Nobody believes that it was born there. Planets, apparently, can travel. Jupiter itself may once have wandered towards the Sun and back, scattering the material from which Mars was trying to grow. Our orderly solar system, long regarded as the natural result of simple laws, begins to look more like the scene after a party, when somebody has already put the chairs back.
+W collapse=çökmek; spin=dönmek; disc=disk; dough=hamur; outline=ana çizgi; fluff=toz topağı; pebbles=çakıllar; bounce=sekmek; shatter=paramparça olmak; blink=göz kırpması; spirals=dönerek düşer; barrier=engel; simulations=benzetimler; dense=yoğun; blurred=bulanık; grooves=yivler, oluklar; obey=uymak; scattering=dağıtan; orderly=düzenli
+% ESO: Revolutionary ALMA image reveals planetary genesis (2014) | https://www.eso.org/public/news/eso1436/
+% Johansen et al. (2007), Nature | https://doi.org/10.1038/nature06086
+% The Nobel Prize in Physics 2019: press release | https://www.nobelprize.org/prizes/physics/2019/press-release/
+? mcq yapi | How is paragraph 3 related to paragraph 2?
+* It presents the problem between two easy stages.
+- It gives more examples of easy stages. | Tersine: *The trouble lies in between*. | It says *The trouble lies in between*.
+- It describes the history of the theory. | Tarih ilk paragrafta. | The history is in paragraph 1.
+- It compares two telescopes. | Teleskoplar beşinci paragrafta. | Telescopes come in paragraph 5.
+k The trouble lies in between.
+e Baş ve son kolay; sorun ortada.
+n The beginning and the end are easy; the middle is the problem.
+? mcq neden-sonuc | Why can't objects of about one metre survive for long?
+* The gas slows them and they fall into the star.
+- They are pulled away by other planets. | Gezegenler henüz yok. | There are no planets yet.
+- They are too cold to stick. | Sıcaklıktan söz edilmiyor. | Temperature isn't mentioned.
+- Their gravity breaks them. | Kütle çekimleri zayıf; sorun gazın rüzgârı. | The problem is the wind of the gas.
+k It loses speed, and within a few centuries, a blink in astronomical terms, it spirals into the star.
+e Gaz rüzgâr gibi yavaşlatıyor, yıldıza düşüyor.
+n The gas acts like a headwind, so they lose speed and spiral in.
+? mcq cikarim | “there should have been no Earth on which to write them” is a humorous way of saying that
+* the equations could not explain something that clearly exists
+- the equations were written on another planet | Mizah; kelime anlamıyla değil. | It's a joke, not to be taken literally.
+- the Earth is older than the equations | Yaş karşılaştırması yok. | It isn't about age.
+- theorists should stop writing | Böyle bir öneri yok. | There's no such advice.
+k According to their equations, there should have been no Earth on which to write them.
+e Denklemler Dünya'nın var olamayacağını söylüyor, oysa buradayız.
+n The equations say that the Earth can't exist, yet it does.
+? mcq amac | Why does the writer mention cyclists?
+* to explain how pebbles gather in groups
+- to show how fast planets move | Hız değil, kümelenme anlatılıyor. | It's about gathering, not speed.
+- to describe the shape of the disc | Diskin şekli için hamur benzetmesi var. | The dough is the comparison for the disc.
+- to explain why rocks shatter | Bu önceki paragrafta. | That's in the paragraph before.
+k Those who ride behind a group are protected from the wind, so they catch up
+e Grubun arkasında rüzgârdan korunup yetişiyorlar; çakıllar da öyle toplanıyor.
+n Behind a group there's less wind, so more riders, or pebbles, join.
+? tfng kesinlik | It has been proved that most planets form through the streaming instability.
+= F
+k Whether it is how nature usually does it is still under investigation
+e *still under investigation*: hâlâ araştırılıyor.
+n It is *still under investigation*.
+? mcq ayrinti | What was surprising about HL Tauri?
+* It seemed to have planets although it was so young.
+- It was closer than expected. | Uzaklığı şaşırtmıyor. | Its distance isn't the surprise.
+- It had no disc. | Diski halkalı görüldü. | Its disc had rings.
+- Its picture was blurred. | Bulanık bekleniyordu, keskin çıktı. | They expected a blurred picture; it was sharp.
+k that was a shock, because the star is less than a million years old
+e Bir milyon yıldan genç, yine de gezegen izleri var.
+n It's less than a million years old but already shows signs of planets.
+? fill sira | Astronomers think that the giant planet found in 1995 was formed ____ from its star and moved closer later. (uzakta)
+= far away / far
+k Nobody believes that it was born there. Planets, apparently, can travel.
+e Orada doğmadığı ve gezegenlerin yer değiştirebildiği söyleniyor: uzakta oluştu.
+n It wasn't born there, and planets can travel, so it formed far away.
+? mcq esanlam | What does the image of the party suggest about our solar system?
+* Its order may hide a disorderly past.
+- It is still very chaotic. | Şimdi düzenli görünüyor. | It looks orderly now.
+- It was arranged by simple laws from the start. | Yazar bu eski görüşe karşı çıkıyor. | That's the old view, which the writer questions.
+- It is younger than other systems. | Yaş karşılaştırması yok. | Age isn't compared.
+k begins to look more like the scene after a party, when somebody has already put the chairs back
+e Sandalyeler toplanmış: düzen, bir karmaşanın ardından gelmiş.
+n The chairs have been put back: the order came after chaos.
+
+@@ o_c1_thought | C1 | dil | g | Does Your Language Think for You? | Dilin Senin Yerine Düşünür mü? | YDS,TOEFL,IELTS
+P In 1940 an American fire-insurance inspector with a passion for languages, Benjamin Lee Whorf, announced that the Hopi people of Arizona had no words for time and therefore lived in a world in which time did not flow. It was a thrilling idea. It was also mistaken. When a linguist finally published a long study of Hopi in 1983, he opened it with a sentence in that language that included a time of day and the words for “early in the morning”.
+P After such a start, the question whether language shapes thought became slightly disreputable. It has returned in a more careful form. Nobody serious now claims that people cannot think what their language does not name. We all know the feeling of the last biscuit on the plate, which everyone wants and nobody takes, whether or not we have a word for it. The question is a different one: does a language push its speakers to notice certain things, simply by asking for them again and again?
+P Colour offers a neat test. Russian has no general word for blue. A lighter blue is “goluboy”, a darker one “siniy”, and a speaker has to choose. In 2007 researchers in Boston showed squares of blue to Russian and English speakers and asked them to say as fast as possible which two matched. The Russian speakers were quicker when the shades fell on different sides of their border. English speakers showed no such advantage. When the Russian speakers had to repeat numbers silently at the same time, so that the language part of the brain was busy, the advantage vanished. Language was helping, in other words, but only while it was free to do so.
+P Turkish, which has two basic blues of its own, offers another case. Its grammar obliges speakers to say how they know. “Geldi” means that somebody came and that I can vouch for it; “gelmiş” means that somebody came, or so I hear or gather. One might expect people who mark this difference in every sentence to be better at remembering where their knowledge comes from. When this was tested, however, Turkish and English speakers confused what they had seen with what they had only inferred to much the same degree. A distinction can be compulsory in speech and still leave memory where it was.
+P The linguist John McWhorter has drawn a stern conclusion. The effects are real, he says, but they are measured in milliseconds, and a difference of milliseconds is not a view of the world. Others reply that small pushes add up. The Guugu Yimithirr of northern Australia do not say “left” and “right” but “north” and “south”, even of a spoon on a table, and they keep a compass in their heads that visitors find astonishing. Whether the language produced the skill, or a life in open country produced both, is not easy to decide.
+P Perhaps the popularity of the question is itself worth examining. We enjoy hearing that a distant people has no word for lying or forty words for snow, because it lets us believe that somewhere human beings are quite different. Learners of a language know better, and also know something that the experiments do not measure. A new language does not give you a new mind. It gives you a new set of questions, and you must answer them before you are allowed to finish the sentence.
+W inspector=müfettiş; flow=akmak; thrilling=heyecan verici; disreputable=itibarsız; border=sınır; shades=tonlar; advantage=üstünlük; vanished=yok oldu; obliges=zorunlu kılar; vouch for=kefil olmak; gather=anlamak, çıkarmak; inferred=çıkarım yapmış; compulsory=zorunlu; stern=sert; milliseconds=milisaniyeler; add up=birikir; compass=pusula; astonishing=şaşırtıcı
+% Winawer et al. (2007), PNAS | https://doi.org/10.1073/pnas.0701644104
+% Ünal, Pinto, Bunger and Papafragou (2016), Journal of Memory and Language | https://doi.org/10.1016/j.jml.2015.10.009
+% McWhorter, The Language Hoax (Oxford University Press) | https://global.oup.com/academic/product/the-language-hoax-9780190468897
+? mcq ayrinti | How was Whorf's claim about Hopi shown to be wrong?
+* A study presented Hopi words for time.
+- Whorf changed his mind. | Fikir değiştirdiği yazmıyor. | The text doesn't say so.
+- The Hopi people denied it. | Böyle bir yanıt anlatılmıyor. | Their reply isn't mentioned.
+- Other languages have no words for time. | Bununla ilgisi yok. | That isn't relevant.
+k he opened it with a sentence in that language that included a time of day and the words for “early in the morning”
+e Çalışma, zaman sözleri içeren bir Hopi cümlesiyle açılıyordu.
+n The study opened with a Hopi sentence that contained time words.
+? mcq amac | Why does the writer mention the last biscuit on the plate?
+* to show that we can think of things we have no word for
+- to give an example of politeness in Russia | Rusya ile ilgisi yok. | It isn't about Russia.
+- to show that food words are important | Yemek kelimeleri konu değil. | Food words aren't the topic.
+- to support Whorf's theory | Tersine, onu çürütüyor. | It argues against Whorf.
+k Nobody serious now claims that people cannot think what their language does not name.
+e Adı olmayan bir duyguyu herkes biliyor.
+n Everyone knows the feeling, with or without a word.
+? mcq cikarim | What did repeating numbers do in the colour experiment?
+* It stopped language from helping.
+- It made English speakers faster. | İngilizce konuşanlarda böyle bir etki verilmiyor. | No such effect is given.
+- It taught them new colours. | Yeni renk öğretilmedi. | No new colours were taught.
+- It proved that Russians count faster. | Sayma hızı ölçülmedi. | Counting speed wasn't measured.
+k so that the language part of the brain was busy, the advantage vanished
+e Dil meşgulken üstünlük kayboldu: üstünlük dilden geliyordu.
+n When language was busy, the advantage disappeared.
+? tfng ayrinti | Turkish speakers remembered the source of information better than English speakers.
+= F
+k Turkish and English speakers confused what they had seen with what they had only inferred to much the same degree
+e *to much the same degree*: aşağı yukarı aynı ölçüde karıştırdılar.
+n *to much the same degree*: there was no advantage.
+? mcq esanlam | “a difference of milliseconds is not a view of the world” means that McWhorter
+* accepts the effects but considers them unimportant
+- denies that the effects exist | *The effects are real, he says*. | He says that they're real.
+- thinks that time is seen differently in each language | Milisaniye ölçülen farkın küçüklüğünü anlatıyor. | Milliseconds show how small the effect is.
+- believes that the experiments were too short | Deneyin süresinden söz etmiyor. | He isn't talking about the length of the experiment.
+k The effects are real, he says, but they are measured in milliseconds
+e Etki var ama çok küçük.
+n They're real but tiny.
+? mcq kesinlik | What does the writer say about the Guugu Yimithirr's sense of direction?
+* It is not clear whether the language is the cause.
+- It certainly comes from the language. | *is not easy to decide*. | It *is not easy to decide*.
+- It is an invention of visitors. | Ziyaretçiler şaşırıyor; beceri gerçek. | Visitors are astonished by a real skill.
+- It is worse than that of other people. | Tersine, hayranlık uyandırıyor. | It's astonishingly good.
+k Whether the language produced the skill, or a life in open country produced both, is not easy to decide.
+e Dil mi, açık arazide yaşamak mı: karar vermek zor.
+n The language or the life in open country: it's hard to say.
+? ynng tutum | People like stories about strange languages because such stories make others seem exotic.
+= Y
+k it lets us believe that somewhere human beings are quite different
+e “Bir yerlerde insanların bambaşka olduğuna inanmamızı sağlıyor.”
+n They let us believe that somewhere people are quite different.
+? mcq ana-fikir | Which sentence is closest to the writer's conclusion?
+* A language directs our attention rather than controlling our thoughts.
+- Learning a language gives you a second personality. | *does not give you a new mind*. | It *does not give you a new mind*.
+- Language and thought have nothing to do with each other. | Küçük etkiler kabul ediliyor. | Small effects are accepted.
+- Only bilingual people can think clearly. | Böyle bir iddia yok. | Nobody claims this.
+k It gives you a new set of questions
+e Yeni bir zihin değil, yeni sorular verir.
+n It gives you new questions, not a new mind.
+
+@@ o_c1_bronzes | C1 | sanat | g | Who Owns the Past? | Geçmiş Kimin? | IELTS,YDS,YOKDIL
+P Visitors to the Africa galleries of the British Museum come face to face with a wall of metal. Rows of brass plaques, cast from the sixteenth century onwards for the royal palace of Benin, in what is now Nigeria, show kings, soldiers, musicians and Portuguese merchants with long noses. They are masterpieces. They are also evidence. In February 1897 a British force of about 1,200 men attacked Benin City, sent the king into exile and carried away thousands of objects, some of which were sold to pay for the expedition.
+P For most of the twentieth century this was a footnote on a label. Then the footnote began to speak. In 2017 the French president declared that African heritage could not be kept only in European museums, and in 2022 Germany transferred the ownership of more than a thousand Benin objects to Nigeria. Museums in the Netherlands, the United States and elsewhere have followed. The British Museum, which holds more than nine hundred, has not. It points out that an Act of Parliament of 1963 forbids it to give away its collection except in rare cases, and it prefers to speak of loans.
+P The arguments against return are not all selfish. The great museums of London, Paris and New York describe themselves as universal: places where a visitor can walk from Athens to Benin in ten minutes and see what each owes to the other. Some objects would not have survived where they were made. And if every museum gave back everything that had ever changed hands by force, the walls of the world would be rather empty.
+P Each of these points has an answer. A universal museum would be more convincing if there were one in Lagos, and if a young Nigerian could enter London as easily as a statue once did. The claim that objects are safer in Europe sounded thinner after August 2023, when the British Museum admitted that about 1,500 items had been stolen, damaged or lost from its own storerooms, apparently by someone who worked there. As for the empty walls, nobody has proposed to return everything. The demand concerns particular objects whose violent history is well documented.
+P Return, on the other hand, is not the simple act of justice that its supporters sometimes imagine. To whom should the objects go: to the state of Nigeria, which did not exist in 1897, or to the king, whose great-great-grandfather lost them? In 2023 the president of Nigeria gave a surprising answer and recognised the king as their owner. Some European museums, which had expected a public collection, were alarmed. And an American group that represents descendants of enslaved people raised a still more awkward point. Much of the metal had come from Portuguese traders, who paid with it for human beings.
+P None of this is an argument for doing nothing. When a stolen bicycle is found, we do not ask whether the owner will ride it well. But it does suggest that the question on the gallery wall should be a longer one. “Who owns it?” can be settled by a signature. “What happened, and to whom?” requires the objects to go on speaking wherever they are, and in more than one voice.
+W galleries=salonlar; brass=pirinç (metal); plaques=levhalar; cast=dökülmüş; merchants=tüccarlar; masterpieces=başyapıtlar; exile=sürgün; footnote=dipnot; heritage=miras; transferred=devretti; Act of Parliament=parlamento yasası; loans=ödünç vermeler; selfish=bencil; convincing=inandırıcı; storerooms=depolar; documented=belgelenmiş; descendants=torunlar, soyundan gelenler; enslaved=köleleştirilmiş; awkward=rahatsız edici; signature=imza
+% The British Museum: Benin Bronzes | https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes
+% German Federal Foreign Office: Joint declaration on the Benin Bronzes (2022) | https://www.auswaertiges-amt.de/en/newsroom/news/baerbock-benin-bronzes-nigeria-2540458
+? mcq cikarim | What does the writer mean by “They are also evidence”?
+* The objects show that something wrong was done.
+- The objects prove the skill of their makers. | Bunu bir önceki cümle söylüyor: *masterpieces*. | That's the sentence before: *masterpieces*.
+- The objects were used in a court. | Mahkemeden söz edilmiyor. | A court isn't mentioned.
+- The objects may not be genuine. | Gerçeklikleri tartışılmıyor. | Their authenticity isn't questioned.
+k In February 1897 a British force of about 1,200 men attacked Benin City, sent the king into exile and carried away thousands of objects
+e Hemen ardından yağma anlatılıyor: eserler onun kanıtı.
+n The next sentence describes the attack: the objects are evidence of it.
+? mcq neden-sonuc | What reason does the British Museum give for not returning the objects?
+* A law does not allow it.
+- It has too few visitors. | Ziyaretçi sayısından söz edilmiyor. | Visitor numbers aren't mentioned.
+- Nigeria has not asked for them. | Böyle bir gerekçe geçmiyor. | This isn't mentioned.
+- They were bought legally. | Satın alındıkları savı geçmiyor. | It doesn't claim this in the text.
+k an Act of Parliament of 1963 forbids it to give away its collection except in rare cases
+e 1963 tarihli yasa.
+n The 1963 Act of Parliament.
+? mcq yapi | What is the function of paragraph 4?
+* It answers the arguments in paragraph 3.
+- It adds new arguments against return. | Karşı görüşleri yanıtlıyor. | It replies to them.
+- It describes the attack in detail. | Saldırı ilk paragrafta. | The attack is in paragraph 1.
+- It compares two museums in Nigeria. | Böyle bir karşılaştırma yok. | There's no such comparison.
+k Each of these points has an answer.
+e *Each of these points has an answer* işlevi söylüyor.
+n *Each of these points has an answer* tells us.
+? mcq amac | Why does the writer mention the events of August 2023?
+* They weaken the claim that objects are safer in Europe.
+- They explain why museums charge an entrance fee. | Ücretten söz edilmiyor. | Fees aren't mentioned.
+- They show that the Benin plaques were stolen again. | Çalınanların Benin levhaları olduğu yazmıyor. | The text doesn't say that.
+- They prove that museums should be closed. | Böyle bir sonuç yok. | There's no such conclusion.
+k The claim that objects are safer in Europe sounded thinner after August 2023
+e *sounded thinner* = daha zayıf görünmeye başladı.
+n *sounded thinner* = became less convincing.
+? ynng tutum | Everything in European museums should be returned.
+= N
+k nobody has proposed to return everything. The demand concerns particular objects whose violent history is well documented.
+e Söz konusu olan, şiddetle alındığı belgelenmiş belirli eserler.
+n It concerns particular objects with a documented history.
+? mcq ayrinti | Why were some European museums worried in 2023?
+* The objects might not be shown to the public.
+- The king refused to accept them. | Kral sahibi sayıldı, reddetmedi. | He was recognised as the owner.
+- Nigeria asked for money. | Paradan söz edilmiyor. | Money isn't mentioned.
+- The objects were damaged. | Hasar, British Museum'daki olayla ilgili. | Damage refers to the British Museum.
+k Some European museums, which had expected a public collection, were alarmed.
+e Halka açık bir koleksiyon bekliyorlardı; sahip kral olunca endişelendiler.
+n They had expected a public collection, but the king became the owner.
+? mcq esanlam | What does the example of the bicycle suggest?
+* An owner's right does not depend on what they will do with the object.
+- The objects should be used and not only displayed. | Kullanım değil, hak anlatılıyor. | It's about rights, not use.
+- Small thefts are as serious as large ones. | Karşılaştırılan bu değil. | That isn't the comparison.
+- The objects are not very valuable. | Değerleri küçümsenmiyor. | Their value isn't questioned.
+k When a stolen bicycle is found, we do not ask whether the owner will ride it well.
+e Çalınan geri verilir; sahibinin nasıl kullanacağı koşul değildir.
+n We return stolen things without asking how they'll be used.
+? mcq ana-fikir | Which view is closest to the writer's?
+* Return can be right, but the full history must still be told.
+- Return solves the problem completely. | *not the simple act of justice*. | It isn't *the simple act of justice* some imagine.
+- The objects should stay where they are. | *None of this is an argument for doing nothing.* | That's rejected in the last paragraph.
+- Only the king should decide. | Yazar böyle bir sonuca varmıyor. | The writer doesn't conclude this.
+k requires the objects to go on speaking wherever they are, and in more than one voice
+e Nerede olurlarsa olsunlar hikâyenin bütünü anlatılmalı.
+n Wherever they are, the whole story must be told.
