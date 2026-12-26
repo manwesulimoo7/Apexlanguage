@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { karistir, KAYNAK, DUZEY, KONU, BECERI, bloklar, bol, dosyalar, duz, sorular, sozluk, kelimeSay, Hata } from "./ortak.mjs";
 import { kopru } from "./kopru.mjs";
+import { konusma } from "./konusma.mjs";
 
 const hatalar = [], dene = (f) => { try { return f(); } catch (e) { if (!(e instanceof Hata)) throw e; hatalar.push(e.message); return null; } };
 const yaz = (f, o) => { const p = path.join(KAYNAK, f); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, JSON.stringify(o)); };
@@ -255,7 +256,9 @@ function kelime() {
 const R = { okuma: okuma(), dinleme: dinleme(), ders: ders(), paket: paket(), yazma: yazma(), kelime: kelime() };
 yaz("beceri.json", { b: BECERI, k: KONU });
 const KP = kopru(R, yaz); hatalar.push(...KP.hatalar);
+const KS = konusma({ yaz, dene, kimlik });
 const say = { okuma: [R.okuma.length, R.okuma.reduce((a, x) => a + x.s.length, 0)], dinleme: [R.dinleme.length, R.dinleme.reduce((a, x) => a + x.s.length, 0)], ders: [R.ders.length, R.ders.reduce((a, x) => a + x.s1.length + x.s2.length + x.s3.length, 0)], paket: [R.paket.length, R.paket.reduce((a, x) => a + x.s.length, 0)], yazma: [R.yazma.length, 0], kelime: [R.kelime.reduce((a, k) => a + k.t.length * 3, 0), R.kelime.reduce((a, k) => a + k.t.reduce((b, x) => b + x.s.length, 0), 0)] };
 for (const [k, [a, q]] of Object.entries(say)) console.log(`${k.padEnd(8)} ${String(a).padStart(4)} birim ${String(q).padStart(5)} soru`);
+console.log(`konuşma  ${KS.ielts.length} IELTS + ${KS.mulakat.length} mülakat (${KS.soru} soru, hepsinin örnek cevabı var) + ${KS.tekrar.length} tekrar seti (${KS.cumle} cümle) + ${KS.karsilikli.length} sahne (${KS.soz} söz)`);
 console.log(`köprü    ${String(KP.n).padStart(4)} kelime, ${KP.ayrim} elle yazılmış anlam ayrımı`);
 if (hatalar.length) { console.error(`\n${hatalar.length} HATA\n` + hatalar.slice(0, 60).join("\n")); process.exitCode = 1; }

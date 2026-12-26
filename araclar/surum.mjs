@@ -11,5 +11,8 @@ const bilgi = {
   okuma: say("okuma"), ders: say("ders"), dinleme: say("dinleme"), paket: say("paket"), yazma: oku("yazma.json").t.length,
   dosya: oku("dosya/dizin.json").d.reduce((a, x) => [a[0] + x.kel, a[1] + x.q], [0, 0]),                                       // [kelime, görev]
   kopru: oku("kopru/dizin.json").w.split(" ").length,                                                                         // sınav cümlesi olan kelime
+  konusma: (() => { const k = (f) => oku("konusma/" + f + ".json").d, i = k("ielts"), m = k("mulakat"), t = k("tekrar"), s = k("karsilikli");
+    return { set: i.length + m.length + t.length, soru: i.reduce((a, x) => a + x.p1.reduce((b, p) => b + p.qs.length, 0) + 2 + x.p3.length, 0) + m.reduce((a, x) => a + x.qs.length, 0),
+      cumle: t.reduce((a, x) => a + x.lines.length, 0), sahne: s.length, soz: s.reduce((a, x) => a + x.t.filter((y) => y[0] === "b").length, 0) }; })(),
 };
 fs.writeFileSync(kok + "bilgi.json", JSON.stringify(bilgi)); console.log(bilgi);

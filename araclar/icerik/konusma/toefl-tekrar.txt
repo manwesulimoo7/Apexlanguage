@@ -1,0 +1,112 @@
+// TOEFL iBT 2026 "Listen and Repeat": kısadan uzuna 7 cümle. Rakam, sayı adı ve özel ad KULLANMA: tarayıcının tanıması bunları farklı yazar.
+// @@ kimlik | Türkçe ad | İngilizce ad · %0 giriş · = cümle ("/" anlam öbeği sınırı) · i not TR | EN
+
+@@ lr_library | Kütüphane turu | A tour of the library
+%0 You are taking a tour of the university library. Listen to the librarian and repeat what she says.
+= The reading room / is upstairs.
+= Please keep your bag / with you.
+= The printers / are next to / the main entrance.
+= You can borrow a laptop / for up to a week.
+= If you need / a quiet place to work, / try the top floor.
+= Books that have been reserved / must be picked up / before the desk closes.
+= Students who return their books late / will not be able to borrow anything else / until the fee has been paid.
+i Uzun cümlede tek tek kelimeleri değil, anlam öbeklerini tut: *kim · ne yapamaz · ne zamana kadar*. | In the long sentence, hold on to groups of meaning, not single words: *who · what they cannot do · until when*.
+
+@@ lr_lab | Laboratuvar güvenliği | Safety in the laboratory
+%0 You are learning the safety rules of a laboratory. Listen to the assistant and repeat what he says.
+= Put on / your safety glasses.
+= Food and drink / are not allowed.
+= The gloves / are in the top drawer.
+= Wash your hands / before you leave the lab.
+= If you break any glass, / tell the assistant / right away.
+= Chemicals that have been opened / should be returned / to the locked cabinet.
+= Anyone who has not finished / the safety course / will have to watch / from behind the window / until next week.
+i *are*, *the*, *to*, *that* gibi küçük kelimeler hızlı ve zayıf söylenir; yine de cümlende bulunmaları gerekir. | Small words such as *are*, *the*, *to* and *that* are said quickly and weakly, but they still have to be in your sentence.
+
+@@ lr_museum | Müze rehberliği eğitimi | Training as a museum guide
+%0 You are training to be a guide at the campus museum. Listen to your trainer and repeat what she says.
+= Welcome / to the museum.
+= The tour lasts / about an hour.
+= Please do not touch / the objects.
+= The oldest pieces / are in the room / on your left.
+= This map was drawn / long before / the city had any walls.
+= The sword you see here / was found by a farmer / who was digging a well.
+= Although the statue looks complete, / most of the right arm / was rebuilt / after it had been damaged / in a fire.
+i Geçmiş zaman eklerine dikkat: *was drawn*, *was found*, *had been damaged*. Tekrarda en çok düşen sesler bunlardır. | Watch the past forms: *was drawn*, *was found*, *had been damaged*. These endings are the easiest to lose when you repeat.
+
+@@ lr_housing | Yurda yerleşme | Moving into the dormitory
+%0 You are moving into a dormitory. Listen to the manager and repeat what he says.
+= Here is / your room key.
+= The kitchen / is shared by everyone.
+= Quiet hours begin early / on weekdays.
+= You will find clean sheets / in the basement.
+= Visitors have to sign in / at the front desk / before they go upstairs.
+= If the heating stops working, / report it on the website / instead of calling the office.
+= Residents who are planning to stay / over the winter break / should let the manager know / before the end of the month.
+i *-s* ekleri cümlede ne olup bittiğini taşır: *stops*, *visitors have*, *hours begin*. Tekrarda onları yutma. | The *-s* endings carry meaning: *stops*, *visitors have*, *hours begin*. Do not swallow them.
+
+@@ lr_field | Saha gezisi | The field trip
+%0 Your class is preparing for a field trip. Listen to the professor's assistant and repeat what she says.
+= The bus leaves / at noon.
+= Bring a warm jacket / and some water.
+= We will meet / in front of the gym.
+= The path to the cave / can be slippery / after rain.
+= Take notes / while the guide is speaking, / because the quiz covers everything.
+= Whoever finishes the first task early / can start looking for fossils / near the river.
+= The professor recommended / that we compare our drawings / with the photographs that were taken / during last year's trip.
+i Cümleyi duyduğun gibi bırakma, resmini kur: otobüs, mont, mağara. Görüntü, kelimeleri birkaç saniye daha tutar. | Picture the sentence as you hear it: the bus, the jacket, the cave. An image keeps the words for a few seconds longer.
+
+@@ lr_garden | Botanik bahçesinde gönüllü | Volunteering in a botanical garden
+%0 You are a new volunteer at a botanical garden. Listen to the head gardener and repeat what she says.
+= The tools / are in the shed.
+= Always close the gate / behind you.
+= Water the young plants / early in the morning.
+= The labels tell you / where each plant comes from.
+= Do not pick any flowers, / even if they look dry.
+= Visitors often ask / which paths are suitable / for wheelchairs and small children.
+= If you notice any insects / that you have never seen before, / take a photograph / and show it to the gardener on duty.
+i Emir cümleleri fiille başlar: *Close*, *Water*, *Do not pick*. İlk kelimeyi yakalarsan gerisi daha kolay gelir. | Instructions begin with the verb: *Close*, *Water*, *Do not pick*. Catch the first word and the rest comes more easily.
+
+@@ lr_kitchen | Yemek kursu | The cooking class
+%0 You are taking a cooking class. Listen to the chef and repeat what he says.
+= Cut the onions / very thinly.
+= Keep the knife / away from the edge.
+= Add the salt / after the water boils.
+= Let the dough rest / while you prepare the filling.
+= Taste the sauce / before you decide / to add more pepper.
+= The bread should sound hollow / when you tap it / on the bottom.
+= Anyone who is allergic to nuts / should use the small kitchen, / where nothing containing them / has ever been prepared.
+i Zaman bağlaçları iki öbeği birbirine bağlar: *after*, *while*, *before*, *when*. Cümleyi buradan ikiye böl. | Time words join two groups: *after*, *while*, *before*, *when*. Split the sentence there.
+
+@@ lr_radio | Kampüs radyosu | The campus radio station
+%0 You are joining the campus radio station. Listen to the manager and repeat what she says.
+= Speak close / to the microphone.
+= The red light means / we are live.
+= Turn off your phone / before you come in.
+= Read every announcement aloud / twice / before the show.
+= If you make a mistake, / smile / and simply carry on.
+= The music you choose / has to be approved / a day before the show.
+= Listeners who call the studio / usually want to request a song, / so write down their names / before you put them on the air.
+i *turn off*, *carry on*, *write down* gibi öbek fiillerde vurgu ikinci kelimededir. | In phrasal verbs such as *turn off*, *carry on* and *write down*, the stress falls on the second word.
+
+@@ lr_bikes | Bisiklet atölyesi | The bike shop
+%0 You are starting a job at the campus bike shop. Listen to your supervisor and repeat what he says.
+= Check the brakes / first.
+= Customers pay / when they return the bicycle.
+= Every helmet has a size / on the back.
+= The small pump works better / for narrow tires.
+= Ask people how tall they are / before you choose a frame.
+= A bicycle that has been left outside / in the rain / needs to be dried carefully.
+= If somebody brings back a bicycle / with a flat tire, / do not charge them / unless the wheel itself has been damaged.
+i *how tall they are*: dolaylı soruda özne fiilden önce gelir. Tekrarda *how tall are they* deme. | *how tall they are*: in an indirect question the subject comes before the verb. Do not say *how tall are they*.
+
+@@ lr_theatre | Kulis | Backstage
+%0 You are helping backstage at the student theater. Listen to the stage manager and repeat what she says.
+= Please be quiet / backstage.
+= Nobody touches the curtain / but me.
+= The costumes / are on the long rail.
+= Put every prop back / where you found it.
+= When the music stops, / count slowly / and then open the door.
+= The actors have to be called / well before / they go on stage.
+= If any of the lights go out / during the performance, / stay where you are / until someone tells you what to do.
+i Cümle seni aşarsa durma: ilk öbeği ve sonunu söyle. Eksik ama akan bir tekrar, sessizlikten iyidir. | If a sentence is too long, do not stop: say the first group and the end. An incomplete repetition is better than silence.
