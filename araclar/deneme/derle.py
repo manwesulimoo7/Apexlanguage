@@ -7,7 +7,8 @@ Metin biçimi (satır başındaki harf ne olduğunu söyler):
   E Türkçe açıklama       N İngilizce açıklama       X C | çeldirici gerekçesi | reason
   K kanıt // kanıt        T beceri                   D ders kimliği
 IELTS ve TOEFL denemelerinin biçimi bolumlu.py'de anlatılır.
-E ve N, "bicim" yazan denemelerde zorunludur. K parçada harfi harfine geçmelidir.
+E ve N zorunludur; okuma sorularında K ve T de. K parçada harfi harfine geçmelidir.
+"eski=1" yazan denemelerde seçeneklerin yeri değiştirilmez: öğrencilerin çalışma kayıtları bu sıraya bağlıdır.
 """
 import re,json,glob,os,collections,sys,bolumlu
 D=os.path.dirname(os.path.abspath(__file__)); KOK=os.path.join(D,"..","..","kaynak"); K=os.path.join(KOK,"deneme"); os.makedirs(K,exist_ok=True)
@@ -61,9 +62,9 @@ def denetle(d,n,dagilim,dersler):
         assert not x.get("d") or x["d"] in dersler,(yer,x.get("d"))
         if yeni: assert x.get("n"),(yer,"İngilizce açıklama yok")
         if yeni and d["b"][x["b"]]["ad"]=="Okuduğunu anlama": assert x.get("k") and x.get("t"),(yer,"kanıt ya da beceri yok")
-        son.append(x["a"]); assert not yeni or len(son)<4 or len(set(son[-4:]))>1,(yer,"aynı harf dört kez art arda")
+        son.append(x["a"]); assert not yeni or "eski" in d or len(son)<4 or len(set(son[-4:]))>1,(yer,"aynı harf dört kez art arda")
     h=collections.Counter(x["a"] for x in s); uzun=sum(1 for x in s if x["o"][0]!="I" and len(x["o"][x["a"]])>1.1*max(len(o) for j,o in enumerate(x["o"]) if j!=x["a"]))   # belirgin biçimde uzun
-    if yeni: assert max(h.values())-min(h[k] for k in range(5))<=3,(d["id"],"anahtar dengesiz",dict(h)); assert uzun<=n*.2,(d["id"],"doğru seçenek çok sık en uzun",uzun)
+    if yeni: assert max(h.values())-min(h[k] for k in range(5))<=(6 if "eski" in d else 3),(d["id"],"anahtar dengesiz",dict(h)); assert uzun<=n*.2,(d["id"],"doğru seçenek çok sık en uzun",uzun)
     return {**{"ABCDE"[k]:h[k] for k in range(5)},"en uzun doğru":uzun,"gerekçe":sum(len(x.get("x",{})) for x in s)}
 def yaz(ad,d): json.dump(d,open(f"{K}/{ad}.json","w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
 if __name__=="__main__":

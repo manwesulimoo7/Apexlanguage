@@ -2,7 +2,7 @@
 
 Bu dosyayı `node araclar/denetim.mjs` üretir; elle değiştirme. Sayılar depodaki gerçek sorulardan gelir. Denetim makineyle yapılır, insan editör onayı anlamına gelmez.
 
-Toplam **3770** soru. 240 hata, 122 uyarı.
+Toplam **3770** soru. 0 hata, 122 uyarı.
 
 "Metinden kanıt" yalnız metni ya da ses kaydı olan sorular için sayılır. "Anahtarsız çözüldü": soru, anahtar görülmeden yeniden çözüldü ve cevap anahtarla aynı çıktı.
 
@@ -89,13 +89,13 @@ Toplam **3770** soru. 240 hata, 122 uyarı.
 
 | Deneme | Birim | Soru | TR açıklama | EN açıklama | Yanlış şık gerekçesi | Metinden kanıt | Anahtarsız çözüldü | Son denetim |
 |---|---|---|---|---|---|---|---|---|
-| yds1 | 1 | 80 | 100% | 0% | 0% | 0% | 100% | 2026-12-26 |
-| yds2 | 1 | 80 | 100% | 0% | 0% | 0% | 100% | 2026-12-26 |
+| yds1 | 1 | 80 | 100% | 100% | 32% | 77% | 100% | 2026-12-26 |
+| yds2 | 1 | 80 | 100% | 100% | 34% | 73% | 90% | 2026-12-26 |
 | yds3 | 1 | 80 | 100% | 100% | 32% | 67% | 100% | 2026-12-26 |
 | yokdil-fen1 | 1 | 80 | 100% | 100% | 26% | 60% | 100% | 2026-12-26 |
 | yokdil-saglik1 | 1 | 80 | 100% | 100% | 22% | 60% | 100% | 2026-12-26 |
 | yokdil-sosyal2 | 1 | 80 | 100% | 100% | 32% | 60% | 100% | 2026-12-26 |
-| yokdil1 | 1 | 80 | 100% | 0% | 0% | 0% | 100% | 2026-12-26 |
+| yokdil1 | 1 | 80 | 100% | 100% | 33% | 64% | 100% | 2026-12-26 |
 | ielts-r1 | 1 | 40 | 100% | 100% | 100% | 93% | 100% | 2026-12-26 |
 | ielts-r2 | 1 | 40 | 100% | 100% | 100% | 93% | 100% | 2026-12-26 |
 | ielts-l1 | 1 | 40 | 100% | 100% | 100% | 100% | 100% | 2026-12-26 |
@@ -181,69 +181,7 @@ Rastgele yazılmış dört şıklı bir sette doğru şık soruların dörtte bi
 
 ## Hatalar
 
-### açıklama (240)
-
-- `dn:yds1:0` İngilizce açıklama yok
-- `dn:yds1:1` İngilizce açıklama yok
-- `dn:yds1:2` İngilizce açıklama yok
-- `dn:yds1:3` İngilizce açıklama yok
-- `dn:yds1:4` İngilizce açıklama yok
-- `dn:yds1:5` İngilizce açıklama yok
-- `dn:yds1:6` İngilizce açıklama yok
-- `dn:yds1:7` İngilizce açıklama yok
-- `dn:yds1:8` İngilizce açıklama yok
-- `dn:yds1:9` İngilizce açıklama yok
-- `dn:yds1:10` İngilizce açıklama yok
-- `dn:yds1:11` İngilizce açıklama yok
-- `dn:yds1:12` İngilizce açıklama yok
-- `dn:yds1:13` İngilizce açıklama yok
-- `dn:yds1:14` İngilizce açıklama yok
-- `dn:yds1:15` İngilizce açıklama yok
-- `dn:yds1:16` İngilizce açıklama yok
-- `dn:yds1:17` İngilizce açıklama yok
-- `dn:yds1:18` İngilizce açıklama yok
-- `dn:yds1:19` İngilizce açıklama yok
-- `dn:yds1:20` İngilizce açıklama yok
-- `dn:yds1:21` İngilizce açıklama yok
-- `dn:yds1:22` İngilizce açıklama yok
-- `dn:yds1:23` İngilizce açıklama yok
-- `dn:yds1:24` İngilizce açıklama yok
-- `dn:yds1:25` İngilizce açıklama yok
-- `dn:yds1:26` İngilizce açıklama yok
-- `dn:yds1:27` İngilizce açıklama yok
-- `dn:yds1:28` İngilizce açıklama yok
-- `dn:yds1:29` İngilizce açıklama yok
-- `dn:yds1:30` İngilizce açıklama yok
-- `dn:yds1:31` İngilizce açıklama yok
-- `dn:yds1:32` İngilizce açıklama yok
-- `dn:yds1:33` İngilizce açıklama yok
-- `dn:yds1:34` İngilizce açıklama yok
-- `dn:yds1:35` İngilizce açıklama yok
-- `dn:yds1:36` İngilizce açıklama yok
-- `dn:yds1:37` İngilizce açıklama yok
-- `dn:yds1:38` İngilizce açıklama yok
-- `dn:yds1:39` İngilizce açıklama yok
-- `dn:yds1:40` İngilizce açıklama yok
-- `dn:yds1:41` İngilizce açıklama yok
-- `dn:yds1:42` İngilizce açıklama yok
-- `dn:yds1:43` İngilizce açıklama yok
-- `dn:yds1:44` İngilizce açıklama yok
-- `dn:yds1:45` İngilizce açıklama yok
-- `dn:yds1:46` İngilizce açıklama yok
-- `dn:yds1:47` İngilizce açıklama yok
-- `dn:yds1:48` İngilizce açıklama yok
-- `dn:yds1:49` İngilizce açıklama yok
-- `dn:yds1:50` İngilizce açıklama yok
-- `dn:yds1:51` İngilizce açıklama yok
-- `dn:yds1:52` İngilizce açıklama yok
-- `dn:yds1:53` İngilizce açıklama yok
-- `dn:yds1:54` İngilizce açıklama yok
-- `dn:yds1:55` İngilizce açıklama yok
-- `dn:yds1:56` İngilizce açıklama yok
-- `dn:yds1:57` İngilizce açıklama yok
-- `dn:yds1:58` İngilizce açıklama yok
-- `dn:yds1:59` İngilizce açıklama yok
-- … ve 180 tane daha
+Yok.
 
 ## Uyarılar
 
