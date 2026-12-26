@@ -1,0 +1,328 @@
+// Eski dinleme parçaları, ikinci bölüm
+
+@= lst_x2_sleep_radio | saglik | Uyku üzerine radyo programı | IELTS | radyo
+S Presenter=f1
+W sacrifice=feda etmek; immune system=bağışıklık sistemi; trick=kandırmak; rested=dinlenmiş
+?1 sayi-ad
+k Adults generally need between seven and nine hours a night
+e *Between seven and nine hours* = yedi ile dokuz saat arası.
+n Adults need *between seven and nine hours*.
+?2 sira
+k First, try to go to bed and wake up at the same time every day
+e *First, … Second, … And finally, …* öğütleri sıralar. İlki, her gün aynı saatte yatıp kalkmaktır.
+n *First, … Second, … And finally, …* order the advice. The first is to keep the same hours every day.
+?3 neden-sonuc
+k because the bright light can trick your brain into thinking it is still daytime
+e Parlak ışık beyni hâlâ gündüz sanmaya iter. *Trick someone into* = kandırıp … yaptırmak.
+n The light can *trick your brain into thinking it is still daytime*.
+?4 ayrinti
+k avoid coffee in the late afternoon
+e Son öğüt: öğleden sonra geç saatte kahve içme.
+n The last tip is to avoid coffee in the late afternoon.
+
+@= lst_x2_clinic_announcement | saglik | Klinikte duyuru | IELTS,TOEFL | duyuru
+S Announcer=f1
+W prescription=reçete; pharmacy=eczane; waiting area=bekleme alanı; delay=gecikme
+?1 sira
+k take a ticket from the machine near the door and wait until your number appears on the screen
+e Randevusu olan önce makineden numara alır, sonra ekranda numarasını bekler.
+n People with an appointment take a ticket and wait for their number.
+x B | Eczane penceresi reçete alacaklar içindir. | The pharmacy window is for people collecting a prescription.
+?2 ayrinti
+k please go directly to the pharmacy window on your left
+e Reçete, soldaki eczane penceresinden alınır.
+n Prescriptions are collected at the pharmacy window on the left.
+?3 ayrinti
+k switch their phones to silent
+e *Switch to silent* = sessize almak. Telefon kapatılmaz.
+n *Switch to silent* means no sound; the phone stays on.
+x A | Kapatmak değil, sessize almak istenir. *Completely* sözü yanlış yapar. | They are asked to silence the phones, not to turn them off.
+?4 neden-sonuc
+k The clinic is rather busy this morning, so there may be a short delay.
+e *So* neden ile sonucu bağlar: klinik kalabalık, bu yüzden gecikme olabilir.
+n *So* links cause and result: the clinic is busy, therefore a delay is possible.
+
+@= lst_x2_weather_forecast | doga | Hafta sonu hava durumu | IELTS | radyo | B1
+S Forecaster=m1
+W fog=sis; valley=vadi; band of rain=yağış kuşağı; unsettled=değişken, kararsız
+?1 ayrinti
+k Saturday will start with thick fog in many valleys, so please take care if you are driving early
+e Cumartesi sabahı tehlike yoğun sistir; sürücüler uyarılır.
+n The danger early on Saturday is thick fog, and drivers are warned about it.
+x A | Yağmur pazar günü gelir. | The rain comes on Sunday.
+?2 cikarim
+k giving way to bright sunshine and pleasant temperatures of around twenty-two degrees
+e Sis öğlene doğru kalkar, yerini güneşe bırakır. *Give way to* = yerini … bırakmak.
+n The fog clears by late morning and *gives way to* sunshine, so the afternoon is sunny.
+?3 sayi-ad
+k reaching the coast by midday
+e *By midday* = öğle saatlerinde, en geç öğlen.
+n The rain reaches the coast *by midday*.
+?4 cikarim
+k Saturday is definitely the better choice
+e Pazar yağmurlu ve rüzgârlı olacağı için cumartesi önerilir: *definitely the better choice*.
+n Sunday brings rain and wind, so Saturday is *definitely the better choice*.
+
+@= lst_x2_space_lecture | uzay | Gezegenler neden düşmez | IELTS,TOEFL | ders | B2
+S Lecturer=m2
+W exert=uygulamak; pull=çekim; orbit=yörünge; massive=çok kütleli
+?1 neden-sonuc
+k they are also moving sideways, very fast
+e İki etken birlikte çalışır: Güneş'in çekimi ve gezegenin yana doğru hızı. *Also* ikincisini ekler.
+n Two things work together: the Sun's pull and the planet's sideways speed. *Also* adds the second one.
+?2 neden-sonuc
+k the Sun, being by far the most massive thing in our neighbourhood, exerts an enormous pull on the planets
+e *Being by far the most massive* nedeni verir: çevredeki en büyük kütle odur.
+n *Being by far the most massive thing* gives the reason for the strong pull.
+x B | Sıcaklık çekim gücünün nedeni olarak söylenmez. | Heat isn't given as a reason for the pull.
+?3 neden-sonuc
+k it is travelling forward so quickly that it keeps missing
+e *So quickly that it keeps missing*: o kadar hızlı gider ki sürekli ıskalar.
+n *So quickly that it keeps missing* explains why there is no crash.
+?4 ayrinti
+k the same principle keeps the Moon circling the Earth
+e Aynı ilke Ay'ı Dünya'nın çevresinde tutar.
+n The same principle keeps the Moon going round the Earth.
+
+@= lst_x2_airport_announcement | gunluk | Havaalanı anonsları | IELTS,TOEFL | duyuru | B1
+S Announcer=f1
+W boarding=uçağa biniş; approximately=yaklaşık; unattended=başıboş, sahipsiz; incoming=gelen
+?1 ayrinti
+k The gate is now closing
+e *Final boarding call* ve *the gate is now closing*: Madrid uçağının kapısı kapanıyor.
+n This is the *final boarding call*, and the gate *is now closing*.
+x B | Geciken uçak Roma uçağıdır. | It is the flight to Rome that is delayed.
+?2 sayi-ad
+k make their way to gate fifteen immediately
+e Kapı numarası on beştir: *gate fifteen*.
+n The gate number is *fifteen*.
+x A | *Fifteen* sonda, *fifty* başta vurgulanır. | *Fifteen* is stressed at the end, *fifty* at the beginning.
+?3 neden-sonuc
+k due to the late arrival of the incoming aircraft
+e *Due to* nedeni açar: gelecek uçak geç kaldı.
+n *Due to* introduces the reason: the incoming aircraft arrived late.
+x B | *Security* sözü bagaj uyarısında geçer, gecikmenin nedeni değildir. | *Security* is mentioned in the baggage reminder, not as the cause of the delay.
+?4 ayrinti
+k baggage should never be left unattended at any time
+e *Never be left unattended* = hiçbir zaman başıboş bırakılmamalı.
+n Baggage must *never be left unattended*.
+
+@= lst_x5_restaurant_booking | gunluk | Restoranda yer ayırtma | IELTS | konusma
+S Host=f1; Caller=m1
+W fully booked=tamamen dolu; allergy=alerji; make a note of=not almak
+?1 sayi-ad
+k There will be six of us.
+e *There will be six of us* = altı kişi olacağız.
+n *There will be six of us* means a table for six.
+x C | Sekiz, kişi sayısı değil istenen saattir. | Eight is the time he asks for, not the number of guests.
+?2 sayi-ad
+k I can offer you a table at half past eight
+e Sekiz doludur; önerilen *half past eight* kabul edilir: *That works for us*.
+n Eight is fully booked. The offer of *half past eight* is accepted with *That works for us*.
+x A | Sekiz istenir ama *fully booked*, yani doludur. | He asks for eight, but it is *fully booked*.
+?3 ayrinti
+k Can I take a name and a phone number?
+e Restoran ad ile birlikte telefon numarası ister.
+n The restaurant asks for a name and a phone number.
+?4 ayrinti
+k One of us can't eat nuts.
+e Son soru alerjiyi sorar; biri kuruyemiş yiyemez.
+n The last question is about allergies, and one guest can't eat nuts.
+
+@= lst_x5_pharmacy_advice | saglik | Eczanede danışma | IELTS | konusma
+S Pharmacist=f1; Customer=m1
+W sore throat=boğaz ağrısı; lozenge=pastil; recover=iyileşmek; do more harm than good=yarardan çok zarar vermek
+?1 sayi-ad
+k for about three days
+e *For about three days*: üç gündür sürüyor.
+n He has been ill *for about three days*.
+x A | Bir hafta, iyileşme süresidir: *Most people recover within a week*. | A week is how long recovery takes.
+x C | On gün, doktora gitme sınırıdır. | Ten days is the limit for seeing a doctor.
+?2 neden-sonuc
+k because it's caused by a virus, not bacteria
+e *Because it's caused by a virus, not bacteria*: soğuk algınlığı virüsten gelir, antibiyotik bakteriye etki eder.
+n A cold comes from a virus, and antibiotics only work on bacteria.
+?3 sayi-ad
+k no more than six in a day
+e *No more than six* = en fazla altı.
+n *No more than six* sets the limit at six.
+x B | Üç, iki pastil arasındaki saattir: *every three or four hours*. | Three is the number of hours between lozenges.
+?4 ayrinti
+k if your temperature rises or the cough lasts more than ten days, please see your doctor
+e İki koşul var, biri yeter: ateşin yükselmesi ya da öksürüğün on günü aşması.
+n There are two conditions, and either is enough: a rising temperature or a cough of more than ten days.
+x A | Yorgunluk zaten vardır ve ciddi sayılmaz. | He already feels tired, and it isn't treated as serious.
+
+@= lst_x5_train_delay | gunluk | İstasyonda gecikme anonsu | IELTS | duyuru
+S Announcer=m2
+W platform=peron; signalling problem=sinyalizasyon arızası; further down the line=hattın ilerisinde; inconvenience=rahatsızlık
+?1 sayi-ad
+k has been delayed by approximately twenty minutes
+e *Approximately* = *about*: yaklaşık yirmi dakika.
+n *Approximately twenty minutes* is the same as *about twenty minutes*.
+?2 neden-sonuc
+k This is due to a signalling problem further down the line.
+e *Due to* nedeni verir: hattın ilerisindeki sinyal arızası.
+n *Due to* gives the cause: a signalling problem.
+?3 ayrinti
+k please take the later service from platform four at three o'clock
+e Tren artık Reading'de durmuyor; yolcular dördüncü perondan sonraki treni alacak.
+n The train will *no longer stop at Reading*, so passengers take the later one from platform four.
+x A | İki numaralı peron geciken Oxford treninindir. | Platform two is for the delayed Oxford train.
+?4 ayrinti
+k a member of staff is available at the ticket office near the main entrance
+e Yardım, ana girişin yanındaki bilet gişesindedir.
+n Help is available at the ticket office near the main entrance.
+x B | Dördüncü peron, Reading treninin kalktığı yerdir. | Platform four is where the Reading train leaves from.
+
+@= lst_x5_nutrition_talk | saglik | Sağlıklı beslenme konuşması | IELTS,TOEFL | ders | B2
+S Speaker=f1
+W misunderstanding=yanlış anlama; whole grain=tam tahıl; pattern=düzen, alışkanlık; add up=birikmek
+?1 ana-fikir
+k Many people believe that the secret is simply to eat less of everything, but that approach often fails
+e *Many people believe … but …* düzeltilecek yanlışı verir: sır, her şeyden az yemek sanılıyor.
+n *Many people believe … but …* introduces the mistaken idea: that the secret is to eat less of everything.
+?2 neden-sonuc
+k the body responds by slowing down and making us feel hungry
+e Yemek çok kısılınca beden yavaşlar ve acıktırır; bu yüzden insanlar bırakır.
+n When we cut food sharply, the body slows down and makes us hungry, so people give up.
+?3 ayrinti
+k Try filling half your plate with vegetables
+e *Try filling half your plate with vegetables* = tabağının yarısını sebzeyle doldur.
+n The advice is to fill half the plate with vegetables.
+x B | Beyaz ekmek, tam tahılla değiştirilmesi önerilen şeydir. | White bread is what the speaker wants you to replace.
+?4 ana-fikir
+k It's the overall pattern, repeated over months and years, that shapes your health
+e *It's … that shapes your health* vurgulu cümledir: belirleyen, aylar ve yıllar boyunca süren düzendir.
+n *It's the overall pattern … that shapes your health* stresses the long-term habit.
+x B | Bu, *not what you happen to eat on any one afternoon* sözüyle reddedilir. | This is ruled out by *not what you happen to eat on any one afternoon*.
+
+@= lst_x5_bike_repair | gunluk | Bisiklet tamircisinde | IELTS | konusma | B1
+S Mechanic=m2; Customer=f1
+W spoke=jant teli; brake pad=fren pabucu; worn=aşınmış; tighten=sıkmak
+?1 neden-sonuc
+k One of the spokes is loose, that's the clicking.
+e Ses gevşek bir jant telinden geliyor: *One of the spokes is loose*.
+n The noise comes from a loose spoke.
+x C | Pedallar çevrilir ama yalnız sesi duymak için. | The pedals are turned only so the mechanic can hear the noise.
+?2 ayrinti
+k The brake pads are quite worn, so I'd recommend replacing them.
+e *I'd recommend replacing them* = değiştirmenizi öneririm; *them* fren pabuçlarıdır.
+n *Them* refers to the brake pads, which are worn and should be replaced.
+?3 sayi-ad
+k new brake pads are twelve pounds fitted
+e *Twelve pounds fitted* = takılması dahil on iki sterlin.
+n *Twelve pounds fitted* means the price includes putting them on.
+x C | *Twelve* ile *twenty* karışabilir; duyulan *twelve*'dir. | *Twelve* and *twenty* can sound alike; you hear *twelve*.
+?4 ayrinti
+k there's a coffee shop just across the road
+e Usta karşıdaki kafeyi söyler; müşteri *I'll wait there* der. *There* kafedir.
+n *I'll wait there* refers back to the coffee shop across the road.
+
+@= lst_x5_water_cycle | doga | Su döngüsü | IELTS,TOEFL | ders | B2
+S Teacher=f1
+W evaporation=buharlaşma; vapour=buhar; droplet=damlacık; soak into=içine sızmak
+?1 ayrinti
+k water turns into an invisible gas called water vapour and rises into the air
+e Süreç önce anlatılır, adı sonra verilir: *This process is known as evaporation.*
+n The process is described first and named afterwards: *This process is known as evaporation.*
+?2 neden-sonuc
+k the vapour cools and gathers into tiny droplets, forming the clouds we see overhead
+e *Forming the clouds* sonucu bildirir: buhar soğur, damlacık olur, bulut oluşur.
+n *Forming the clouds* gives the result: vapour cools into droplets, and these are the clouds.
+?3 ayrinti
+k Some of this water soaks into the soil and is taken up by plants
+e Bir kısmı toprağa sızar ve bitkilerce alınır; öteki kısmı ırmaklarla denize döner.
+n Some of it soaks into the soil and is taken up by plants; some returns to the sea in rivers.
+?4 ana-fikir
+k no new water is created or destroyed
+e *The important thing to remember is …* ana noktayı haber verir: yeni su oluşmaz, var olan yok olmaz.
+n *The important thing to remember is …* announces the key point: the amount stays the same.
+
+@= lst_x5_gym_class | gunluk | Yoga dersine kayıt | IELTS | konusma
+S Student=f1; Clerk=m1
+W provide=sağlamak; mat=minder; single=tek
+?1 sayi-ad
+k the Wednesday one is at half past nine in the morning
+e Sabah dersi çarşamba 9.30'dadır; pazartesi dersi akşamdır.
+n The morning class is on Wednesday at half past nine; Monday's class is in the evening.
+x B | Pazartesi altı, akşam dersidir. | Monday at six is the evening class.
+?2 ayrinti
+k Just comfortable clothes and a bottle of water.
+e Rahat kıyafet ve su yeter. *We provide the mats* minderi salonun verdiğini söyler.
+n Comfortable clothes and water are enough, because *we provide the mats*.
+x A | Minderi salon verir. | The gym provides the mats.
+?3 sayi-ad
+k you can buy ten classes for seventy dollars
+e On ders yetmiş dolardır; tek ders sekiz dolar.
+n Ten classes cost seventy dollars; a single class is eight.
+x B | On kere sekiz seksen eder ama paket indirimlidir. Hesaplama, dinle. | Ten times eight is eighty, but the package is cheaper. Listen for the price instead of calculating it.
+?4 amac
+k Just arrive about ten minutes early so you can find a space.
+e *So you can find a space* nedeni verir: yer bulmak için on dakika erken gel.
+n She should come about ten minutes early *so you can find a space*.
+
+@= lst_x5_science_museum | bilim | Bilim müzesinde tur | IELTS,TOEFL | duyuru
+S Guide=m1
+W steam engine=buhar makinesi; piston=piston; delicate=narin; at your own pace=kendi hızında
+?1 ayrinti
+k The exhibit in front of you shows how a simple steam engine works
+e Önlerindeki düzenek basit bir buhar makinesinin çalışmasını gösterir.
+n The exhibit *shows how a simple steam engine works*.
+?2 neden-sonuc
+k If you press the green button on the rail, you'll see the whole thing move.
+e *If you press … you'll see the whole thing move*: düğmeye basınca bütün düzenek hareket eder.
+n Press the button and *the whole thing* moves.
+?3 ayrinti
+k there's a popular demonstration there that makes your hair stand on end
+e *Quite literally* deyimin burada gerçek anlamda kullanıldığını söyler: elektrik saçları gerçekten diker.
+n *Quite literally* tells you the idiom is meant in its real sense here: electricity lifts your hair.
+?4 ayrinti
+k please don't touch the older, more delicate machines
+e Fotoğraf serbesttir; yasak olan eski ve narin makinelere dokunmaktır.
+n Photography is allowed; what visitors must not do is touch the older machines.
+x A | *Photography is allowed throughout the museum* denir. | The guide says photography is allowed throughout the museum.
+
+@= lst_x5_university_openday | egitim | Üniversitede tanıtım günü | IELTS,TOEFL | duyuru
+S Professor=m2
+W split into=ayrılmak; department=bölüm; free of charge=ücretsiz; pick up=almak
+?1 sira
+k In a few minutes, we'll split into smaller groups for a tour of the main campus
+e *In a few minutes* en yakın işi verir: yerleşke turu. Konuşmalar *after that* gelir.
+n *In a few minutes* points to the next event, the campus tour. The talks come *after that*.
+x B | Bölüm konuşmaları turdan sonradır. | The department talks come after the tour.
+?2 sayi-ad
+k at half past eleven, there will be short talks from each department
+e Konuşmalar 11.30'dadır.
+n The talks are at half past eleven.
+x B | Saat bir öğle yemeğinindir. | One o'clock is lunch.
+?3 ayrinti
+k which many visitors find the most useful part of the day
+e *Which* bütün öneriyi karşılar: öğrencilerin, hocalar yokken soruları dürüstçe yanıtlaması.
+n *Which* refers to the whole idea before it: students answering questions honestly, away from staff.
+?4 ayrinti
+k please pick up an information pack from the desk by the entrance before you leave
+e Başvurmayı düşünenler çıkmadan girişteki masadan bilgi paketi alacak.
+n People who may apply should pick up an information pack before leaving.
+
+@= lst_x5_first_aid_radio | saglik | Radyoda ilk yardım | IELTS | radyo | B1
+S Presenter=f1
+W burn=yanık; swell=şişmek; kitchen film=streç film; loosely=gevşekçe
+?1 ayrinti
+k cool the burn under cool running water for at least twenty minutes
+e *The first and most important step* sözünden sonrası cevaptır: en az yirmi dakika serin akan su.
+n What follows *the first and most important step* is the answer: at least twenty minutes of cool running water.
+x C | Buz açıkça yasaklanır: *don't put ice directly on the skin*. | Ice is clearly ruled out: *don't put ice directly on the skin*.
+?2 sira
+k gently remove any rings or watches from the area before it begins to swell
+e El şişmeden yüzük ve saat çıkarılır. *Before it begins to swell* aceleyi açıklar.
+n Rings and watches come off *before it begins to swell*.
+?3 ayrinti
+k don't use butter or toothpaste, despite what you may have heard
+e *Despite what you may have heard* yaygın bir yanlışı haber verir: tereyağı ve diş macunu.
+n *Despite what you may have heard* points to a common mistake: butter or toothpaste.
+x A | Yanığı soğutmak öğütlenen şeydir. | Cooling the burn is what the speaker recommends.
+?4 ayrinti
+k For anything larger than the size of your hand, or any burn on the face, always seek medical help straight away.
+e Avuçtan büyük yanıkta ve yüzdeki her yanıkta doktora gidilir.
+n See a doctor if the burn is bigger than your hand or anywhere on the face.

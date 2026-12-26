@@ -2,7 +2,7 @@
    Çalıştır: node araclar/icerik/derle.mjs   (sonra node araclar/surum.mjs) */
 import fs from "node:fs";
 import path from "node:path";
-import { KAYNAK, DUZEY, KONU, BECERI, bloklar, bol, dosyalar, sorular, sozluk, kelimeSay, Hata } from "./ortak.mjs";
+import { KAYNAK, DUZEY, KONU, BECERI, bloklar, bol, dosyalar, duz, sorular, sozluk, kelimeSay, Hata } from "./ortak.mjs";
 
 const hatalar = [], dene = (f) => { try { return f(); } catch (e) { if (!(e instanceof Hata)) throw e; hatalar.push(e.message); return null; } };
 const yaz = (f, o) => { const p = path.join(KAYNAK, f); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, JSON.stringify(o)); };
@@ -49,26 +49,54 @@ function eskiSoru(q, z, ps) {
   if (Object.keys(x).length) o.x = x; return o;
 }
 
-/* ---------- dinleme: P yerine D (Konuşan: söz) ---------- */
+/* ---------- dinleme: @@ id | düzey | konu | aksan | Title | Başlık | sınavlar | tip ----------
+   S konuşan=ses; …   D Konuşan: söz   y yönerge (TR | EN)   O ortak seçenek listesi (sec soruları)   G plan (JSON)   % kaynak
+   Eski parça (@=): metin content.json'dan gelir, konuşan adları S satırından sırayla dağıtılır. */
+const TIP = ["konusma", "duyuru", "ders", "mesaj", "radyo"], SES = ["f1", "f2", "m1", "m2"];
+const cumleBol = (t) => t.match(/(?:[^.!?]|[.!?](?=\S)|\b(?:Mr|Mrs|Ms|Dr|St|Prof|No|vs|a\.m|p\.m)\.(?=\s))+[.!?]*\s*/g).map((x) => x.trim()).filter(Boolean);
+/* uzun tek konuşmayı satırlara böl: satır 1–2 cümle; kanıt alıntısı iki satıra düşüyorsa satırlar birleşir */
+function satirla(t, kanit) {
+  const l = []; for (const c of cumleBol(t)) { const y = l.at(-1); if (y && kelimeSay(y) + kelimeSay(c) <= 22) l[l.length - 1] = y + " " + c; else l.push(c); }
+  for (const k of kanit) for (let i = 0; !l.some((x) => x.includes(k)) && i + 1 < l.length; i++) for (let n = 2; n <= 4 && i + n <= l.length; n++) if (l.slice(i, i + n).join(" ").includes(k)) { l.splice(i, n, l.slice(i, i + n).join(" ")); break; }
+  return l;
+}
+function konusanlar(v, yer) { const m = sozluk(v || ""); for (const [, s] of m) if (!SES.includes(s)) throw new Hata(`${yer} bilinmeyen ses: ${s}`); return m; }
+/* boşluk doldurmada cevap konuşmada gerçekten duyulmalı; hesap ya da çıkarım isteyen soru "cikarim" becerisiyle yazılır */
+function duyulur(s, ses, yer) {
+  const T = " " + duz(ses.map((x) => x[1]).join(" ")) + " ";
+  for (const q of s) if (q.tur === "fill" && q.b !== "cikarim" && !q.a.some((a) => T.includes(" " + duz(a) + " "))) throw new Hata(`${yer} cevap konuşmada geçmiyor: ${q.a[0]}`);
+}
+/* görev biçimleri: raf süzgeci ve sınav eşleştirmesi */
+const gorevler = (x) => [x.g ? "harita" : null, x.o && !x.g ? "esle" : null, x.s.filter((q) => q.tur === "fill").length >= 3 ? "not" : null, x.s.filter((q) => q.tur === "mcq" && !(x.o && q.o === x.o)).length >= 2 ? "secme" : null].filter(Boolean);
 function dinleme() {
   const out = [], eski = json("../content.json").listening;
   for (const d of dosyalar("dinleme")) for (const b of dene(() => bloklar(d)) || []) dene(() => {
-    const [bas, son] = soruBol(b.l);
+    const [bas, son] = soruBol(b.l), kim = konusanlar(tek(bas, "S"), b.yer), w = sozluk(tek(bas, "W") || ""), kay = kaynakSatir(bas);
+    if (!kim.length) throw new Hata(`${b.yer} konuşan (S satırı) yok`);
     if (b.tur === "@=") {
-      const [id, konu, tr, sinav] = b.ust, e = eski.find((x) => x.id === id) || (cekirdekler || cekirdek("") || cekirdekler).dinleme.find((x) => x.id === id); if (!e) throw new Hata(`${b.yer} eski dinleme yok: ${id}`);
-      kimlik(id, b.yer); const parca = e.script.split(" — "), p = parca.length >= 3 ? parca.map((x) => x.trim()) : [e.script], s = [], ek = []; let i = null;
+      const [id, konu, tr, sinav, tip, duzelt] = b.ust, e = eski.find((x) => x.id === id) || (cekirdek(""), cekirdekler).dinleme.find((x) => x.id === id); if (!e) throw new Hata(`${b.yer} eski dinleme yok: ${id}`);
+      if (!KONU[konu] || !TIP.includes(tip)) throw new Hata(`${b.yer} başlık hatalı`);
+      kimlik(id, b.yer); const parca = e.script.split(" — ").map((x) => x.trim()), ikili = parca.length >= 3, ek = []; let i = null;
       for (const x of b.l) { const m = /^\?(\d+)$/.exec(x.i); if (m) { i = { j: +m[1] - 1, l: [], b: x.v, no: x.no }; ek.push(i); } else if (x.i === "?") i = "yeni"; else if (i && i !== "yeni") i.l.push(x); }
+      const alinti = ek.flatMap((z) => alt(z.l, "k").flatMap((x) => x.v.split(" // "))), p = ikili ? parca : satirla(e.script, alinti), s = [];
+      if (ikili && kim.length !== 2) throw new Hata(`${b.yer} iki konuşan bekleniyor`);
       e.items.forEach((q, j) => { const z = ek.find((x) => x.j === j); if (!z) throw new Hata(`${b.yer} ${id} soru ${j + 1} zenginleştirilmemiş`); s.push(eskiSoru(q, z, p)); });
-      out.push({ id, lv: e.lv, konu, aks: e.accent, ad: e.title, tr, sinav: sinav ? sinav.split(",") : [], ses: p.map((x, k) => [parca.length >= 3 ? "AB"[k % 2] : "A", x]), w: sozluk(tek(bas, "W") || ""), s: [...s, ...sorular(son, { id: id + ".y", ps: p })] }); return;
+      out.push({ id, lv: duzelt || e.lv, konu, aks: e.accent, tip, ad: e.title, tr, sinav: sinav ? sinav.split(",") : [], kim: Object.fromEntries(kim), ses: p.map((x, k) => [kim[ikili ? k % 2 : 0][0], x]), w, kur: 1, s: [...s, ...sorular(son, { id: id + ".y", ps: p })] }); return;
     }
-    const [id, lv, konu, aks, ad, tr, sinav] = b.ust; kimlik(id, b.yer); if (!DUZEY.includes(lv) || !KONU[konu] || !["en-GB", "en-US"].includes(aks) || !tr) throw new Hata(`${b.yer} başlık hatalı`);
-    const ses = alt(bas, "D").map((x) => { const k = x.v.indexOf(": "); if (k < 1) throw new Hata(`${x.no} "Konuşan: söz" bekleniyor`); return [x.v.slice(0, k), x.v.slice(k + 2)]; }), p = ses.map((x) => x[1]);
-    const s = sorular(son, { id, ps: p }); if (!ses.length || s.length < 3) throw new Hata(`${b.yer} ${id}: ses metni ya da soru eksik`);
-    out.push({ id, lv, konu, aks, ad, tr, sinav: sinav ? sinav.split(",") : [], ses, w: sozluk(tek(bas, "W") || ""), s });
+    const [id, lv, konu, aks, ad, tr, sinav, tip] = b.ust; kimlik(id, b.yer); if (!DUZEY.includes(lv) || !KONU[konu] || !["en-GB", "en-US"].includes(aks) || !tr || !TIP.includes(tip)) throw new Hata(`${b.yer} başlık hatalı`);
+    const ses = alt(bas, "D").map((x) => { const k = x.v.indexOf(": "); if (k < 1) throw new Hata(`${x.no} "Konuşan: söz" bekleniyor`); return [x.v.slice(0, k), x.v.slice(k + 2)]; }), p = ses.map((x) => x[1]), T = p.join(" ").toLowerCase();
+    for (const [a] of ses) if (!kim.some((x) => x[0] === a)) throw new Hata(`${b.yer} sesi belirtilmemiş konuşan: ${a}`); for (const [a] of kim) if (!ses.some((x) => x[0] === a)) throw new Hata(`${b.yer} konuşmayan kişi: ${a}`);
+    for (const [k] of w) if (!T.includes(k.toLowerCase())) throw new Hata(`${b.yer} sözlükçe kelimesi konuşmada yok: ${k}`);
+    const O = tek(bas, "O"), liste = O ? O.split(/\s*;\s*/) : null, G = tek(bas, "G"), y = tek(bas, "y"), s = sorular(son, { id, ps: p, liste }); if (!ses.length || s.length < 5) throw new Hata(`${b.yer} ${id}: ses metni ya da soru eksik`); duyulur(s, ses, b.yer);
+    const o = { id, lv, konu, aks, tip, ad, tr, sinav: sinav ? sinav.split(",") : [], kim: Object.fromEntries(kim), ses, w, s };
+    if (y) { o.y = bol(y); if (o.y.length !== 2) throw new Hata(`${b.yer} yönerge iki dilde olmalı`); } if (liste) { const l = liste.map((x) => x.replace(/^[A-J] – /, "")); o.o = l; for (const q of s) if (q.o === liste) { q.o = l; q.hf = 1; } }   // hf: kâğıtta yalnız harf düğmeleri, liste bir kez üstte
+    if (G) { o.g = JSON.parse(G); if (!o.g.o || !o.g.n || o.g.n.length !== liste.length) throw new Hata(`${b.yer} plandaki harfler listeyle aynı olmalı`); }
+    if (kay.length) o.kaynak = kay; else o.kur = 1;
+    out.push(o);
   });
   if (!out.length) return out;
   const g = grupla(out, (x) => x.lv); for (const lv of DUZEY) if (g[lv]) yaz(`dinleme/${lv.toLowerCase()}.json`, { m: g[lv] });
-  yaz("dinleme/dizin.json", { d: out.sort((a, b) => DUZEY.indexOf(a.lv) - DUZEY.indexOf(b.lv)).map((x) => ({ id: x.id, lv: x.lv, konu: x.konu, aks: x.aks, ad: x.ad, tr: x.tr, n: kelimeSay(x.ses.map((y) => y[1]).join(" ")), q: x.s.length, b: x.s.map((s) => s.b), kisi: new Set(x.ses.map((y) => y[0])).size, sinav: x.sinav })) });
+  yaz("dinleme/dizin.json", { d: out.sort((a, b) => DUZEY.indexOf(a.lv) - DUZEY.indexOf(b.lv)).map((x) => ({ id: x.id, lv: x.lv, konu: x.konu, aks: x.aks, tip: x.tip, ad: x.ad, tr: x.tr, n: kelimeSay(x.ses.map((y) => y[1]).join(" ")), q: x.s.length, b: x.s.map((s) => s.b), gv: gorevler(x), kisi: Object.keys(x.kim).length, sinav: x.sinav })) });
   return out;
 }
 

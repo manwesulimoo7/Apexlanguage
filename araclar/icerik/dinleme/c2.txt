@@ -1,0 +1,288 @@
+@@ dl_c2_sahte | C2 | sanat | en-GB | The perfect Vermeer | Kusursuz Vermeer |  | ders
+S Lecturer=f1
+W canvas=tuval; guilders=gulden (eski Hollanda parası); reverence=derin saygı; collaboration=(düşmanla) iş birliği; treasure=hazine; fraud=sahtekâr; longing=özlem duyan; forgery=sahte eser; snobbery=züppelik
+% Museum Boijmans Van Beuningen, The Men at Emmaus | https://www.boijmans.nl/en/collection/artworks/101464/the-men-at-emmaus
+% Essential Vermeer, Han van Meegeren's fake Vermeers | https://www.essentialvermeer.com/misc/van_meegeren.html
+D Lecturer: In 1937 Abraham Bredius, who had given most of a long life to Dutch painting, was shown a canvas nobody had seen before: Christ at supper in Emmaus. He had no hesitation. This, he wrote, was the masterpiece of Johannes Vermeer of Delft.
+D Lecturer: A museum in Rotterdam paid over half a million guilders for it, and visitors stood in front of it in something close to reverence. It wasn't three hundred years old. It was barely one. A painter called Han van Meegeren had made it, by mixing his colours with an early plastic instead of oil and baking the result until it was as hard as a very old picture ought to be.
+D Lecturer: We might never have known. But in 1945 one of his other Vermeers turned up in the collection of Hermann Göring, and van Meegeren was arrested for collaboration, for having sold a national treasure to the enemy. So he offered the only defence he had. It isn't a treasure. I painted it myself. And since nobody believed him, he was given paint, brushes and a police guard, and he painted one more.
+D Lecturer: You see how deliciously the thing is turned inside out. Here's a man trying to convince the experts that he is a fraud, and the experts, whose reputations are hanging on the wall, in no hurry to be convinced.
+D Lecturer: Now, the usual moral is that experts are fools, and I'd like to resist it. The chemistry was good, and the canvas really was old. But I think what deceived Bredius was neither. For years he and others had suspected that Vermeer must once have painted large religious scenes. The evidence was missing. Then somebody supplied it. Van Meegeren didn't simply imitate Vermeer. He imitated what a particular scholar was longing to find.
+D Lecturer: And here's what troubles me. Put it up on a screen today and most people wince. The heavy eyelids, the oddly waxy faces: it looks like nothing so much as a picture from the nineteen-thirties. The people who first admired it couldn't see that, any more than you can hear your own accent. A forgery is made for the eyes of its own time, and it ages with them.
+D Lecturer: So what exactly was lost in 1945? Not a brushstroke changed. If the picture moved people on Monday, why shouldn't it move them on Tuesday, when they'd read the newspaper? One answer is snobbery: we'd been admiring a name. I don't find that quite honest. When we look at a painting we aren't only looking at a surface. We're looking at something someone did, for the first time, with nobody to copy. Take that away and what remains may still be pretty. But it's an answer to a question somebody else had already solved.
+? mcq ana-fikir | What is the lecturer mainly trying to explain?
+* What the story reveals about experts, taste and value
+- How modern science has learned to identify forged paintings
+- Why Vermeer never painted religious scenes
+- How the art market recovered after the war
+k So what exactly was lost in 1945?
+e Olay örgüsü ilk yarıda biter; asıl soru sonra gelir: uzmanı ne kandırdı, resmin nesi kayboldu?
+n The story is over halfway through. Her real questions are what deceived the expert and what was lost.
+? mcq neden-sonuc | Why did van Meegeren admit that he had painted the picture?
+* The alternative was to be guilty of a worse crime.
+- He wanted the museum to return the money.
+- An expert had discovered the plastic in the paint.
+- He was tired of living under a false name.
+k arrested for collaboration, for having sold a national treasure to the enemy
+e Sahteci olduğunu kanıtlarsa vatan hazinesi satmamış olacaktı: itiraf burada savunmadır.
+n If the painting was a fake, he hadn't sold a national treasure. The confession was his defence.
+? mcq konusan | What does the lecturer find "delicious" about the situation in 1945?
+* A forger had to prove his guilt to people who preferred not to believe it.
+- The police guard admired the new painting.
+- Göring had paid more than the museum had. | Göring'in ödediğinden söz edilmez. | She doesn't mention what Göring paid.
+- The experts had secretly helped van Meegeren to sell his earlier paintings.
+k whose reputations are hanging on the wall, in no hurry to be convinced
+e *In no hurry to be convinced* ironik bir eksik anlatımdır: ikna olmak işlerine gelmiyordu.
+n *In no hurry to be convinced* is ironic: believing him would have ruined their reputations.
+? mcq cikarim | According to the lecturer, what chiefly deceived Bredius?
+* The painting confirmed something he already believed.
+- The canvas and the paint both seemed to be very old indeed. | Tuval gerçekten eskiydi ama *neither* bunu ve kimyayı eler. | *Neither* rules out both the canvas and the chemistry.
+- He had never seen a real Vermeer.
+- He was offered a share of the price.
+k He imitated what a particular scholar was longing to find.
+e *Longing to find* = bulmayı çok istediği. Bredius kanıtı arıyordu, sahteci kanıtı üretti.
+n Bredius already suspected that such paintings existed. The forger supplied the missing evidence.
+? mcq amac | Why does the lecturer mention hearing your own accent?
+* To explain why people in 1937 did not notice the period style
+- To show that experts and ordinary visitors see different things
+- To suggest that foreign scholars were more careful
+- To argue that taste in art is a matter of education
+k any more than you can hear your own accent
+e *Couldn't see that, any more than …* = tıpkı senin kendi aksanını duyamaman gibi. Kendi dönemimizin üslubu bize görünmez.
+n Just as you don't notice your own accent, people don't notice the style of their own time.
+? mcq kelime-baglam | "Most people wince." What reaction does this describe?
+* Slight discomfort at something that looks wrong
+- Quiet admiration for a difficult technique
+- Loud laughter at an obvious joke
+- Complete lack of interest in old pictures
+k Put it up on a screen today and most people wince.
+e *Wince* yüzünü hafifçe buruşturmaktır. Ardından gelen *heavy eyelids, oddly waxy faces* nedenini verir.
+n To *wince* is to pull a face as if something hurts. The heavy eyelids and waxy faces explain why.
+? mcq tutum | What is the lecturer's own view of why the painting lost its value?
+* It was no longer an original achievement.
+- It had only ever been admired for its famous name. | Bu *snobbery* açıklamasıdır; *I don't find that quite honest* diyerek yetersiz bulur. | That is the *snobbery* answer, which she doesn't find quite honest.
+- It could no longer be sold for a high price.
+- It had been badly damaged during the trial.
+k it's an answer to a question somebody else had already solved
+e İki açıklama var: züppelik ve özgünlük. *One answer is …, I don't find that quite honest* ilkini eler.
+n She offers two answers and rejects the first. For her, the loss is that nobody did it *for the first time*.
+
+@@ dl_c2_ironi | C2 | dil | en-US | "A bit sticky": how the British understate | "Biraz sıkıntılı": İngilizlerin eksik anlatımı |  | ders
+S Speaker=m1
+W understatement=eksik anlatım; brigadier=tuğgeneral; battalion=tabur; outnumbered=sayıca az; coping=başa çıkan; volcanic ash=volkan külü; at face value=göründüğü gibi; courtesy=nezaket; trapdoor=gizli kapak; save face=itibarını korumak
+% Understatement, Wikipedia (Brodie at the Imjin River; Captain Moody, 1982) | https://en.wikipedia.org/wiki/Understatement
+% Flight Safety Australia (2024), Eric Moody: master of airmanship and understatement | https://www.flightsafetyaustralia.com/2024/03/eric-moody-master-of-airmanship-and-understatement
+D Speaker: I moved from Ohio to Leeds eleven years ago, and I'd like to share the most useful thing I've learned, which is that I'd been speaking the wrong English.
+D Speaker: My first month at work, I handed in a report, and my boss told me it was "quite good". I called my mother. It took me about a year to find out that "quite good" can mean "disappointing", and that if she'd written "not bad at all", I should have asked for a raise.
+D Speaker: It's a comic subject, and I'm going to spoil it for a moment with a sad story. In April 1951, in Korea, a British brigadier named Tom Brodie had a battalion surrounded on a hill, hopelessly outnumbered. An American general asked him how his men were doing. "A bit sticky," he said. "Things are pretty sticky down there." To a British ear, that's a man asking for help at the top of his voice. The American heard a man who was coping. The battalion was told to hold on, and only about forty of them got away.
+D Speaker: Now, historians will tell you, rightly, that battles aren't lost over an adjective. There were other reasons. But it does show what understatement is made of. It isn't a small meaning. It's a large meaning in small clothes, and it only works if the listener knows to look inside.
+D Speaker: Compare that with Captain Eric Moody. In June 1982 his plane flew into a cloud of volcanic ash near Java, and this is what he told his passengers: "Ladies and gentlemen, this is your captain speaking. We have a small problem. All four engines have stopped." Nobody could take "small" at face value there, because the next sentence wouldn't let them. That's the well-behaved kind of understatement. It hands you the facts and then keeps its voice down.
+D Speaker: The dangerous kind keeps back the facts as well. "I'm sure it's my fault", from a colleague who's quite certain that it's yours. "You might want to have another look at page nine." I've seen an entire page nine left untouched, because an American, who shall remain nameless, thought he'd been given a choice.
+D Speaker: People tell me it's dishonest. I used to think so. These days I'd say it's a kind of courtesy, with a trapdoor. It lets the other person save face, provided they notice there's a face to be saved. And if they don't, well, that's when you find out that nobody's going to tell you.
+D Speaker: So my advice to newcomers is simple. When a British person sounds worried, relax. When they start to sound relaxed, look for the exits.
+? mcq cikarim | What does the speaker suggest by saying "I called my mother"?
+* He took the comment as high praise.
+- He was too upset to talk to his colleagues. | *Quite good*'u kötü diye anlamadı; tam tersi, övgü sandı. | He didn't understand it as criticism; he thought it was praise.
+- He wanted advice about changing his job.
+- He asked her to explain the expression.
+k I called my mother. It took me about a year to find out that "quite good" can mean "disappointing"
+e Annesini müjde vermek için aramış. Gerçek anlamı bir yıl sonra öğrenmesi, şakanın kendisidir.
+n He called to share good news. Learning the real meaning a year later is the joke.
+? mcq ayrinti | How did the American general understand Brodie's answer?
+* The situation was difficult but under control.
+- The British soldiers had already escaped.
+- The brigadier was refusing to give information.
+- The weather on the hill was bad. | *Sticky* burada hava değil, zor durum anlatır. | *Sticky* here means difficult; it isn't about the weather.
+k The American heard a man who was coping.
+e *Coping* = başa çıkmak. İngiliz kulağı ise aynı sözde yardım çığlığı duyardı.
+n *Coping* means managing. A British listener would have heard a cry for help.
+? mcq kesinlik | What does the speaker say about the role of Brodie's words in the battle?
+* They were not the only cause of what happened.
+- They were the main reason for the defeat.
+- They had no effect on the American's decision.
+- They have been reported incorrectly by historians.
+k battles aren't lost over an adjective. There were other reasons.
+e Hikâyeyi anlatır ama payını abartmaz: *rightly* tarihçilere katıldığını gösterir.
+n He uses the story but limits it. *Rightly* shows that he agrees with the historians.
+? mcq konusan | What does he mean by "a large meaning in small clothes"?
+* The words are mild, but the message is serious.
+- The speaker is trying to hide a lie.
+- The meaning is less important than the style.
+- Short sentences are clearer than long ones.
+k It's a large meaning in small clothes, and it only works if the listener knows to look inside.
+e Giysi sözü, beden anlamı temsil eder: söz küçük, anlam büyük.
+n The clothes are the words and the body is the meaning: mild words, serious message.
+? mcq karsilastirma | Why does the speaker call Captain Moody's announcement "well-behaved"?
+* It states the facts plainly as well.
+- It was longer than Brodie's answer.
+- It made the passengers laugh.
+- It avoided mentioning the danger. | Tam tersi: *All four engines have stopped* açıkça söylenir. | The opposite: he says plainly that all four engines have stopped.
+k It hands you the facts and then keeps its voice down.
+e Moody olguyu gizlemez, yalnız tonunu alçaltır. Brodie'nin sözünde olgu da saklı kalır.
+n Moody gives the facts in a quiet voice. Brodie's words left the facts out as well.
+? mcq cikarim | What probably happened with "page nine"?
+* The speaker himself failed to correct it.
+- A British colleague removed it.
+- It contained nothing that needed changing.
+- Someone corrected it without being asked.
+k because an American, who shall remain nameless, thought he'd been given a choice
+e *Who shall remain nameless* (adı bende saklı) çoğu kez konuşanın kendisidir. *You might want to …* seçenek değil, istektir.
+n *Who shall remain nameless* is a humorous way of pointing at himself. *You might want to …* was a request, not a choice.
+? mcq tutum | How has the speaker's opinion of understatement changed?
+* He now sees it as polite, though risky.
+- He now considers it dishonest.
+- He now uses it more than the British do.
+- He now thinks it should be avoided at work.
+k These days I'd say it's a kind of courtesy, with a trapdoor.
+e *Courtesy* nezaket, *trapdoor* gizli kapak: hem kibar hem de fark etmeyeni düşüren bir şey.
+n *Courtesy* is politeness; a *trapdoor* is a hidden danger. It is kind, but only to those who notice it.
+
+@@ dl_c2_kanit | C2 | bilim | en-GB | What silence can tell you | Sessizlik ne anlatır? |  | ders
+S Lecturer=m2
+W trial=(klinik) deney; significant=(istatistikte) anlamlı; tempting=çekici, ayartıcı; miracle=mucize; have the grace to=(bir şeyi yapacak) inceliği göster; drawer=çekmece; unmoved=etkilenmemiş; null results=etki göstermeyen sonuçlar; noble=soylu
+% Altman & Bland (1995), Absence of evidence is not evidence of absence, BMJ | https://doi.org/10.1136/bmj.311.7003.485
+D Lecturer: You run a trial. Half your patients get the new drug and half get the old one, and at the end there's no significant difference. What have you found?
+D Lecturer: The tempting answer is: you've found that the drugs are equally good. It's tempting because it's a sentence, and journal editors like sentences. But in 1995 Douglas Altman and Martin Bland gave that answer a title it has never quite recovered from: "Absence of evidence is not evidence of absence".
+D Lecturer: Suppose I've lost my keys, and I look round this lecture hall for two seconds. I don't see them. Have I shown that they aren't here? You'd laugh at me. If I turn over every chair and empty every bin and still don't see them, you'd stop laughing. It's the same result, no keys, and it's worth nothing in the first case and a great deal in the second. What's changed is how hard I looked.
+D Lecturer: In a trial, how hard you looked is largely a matter of how many people you studied. Give the drug to twenty patients and you'd miss anything short of a miracle. So a small trial that finds nothing hasn't delivered bad news about the drug. It's delivered news about the trial.
+D Lecturer: How do you tell the two apart? Not by staring at the words "not significant", which look the same in both. You look at the range of effects that the data still allow. If that range runs from "slightly harmful" to "saves one life in ten", then you know nothing, and you should have the grace to say so. If it runs from "makes no difference" to "makes hardly any", then you've learned something real, and it may be worth more than a dozen exciting papers.
+D Lecturer: Which brings me to the drawer. Studies that find something get written up. Studies that find nothing have a way of ending up in a drawer, and not always because anyone's hiding them. Authors get bored. Editors are polite but unmoved. And so twenty teams may test the same hopeless idea, nineteen may find nothing and say nothing, and the twentieth gets lucky and gets published. Read the journal and you'd think the idea had never failed.
+D Lecturer: I'm not asking you to fall in love with failure. Plenty of null results are simply bad experiments, and a bad experiment doesn't become noble because nobody would print it. I'm asking for something duller. Decide how hard you're going to look before you start looking. And then, whatever you see, including nothing, tell us.
+? mcq ana-fikir | What is the lecturer's central argument?
+* The value of finding nothing depends on how well you searched.
+- Trials that find nothing should be repeated, not published at once. | Tam tersini ister: *whatever you see, including nothing, tell us*. | He asks for the opposite: *whatever you see, including nothing, tell us*.
+- Large trials are always more honest than small ones.
+- Doctors rely too much on statistics.
+k What's changed is how hard I looked.
+e Anahtar örneği bütün konuşmanın özüdür: sonuç aynı, değeri aramanın ciddiyetine bağlı.
+n The example of the keys carries the whole talk: the same result is worth more after a serious search.
+? mcq konusan | What does he imply by saying "journal editors like sentences"?
+* A neat conclusion is attractive even when it isn't justified.
+- Editors often correct the grammar of scientists.
+- Scientists should write more clearly.
+- Most trials are described in language that is far too complicated.
+k It's tempting because it's a sentence, and journal editors like sentences.
+e Alaycı bir gözlem: "ikisi eşit" demek derli toplu bir cümledir, ama derli toplu olması doğru olduğunu göstermez.
+n It is dry humour: *equally good* makes a tidy sentence, but tidy is not the same as true.
+? mcq amac | What is the example of the lost keys meant to show?
+* The same result can carry very different weight.
+- People often look in the wrong place.
+- Scientists tend to give up their search far too early.
+- Small objects are difficult to study.
+k it's worth nothing in the first case and a great deal in the second
+e İki saniye bakmak ile her sandalyeyi kaldırmak: ikisinde de anahtar yok, ama yalnız biri bir şey kanıtlar.
+n Two seconds of looking and a full search both end with *no keys*, but only one of them tells us something.
+? mcq kelime-baglam | "You'd miss anything short of a miracle." What does this mean?
+* Only an enormous effect would be noticed.
+- The drug would only work in very lucky patients.
+- The trial would be over too quickly. | *Short of* burada süreyle ilgili değildir. | *Short of* has nothing to do with time here.
+- Nothing at all could be measured.
+k Give the drug to twenty patients and you'd miss anything short of a miracle.
+e *Anything short of X* = X olmayan her şey. Yirmi hastada ancak mucize gibi büyük bir etki görünür.
+n *Anything short of X* means everything less than X. With twenty patients you would only notice a huge effect.
+? mcq ayrinti | How can you recognise a null result that really teaches something?
+* The data leave room only for very small effects.
+- The words "not significant" appear in the report. | Bu sözler iki durumda da aynıdır. | Those words look the same in both cases.
+- The range of possible effects is very wide.
+- Several exciting papers support it.
+k If it runs from "makes no difference" to "makes hardly any", then you've learned something real
+e Aralık darsa ve sıfıra yakınsa büyük etki dışlanmış olur; aralık genişse hiçbir şey öğrenilmemiştir.
+n A narrow range near zero rules out large effects. A wide range means that you know nothing yet.
+? mcq neden-sonuc | According to the lecturer, why can a journal give a false picture?
+* Unsuccessful studies are often never reported.
+- Authors deliberately hide their failures. | *Not always because anyone's hiding them*: çoğu sıkılıp bırakır. | He says it isn't always deliberate; authors get bored.
+- Editors change the results of studies.
+- Twenty teams rarely agree with one another.
+k nineteen may find nothing and say nothing, and the twentieth gets lucky and gets published
+e Okur yalnız şanslı yirmincisini görür; on dokuz sessiz sonuç çekmecededir.
+n Readers see only the lucky twentieth study. The other nineteen stay in the drawer.
+? mcq tutum | What does the lecturer say about null results in general?
+* Some deserve no respect at all.
+- They are more valuable than positive results.
+- They are usually the work of careless people.
+- They should all be repeated by larger teams.
+k a bad experiment doesn't become noble because nobody would print it
+e Kendi savını dengeler: boş sonuç kendiliğinden değerli değildir, kötü deney kötü deneydir.
+n He balances his own argument: a null result isn't valuable just because it was ignored.
+
+@@ dl_c2_elestiri | C2 | sanat | en-GB | A very promising novel | Çok şey vadeden bir roman |  | radyo
+S Host=m1; Imogen=f1
+W ominous=uğursuz, hayra alamet olmayan; accomplished=usta işi; taxed=vergilendirildi; salt works=tuzla; patience=sabır; publisher=yayınevi; remarkable=dikkate değer
+D Host: Now, the book that everybody seems to be carrying this month: *The Salt Harvest*, a first novel by Daniel Orme. Six hundred pages, three generations, one island. Imogen Hale has read it for us. All of it, Imogen?
+D Imogen: Every page. I'd like that to be recognised in some way.
+D Host: That sounds ominous.
+D Imogen: Not at all. It's a very accomplished book. The research is extraordinary. I now know how sea salt was dried, stored, taxed and stolen between 1890 and 1970, and I dare say I shall be grateful for it one day.
+D Host: And the story?
+D Imogen: There is one. It arrives on about page two hundred, a little out of breath. A daughter comes home to sell the family salt works and finds a letter. I won't say what's in the letter, partly because it would be unfair, and partly because you'll have guessed.
+D Host: People have been comparing him to the great nineteenth-century novelists.
+D Imogen: He's certainly as long. No, that's cheap, and I take it back. He has something they had, which is patience. There's a chapter in which an old man simply repairs a wall, stone by stone, and says nothing to the grandson who's helping him, and by the end you know everything about both of them. I read it twice. If the other thirty-nine chapters trusted us as much as that one does, we'd be talking about a very different book.
+D Host: So what goes wrong elsewhere?
+D Imogen: He explains. Somebody looks out to sea, and it's beautifully done, and then he leans over your shoulder to tell you that the sea stands for time. I wanted to say, "Yes, thank you, I'm here too."
+D Host: The publisher calls it "the novel of the decade".
+D Imogen: Well, it's a young decade. Look, I don't want to be the person who kicks a first novel. My complaint isn't that he can't write. It's that he can, and that nobody at the publisher seems to have had the courage to tell him when he'd already done it. Two hundred pages shorter, this would have been remarkable.
+D Host: Would you recommend it?
+D Imogen: I'd recommend chapter eleven to anyone. The rest I'd recommend to people with a long winter ahead of them. And his next one I shall order the day it's announced.
+? mcq cikarim | What does Imogen imply with "I'd like that to be recognised in some way"?
+* Finishing the book took some effort.
+- She wants to win a prize for her reviews.
+- Other reviewers have not finished it.
+- She is proud of how fast she reads.
+k Every page. I'd like that to be recognised in some way.
+e Şaka yollu bir yakınma: altı yüz sayfayı bitirmek ödül isteyecek kadar yorucuydu.
+n It is a joke with a point: reading all six hundred pages was hard work.
+? mcq tutum | What does she really think about the information on salt?
+* There is more of it than the reader needs.
+- It is the best part of the novel.
+- It contains several mistakes about the period. | Araştırmanın yanlış olduğunu söylemez, *extraordinary* der. | She calls the research *extraordinary*; she doesn't say it is wrong.
+- It will be useful to her next book.
+k I dare say I shall be grateful for it one day
+e *I dare say … one day* yarım ağız övgüdür: şimdilik bir işine yaramadığını kibarca söyler.
+n *I dare say … one day* is faint praise: it politely says the information is no use to her now.
+? mcq cikarim | What does she suggest about the letter?
+* Its contents are easy to predict.
+- It is never opened in the book.
+- It is the most original part of the plot.
+- She has forgotten what it says.
+k partly because it would be unfair, and partly because you'll have guessed
+e *You'll have guessed* = çoktan tahmin etmişsindir. Sürprizi bozmamak için susar gibi yapıp sürpriz olmadığını söyler.
+n *You'll have guessed* means there is no surprise. She pretends to protect a secret that isn't one.
+? mcq konusan | Why does Imogen say "that's cheap, and I take it back"?
+* Her joke about the length was unkind.
+- She has remembered the wrong price.
+- She has changed her mind about the plot.
+- The comparison was made by someone else.
+k He's certainly as long. No, that's cheap, and I take it back.
+e *Cheap* burada fiyat değil, kolaya kaçan bir şakadır. Sözünü geri alıp gerçek bir övgüye geçer.
+n A *cheap* joke is an easy, unkind one. She withdraws it and goes on to give real praise.
+? mcq neden-sonuc | Why does she admire the chapter about the wall?
+* It shows the characters without explaining them.
+- It contains the best conversation in the book. | Yaşlı adam hiç konuşmaz. | The old man *says nothing*.
+- It teaches the reader a useful skill.
+- It is the shortest chapter.
+k says nothing to the grandson who's helping him, and by the end you know everything about both of them
+e *Trusted us as much as that one does*: okura güvenir, anlamı onun çıkarmasına izin verir.
+n That chapter *trusts* the reader: it says nothing directly, and we understand everything.
+? mcq cikarim | "Well, it's a young decade." What is she doing here?
+* Politely rejecting the publisher's claim
+- Correcting the date of publication
+- Agreeing that the novel is typical of its time
+- Praising the author's youth
+k Well, it's a young decade.
+e On yıl yeni başladı, daha çok roman çıkar: "yılların romanı" sözüne inanmadığını bağırmadan söyler.
+n The decade has only just begun, so *novel of the decade* means very little. It is a quiet way of disagreeing.
+? mcq tutum | Whom does Imogen mainly blame for the book's weaknesses?
+* The people who edited it
+- The author, for lacking talent | *My complaint isn't that he can't write. It's that he can* der. | She says his problem isn't a lack of talent.
+- The critics who overpraised it
+- Readers who want long novels
+k nobody at the publisher seems to have had the courage to tell him when he'd already done it
+e Yazar yetenekli, ama yayınevinde kimse "burada dur" dememiş. *Done it* = etkiyi zaten yaratmış.
+n The author can write; nobody at the publisher told him when to stop.
+? mcq ana-fikir | Which sentence best sums up her review?
+* A gifted writer has produced an uneven book.
+- A great writer has produced a masterpiece.
+- A careless writer has produced a dull book.
+- A famous writer has repeated himself.
+k If the other thirty-nine chapters trusted us as much as that one does, we'd be talking about a very different book.
+e Bir bölüm parlak, gerisi fazla uzun. Sonraki kitabını hemen alacak olması yeteneğe inandığını gösterir.
+n One chapter is brilliant and the rest too long. That she will order his next book shows she believes in him.

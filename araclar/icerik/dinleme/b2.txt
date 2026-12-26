@@ -1,0 +1,431 @@
+@@ dl_b2_tez | B2 | egitim | en-GB | A project about city parks | Kent parkları üzerine bir ödev | IELTS | konusma
+S Dr Shaw=m2; Ella=f1; Ben=m1
+W source=kaynak; survey=anket; council=belediye meclisi; election=seçim; precisely=tam olarak, aynen; prove=kanıtlamak; statistics=istatistik; swap=değiş tokuş etmek
+O A – It is too old to rely on. ; B – It leaves out an important group. ; C – It was written to impress people. ; D – It is difficult to understand. ; E – It gives good examples. ; F – It repeats other people's work.
+y Ella, Ben ve Dr Shaw her kaynak için ne diyor? A–F listesinden seç; iki seçenek fazladır. | What do the speakers say about each source? Choose from A–F. There are two extra options.
+D Dr Shaw: Come in, both of you. So, how's the project on city parks going?
+D Ella: Quite well, I think. We've got four main sources, but we're not sure how much we can trust them.
+D Dr Shaw: Good, that's exactly the right question. Take me through them.
+D Ben: The first one's the city council's own report, *Parks for All*. It's got lovely photos and lots of happy children.
+D Ella: Yes, but I couldn't find a single problem in it. Not one! I think the aim was to make the council look good before the election.
+D Dr Shaw: I'd agree. Use its figures, but not its opinions. What's next?
+D Ben: A book called *Green Lungs*. It's really clear, and I enjoyed it. But it came out in 1988, and half the parks it describes have been built on since then.
+D Dr Shaw: So it can't tell you about parks today. It might be a nice way to open your talk, though. Then and now.
+D Ella: Oh, that's a good idea.
+D Dr Shaw: And the survey? I remember you were excited about the one from Leeds.
+D Ella: I was, until I read how they did it. They asked two thousand people, which sounds great. But they stood at the park gates to do it.
+D Ben: And what's wrong with that?
+D Ella: Well, everybody they asked was already using the park! We don't hear anything from the people who never go.
+D Ben: Oh, of course. And those are the people the council needs to hear from.
+D Dr Shaw: Precisely. Mention that when you present the numbers. Is there anything else?
+D Ben: There's a blog by a park keeper. I know it isn't academic, but his stories are brilliant. There's one about teenagers who planted a garden after someone had burned down their football hut.
+D Dr Shaw: I've no problem with that, as long as you don't use it to prove anything. A story can make an audience care about a number.
+D Ella: So shall I take the statistics, and you do the stories, Ben?
+D Ben: Actually, could we swap? I'd like some practice with the statistics. I always avoid them.
+D Ella: Fine by me. But then I'm doing the slides as well, because yours last time were far too full.
+D Ben: That's fair.
+? sec tutum | The city council's report
+= 3
+k I think the aim was to make the council look good before the election.
+e *Make the council look good* = belediyeyi iyi göstermek. Listede *written to impress people* olarak yeniden söylenmiş.
+n *Make the council look good* is paraphrased in the list as *written to impress people*.
+? sec tutum | The book *Green Lungs*
+= 1
+x 4 | Ben kitap için *really clear* der; anlaması zor değildir. | Ben says the book is *really clear*.
+k it came out in 1988, and half the parks it describes have been built on since then
+e Parkların yarısının yerinde bugün bina var. Kitap iyi yazılmış ama bugünü anlatmaz.
+n Half of its parks no longer exist. The book is well written, but it is too old to describe parks today.
+? sec tutum | The survey from Leeds
+= 2
+k We don't hear anything from the people who never go.
+e İki bin kişi çok gibi durur ama hepsi park kapısında sorulmuştur: parka gitmeyenler eksik.
+n Two thousand is a lot, but they were all asked at the park gates, so non-visitors are missing.
+? sec tutum | The park keeper's blog
+= 5
+k his stories are brilliant
+e *Brilliant stories* listede *good examples* olur. Dr Shaw da kanıt değil örnek olarak kullanmalarını söyler.
+n *Brilliant stories* becomes *good examples*. Dr Shaw says to use them as examples, not as proof.
+? mcq ayrinti | How does Dr Shaw suggest using *Green Lungs*?
+* To begin the talk
+- To check the council's figures
+- To describe parks today | Tam tersini söyler: *it can't tell you about parks today*. | He says the opposite: *it can't tell you about parks today*.
+k It might be a nice way to open your talk, though. Then and now.
+e *Though* önceki olumsuz yargıyı yumuşatır: bugünü anlatamaz ama iyi bir giriş olur.
+n *Though* softens the criticism: it can't describe today, but it makes a good opening.
+? mcq konusan | Why does Ben say, "And what's wrong with that?"
+* He doesn't see the problem yet.
+- He disagrees with what Dr Shaw says.
+- He is annoyed with Ella. | Hemen ardından *Oh, of course* diyerek kabul eder. | He accepts her point at once: *Oh, of course*.
+k And what's wrong with that?
+e Meydan okuma değil, gerçekten soruyor: Ella açıklayınca *Oh, of course* der.
+n It is a real question, not a challenge. After Ella explains, he says *Oh, of course*.
+? mcq ayrinti | What will Ben do for the presentation?
+* The statistics
+- The stories | Ella önce bunu önerir, Ben değiş tokuş ister. | That is Ella's first idea, but Ben asks to swap.
+- The slides, as before | Slaytları Ella üstlenir. | Ella takes the slides.
+k Actually, could we swap? I'd like some practice with the statistics.
+e *Swap* = değiş tokuş etmek. İlk plan değişir; son karara bak.
+n *Swap* means exchange. The first plan changes, so follow the final decision.
+? mcq neden-sonuc | Why does Ella want to make the slides?
+* Ben's last slides had too much on them.
+- Ben doesn't have enough time to make them.
+- She enjoys design.
+k because yours last time were far too full
+e *Far too full* = fazlasıyla dolu. *Far* burada "çok daha" anlamı katar.
+n *Far too full* means there was much too much on each slide.
+
+@@ dl_b2_ofis | B2 | egitim | en-US | Office hours: insects in the pond | Görüşme saati: göletteki böcekler | TOEFL | konusma
+S Daniel=m1; Professor=f1
+W insect=böcek; pollution=kirlilik; prediction=tahmin; golf course=golf sahası; chemicals=kimyasallar; draft=taslak; due=teslim zamanı gelmiş
+D Daniel: Professor Kline? Do you have a minute? It's about my lab report.
+D Professor: Sure, Daniel. Come on in. You're the one counting insects in the pond behind the gym, right?
+D Daniel: Right. The thing is, my results are kind of bad. I don't think I can use them.
+D Professor: Bad? What makes them bad?
+D Daniel: Well, I expected to find fewer insects near the parking lot, because of the pollution. But I found the most insects there, and hardly any on the far side, where it's all trees and grass.
+D Professor: So your results didn't match your prediction. That isn't the same as bad.
+D Daniel: I guess not. But it looks like I did something wrong.
+D Professor: Did you? Did you count the same way in both places?
+D Daniel: Yeah. Same net, same time of day, five times each.
+D Professor: Then I'd trust your numbers, and I'd start looking for reasons. What's just past those trees on the far side?
+D Daniel: Umm, the golf course?
+D Professor: And how do golf courses keep their grass so perfect?
+D Daniel: Oh! They spray it. So the chemicals could be running down into the water on that side.
+D Professor: They could. I'm not saying they are. You haven't tested the water, so in your report you'd call it a possible explanation, not a conclusion.
+D Daniel: OK. So I keep the results, and I add a paragraph about the golf course.
+D Professor: Exactly. And say what you'd need to do next to find out.
+D Daniel: Test the water on both sides. That's actually way more interesting than what I had before.
+D Professor: It usually is. When's your draft due?
+D Daniel: Friday. I'll write it tomorrow while it's all still in my head.
+D Professor: Good. And Daniel, would you mind if I used this in class next week? I'd leave your name out. Half the students think a surprising result means they've failed.
+D Daniel: No, go ahead. You can use my name, too.
+? mcq amac | Why does Daniel go to see the professor?
+* He thinks his results are not good enough to use.
+- He needs a few more days to finish writing his report. | Süre istemez; taslağını yarın yazacaktır. | He doesn't ask for more time; he plans to write tomorrow.
+- He wants permission to work at the pond.
+- He can't decide on a topic for his project.
+k my results are kind of bad. I don't think I can use them
+e *The thing is …* asıl derdi getiren kalıptır. Daniel sonuçlarını kullanılmaz sanıyor.
+n *The thing is …* introduces the real problem: he thinks his results can't be used.
+? mcq neden-sonuc | Why was Daniel surprised by what he found?
+* There were more insects near the parking lot.
+- There were no insects in the pond at all.
+- The insects were the same in both places.
+- The insects near the trees were larger.
+k But I found the most insects there, and hardly any on the far side
+e Kirlilik yüzünden otopark yakınında az böcek bekliyordu, en çoğunu orada buldu.
+n He expected fewer insects near the parking lot because of pollution, but he found the most there.
+? mcq konusan | Why does the professor ask, "What makes them bad?"
+* To make Daniel question his own judgment
+- To find out which insects he counted
+- To show that she is disappointed
+- To check that she heard him correctly
+k That isn't the same as bad.
+e Bilgi istemiyor; Daniel'in "beklenmedik" ile "kötü"yü karıştırdığını fark etmesini istiyor.
+n She isn't asking for information. She wants him to see that *unexpected* is not the same as *bad*.
+? mcq ayrinti | What does the professor learn about how Daniel collected his data?
+* He used the same method in both places.
+- He collected data on only one day.
+- He counted near the trees less often. | *Five times each*: iki yerde de beş kez. | *Five times each* means the same number in both places.
+- He changed his net halfway through.
+k Same net, same time of day, five times each.
+e Aynı ağ, aynı saat, aynı sayı: karşılaştırma adildir, bu yüzden sayılara güvenir.
+n Same net, same time, same number of counts: the comparison is fair, so she trusts the numbers.
+? mcq kesinlik | What does the professor say about the golf course chemicals?
+* They are a possible cause that has not been tested.
+- They are clearly the reason for the results he found. | *I'm not saying they are* diyerek kesin konuşmaz. | She avoids this: *I'm not saying they are*.
+- They are probably not in the water.
+- They have been a problem for years.
+k I'm not saying they are. You haven't tested the water
+e *They could* ile *they are* arasındaki fark raporda da korunmalı: *possible explanation*, *conclusion* değil.
+n The difference between *could* and *are* matters: call it a *possible explanation*, not a *conclusion*.
+? mcq ayrinti | What will Daniel probably do next?
+* Write his draft
+- Test the water on both sides | Raporda "sonraki adım" olarak yazacağı iştir. | That is what he will describe as a next step in the report.
+- Count the insects again
+- Visit the golf course
+k I'll write it tomorrow while it's all still in my head.
+e *Next* sorularında sıradaki gerçek eyleme bak. Su testi raporda önerilecek adımdır.
+n For *next* questions, find the next real action. The water test is only a suggestion for the report.
+? mcq cikarim | What does the professor imply about her students?
+* Many of them misunderstand surprising results.
+- Many of them do not finish their projects.
+- Many of them choose topics that are too easy.
+- Many of them would like to work with Daniel.
+k Half the students think a surprising result means they've failed.
+e Örneği derste kullanmak istemesinin nedeni budur: beklenmedik sonuç başarısızlık değildir.
+n That is why she wants to use his example: a surprising result is not a failure.
+
+@@ dl_b2_kayit | B2 | egitim | en-US | Registering for spring classes | Bahar dönemi ders kaydı | TOEFL | duyuru
+S Advisor=f1
+W registration=ders kaydı; advisor=danışman; approve=onaylamak; senior=son sınıf öğrencisi; junior=üçüncü sınıf öğrencisi; lab section=laboratuvar grubu; waiting list=bekleme listesi
+D Advisor: Before we finish, a few words about registration for the spring semester, because it works a little differently this year.
+D Advisor: As always, you need to meet with your advisor before you register. What's new is that your advisor now has to approve your classes online. If you don't see a green check mark next to your name, the system simply won't let you in, even if you've had the meeting.
+D Advisor: So please don't wait until Sunday night to find that out. If your check mark isn't there by Thursday, email your advisor. Don't email me. I can't approve anyone's classes but my own students'.
+D Advisor: Registration opens on Monday for seniors, on Tuesday for juniors, and on Wednesday for everyone else. It opens at seven in the morning, not at midnight as it used to. So nobody needs to stay up late.
+D Advisor: One warning about science classes. The lectures are large, but each lab section only takes twenty people, and the afternoon ones fill up in minutes. If you don't get the section you want, take a different one and put yourself on the waiting list. Every year students drop classes in the first week, and places open up.
+D Advisor: And if none of this makes sense, there's a two-minute video on the registration page. It's not exciting, but it's clear.
+? mcq ana-fikir | What is the main purpose of the announcement?
+* To explain how to register for classes
+- To introduce new science classes
+- To ask students to meet their advisors more often
+- To say that registration has been delayed
+k a few words about registration for the spring semester
+e Konu ilk cümlede söylenir; *because it works a little differently* neden anlattığını da açıklar.
+n The first sentence gives the topic, and *it works a little differently* explains why she is talking about it.
+? mcq ayrinti | What is new this year?
+* Advisors must approve classes online.
+- Students must meet with an advisor. | *As always* bunun eskiden de olduğunu söyler. | *As always* shows this is an old rule.
+- Seniors register before juniors.
+- Lab sections have a waiting list.
+k What's new is that your advisor now has to approve your classes online.
+e *As always* eskiyi, *What's new is …* yeniyi işaret eder. İkisi art arda gelir, karıştırma.
+n *As always* marks the old rule, and *What's new is …* marks the change.
+? mcq ayrinti | What should students do if the check mark is missing on Thursday?
+* Write to their own advisor
+- Write to the speaker | *Don't email me* der. | She says clearly: *Don't email me.*
+- Wait until Sunday night
+- Go to the registration office
+k If your check mark isn't there by Thursday, email your advisor.
+e *Don't email me*: konuşan kişi yalnız kendi öğrencilerini onaylayabilir.
+n The speaker can only approve her own students, so she says *don't email me*.
+? mcq cikarim | A second-year student will be able to register on
+* Wednesday.
+- Monday. | Pazartesi son sınıflarındır. | Monday is for seniors.
+- Tuesday. | Salı üçüncü sınıflarındır. | Tuesday is for juniors.
+- Thursday.
+k on Wednesday for everyone else
+e İkinci sınıf ne *senior* ne *junior*'dır; *everyone else* grubuna girer.
+n A second-year student is neither a senior nor a junior, so *everyone else* applies.
+? mcq cikarim | What does the speaker imply about registration in the past?
+* Some students stayed up at night for it.
+- It was much faster and easier than it is now.
+- It was open only to seniors.
+- It took place in the afternoon.
+k It opens at seven in the morning, not at midnight as it used to.
+e *As it used to* eskiden gece yarısı açıldığını, *nobody needs to stay up late* da bunun sonucunu anlatır.
+n It used to open at midnight, so students had to stay up late.
+? mcq ayrinti | What advice does the speaker give about lab sections?
+* Take another section and join the waiting list
+- Choose a different class that has a smaller lecture
+- Ask the professor for an extra place
+- Register for the class next year
+k take a different one and put yourself on the waiting list
+e İki iş birden: bir yer garanti edilir, istediğin grup için de sıraya girilir.
+n Do two things: take a place you can get, and wait for the one you want.
+
+@@ dl_b2_esneme | B2 | bilim | en-US | Why do we yawn? | Neden esneriz? | IELTS,TOEFL | ders
+S Lecturer=m1
+W yawn=esnemek; oxygen=oksijen; breathe=nefes almak; contagious=bulaşıcı; forehead=alın; pack=(soğuk/sıcak) torba; evidence=kanıt
+% Provine, Tate & Geldmacher (1987), Yawning: no effect of 3–5% CO2, 100% O2, and exercise | https://pubmed.ncbi.nlm.nih.gov/3120687/
+% Gallup & Gallup (2007), Yawning as a brain cooling mechanism | https://doi.org/10.1177/147470490700500109
+% Massen & Gallup (2017), Why contagious yawning does not (yet) equate to empathy | https://doi.org/10.1016/j.neubiorev.2017.07.006
+D Lecturer: I'm going to talk about something that may well happen to you in the next few minutes, and I promise I won't take it personally. Why do we yawn?
+D Lecturer: Most people will tell you it's about oxygen. We're tired, we aren't breathing deeply enough, so the body takes one huge breath. It sounds perfectly reasonable, and the nice thing about it is that it's easy to test.
+D Lecturer: In 1987, Robert Provine and his colleagues did exactly that. They had students breathe air with extra carbon dioxide, and at other times pure oxygen. If yawning is about oxygen, the first should make you yawn more, and the second less.
+D Lecturer: Neither made any difference. Then they asked people to exercise, which makes you breathe much harder. Their breathing changed, but their yawning didn't.
+D Lecturer: So the most popular explanation is almost certainly wrong. The trouble is that it's much easier to knock down an idea than to put a better one in its place.
+D Lecturer: One suggestion, from Andrew Gallup, is that yawning cools the brain. In 2007 he showed people videos of others yawning. As you know, that usually sets us off. Some of his volunteers held a warm pack against their forehead, and others held a cold one.
+D Lecturer: With the warm pack, about four in ten yawned along with the video. With the cold pack, fewer than one in ten did. That's a big difference. But notice what he was measuring: catching a yawn from someone else, not the yawns that come when you're alone and bored.
+D Lecturer: And that brings me to contagious yawning. You may have read that people who catch yawns easily are kinder, or better at understanding others. It's a lovely idea, and you'll find it all over the internet. But when two researchers went through the studies in 2017, they concluded that the evidence simply wasn't strong enough yet.
+D Lecturer: So if your friend doesn't yawn when you do, please don't end the friendship. And I see that at least three of you have yawned since I started. I'll choose to believe it was the topic, not the speaker.
+? mcq ana-fikir | What is the lecture mainly about?
+* How well different explanations of yawning are supported
+- Why yawning is more common in tired people
+- How the body gets more oxygen when a person is tired
+- Why some animals yawn far more often than human beings do
+k So the most popular explanation is almost certainly wrong.
+e Hoca üç açıklamayı sırayla sınar: oksijen, beyni soğutma, başkalarını anlama. Her birinde kanıta bakar.
+n He tests three ideas in turn (oxygen, cooling, understanding others) and asks how good the evidence is.
+? mcq neden-sonuc | Why did Provine's team give people pure oxygen?
+* To see whether they would yawn less
+- To help them breathe while they exercised
+- To make them feel less tired
+- To measure how deeply they could breathe
+k If yawning is about oxygen, the first should make you yawn more, and the second less.
+e *The first* karbondioksit, *the second* saf oksijendir. Tahmin: oksijen verilince esneme azalmalı.
+n *The first* is carbon dioxide, *the second* pure oxygen. If the idea is right, oxygen should reduce yawning.
+? mcq ayrinti | What happened when people exercised?
+* They breathed harder but didn't yawn more or less.
+- They yawned less because they breathed harder. | Nefes değişti, esneme değişmedi. | Their breathing changed; their yawning didn't.
+- They yawned more after they stopped.
+- They needed extra oxygen.
+k Their breathing changed, but their yawning didn't.
+e Esneme oksijenle ilgili olsaydı ikisi birlikte değişirdi.
+n If yawning were about oxygen, the two would change together.
+? fill ayrinti | In Gallup's experiment, people held a warm or cold pack against their ____ .
+= forehead
+k held a warm pack against their forehead
+e Beyne en yakın yer: *forehead* (alın). Fikir, beynin soğutulmasıyla ilgilidir.
+n The *forehead* is close to the brain, and the idea is about cooling the brain.
+? mcq karsilastirma | How many people yawned with the cold pack?
+* Fewer than one in ten
+- About four in ten | Bu, sıcak torbanın sonucudur. | That is the result with the warm pack.
+- More than half
+- None of the people tested
+k With the cold pack, fewer than one in ten did.
+e İki sayı arka arkaya gelir: sıcak *four in ten*, soğuk *fewer than one in ten*. Koşulu da not al.
+n Two figures come close together: warm, *four in ten*; cold, *fewer than one in ten*. Note the condition too.
+? mcq kesinlik | What limit of the 2007 study does the lecturer point out?
+* It looked only at yawns caught from others.
+- It used too few volunteers to be reliable. | Katılımcı sayısından söz etmez. | He says nothing about the number of volunteers.
+- It has never been repeated.
+- It was done with tired people.
+k But notice what he was measuring: catching a yawn from someone else
+e *But notice …* uyarı işaretidir: sonuç, yalnızken gelen esnemeleri kapsamayabilir.
+n *But notice …* is a warning: the result may not apply to yawns that come when you are alone.
+? mcq tutum | What does the lecturer think of the claim that kind people catch yawns more easily?
+* It has not been shown to be true.
+- It is true but unimportant.
+- It has been proved false. | "Yanlışlandı" demez; kanıt *yet* henüz yeterli değil. | He doesn't say it is false; the evidence isn't strong enough *yet*.
+- It was invented by journalists.
+k they concluded that the evidence simply wasn't strong enough yet
+e *Wasn't strong enough yet* ile *is false* aynı şey değildir. Bu ayrım sınavda sık sorulur.
+n *Not strong enough yet* is not the same as *false*. Exams often test this difference.
+
+@@ dl_b2_restoran | B2 | toplum | en-GB | Why restaurants are so loud | Restoranlar neden bu kadar gürültülü? | IELTS,TOEFL | radyo
+S Host=f1; Marek=m2
+W sore throat=boğaz ağrısı; curtain=perde; soak up=emmek; tile=karo, fayans; surface=yüzey; bounce=sekmek, yansımak; raise their voices=seslerini yükseltmek; ceiling=tavan
+% Brumm & Zollinger (2011), The evolution of the Lombard effect: 100 years of psychoacoustic research | https://doi.org/10.1163/000579511x605759
+D Host: If you've ever come home from a restaurant with a sore throat, this is for you. Marek Nowak designs the sound of buildings. Marek, are restaurants really getting louder, or am I just getting older?
+D Marek: Well, I can't comment on the second part! But a lot of modern restaurants are loud, and the main reason is what they're made of. Think of an old-fashioned one: carpets, curtains, thick tablecloths. All of that is soft, and soft things soak up sound.
+D Host: And now it's bare brick and metal chairs.
+D Marek: Exactly. Glass, tiles, concrete. Sound bounces off hard surfaces and keeps travelling round the room. So every conversation stays in the air a little longer, on top of all the others.
+D Host: But it's still only people talking.
+D Marek: That's the interesting part. In 1911 a French doctor, Étienne Lombard, noticed that people raise their voices when there's noise around them. We do it without deciding to. Birds do it as well, by the way, and so do whales.
+D Host: So one table gets louder…
+D Marek: …and the next table gets louder to be heard over them, and then the first table does the same. Nobody's being rude. The room is doing it to them.
+D Host: Don't some owners actually want that? A quiet restaurant can feel dead.
+D Marek: Oh, absolutely, and I have some sympathy. An empty-sounding room makes people whisper. What owners are after is energy. The mistake is to think that energy and volume are the same thing. If I have to shout at my own wife, I'm not going to stay for dessert.
+D Host: So what can they do? Bring back the curtains?
+D Marek: They could, but they don't need to change the look at all. The ceiling is the place to start. Nobody looks at it, and you can cover it with panels that soak up sound. I did that for a small place in Kraków, and the owner rang me to ask why his waiters had stopped complaining of headaches.
+D Host: And if I'm just a customer?
+D Marek: Book early, ask for a corner, and sit with your back to the wall. And if it's still too loud, tell them. Owners hear about the soup every day. They hardly ever hear about the noise.
+? mcq neden-sonuc | According to Marek, why are many modern restaurants loud?
+* They have a lot of hard surfaces.
+- They serve more customers.
+- They play louder music than they used to. | Müzikten hiç söz edilmez. | Music isn't mentioned.
+- Their customers are younger.
+k Sound bounces off hard surfaces and keeps travelling round the room.
+e *Glass, tiles, concrete*: ses sert yüzeyden yansır, yumuşak yüzeyde emilir.
+n *Glass, tiles, concrete* are hard. Sound bounces off them, while soft things absorb it.
+? mcq ayrinti | What did Étienne Lombard notice?
+* People speak louder when it is noisy.
+- Noisy rooms make people eat faster.
+- Soft materials make rooms quieter. | Bu bilgi Lombard'a değil, Marek'in kendi anlatımına aittir. | That is Marek's own point, not Lombard's.
+- Birds are louder than people.
+k people raise their voices when there's noise around them
+e *Raise your voice* = sesini yükseltmek. *Without deciding to* bunun bilinçsiz olduğunu ekler.
+n *Raise your voice* means speak louder. *Without deciding to* adds that it is automatic.
+? mcq konusan | What does Marek mean by "The room is doing it to them"?
+* The customers are not to blame.
+- The room is too small.
+- The staff should control the noise.
+- The customers enjoy being loud.
+k Nobody's being rude. The room is doing it to them.
+e Suçlu müşteri değil, sesi yansıtan odadır. Bir önceki cümle (*Nobody's being rude*) anlamı verir.
+n The sentence before it gives the meaning: *nobody's being rude*. The problem is the room.
+? mcq tutum | What does Marek think about owners who like a lively room?
+* He understands them, but thinks they confuse two things.
+- He thinks they only care about money.
+- He agrees with them that a loud restaurant is a successful one. | *The mistake is to think …* diyerek buna katılmaz. | He disagrees: *the mistake is to think …*
+- He thinks they should choose another job.
+k The mistake is to think that energy and volume are the same thing.
+e *I have some sympathy* ile hak verir, *The mistake is …* ile ayrılır. İki yarıyı birlikte oku.
+n *I have some sympathy* shows understanding; *the mistake is …* shows where he disagrees.
+? mcq ayrinti | What does Marek recommend that owners change first?
+* The ceiling
+- The curtains | *They could, but they don't need to*: perde şart değildir. | He says curtains are possible but not necessary.
+- The chairs
+- The size of the tables
+k The ceiling is the place to start.
+e Tavana kimse bakmaz; görünüm değişmeden ses emen paneller konabilir.
+n Nobody looks at the ceiling, so you can add panels without changing the style.
+? mcq cikarim | What does the story about Kraków show?
+* The change helped the people who worked there.
+- The owner didn't like the new ceiling.
+- The waiters had asked for the change.
+- The restaurant became more popular with local people. | Müşteri sayısından söz edilmez. | He says nothing about the number of customers.
+k why his waiters had stopped complaining of headaches
+e Garsonların baş ağrısı kesildi: gürültü yalnız müşteriyi değil çalışanı da yoruyordu.
+n The waiters' headaches stopped, so the noise had been affecting the staff too.
+? mcq ayrinti | Why does Marek advise customers to complain?
+* Owners rarely hear about noise.
+- Owners don't like bad reviews.
+- It is the only way to get a quiet table.
+- The soup may be cold.
+k They hardly ever hear about the noise.
+e *Hardly ever* = neredeyse hiç. Çorba şikâyeti her gün gelir, gürültü şikâyeti gelmez.
+n *Hardly ever* means almost never. Owners hear about the food, but not about the noise.
+
+@@ dl_b2_araba | B2 | tarih | en-GB | The man who put a basket on wheels | Sepete teker takan adam | IELTS | ders
+S Lecturer=f1
+W trolley=alışveriş arabası; basket=sepet; folding chair=katlanır sandalye; prototype=ilk örnek; hired=(ücretle) tuttu, işe aldı; pretending=-miş gibi yapmak; embarrassing=utandırıcı
+% Smithsonian Magazine, on Sylvan Goldman and the shopping cart | https://www.smithsonianmag.com/history/industrious-grocer-1930s-wanted-make-easier-customers-buy-more-just-needed-push-180987633/
+% National Museum of American History, Telescoping Shopping Cart | https://si.edu/object/telescoping-shopping-cart%3Anmah_1194184
+y Notları doldur: her boşluğa EN ÇOK İKİ KELİME ve/veya BİR SAYI. | Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.
+D Lecturer: Today I'd like to look at an object so ordinary that most of us have never really looked at it: the supermarket trolley, or, as Americans call it, the shopping cart.
+D Lecturer: Our story begins in Oklahoma City in 1936. Sylvan Goldman owned a chain of food stores, and one thing bothered him. His customers bought only as much as they could carry. It wasn't their money that ran out. It was the strength in their arms.
+D Lecturer: The answer started with an ordinary folding chair. What if you put a basket on the seat? What if you added a second basket, and wheels on the legs? With the help of a mechanic called Fred Young, Goldman built a prototype.
+D Lecturer: On the fourth of June 1937, the new carts were ready for customers. You'd expect people to be grateful. In fact, hardly anyone wanted to use them.
+D Lecturer: The reasons are fascinating. Women who had spent years pushing babies around had no wish to push anything else. "I've pushed my last baby buggy," one of them told him. And men refused because, in their eyes, pushing a cart was women's work.
+D Lecturer: So Goldman stopped waiting for people to see how clever the idea was. He hired models, both men and women, who walked around his stores pushing carts and pretending to shop.
+D Lecturer: It worked. Nobody had needed to be told that a cart was useful. They needed to see that it wasn't embarrassing. It's said that by 1940, a shop that ordered carts had to wait seven years to get them.
+D Lecturer: One problem was left, and it was space. If you leave fifty ordinary carts by the door, there's no room for the customers. In 1946 Orla Watson, from Kansas City, designed a cart that slides into the one in front, so that each extra cart takes up only a fifth of the space. When you see a long line of trolleys outside a supermarket, you're looking at Watson's idea.
+D Lecturer: So what's the lesson for people who design things? A good product solves a practical problem. But sometimes there's a social problem standing in front of it, and that one has to be solved first.
+? fill neden-sonuc | Problem in 1936: customers bought only what they could ____ .
+= carry
+k His customers bought only as much as they could carry.
+e *It wasn't their money that ran out. It was the strength in their arms*: sorun para değil, taşıma gücüdür.
+n The limit was the strength in their arms, not their money.
+? fill ayrinti | The first design was based on a ____ .
+= folding chair / chair
+k The answer started with an ordinary folding chair.
+e Oturma yerine sepet, ayaklara teker konur: araba bir katlanır sandalyeden doğar.
+n A basket on the seat and wheels on the legs: the cart grew out of a folding chair.
+? fill sayi-ad | Customers first saw the carts in June ____ .
+= 1937 / nineteen thirty-seven
+x 1936 | 1936, fikrin doğduğu yıldır. | 1936 is the year the story begins.
+x 1940 | 1940, bekleme listesinin uzadığı yıldır. | 1940 is when the waiting list was long.
+x 1946 | 1946'da iç içe geçen araba tasarlandı. | 1946 is the year of the later design.
+k On the fourth of June 1937, the new carts were ready for customers.
+e Metinde dört yıl var; her birinin yanına olayını yaz: 1936 fikir, 1937 ilk gün, 1940 bekleme listesi, 1946 yeni tasarım.
+n There are four years. Write the event next to each: 1936 idea, 1937 first day, 1940 waiting list, 1946 new design.
+? fill ayrinti | Men refused because they thought it was ____ work.
+= women's / womens / woman's
+k in their eyes, pushing a cart was women's work
+e *In their eyes* = onların gözünde: bu hocanın değil, o dönemin erkeklerinin görüşüdür.
+n *In their eyes* shows that this was the men's opinion, not the lecturer's.
+? fill ayrinti | Goldman paid ____ to walk around with carts.
+= models
+k He hired models, both men and women
+e *Hire* = para verip çalıştırmak; notta *paid* olarak yeniden söylenmiş.
+n *Hire* means pay someone to work for you. The notes say *paid* instead.
+? fill sayi-ad | By 1940, shops waited up to ____ years for carts.
+= seven / 7
+k by 1940, a shop that ordered carts had to wait seven years to get them
+e *It's said that …* hocanın bunu kesin veri gibi değil, anlatılan bir bilgi olarak verdiğini gösterir.
+n *It's said that …* shows the lecturer is reporting a story, not giving a checked figure.
+? mcq cikarim | Why did hiring models succeed?
+* It made carts look normal.
+- It showed people how to use carts. | *Nobody had needed to be told that a cart was useful*: sorun bilgi eksikliği değildi. | The problem wasn't a lack of information.
+- It made the carts cheaper.
+- It brought famous people into the shops.
+k They needed to see that it wasn't embarrassing.
+e İnsanlar yararını biliyordu, başkalarının gözünde nasıl göründüklerinden çekiniyordu.
+n People already knew that carts were useful. They were worried about how they looked.
+? mcq ayrinti | What was special about Orla Watson's cart?
+* It fitted into the cart in front of it.
+- It could carry more than Goldman's.
+- It could be folded like a chair.
+- It had two baskets. | İki sepet Goldman'ın arabasındadır. | The two baskets belong to Goldman's cart.
+k designed a cart that slides into the one in front
+e *Slides into the one in front* = öndekinin içine kayar; *one* burada "araba" demektir.
+n *The one in front* means the cart in front. Watson's carts save space because they slide together.
+? mcq ana-fikir | What is the speaker's main point about design?
+* A useful product may still need to become socially acceptable.
+- A really good product never needs any advertising or explanation.
+- Inventors should work alone.
+- Customers usually know what they want before a designer does.
+k But sometimes there's a social problem standing in front of it
+e Ana fikir sonda *So what's the lesson …?* sorusuyla gelir.
+n The main idea comes at the end, after *So what's the lesson …?*

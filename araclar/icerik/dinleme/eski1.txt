@@ -1,0 +1,255 @@
+// Eski dinleme parçaları: metin ve şıklar content.json'da (ilk yedisi cekirdek.json'da), burada açıklama ve kanıt eklenir.
+// @= id | konu | Türkçe başlık | sınavlar | tip | (düzey düzeltmesi)      S konuşanlar ve sesleri
+
+@= l_cafe | gunluk | Kafede sipariş |  | konusma
+S Barista=f1; Customer=m1
+W sandwich=sandviç; to go=paket, götürmek üzere; here you are=buyurun
+?1 ayrinti
+k I'd like a medium coffee, please.
+e *I'd like …* kibar sipariş kalıbıdır; hemen arkasından istenen şey gelir: *a medium coffee*.
+n *I'd like …* is the polite way to order, and what the customer wants follows at once: *a medium coffee*.
+?2 ayrinti
+k To go, please.
+e *For here or to go?* sorusu "burada mı, paket mi" demektir. Müşteri *to go* der, yani alıp gider.
+n *For here or to go?* asks whether you will eat in the café. The customer says *to go*, so the food leaves with him.
+x C | Soru açıkça soruluyor ve cevaplanıyor. | It is asked and answered directly.
+?3 sayi-ad
+k That's six dollars fifty.
+e *Six dollars fifty* = 6,50 dolar. Dolar önce, sent sonra söylenir.
+n *Six dollars fifty* is $6.50: dollars first, then cents.
+x D | *Fifty* ile *fifteen* karışır: *fifty* 50'dir, vurgu başta. | *Fifty* and *fifteen* are easy to mix up; *fifty* is stressed on the first syllable.
+x B | *Six* ile *sixteen* farklıdır; burada *six* denir. | You hear *six*, not *sixteen*.
+
+@= l_directions | gunluk | Yol sorma |  | konusma
+S Visitor=m1; Local=f1
+W straight ahead=dümdüz; turning=sapak; far=uzak
+?1 ayrinti
+k take the second left
+e *Take the second left* = soldan ikinci sapağa gir.
+n *Take the second left* means turn at the second road on the left side.
+x D | *Right* de duyulur ama sapağı değil, istasyonun hangi tarafta olduğunu anlatır. | You also hear *right*, but it says which side the station is on, not where to turn.
+?2 ayrinti
+k next to a big supermarket
+e İstasyonun yanında büyük bir süpermarket var. *Next to* = bitişiğinde, yanında.
+n The station is *next to a big supermarket*.
+?3 sayi-ad
+k about a five-minute walk
+e *A five-minute walk* = yürüyerek beş dakika. İki sayı kelimesi sıfat olunca *minute* tekil kalır.
+n *A five-minute walk* takes five minutes on foot. *Minute* stays singular because it works as an adjective here.
+
+@= l_voicemail | is | Değişen plan için sesli mesaj | IELTS | mesaj
+S Laura=f1
+W push back=ertelemek; let someone know=haber vermek; conference room=toplantı salonu
+?1 sayi-ad
+k it'll now start at half past eleven
+e *Half past eleven* = 11.30. *Instead of nine* eski saati verir; *now* yeni saatin geldiğini haber verir.
+n *Half past eleven* is 11:30. *Instead of nine* gives the old time, and *now* signals the new one.
+x A | Dokuz eski saattir: *instead of nine*. | Nine is the old time: *instead of nine*.
+x B | *Half past* "buçuk" demektir, yani 11.00 değil 11.30. | *Half past* adds thirty minutes.
+?2 ayrinti
+k we've moved to the big conference room on the third floor
+e Toplantı üçüncü kattaki büyük salona alındı.
+n The meeting has moved to the big conference room on the third floor.
+x A | İki numaralı oda geçer ama *it won't be in room two* denir. | Room two is mentioned, but only to say it will not be used.
+?3 amac
+k Could you let the others know?
+e *Let the others know* = ötekilere haber ver. Mesajın asıl isteği budur ve sona saklanmıştır.
+n *Let the others know* means tell them. It is the one request in the message, and it comes at the end.
+
+@= l_hotel | gunluk | Otelde oda ayırtma | IELTS | konusma
+S Receptionist=f1; Caller=m1
+W double room=iki kişilik oda; check in=otele giriş yapmak; you're all set=her şey hazır
+?1 ayrinti
+k I'd like to book a double room for two nights
+e Arayan *a double room* ister: çift kişilik yatağı olan oda.
+n The caller asks for *a double room*.
+x C | *Twin* oda iki ayrı yataklıdır; kayıtta geçmez. | A *twin* has two separate beds, and it isn't mentioned.
+?2 sayi-ad
+k A double room is ninety dollars per night
+e *Ninety* = 90. *Per night* gecelik demektir.
+n *Ninety* is 90, and *per night* means for each night.
+x A | *Ninety* ile *nineteen* karışır: *ninety* kısadır ve vurgu baştadır. | *Ninety* has its stress at the beginning; *nineteen* is stressed at the end.
+x C | On dört, ücret değil tarihtir: *the 14th*. | Fourteen is the date, *the 14th*, not a price.
+?3 ayrinti
+k breakfast included
+e *Breakfast included* = kahvaltı fiyatın içinde.
+n *Breakfast included* means you don't pay extra for it.
+
+@= l_bees | doga | Arılar neden önemli | IELTS,TOEFL | ders
+S Lecturer=m1
+W crop=ekin, tarım ürünü; pollination=tozlaşma; decline=azalmak; food security=gıda güvencesi
+?1 sayi-ad
+k Roughly a third of the crops we eat depend, to some degree, on animal pollination
+e *Roughly a third* = yaklaşık üçte bir. Şıktaki *about* ile konuşmadaki *roughly* aynı işi görür.
+n *Roughly a third* and *about a third* say the same thing.
+?2 verilmemis
+k driven by a combination of pesticide use, habitat loss, and disease
+e Üç neden sayılıyor: tarım ilacı, yaşam alanı kaybı, hastalık. İklim değişikliği sayılmıyor. NOT sorularında üçünü işaretle, kalan cevaptır.
+n Three causes are listed: pesticides, habitat loss and disease. Climate change isn't one of them. In NOT questions, tick off what you hear; what is left is the answer.
+?3 ana-fikir
+k it is, fundamentally, a question of food security
+e *The point I want to stress is …* ana fikri haber verir. *Not only … ; it is …* yapısı da asıl vurguyu ikinci kısma koyar.
+n *The point I want to stress is …* announces the main idea, and *not only …; it is …* puts the weight on the second part.
+x A | Konuşmacı ilginçlikten değil, bir sorundan söz eder. | The speaker talks about a problem, not about how interesting bees are.
+
+@= l_coffee | tarih | Kahvenin yolculuğu | IELTS,TOEFL | ders
+S Lecturer=f1
+W native to=anayurdu … olan; highlands=yaylalar; cultivate=yetiştirmek; suspicion=şüphe
+?1 ayrinti
+k The plant is native to the highlands of Ethiopia
+e *Native to* = anayurdu orası. Bitkinin çıktığı yer Etiyopya.
+n *Native to* tells you where the plant first grew: Ethiopia.
+x A | Yemen limanları kahvenin yayıldığı yerdir, çıktığı yer değil. | The ports of Yemen are where coffee spread from, not where the plant began.
+?2 ayrinti
+k it was in the Arabian Peninsula, by the fifteenth century, that coffee was first cultivated and traded on a large scale
+e *It was in the Arabian Peninsula … that …* vurgulu bir cümledir: "geniş çapta ilk kez işte orada yetiştirildi".
+n *It was in … that …* is an emphatic sentence. It picks out the Arabian Peninsula as the first place.
+x B | Etiyopya bitkinin anayurdudur; geniş çaplı tarım başka yerde başlar. *But* bu farkı kurar. | Ethiopia is where the plant is from; *but* introduces the different place where large-scale growing began.
+?3 esanlam
+k coffee houses quickly became centres of conversation
+e Kahvehaneler sohbetin merkezi olur; sonda *a hub of news, debate, and commerce* denir. *Debate* de böylece karşılanır.
+n They *became centres of conversation*, and later the café is *a hub of news, debate, and commerce*.
+
+@= l_cogload | psikoloji | Bilişsel yük ve öğrenme | IELTS,TOEFL | ders
+S Lecturer=m1
+W working memory=işler bellek; falter=aksamak; extraneous=gereksiz, konu dışı; chunk=küçük parça
+?1 ayrinti
+k our working memory is severely limited
+e Kuramın çıkış noktası *a simple premise* sözünün hemen ardından gelir: işler bellek çok sınırlıdır.
+n The starting point follows *a simple premise*: working memory is severely limited.
+?2 neden-sonuc
+k because instruction often overloads this fragile system
+e *Not because … but because …* yapısında gerçek neden ikinci kısımdadır: öğretim belleği aşırı yükler.
+n In *not because … but because …* the real reason is the second one: instruction overloads the system.
+x A | Bu neden *not because* ile reddedilir. | That reason is rejected with *not because*.
+?3 esanlam
+k Stripping away extraneous detail, and presenting information in carefully sequenced chunks
+e *Stripping away* = ayıklamak, *extraneous* = gereksiz. Şıktaki *remove* aynı işi anlatır. Sezgiye aykırı olan, azın daha çok öğretmesidir.
+n *Stripping away* is *remove*. The surprise is that giving less can teach more.
+x A | Tam tersi söylenir: *a richer, more elaborate presentation* daha az işe yarar. | The speaker says the opposite: a richer presentation often works less well.
+
+@= ext_museum | sanat | Müze gişesinde |  | konusma | A2
+S Clerk=f1; Visitor=m1
+W exhibition=sergi; floor=kat
+?1 sayi-ad
+k That's sixteen pounds.
+e *Sixteen* = 16. Söylenen, iki biletin toplamıdır.
+n *Sixteen* is 16, and it is the total for two tickets.
+x C | *Sixteen* sonda, *sixty* başta vurgulanır. | *Sixteen* is stressed at the end, *sixty* at the beginning.
+?2 ayrinti
+k The special exhibition on the second floor is included.
+e Özel sergi *on the second floor*. İngiliz İngilizcesinde bu, zeminden iki kat yukarısıdır.
+n The special exhibition is *on the second floor*. In British English that is two floors above the ground floor.
+?3 sayi-ad
+k At half past five today.
+e *Half past five* = 5.30, "beş buçuk".
+n *Half past five* is 5:30.
+
+@= lst_x2_doctor_appointment | saglik | Doktordan randevu | IELTS | konusma
+S Receptionist=f1; Caller=m2
+W surgery=muayenehane; routine check=rutin kontrol; urgent=acil
+?1 ayrinti
+k It's just a routine check-up.
+e Görevli iki seçenek sunar: acil mi, rutin mi? *It's just a routine check-up* ikincisidir.
+n The receptionist offers two options, urgent or routine, and the caller chooses the second.
+x B | *Urgent* sözü sorulurken geçer, cevapta değil. | *Urgent* is part of the question, not of the answer.
+?2 sayi-ad
+k You're booked for Thursday at ten.
+e İki saat önerilir; *Thursday morning is better for me* ile perşembe seçilir ve sonda doğrulanır.
+n Two times are offered. *Thursday morning is better for me* settles it, and the booking is confirmed at the end.
+x A | Cuma saat üç, önerilip seçilmeyen saattir. | Friday at three is offered but not taken.
+?3 ayrinti
+k Can I take your name and date of birth?
+e Görevli ad ve doğum tarihi ister, arayan da ikisini söyler: *Sarah Hughes, the fifth of March*.
+n She is asked for her name and date of birth and gives both.
+?4 amac
+k Please arrive ten minutes early.
+e *Please arrive ten minutes early* = on dakika erken gelin.
+n The last request is to arrive ten minutes early.
+
+@= lst_x2_gym_membership | gunluk | Spor salonuna yazılma | IELTS | konusma
+S Assistant=f1; Customer=m1
+W membership=üyelik; off-peak=yoğun olmayan saatler; include=kapsamak
+?1 sayi-ad
+k The standard plan is thirty dollars a month
+e Standart plan ayda otuz dolardır.
+n The standard plan costs thirty dollars a month.
+x A | Yirmi dolar, ucuz olan *off-peak* planın ücretidir. | Twenty dollars is the price of the cheaper off-peak plan.
+?2 ayrinti
+k you can only come before four in the afternoon
+e *Only* sınırı haber verir: yalnız öğleden sonra dörtten önce.
+n *Only* signals the restriction: before four in the afternoon.
+?3 cikarim
+k Then off-peak is perfect for you.
+e Müşteri sabahları boş olduğunu söyler, görevli *off-peak is perfect for you* der, müşteri hemen başlamak ister. Seçim açıkça bu plandır.
+n The customer is free in the mornings, hears that *off-peak is perfect*, and says yes to starting today.
+x B | Standart planı sorar ama *anything cheaper?* diyerek vazgeçer. | He asks about the standard plan, then says he wants something cheaper.
+?4 ayrinti
+k I'll just need a photo for your membership card.
+e Üyelik kartı için yalnız bir fotoğraf istenir.
+n Only a photo is needed for the card.
+
+@= lst_x2_recycling_centre | doga | Geri dönüşüm merkezinde | IELTS | konusma | B1
+S Visitor=m1; Worker=f1
+W container=konteyner; flatten=düzleştirmek, ezmek; soil=toprak; dispose of=atmak, elden çıkarmak
+?1 ayrinti
+k Glass goes in the green container over there
+e Cam yeşil konteynere gider. *Goes in* burada "atılır" anlamındadır.
+n Glass *goes in* the green container.
+x A | Kahverengi konteyner karton içindir. | The brown one is for cardboard.
+?2 sira
+k please flatten the cardboard before you put it in the brown one
+e *Flatten … before you put it in* sırayı verir: önce ez, sonra at.
+n *Flatten … before you put it in* gives the order: flatten first.
+?3 neden-sonuc
+k because batteries contain chemicals that can harm the soil
+e *Because* nedeni açar: içindeki kimyasallar toprağa zarar verebilir.
+n *Because* introduces the reason: the chemicals can harm the soil.
+?4 ayrinti
+k mirror glass isn't recycled with bottles
+e *Believe it or not* şaşırtıcı bilgiyi haber verir: ayna camı şişelerle birlikte dönüştürülmez.
+n *Believe it or not* introduces a surprise: mirror glass is not recycled with bottles.
+x A | Beklenen budur ama çalışan tersini söyler. | That is what you would expect, but the worker says the opposite.
+
+@= lst_x2_job_interview | is | İş görüşmesi | IELTS | konusma
+S Interviewer=m2; Candidate=f1
+W role=görev; campaign=kampanya; responsibility=sorumluluk; face to face=yüz yüze
+?1 ayrinti
+k I currently work as a marketing assistant
+e *Currently* şimdiki işi haber verir: pazarlama asistanı.
+n *Currently* points to her present job: marketing assistant.
+x B | Proje yönetmek istediği iştir, yaptığı iş değil. | Leading projects is what she wants to do, not what she does now.
+?2 neden-sonuc
+k I'm looking for more responsibility.
+e Sorunun cevabı ilk cümlede: daha çok sorumluluk istiyor. *Lead projects rather than just support them* aynı isteği açar.
+n She wants more responsibility, and *lead projects rather than just support them* explains what that means.
+x A | Maaş hiç konuşulmaz. | Salary is never mentioned.
+?3 tutum
+k I really enjoy meeting clients face to face
+e *Is that a problem? Not at all* = hiç sorun değil. Üstelik müşterilerle yüz yüze görüşmeyi sevdiğini söyler.
+n *Not at all* answers *Is that a problem?*, and she adds that she enjoys meeting clients.
+?4 ayrinti
+k what would success look like in the first six months?
+e Adayın sorusu ilk altı aydaki başarının ölçüsüdür.
+n Her question is about what success means in the first six months.
+
+@= lst_x2_hotel_checkin | gunluk | Otele giriş | IELTS | konusma
+S Receptionist=f1; Guest=m1
+W reservation=rezervasyon; dining room=yemek salonu; envelope=zarf
+?1 sayi-ad
+k a double room for two nights
+e *For two nights* = iki gece.
+n The booking is *for two nights*.
+?2 sayi-ad
+k Your room is number two hundred and twelve
+e *Two hundred and twelve* = 212.
+n *Two hundred and twelve* is 212.
+x A | *Twelve* ile *twenty* yakın duyulur; burada *twelve* denir. | *Twelve* and *twenty* sound close; here it is *twelve*.
+?3 sayi-ad
+k Breakfast is served from seven until ten in the dining room
+e *From seven until ten* = yediden ona kadar.
+n Breakfast runs *from seven until ten*.
+?4 ayrinti
+k the password is on the card in your key envelope
+e Parola, anahtar zarfının içindeki kartta yazar.
+n The password is on the card inside the key envelope.
