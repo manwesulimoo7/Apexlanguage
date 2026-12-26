@@ -1,4 +1,4 @@
-@ yokdil1 | YOKDIL | YÖKDİL Sosyal Denemesi 1 | 10800 | 1.25
+@ yokdil1 | YOKDIL | YÖKDİL Sosyal Denemesi 1 | 10800 | 1.25 | alan=sosyal
 #B Kelime bilgisi | Vocabulary | Cümlede boş bırakılan yere uygun düşen sözcüğü ya da ifadeyi bulun.
 Q The rapid ---- of rural populations to cities in the nineteenth century placed enormous pressure on housing and sanitation.
 - reluctance

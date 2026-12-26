@@ -1,0 +1,833 @@
+@ yokdil-fen1 | YOKDIL | YÖKDİL Fen Denemesi 1 | 10800 | 1.25 | alan=fen | en=YÖKDİL Science Mock Test 1 | bicim=YÖKDİL 2026/2
+#B Kelime bilgisi | Vocabulary | Cümlede boş bırakılan yere uygun düşen sözcüğü ya da ifadeyi bulun.
+Q Because lithium is mined in only a few countries, researchers are looking for cheaper and more ---- materials from which batteries could be made.
+- fragile
+* abundant
+- reluctant
+- obsolete
+- toxic
+E Lityum az ülkede çıkarıldığı için aranan şey bol bulunan malzemedir: abundant = bol.
+N Lithium comes from only a few countries, so what is wanted is something easy to find: abundant = existing in large amounts.
+X D | obsolete = modası geçmiş; pil için bir üstünlük değil. | obsolete means out of date, which is no advantage.
+X E | "Daha ucuz" ile birlikte ikinci bir üstünlük beklenir; zehirli olmak üstünlük değildir. | After "cheaper and more" a second advantage is expected, and being toxic is not one.
+Q Satellite measurements show a steady ---- in the area covered by Arctic sea ice since the late 1970s.
+- obstacle
+- remedy
+- substitute
+- boundary
+* decline
+E "a steady decline in ..." = ...de sürekli azalma. Alan zamanla küçülüyor.
+N "a steady decline in ..." means that something keeps getting smaller.
+X D | boundary = sınır; alanın kendisi değil kenarı anlatılır ve "in" ile bu anlamda kullanılmaz. | boundary is the edge of an area, not a change in its size.
+Q Since the two samples had been kept at different temperatures, the results could not be ---- compared.
+* reliably
+- eagerly
+- scarcely
+- accidentally
+- generously
+E Koşullar farklı olunca karşılaştırma güvenilir olmaz: reliably = güvenilir biçimde.
+N Different conditions make a comparison untrustworthy: reliably = in a way that can be trusted.
+X C | scarcely zaten olumsuzdur; "could not" ile birlikte iki olumsuz olur. | scarcely is already negative, so it cannot follow "could not".
+Q In desalination plants, sea water is forced through a membrane that lets the water pass but ---- the salt.
+- releases
+- resembles
+* retains
+- requires
+- recommends
+E "but" karşıtlık ister: su geçer, tuz tutulur. retain = tutmak, alıkoymak.
+N "but" calls for a contrast: the water passes and the salt is held back. retain = keep.
+X A | releases = serbest bırakır; bu durumda su tuzlu kalırdı. | releases means lets go, and then the water would still be salty.
+Q Engineers had to ---- the launch because of strong winds, and the rocket finally left the ground four days later.
+- give up
+- carry out
+- take over
+* put off
+- come across
+E Fırlatma dört gün sonra yapılmış, yani ertelenmiş: put off = ertelemek.
+N The launch took place four days later, so it was postponed: put off = delay.
+X A | give up = vazgeçmek; oysa roket sonunda fırlatıldı. | give up means abandon, but the rocket was launched in the end.
+Q Nuclear fusion, the process that powers the Sun, needs such extreme temperatures that it is very difficult to ---- on Earth.
+- persuade
+* reproduce
+- inherit
+- translate
+- deny
+E Güneş'teki süreci Dünya'da yeniden oluşturmak zordur: reproduce = yeniden oluşturmak.
+N It is hard to make the same process happen on Earth: reproduce = make something happen again in another place.
+#B Dil bilgisi | Grammar | Cümlede boş bırakılan yerlere uygun düşen sözcüğü ya da ifadeyi bulun.
+Q By the time the Cassini probe ---- Saturn in 2004, it ---- through space for almost seven years.
+- reaches / has travelled
+- had reached / travelled
+* reached / had been travelling
+- reached / has been travelling
+- was reaching / travels
+E Varış geçmişte bir nokta (reached), ondan önce süren yolculuk past perfect continuous ister (had been travelling).
+N The arrival is a point in the past; the journey that lasted until then needs the past perfect continuous.
+X D | "has been travelling" bugüne kadar sürer; bu yolculuk 2004'te bitti. | "has been travelling" runs up to now, but this journey ended in 2004.
+D gr_x6_past_perfect
+Q Several designs for the new telescope ---- at present, but none of them ---- so far.
+- are studying / has approved
+- are being studied / has approved
+- have studied / is approving
+- were being studied / had been approved
+* are being studied / has been approved
+E Tasarımlar inceleniyor ve hiçbiri onaylanmadı: iki boşluk da edilgen; "at present" ve "so far" zamanı gösterir.
+N Designs are studied and approved by people, so both verbs are passive; "at present" and "so far" fix the tenses.
+X B | Tasarım kendisi onaylamaz; ikinci fiil de edilgen olmalı. | A design does not approve anything, so the second verb must be passive too.
+D gr_x2_passive
+Q The bones of the two animals were found in the same layer of rock, which means that they ---- have lived at about the same time.
+- can't
+* must
+- needn't
+- shouldn't
+- were to
+E Aynı katmanda bulunmaları güçlü bir kanıttır: must have lived = yaşamış olmalılar.
+N Being found in the same layer is strong evidence, so the conclusion is almost certain: must have lived.
+X A | can't have lived = yaşamış olamazlar; kanıt tam tersini gösteriyor. | can't have lived says the opposite of what the evidence shows.
+D gr_x6_past_modals
+Q If the samples ---- contaminated, the laboratory would not have to repeat the whole experiment now.
+* had not been
+- are not
+- have not been
+- would not be
+- will not be
+E Kirlenme geçmişte oldu, sonucu şimdi yaşanıyor: karma koşul, If + past perfect, would + yalın fiil (now).
+N The contamination is in the past and the result is now, so this is a mixed conditional: if + past perfect, would + verb.
+X D | "if" tarafında would kullanılmaz. | would does not belong in the if-clause.
+D gr_x5_mixed_conditionals
+Q Desert plants differ ---- one another ---- the depth to which their roots grow.
+- with / at
+- to / for
+- by / on
+* from / in
+- of / by
+E "differ from ... in ..." = ...den ... bakımından farklı olmak.
+N The pattern is "differ from something in a certain respect".
+D ds_b2_prepositions_verbs
+Q Venus takes longer to turn once on its axis than to travel round the Sun, ---- is true of no other planet in the solar system.
+- what
+- that
+* which
+- whose
+- it
+E "which" virgülden önceki cümlenin bütününü karşılar: bu durum başka hiçbir gezegende görülmez.
+N "which" refers to the whole statement before the comma.
+X B | Virgülden sonra ek bilgi veren cümlede "that" kullanılmaz. | "that" cannot introduce extra information after a comma.
+X E | "it" iki tam cümleyi bağlayamaz. | "it" cannot join two full sentences.
+D gr_x6_advanced_relatives
+Q ---- steel is far stronger than wood, thick wooden beams can keep their strength longer in a fire.
+- Because
+- Unless
+- As if
+- Now that
+* Although
+E Çelik daha güçlü, ama yangında kalın ahşap daha uzun dayanabiliyor: beklenmedik sonuç, although.
+N Steel is stronger, yet thick wood can last longer in a fire: an unexpected result, so although.
+X A | Ahşabın daha uzun dayanması çeliğin güçlü olmasının sonucu olamaz. | Wood lasting longer cannot be a result of steel being stronger.
+D gr_x6_contrast_purpose
+Q ---- its name, the Dead Sea is not entirely without life: certain microorganisms survive in its extremely salty water.
+- Due to
+* Despite
+- Instead of
+- Along with
+- In case of
+E Adı "ölü" ama içinde canlı var: despite + isim = ...e rağmen.
+N Its name says "dead", but it is not lifeless: despite + noun shows the contrast.
+D gr_x6_contrast_purpose
+Q Thousands of planets have been discovered outside the solar system, but very ---- of them have been photographed directly.
+- little
+- much
+- many
+* few
+- none
+E "Binlercesi keşfedildi ama" karşıtlığı az sayı ister; sayılabilir çoğul için few.
+N "Thousands ..., but" calls for a small number, and planets can be counted: few.
+X A | little sayılamayan isimlerle kullanılır. | little is used with uncountable nouns.
+X C | many "ama" karşıtlığını bozar. | many would destroy the contrast with "but".
+D gr_x5_quantifiers
+Q ---- in total darkness for countless generations, many cave fish have lost their sight.
+* Having lived
+- Lived
+- To live
+- Being lived
+- Live
+E Önce uzun süre karanlıkta yaşamışlar, sonra görme yetilerini yitirmişler: Having + V3.
+N They lived in the dark first and lost their sight as a result: having + past participle.
+X B | "Lived" tek başına edilgen anlam verir; balıklar "yaşanmaz". | "Lived" alone would be passive, and fish are not "lived".
+D gr_x5_participle_clauses
+Q Not only ---- large amounts of water, but they also filter out pollutants before these reach the sea.
+- wetlands store
+- wetlands do store
+- storing wetlands
+- are wetlands stored
+* do wetlands store
+E Cümle "Not only" ile başlayınca yardımcı fiil özneden önce gelir: do wetlands store.
+N When a sentence begins with "Not only", the auxiliary comes before the subject.
+X A | Devrik yapı eksik. | The inversion is missing.
+D gr_x2_inversion
+Q It is still unclear ---- animals can really sense earthquakes before they happen.
+- unless
+- although
+* whether
+- in case
+- as though
+E "It is unclear whether ..." = ...ip ...mediği belli değil.
+N "It is unclear whether ..." introduces an open yes/no question.
+D gr_x5_noun_clauses
+Q To make the panels easier to recycle, the company has given up ---- lead and now plans ---- a safer metal instead.
+- to use / testing
+* using / to test
+- using / testing
+- use / to test
+- to use / to test
+E give up + -ing (bırakmak), plan + to (planlamak).
+N give up is followed by -ing and plan by to + verb.
+X C | plan fiilinden sonra -ing gelmez. | plan is not followed by -ing.
+D gr_x2_gerund_infinitive
+Q The new alloy is nearly twice ---- the one that was used in earlier aircraft, yet it weighs less.
+- stronger as
+- as strong than
+- so strong
+- the strongest of
+* as strong as
+E "twice as + sıfat + as" = ...in iki katı kadar.
+N The pattern is "twice as + adjective + as".
+D gr_x2_comparatives
+#P c1
+When Japan's engineers began to build faster trains in the 1990s, they ran into an unexpected problem. Each time a train entered a tunnel at high speed, it pushed a wave of air ahead of it, and the wave left the other end with a loud boom. The problem had to be solved, (21) ---- the country sets strict limits on the noise that trains may make. The answer came (22) ---- an unlikely source. One of the engineers, a keen birdwatcher, knew that kingfishers dive into water with (23) ---- any splash. After the nose of the train (24) ---- to resemble the bird's long beak, the new model was not only quieter but also used less electricity. Since then the story (25) ---- a classic example of biomimicry, the practice of borrowing solutions from nature.
+#B Cloze test | Cloze test | Parçada numaralanmış yere uygun düşen sözcüğü ya da ifadeyi bulun.
+Q (21) numaralı boşluk
+P c1
+- unless
+- until
+- so that
+* as
+- whereas
+E Gürültü sınırı, sorunun neden çözülmesi gerektiğini açıklıyor: as = çünkü.
+N The limits on noise are the reason why the problem had to be solved: as = because.
+X C | Sınırlar amaç değil, zaten var olan bir gerekçe. | The limits are an existing reason, not a purpose.
+Q (22) numaralı boşluk
+P c1
+* from
+- of
+- by
+- at
+- with
+E "come from a source" = bir kaynaktan gelmek.
+N An answer comes from a source.
+Q (23) numaralı boşluk
+P c1
+- nearly
+- rarely
+* hardly
+- merely
+- fairly
+E "hardly any splash" = neredeyse hiç su sıçratmadan.
+N "hardly any" = almost no.
+X B | rarely sıklık bildirir; "rarely any" bu anlamda kullanılmaz. | rarely is about how often, not how much.
+Q (24) numaralı boşluk
+P c1
+- had redesigned
+- has been redesigned
+- would be redesigned
+- was redesigning
+* had been redesigned
+E Burun yeniden tasarlandıktan sonra tren sessizleşti: önceki iş, edilgen; had been + V3.
+N The nose was changed by people and before the train became quieter: past perfect passive.
+X A | Trenin burnu kendisini tasarlayamaz; edilgen gerekir. | A nose cannot redesign anything; the passive is needed.
+D gr_x2_passive
+Q (25) numaralı boşluk
+P c1
+- becomes
+- became
+- had become
+* has become
+- is to become
+E "Since then" geçmişten bugüne uzanır: present perfect.
+N "Since then" links the past with now, so the present perfect is needed.
+X B | "Since then" ile past simple kullanılmaz. | "Since then" does not go with the past simple.
+D gr_x2_perfect_tenses
+#P c2
+The length of a day is not (26) ---- constant as we tend to think. The Moon's pull on the oceans is slowly braking the rotation of the Earth, while changes deep inside the planet can speed it up or slow it down (27) ---- a few thousandths of a second. Atomic clocks, (28) ----, hardly vary at all. To keep the two in step, an extra second has been added to the world's official time 27 times since 1972. These "leap seconds" have caused (29) ---- trouble in computer networks that in 2022 the authorities responsible for measurement agreed to give them up by 2035. (30) ---- the two kinds of time will slowly drift apart after that, the difference is expected to reach only about a minute in a century.
+Q (26) numaralı boşluk
+P c2
+* as
+- such
+- more
+- too
+- very
+E "not as ... as" = ... kadar ... değil.
+N "not as + adjective + as" compares two things that are not equal.
+D gr_x2_comparatives
+Q (27) numaralı boşluk
+P c2
+- at
+* by
+- into
+- among
+- since
+E Değişimin miktarı "by" ile verilir: saniyenin birkaç binde biri kadar.
+N The size of a change is given with "by".
+Q (28) numaralı boşluk
+P c2
+* by contrast
+- as a result
+- in other words
+- in addition
+- for instance
+E Dünya'nın dönüşü değişiyor, atom saatleri neredeyse hiç değişmiyor: karşıtlık.
+N The Earth's rotation varies, but atomic clocks hardly do: a contrast.
+X B | Saatlerin değişmemesi Dünya'nın dönüşünün sonucu değil. | The clocks' steadiness is not a result of the Earth's movement.
+D gr_x6_discourse_markers
+Q (29) numaralı boşluk
+P c2
+* so much
+- too much
+- so many
+- as much
+- very much
+E Sonraki "that" sonuç bildirir: so much trouble ... that = o kadar çok sorun ki.
+N The later "that" shows the result: so much trouble ... that.
+X C | trouble sayılamaz; many olmaz. | trouble is uncountable, so many is wrong.
+D gr_x6_so_such_too_enough
+Q (30) numaralı boşluk
+P c2
+- Unless
+- So that
+- Because
+* Although
+- As soon as
+E Zamanlar birbirinden ayrılacak ama fark küçük kalacak: although.
+N The two times will drift apart, but the gap will stay small: although.
+D gr_x6_contrast_purpose
+#B Cümle tamamlama | Sentence completion | Verilen cümleyi uygun şekilde tamamlayan ifadeyi bulun.
+Q Even though glass looks completely solid, ----.
+- it has been used in the windows of houses and churches since Roman times
+- that is why it breaks so easily when it is dropped
+* its atoms are arranged almost as irregularly as those of a liquid
+- it can be melted and recycled again and again
+- so its surface feels perfectly smooth
+E "Even though" görünüşün tersini ister: katı görünür, ama atomları sıvıdaki gibi düzensizdir.
+N "Even though" needs something that goes against looking solid: atoms as irregular as in a liquid.
+X A | Bilgi doğru olabilir ama "katı görünmek" ile karşıtlık kurmuyor. | This may be true, but it is not in contrast with looking solid.
+D gr_x6_contrast_purpose
+Q ----, sea water does not freeze until it is cooled to about -2 °C.
+- As soon as the temperature falls below zero
+- Although it covers most of the Earth's surface
+- Having been frozen for thousands of years
+* Because of the salt dissolved in it
+- While ice is lighter than liquid water
+E Donma noktasının sıfırın altında olmasının nedeni tuzdur: because of + isim.
+N The salt is the reason why the freezing point is below zero: because of + noun.
+X B | Yüzeyi kaplaması ile donma noktası arasında karşıtlık yok. | Covering the Earth is not in contrast with the freezing point.
+Q Unless the temperature inside the greenhouse is carefully controlled, ----.
+* many of the tropical plants will not survive the winter
+- the orchids had already begun to flower
+- most of the plants would have died last winter
+- visitors were asked to keep the doors closed
+- new species have been brought in from Brazil
+E Unless + geniş zaman, ana cümlede will: gerçekleşebilecek koşul.
+N Unless + present simple goes with will in the main clause.
+X C | "would have died" geçmişteki gerçekleşmemiş koşul ister. | "would have died" needs an unreal condition in the past.
+D g_conditionals
+Q It was not until the microscope was invented ----.
+- did people realise how many creatures live in a drop of water
+- because there had been no way of seeing such small creatures before
+- which made it possible to see things that the eye cannot
+- so that the cells of plants could be described
+* that people realised a single drop of water was full of living things
+E "It was not until ... that ..." = ancak ... olduğunda. Bu kalıpta devrik yapı kullanılmaz.
+N The pattern is "It was not until ... that ...", with normal word order after that.
+X A | Devrik yapı yalnız cümle "Not until" ile başlarsa kullanılır. | Inversion is used only when the sentence itself begins with "Not until".
+D gr_x5_cleft_sentences
+Q As soon as the volcano showed the first signs of waking up, ----.
+* the villages on its slopes were evacuated
+- the lava had destroyed dozens of houses
+- tourists are advised to stay away from the crater
+- it has not erupted for more than two hundred years
+- scientists have been measuring the gases it gives off
+E "As soon as + past simple", ardından gelen iş için de past simple ister.
+N "As soon as + past simple" is followed by the next event, also in the past simple.
+X B | had destroyed daha önce olmuş bir işi anlatır; yanardağ yeni uyanıyor. | had destroyed would come before the first signs, which makes no sense.
+Q ---- whether the strange signal came from a distant star or from a faulty cable.
+- The signal was first recorded by a small telescope in Chile
+* The astronomers spent weeks trying to find out
+- The astronomers were quite convinced
+- It lasted for no more than a few seconds
+- The team announced its discovery too early
+E "whether ... or ..." bilinmeyen bir şeyi anlatır: find out whether = ...ip ...mediğini öğrenmek.
+N "whether ... or ..." is an open question, so it needs a verb such as find out.
+X C | "convinced" emin olmayı anlatır; whether ile çelişir. | Being convinced does not go with an open question.
+D gr_x5_noun_clauses
+Q Whereas most metals melt only at very high temperatures, ----.
+- iron has been used to make tools for more than three thousand years
+- they conduct heat and electricity well
+* gallium turns to liquid in the palm of your hand
+- this is why factories need so much energy to shape them
+- copper was one of the first to be worked by human beings
+E Whereas iki durumu karşılaştırır: çoğu metal çok yüksek sıcaklıkta erir, galyum elde erir.
+N Whereas sets two cases side by side: most metals need great heat, but gallium melts in the hand.
+X A | Erime sıcaklığıyla karşılaştırma yapmıyor. | It says nothing that can be compared with melting temperatures.
+D gr_x6_contrast_purpose
+Q Had the bridge been tested in strong winds beforehand, ----.
+- it collapsed only four months after it was opened
+- its engineers will have to strengthen it
+- the wind was not especially strong on that day
+- the cables had been made of a cheaper kind of steel
+* its designers would have noticed how dangerously it moved
+E "Had + özne + V3" = If ... had + V3; ana cümlede would have + V3.
+N "Had + subject + past participle" is an if-clause about the past; the main clause needs would have.
+D gr_x6_conditional_inversion
+Q The seeds of some desert plants can wait in the soil for years, ----.
+* sprouting only after a heavy fall of rain
+- until heavy rain had finally fallen
+- as though they will never grow
+- but they were eaten by ants and mice
+- this is how they survive long periods of drought
+E Kısaltılmış cümle: sprouting = and they sprout. Tohumlar ancak güçlü yağmurdan sonra çimlenir.
+N A participle clause: sprouting = and they sprout.
+X B | "can wait" ile "had fallen" zamanları uyuşmaz. | "had fallen" does not match "can wait".
+X E | İki tam cümle virgülle bağlanamaz. | Two full sentences cannot be joined by a comma alone.
+D gr_x5_participle_clauses
+Q So sharply has the price of solar panels fallen in recent years ----.
+- than anyone had expected ten years ago
+- because they are produced in very large numbers
+* that they are now among the cheapest sources of electricity
+- which has made them popular with home owners
+- as more and more factories in different countries have begun to make them
+E "So + zarf + devrik yapı ... that" = o kadar ... ki.
+N "So + adverb + inversion" is completed by "that", which gives the result.
+X B | Baştaki "So sharply", sonuç bildiren "that" ister. | The opening "So sharply" must be answered by "that".
+D gr_x6_so_such_too_enough
+Q Bats are unusual among mammals in that ----.
+- their wings made of thin skin
+- which spend the day hanging upside down
+- hunting at night with the help of echoes
+* they are the only ones that can truly fly
+- despite being found on almost every continent
+E "in that" + tam cümle = ... bakımından. Uçabilen tek memeli yarasadır.
+N "in that" is followed by a full clause: it explains in what way bats are unusual.
+X C | "in that" sonrası özne ve çekimli fiil ister. | "in that" needs a subject and a verb.
+#B Çeviri | Translation | Verilen cümlenin en yakın çevirisini bulun.
+Q Although sodium batteries are heavier than lithium ones, they may be well suited to storing energy at power stations, where weight hardly matters.
+- Sodyum piller lityum pillerden ağır olduğu için yalnızca ağırlığın önemli olmadığı elektrik santrallerinde kullanılabilir.
+* Sodyum piller lityum pillerden daha ağır olsa da ağırlığın pek önem taşımadığı elektrik santrallerinde enerji depolamaya uygun olabilir.
+- Elektrik santrallerinde enerji depolamak için ağırlığı önemli olmayan sodyum piller, lityum pillerin yerini almıştır.
+- Sodyum piller lityum pillerden daha ağır olsa da elektrik santrallerinde enerji depolamak için en uygun çözüm olduğu kanıtlanmıştır.
+- Ağırlığın önemli olduğu elektrik santrallerinde, sodyum pillerden daha hafif olan lityum piller tercih edilebilir.
+E "may be well suited" = uygun olabilir; "hardly matters" = pek önem taşımaz; although = olsa da.
+N "may be" gives only a possibility and "hardly matters" means "is not very important".
+X A | "olduğu için" ve "yalnızca" özgün cümlede yok. | "because" and "only" are not in the original.
+X D | "kanıtlanmıştır" çok kesin; may yalnız olasılık bildirir. | "has been proved" is too strong for "may".
+D gr_x6_hedging
+Q Had the satellite not carried a second antenna, all contact with it would have been lost within a week.
+- Uydu ikinci bir anten taşımadığı için onunla bütün bağlantı bir hafta içinde koptu.
+- İkinci anten takılmazsa uyduyla bütün bağlantı bir hafta içinde kopacak.
+- Uyduyla bağlantı bir hafta içinde koptuğunda ikinci anten henüz çalışmıyordu.
+- Uydu ikinci bir anten taşısaydı onunla bağlantı bir hafta içinde kopmazdı.
+* Uydu ikinci bir anten taşımasaydı onunla bütün bağlantı bir hafta içinde kopmuş olurdu.
+E Gerçekleşmemiş geçmiş: ikinci anten vardı, bağlantı kopmadı.
+N An unreal past condition: there was a second antenna, so contact was not lost.
+X D | Tersini söylüyor: anten yokmuş ve bağlantı kopmuş. | This says the opposite: that there was no antenna and contact was lost.
+D gr_x6_conditional_inversion
+Q What makes graphite soft enough to write with is the way its atoms are arranged in layers that slide over one another.
+* Grafiti yazı yazılabilecek kadar yumuşak yapan şey, atomlarının birbirinin üzerinden kayan katmanlar hâlinde dizilmiş olmasıdır.
+- Grafit yazı yazılabilecek kadar yumuşak olduğundan atomları birbirinin üzerinden kayan katmanlar hâlinde dizilmiştir.
+- Yazı yazmak için yumuşak grafit gerekir; çünkü atomları katmanlar hâlinde dizilmiş maddeler birbirinin üzerinden kolayca kayar.
+- Grafitin atomları katmanlar hâlinde dizilmiş olsa da birbirinin üzerinden kaydığı için onunla yazı yazılamaz.
+- Grafitle yazı yazıldığında atomları, birbirinin üzerinden kayan yumuşak katmanlar hâline gelir.
+E "What makes X ... is ..." = X'i ... yapan şey ...dır.
+N "What makes X ... is ..." names the cause.
+X B | Neden ile sonuç yer değiştirmiş: yumuşaklık sonuçtur, neden değil. | Cause and result are reversed: softness is the result.
+D gr_x5_cleft_sentences
+Q Researchers have yet to explain why some volcanoes erupt without giving any warning at all.
+* Araştırmacılar, bazı yanardağların neden hiçbir uyarı vermeden patladığını henüz açıklayabilmiş değil.
+- Araştırmacılar, bazı yanardağların neden hiçbir uyarı vermeden patladığını sonunda açıklayabildi.
+- Bazı yanardağların hiç uyarı vermeden patlamasının nedeni, araştırmacılara göre açıklanamaz.
+- Araştırmacılar, bazı yanardağların hiçbir uyarı vermeden patladığını henüz yeni keşfetti.
+- Araştırmacılar, bazı yanardağların neden diğerlerinden daha az uyarı verdiğini hâlâ araştırıyor.
+E "have yet to do" = henüz yapmamış olmak.
+N "have yet to do something" = have not done it so far.
+X C | "açıklanamaz" imkânsızlık bildirir; özgün cümle yalnız "henüz değil" diyor. | "cannot be explained" is stronger than "not yet explained".
+Q The danger of the chemical lies not so much in its strength as in the length of time it remains in the soil.
+- Kimyasal maddenin tehlikesi hem etkisinin gücünden hem de toprakta uzun süre kalmasından kaynaklanır.
+- Kimyasal madde toprakta uzun süre kaldığında gücünü yitirdiği için o kadar tehlikeli değildir.
+* Kimyasal maddenin tehlikesi, gücünden çok toprakta kaldığı sürenin uzunluğundan ileri gelir.
+- Kimyasal maddenin toprakta ne kadar kaldığı, gücünün ne olduğu kadar önemli değildir.
+- Kimyasal madde toprakta ne kadar uzun kalırsa etkisi de o kadar güçlenir ve tehlikeli hâle gelir.
+E "not so much A as B" = A'dan çok B: asıl önemli olan süre.
+N "not so much A as B" = B rather than A: time matters more than strength.
+X A | İkisini eşit tutuyor; özgün cümle süreyi öne çıkarıyor. | It gives both equal weight, but the original stresses time.
+X D | Sıralama ters çevrilmiş. | The order of importance has been reversed.
+Q No sooner had the new telescope begun to operate than it detected a galaxy that no one had seen before.
+- Yeni teleskop, daha önce kimsenin görmediği bir gökadayı bulmak için çalıştırıldı.
+* Yeni teleskop çalışmaya başlar başlamaz daha önce kimsenin görmediği bir gökada saptadı.
+- Yeni teleskop çalışmaya başlamadan kısa süre önce, kimsenin görmediği bir gökada keşfedilmişti.
+- Yeni teleskop ancak uzun süre çalıştıktan sonra daha önce kimsenin görmediği bir gökada saptayabildi.
+- Yeni teleskop çalışmaya başlamasaydı daha önce kimsenin görmediği o gökada saptanamazdı.
+E "No sooner had X ... than Y" = X olur olmaz Y.
+N "No sooner had X happened than Y" = Y happened immediately after X.
+D gr_x2_inversion
+Q Deniz seviyesi bu hızla yükselmeye devam ederse birçok kıyı kenti, yüzyıl bitmeden yeni önlemler almak zorunda kalacak.
+- If sea level had continued to rise at this rate, many coastal cities would have had to take new measures before the end of the century.
+- As sea level has risen so fast, many coastal cities have had to take new measures since the beginning of the century.
+- Unless many coastal cities take new measures, sea level will continue to rise at this rate until the end of the century.
+- Many coastal cities are taking new measures so that sea level will not rise any further before the end of the century.
+* If sea level continues to rise at this rate, many coastal cities will have to take new measures before the end of the century.
+E "ederse ... kalacak" = If + geniş zaman, will have to.
+N A real possibility in the future: if + present simple, will have to.
+X A | "had continued ... would have had to" gerçekleşmemiş geçmişi anlatır. | This is about an unreal past, not a future possibility.
+D g_conditionals
+Q Bilim insanları, buzun içinde hapsolmuş hava kabarcıklarını inceleyerek sekiz yüz bin yıl önceki atmosferin bileşimini belirleyebiliyor.
+- Scientists have found air bubbles that were trapped in ice when the composition of the atmosphere changed 800,000 years ago.
+- The composition of the atmosphere can only be determined if the air bubbles trapped in ice are more than 800,000 years old.
+- By comparing the atmosphere with air bubbles trapped in ice, scientists hope to show how it has changed in the last 800,000 years.
+* By examining air bubbles trapped in ice, scientists can determine the composition of the atmosphere 800,000 years ago.
+- Scientists who examine the composition of the atmosphere have discovered that some air bubbles were trapped in ice for 800,000 years.
+E "inceleyerek" = by examining; "belirleyebiliyor" = can determine.
+N "inceleyerek" gives the method (by examining) and "belirleyebiliyor" means can determine.
+X C | "hope to show" ve "comparing" özgün cümlede yok. | "hope to show" and "comparing" are not in the original.
+Q Yeni malzeme çelikten çok daha hafif olmasına rağmen aynı yükü taşıyabiliyor.
+* Although the new material is much lighter than steel, it can carry the same load.
+- The new material is much lighter than steel because it does not have to carry the same load.
+- However light the new material may be, it cannot carry the same load as steel.
+- The new material can carry the same load as steel only if it is made much lighter.
+- Since the new material is much lighter than steel, it can carry a heavier load.
+E "olmasına rağmen" = although; "aynı yükü" = the same load.
+N "olmasına rağmen" is a contrast (although), and the load is the same, not heavier.
+D gr_x6_contrast_purpose
+Q Köprünün neden çöktüğünü anlamak için mühendislerin yaptığı ilk şey, kullanılan betonu incelemek oldu.
+- The engineers understood why the bridge had collapsed as soon as they examined the concrete that had been used.
+- The first engineers to examine the bridge realised that it had collapsed because of the concrete that had been used.
+* The first thing the engineers did to understand why the bridge had collapsed was to examine the concrete that had been used.
+- Before the bridge collapsed, the engineers had examined the concrete in order to understand whether it could be used.
+- In order to understand why the concrete had collapsed, the engineers first examined how the bridge had been built.
+E "yaptığı ilk şey ... oldu" = The first thing they did ... was to ...
+N "The first thing they did ... was to ..." matches "yaptığı ilk şey ... oldu".
+X B | "ilk" burada mühendisleri değil, yapılan işi niteliyor. | "first" describes the action, not the engineers.
+D gr_x5_cleft_sentences
+Q Kutup ayılarının kürkü beyaz görünse de altındaki deri siyahtır.
+- Polar bears look white because the black skin under their fur cannot be seen.
+- Although polar bears have white skin, the fur that covers it is black.
+- The fur of polar bears is white, but it turns black as the animals grow older.
+- Not only the fur of polar bears but also the skin underneath it looks white.
+* Although the fur of polar bears looks white, the skin underneath it is black.
+E "görünse de" = although ... looks; "altındaki deri" = the skin underneath it.
+N "görünse de" = although it looks; the skin underneath is what is black.
+X B | Kürk ile derinin rengi yer değiştirmiş. | The colours of the fur and the skin have been swapped.
+Q Gökbilimciler, bu yıldızın çevresinde dönen gezegenlerden en az üçünde sıvı su bulunabileceğini düşünüyor.
+- Astronomers have found liquid water on at least three of the planets that orbit this star.
+* Astronomers think that there may be liquid water on at least three of the planets orbiting this star.
+- Astronomers think that at most three of the planets orbiting this star may contain liquid water.
+- Astronomers think that at least three planets with liquid water must be orbiting stars like this one.
+- According to astronomers, this star could have three planets if there were liquid water on them.
+E "bulunabileceğini" = there may be; "en az üçünde" = on at least three of.
+N "bulunabileceğini" is a possibility (may), and "en az" means at least.
+X A | "have found" kesin bir buluş bildirir. | "have found" reports a definite discovery.
+X C | "at most" = en fazla; anlam tersine döner. | "at most" is the opposite of "en az".
+#B Paragraf tamamlama | Paragraph completion | Boş bırakılan yere, parçada anlam bütünlüğünü sağlamak için getirilebilecek cümleyi bulun.
+Q At the end of the eighteenth century, the Italian scientist Lazzaro Spallanzani showed that blinded bats avoided obstacles just as well as those that could see. A Swiss colleague then blocked the animals' ears with wax. ---- Hearing was evidently the key, but since bats seemed to be completely silent in flight, hardly anyone believed it. The puzzle was solved in 1938, when Donald Griffin, a student at Harvard, used a new kind of microphone to pick up cries too high for human ears.
+- Wax had been used in medicine since ancient times.
+- Spallanzani was also interested in digestion and in the way wounds heal.
+- Blinded bats were easier to catch than the others.
+* This time they flew helplessly into everything in their way.
+- Many insects can hear sounds that human beings cannot.
+E Kulaklar kapatılınca ne olduğu söylenmeli; ardından "Hearing was evidently the key" sonucu geliyor.
+N We need the result of blocking the ears, because the next sentence concludes that hearing was the key.
+X C | Kör yarasalar önceki deneyde kaldı; kulaklarla ilgili sonucu vermiyor. | This goes back to the first test and does not explain why hearing was the key.
+Q Some American cicadas spend seventeen years underground as young insects. Then, within a few weeks, the whole generation comes out at once. ---- Birds and other hunters eat as many as they can, but they are soon full, and millions of insects survive to lay their eggs. An animal that appeared in small numbers every year would have no such protection.
+- In Europe, cicadas are a symbol of hot summer days.
+- Nobody knows exactly how the insects manage to count the years.
+* Arriving in such enormous numbers is in itself a defence.
+- The males sing so loudly that they can be heard from far away.
+- Once they are above ground, the adults live for only a few weeks.
+E Son cümledeki "such protection" bir savunmaya gönderme yapıyor: çok sayıda çıkmak.
+N "no such protection" at the end points back to a defence: appearing in huge numbers.
+X B | "soon full" ve "such protection" ifadeleriyle bağ kurmuyor. | It does not lead to "soon full" or "such protection".
+Q The world uses about fifty billion tonnes of sand a year, most of it in construction. It might seem that the deserts could supply as much as we need. ---- Rounded by the wind, its grains do not hold together well in concrete. Builders therefore depend on sand from rivers, beaches and the sea floor, where digging it up can do lasting harm to wildlife.
+* Desert sand, however, is of little use to builders.
+- Glass is also made by melting sand at a very high temperature.
+- Concrete was already known to the Romans.
+- Deserts are found on every continent except Europe.
+- Some countries have even built new islands out of sand.
+E "its grains" tekil bir isme gönderme yapar: desert sand. Karşıtlık da "however" ile kurulur.
+N "its grains" needs a singular noun before it (desert sand), and "however" answers "it might seem".
+X D | "its grains" bu cümlede karşılık bulmuyor. | "its grains" would have nothing to refer to.
+D bc_gonderim
+Q When ice forms inside the body of most animals, their cells are damaged and they die. ---- In winter its heart stops, it no longer breathes, and much of the water in its body turns to ice. Its liver, however, has filled the cells with sugar, which protects them from the cold. In spring the animal thaws from the inside out and goes off in search of a pond.
+- Frogs breathe partly through their skin.
+- Many birds avoid the problem by flying south.
+- Cells contain more water than any other substance.
+- Winters in Alaska are long and extremely cold.
+* The wood frog of North America is a remarkable exception.
+E Önce kural, sonra istisna: "its heart", "a pond" ifadeleri tek bir hayvanı, kurbağayı gösterir.
+N First the rule, then the exception: "its heart" and "a pond" need one particular animal.
+X B | "Birds" çoğuldur; sonraki "its heart" onu karşılamaz. | "Birds" is plural and cannot be the "its" of the next sentence.
+D bc_gonderim
+Q Aircraft warm the climate not only through the carbon dioxide they release. ---- In cold, humid air these thin lines can spread into wide sheets of cloud that hold heat in. A study of flights over Japan found that about two per cent of them caused eighty per cent of this effect. Changing the height at which just a few planes fly could therefore make a surprising difference.
+- Modern engines use far less fuel than those of fifty years ago.
+* The white trails that they leave behind also play a part.
+- Many passengers now pay extra to make up for their flights.
+- Trains are a cleaner way of travelling over short distances.
+- The first jet airliners came into service in the early 1950s.
+E "not only" bir "also" bekler ve "these thin lines" izlere gönderme yapar.
+N "not only" expects "also", and "these thin lines" refers back to the trails.
+D bc_gonderim
+Q In 1911 the Dutch physicist Heike Kamerlingh Onnes cooled mercury to about four degrees above absolute zero and measured how well it conducted electricity. ---- A current, he realised, could flow through the metal without losing any energy. Materials of this kind are now used in the magnets of hospital scanners. They still have to be kept extremely cold, however, which is why physicists dream of one that works at room temperature.
+- Mercury is the only metal that is liquid at room temperature.
+- Two years later he received the Nobel Prize for his work at low temperatures.
+- Copper is widely used because it conducts electricity well.
+* To his astonishment, the resistance had disappeared completely.
+- Thermometers filled with mercury were common at that time.
+E Akımın enerji yitirmeden akabilmesi, direncin yok olmasının sonucudur.
+N A current can flow without loss only if the resistance has gone.
+X B | Doğru bir bilgi ama "A current, he realised" cümlesine bağlanmıyor. | True, but it does not lead to what he realised about the current.
+#B Anlatımı bozan cümle | Irrelevant sentence | Cümleler sırasıyla okunduğunda parçanın anlam bütünlüğünü bozan cümleyi bulun.
+Q (I) Seen from a distance, Pando looks like an ordinary wood of aspen trees in the mountains of Utah. (II) In fact, its forty thousand or so trunks are genetically identical and grow from a single system of roots. (III) The wood of the aspen is light and is often used for making matches and paper. (IV) When an old trunk dies, new shoots rise from the roots to take its place. (V) Today, however, deer eat many of these shoots, and the wood is failing to renew itself.
+- I
+- II
+* III
+- IV
+- V
+E Parça tek bir canlı olan Pando'yu ve yenilenmesini anlatıyor; kerestenin kullanımı konu dışı.
+N The paragraph is about Pando as one living thing; what aspen wood is used for is another topic.
+X B | II, I'deki görünüşü düzeltiyor: "In fact". | II corrects the impression given in I ("In fact").
+Q (I) Architects have begun to design towers in which wood takes the place of much of the steel and concrete. (II) The beams are made by gluing together many layers of timber, which makes them extremely strong. (III) Because trees take in carbon as they grow, such a building keeps that carbon locked up for as long as it stands. (IV) The first skyscrapers were built in Chicago at the end of the nineteenth century. (V) Even fire is less of a danger than one might think, since a thick beam burns slowly from the outside in.
+- I
+- II
+- III
+* IV
+- V
+E Ahşap kulelerin özellikleri anlatılıyor; ilk gökdelenlerin tarihi araya giriyor.
+N The paragraph describes wooden towers; the history of the first skyscrapers does not belong.
+X E | V, "beams" ile II'ye bağlı ve bir itiraza cevap veriyor. | V goes back to the beams in II and answers an obvious objection.
+Q (I) More than ten thousand kinds of plants rely on ants to spread their seeds. (II) Some ants also keep small insects, which they protect in return for a sweet liquid. (III) Each of the seeds carries a small oily part that the ants find irresistible. (IV) They carry the seed home, eat this part and leave the rest unharmed. (V) Buried near the nest, the seed is safe from fire and from hungry mice.
+- I
+* II
+- III
+- IV
+- V
+E Konu tohumların karıncalarla yayılması; karıncaların baktığı böcekler başka bir ilişki.
+N The topic is how ants spread seeds; the insects they keep are a different relationship.
+X C | "Each of the seeds" I'deki tohumlara bağlı. | "Each of the seeds" refers to the seeds in I.
+Q (I) Most of the salt in the sea originally came from rocks on land. (II) Rain, which is slightly acid, slowly wears the rocks away, and rivers carry the dissolved minerals to the coast. (III) The amount they bring is tiny, but when sea water evaporates, the salt stays behind. (IV) Over hundreds of millions of years it has built up to its present level. (V) In the Middle Ages salt was so valuable that whole cities grew rich by trading in it.
+- I
+- II
+- III
+- IV
+* V
+E Denizin neden tuzlu olduğu açıklanıyor; tuz ticareti tarihle ilgili.
+N The paragraph explains why the sea is salty; the salt trade belongs to history.
+X D | IV'teki "it", III'te geride kalan tuzdur. | "it" in IV is the salt that stays behind in III.
+Q (I) Tens of thousands of pieces of old rockets and satellites are now circling the Earth. (II) They move so fast that even a small screw could destroy a working spacecraft. (III) The first artificial satellite was put into orbit by the Soviet Union in 1957. (IV) Every collision produces a cloud of new fragments, which makes the next one more likely. (V) For this reason, operators are being asked to bring their satellites down soon after their work is done.
+- I
+- II
+* III
+- IV
+- V
+E Uzay çöpünün tehlikesi anlatılıyor; ilk uydunun tarihi bu akışa hizmet etmiyor.
+N The paragraph is about the danger of space debris; the date of the first satellite adds nothing to it.
+X D | IV, II'deki çarpışma tehlikesini sürdürüyor. | IV carries on the idea of collisions from II.
+Q (I) In the dim waters of the deep sea, many creatures make light of their own. (II) Some use it to attract prey, others to find a mate. (III) Certain squid light up their undersides, so that hunters below cannot make out their dark shape against the faint light from above. (IV) The deepest point of the ocean lies nearly eleven kilometres below the surface. (V) The chemicals that produce such light have proved useful in medicine as well, where they are used to mark living cells.
+- I
+- II
+- III
+* IV
+- V
+E Canlıların ürettiği ışık anlatılıyor; okyanusun en derin noktası konu dışı.
+N The topic is light made by living things, not how deep the ocean is.
+X E | "such light" önceki cümlelere bağlı. | "such light" points back to the earlier sentences.
+#P r1
+When the Cassini spacecraft went into orbit around Saturn in 2004, few scientists expected much of Enceladus, an icy moon only about 500 kilometres across. A body so small should have lost its inner heat long ago. The following year, however, Cassini discovered jets of water vapour and ice shooting out of long cracks near the moon's south pole. Flying through them later, it detected salt, organic molecules and tiny grains of silica of a kind that forms only where hot water meets rock. A slight wobble in the moon's movement, moreover, suggested that the icy shell was not resting on solid ground but floating on an ocean that covers the whole moon. The heat seems to come from Saturn itself, whose gravity keeps squeezing and stretching Enceladus as it travels around the planet. In 2023, researchers going back over Cassini's data even reported phosphorus, the rarest of the elements on which life depends. None of this proves that anything lives there. What it does mean is that a future probe could search for signs of life without landing or drilling, since the ocean is already throwing samples of itself into space.
+#P r2
+Almost a quarter of the land in the Northern Hemisphere is covered by permafrost, ground that stays frozen for at least two years in a row. In parts of Siberia it has in fact been frozen for hundreds of thousands of years. Dead plants and animals that would elsewhere have rotted have piled up in it as if in a freezer, and as a result permafrost holds about 1,500 billion tonnes of carbon, almost twice as much as the atmosphere does now. When the ground thaws, microbes begin to feed on this material. Where oxygen is present, they give off carbon dioxide; in wet, airless soil they produce methane, which traps far more heat but does not remain in the air for as long. Since thawing on this scale has never been observed before, no one can say in what proportion the two gases will be released, and for a long time climate models left them out altogether. For people living in the Arctic, however, the change is not a matter of calculation. In some towns roads are already sinking and cracks are appearing in the walls of houses.
+#P r3
+Bats hunt in the dark by sending out high-pitched calls and listening for the echoes. Many moths have ears that warn them of an approaching bat, and some tiger moths go a step further: they answer with rapid clicks of their own. What the clicks are for was long a matter of debate. They might startle the bat, warn it that the moth tastes bad, or interfere with its sonar. To decide between these possibilities, researchers in the United States let bats hunt a clicking species again and again over several days. If the clicks merely startled the hunters, the effect should wear off once they got used to the sound. If the clicks were a warning, inexperienced bats should at first catch the moths and only later learn to leave them alone. Neither pattern appeared: success rates were poor from the start and stayed poor. Moths whose sound organs had been removed, by contrast, were caught and eaten without hesitation, so a bad taste could not be the explanation. The clicks, it seems, blur the echoes, and the bat, no longer sure how far away its dinner is, misses it by a hair's breadth.
+#P r4
+In 1901 divers working on a Roman shipwreck near the Greek island of Antikythera brought up a lump of corroded bronze. Among the statues found at the same site it attracted little attention until someone noticed that it contained gear wheels. For decades the finely cut teeth puzzled scholars, since nothing so complicated was supposed to have existed two thousand years ago. Only when the fragments were examined with powerful X-rays, which also revealed hundreds of hidden letters, did the purpose of the device become clear. By turning a handle, it appears, its owner could follow the movements of the Sun and the Moon and find out when an eclipse was likely. About thirty gears have survived, and others must have been lost. What is perhaps most surprising is what happened next, namely nothing: for roughly a thousand years no machine of comparable complexity is known to have been made. Whether the knowledge died out or was passed on through objects that have disappeared, historians cannot yet say. Bronze was valuable, after all, and old instruments were usually melted down. The Antikythera mechanism may have been saved precisely because it was lost at sea.
+#P r5
+In the late 1940s Richard Hamming, a mathematician at Bell Laboratories in the United States, used to run his calculations at weekends, when no one was there to look after the computer. The machine was able to notice when something had gone wrong; on weekdays it then stopped and flashed its lights until someone came to help. At weekends it simply abandoned the job and went on to the next. After losing his work in this way more than once, Hamming asked himself why a machine that could detect an error could not also find out where it was and put it right. The simplest solution, sending every piece of information three times and trusting the majority, was reliable but wasteful. Hamming's idea, published in 1950, was to add a few carefully chosen check digits, each of which covered a different group of the data. If something went wrong, the pattern of failed checks pointed straight to the digit at fault. More powerful codes of the same kind are now everywhere. They explain why a scratched disc can still play music and why a torn or dirty QR code can often still be read.
+#B Okuduğunu anlama | Reading comprehension | Soruları parçaya göre cevaplayın.
+Q According to the passage, scientists did not expect much of Enceladus because ----.
+P r1
+T neden-sonuc
+- it was too far from Saturn to be studied in detail
+* they thought it was too small to have stayed warm inside
+- earlier spacecraft had found nothing but ice on its surface
+- it was known to be covered by a thick layer of dust
+- its south pole could not be photographed
+E "A body so small should have lost its inner heat long ago": küçük olduğu için içinin soğuduğu düşünülüyordu.
+N "A body so small should have lost its inner heat long ago" gives the reason.
+K A body so small should have lost its inner heat long ago.
+X C | Daha önceki uzay araçlarından söz edilmiyor. | Earlier spacecraft are not mentioned.
+Q The wobble mentioned in the passage is regarded as evidence that ----.
+P r1
+T cikarim
+- the jets push the moon slightly out of its path
+- the moon was once struck by a larger body
+- the cracks near the south pole are slowly growing longer and deeper
+- Enceladus is losing its ice faster than expected
+* there is liquid between the icy shell and the solid part below
+E Sallanma, buz kabuğun katı zemine oturmadığını, bir okyanusun üzerinde yüzdüğünü düşündürüyor.
+N The wobble suggested that the shell was floating on an ocean, not resting on solid ground.
+K A slight wobble in the moon's movement, moreover, suggested that the icy shell was not resting on solid ground but floating on an ocean that covers the whole moon.
+X A | Parça püskürmelerle sallanma arasında bağ kurmuyor. | The passage does not link the jets with the wobble.
+Q It can be inferred from the passage that a future mission to Enceladus ----.
+P r1
+T cikarim
+* could study the ocean just by passing through the jets
+- will have to drill through several kilometres of ice
+- is certain to find living things near the south pole
+- would first need to measure the phosphorus again
+- is unlikely to be sent because the journey is too long
+E Okyanus kendi örneklerini uzaya fırlatıyor; iniş ya da sondaj gerekmiyor.
+N The ocean is already throwing samples into space, so there is no need to land or drill.
+K What it does mean is that a future probe could search for signs of life without landing or drilling, since the ocean is already throwing samples of itself into space.
+X C | "None of this proves that anything lives there": kesinlik yok. | The passage says that nothing has been proved about life.
+D bc_cikarim
+Q The comparison with a freezer is used to explain why ----.
+P r2
+T amac
+- the temperature of the ground changes so little in summer
+- permafrost is found only in the Northern Hemisphere
+* so much plant and animal material has not decayed
+- microbes in the soil are able to survive the cold
+- the ground thaws much more slowly than the air
+E Dondurucu, başka yerde çürüyecek kalıntıların neden biriktiğini açıklıyor.
+N A freezer keeps things from rotting, which is why so much dead material has piled up.
+K Dead plants and animals that would elsewhere have rotted have piled up in it as if in a freezer
+X B | Güney yarımküreden hiç söz edilmiyor; "only" metinde yok. | The passage never says "only".
+Q It is stated in the passage that methane ----.
+P r2
+T ayrinti
+- is produced in larger amounts than carbon dioxide
+- forms only where there is plenty of oxygen
+- has been included in climate models from the beginning
+* stays in the air for less time than carbon dioxide
+- is less harmful to the climate than carbon dioxide
+E "does not remain in the air for as long": karbondioksit kadar uzun kalmıyor.
+N "does not remain in the air for as long" = stays for less time.
+K in wet, airless soil they produce methane, which traps far more heat but does not remain in the air for as long
+X A | Hangi gazdan ne kadar çıkacağı bilinmiyor. | Nobody can say in what proportion the gases will be released.
+X E | Tersi: metan çok daha fazla ısı tutar. | The opposite is true: methane traps far more heat.
+Q It is understood from the passage that the effects of thawing on roads and buildings ----.
+P r2
+T karsilastirma
+- are more difficult to predict than its effects on the climate
+* can already be seen, unlike its exact effect on the climate
+- have been exaggerated by the people of the Arctic
+- will be felt only when the ground has thawed completely
+- could be prevented if the microbes were removed from the soil
+E Gazların oranı bilinmiyor, ama yollar şimdiden çöküyor ve duvarlar çatlıyor.
+N The proportion of gases is unknown, but roads are already sinking and walls cracking.
+K In some towns roads are already sinking and cracks are appearing in the walls of houses.
+X A | İlişki ters: belirsiz olan iklim üzerindeki etki. | It is the effect on the climate that is hard to predict.
+Q The researchers repeated the tests over several days in order to find out whether ----.
+P r3
+T amac
+- the moths would grow tired of making clicks
+- bats hunt better on some nights than on others
+- moths without sound organs would learn to escape
+- the clicks become louder as the moths grow older
+* the behaviour of the bats would change with experience
+E Alışma ya da öğrenme varsa başarı oranı günler içinde değişmeliydi.
+N Getting used to the sound or learning a warning would both show up as a change over time.
+K If the clicks merely startled the hunters, the effect should wear off once they got used to the sound. // inexperienced bats should at first catch the moths and only later learn to leave them alone
+X A | Güvelerin yorulmasından söz edilmiyor. | Tired moths are not mentioned.
+Q The phrase "wear off" in the passage is closest in meaning to ----.
+P r3
+T kelime-baglam
+- spread quickly
+- become stronger
+* gradually disappear
+- come as a surprise
+- be passed on
+E Sese alışınca ürkme etkisi yavaş yavaş kaybolur: wear off = etkisini yitirmek.
+N Once the bats got used to the sound, the shock would slowly go away.
+K the effect should wear off once they got used to the sound
+D bc_kelime
+Q According to the passage, what ruled out the idea that the clicks warn of a bad taste?
+P r3
+T neden-sonuc
+* The bats readily ate moths that could not click.
+- The bats caught fewer moths each day.
+- The bats did not seem to hear the clicks.
+- Other species of moth produced similar clicks.
+- The moths stopped clicking when a bat came close.
+E Ses organı alınan güveler duraksamadan yendi; demek ki tatları kötü değildi.
+N Moths without sound organs were eaten without hesitation, so they cannot have tasted bad.
+K Moths whose sound organs had been removed, by contrast, were caught and eaten without hesitation, so a bad taste could not be the explanation.
+X B | Başarı oranı baştan sona aynı kaldı. | Success rates stayed the same throughout.
+Q According to the passage, the device puzzled scholars for a long time because ----.
+P r4
+T neden-sonuc
+- its gears had been damaged by the divers
+- it had been hidden inside a bronze statue
+- the letters that could be read on it belonged to an unknown language
+* they did not think that such complex machines had existed at that time
+- most of its gears had been stolen from the site
+E "nothing so complicated was supposed to have existed two thousand years ago": o çağda bu kadar karmaşık bir şey beklenmiyordu.
+N Nothing so complicated was supposed to have existed two thousand years ago.
+K For decades the finely cut teeth puzzled scholars, since nothing so complicated was supposed to have existed two thousand years ago.
+X B | Heykellerle aynı yerde bulundu, içinde değil. | It was found at the same site as the statues, not inside one.
+Q It can be understood from the passage that the X-rays ----.
+P r4
+T cikarim
+- proved that the ship was Roman
+* showed details that could not be seen on the surface
+- damaged some of the fragments
+- were used to find the missing gears
+- made it possible to start the machine again after two thousand years
+E Röntgen "hidden letters" ortaya çıkardı: yüzeyden görülmeyen yazılar.
+N The X-rays revealed "hidden letters", that is, details not visible from outside.
+K Only when the fragments were examined with powerful X-rays, which also revealed hundreds of hidden letters, did the purpose of the device become clear.
+X D | Kayıp dişliler hâlâ kayıp: "others must have been lost". | The missing gears are still missing.
+Q With the last sentence of the passage, the writer suggests that ----.
+P r4
+T cikarim
+- the device would have been far more useful to people living on land
+- the sailors threw the device into the sea on purpose
+* it would probably have been melted down if it had stayed on land
+- other ships of that time carried similar machines
+- sea water protects bronze better than a museum can
+E Eski bronz aletler eritiliyordu; batık olduğu için bu alet eritilmekten kurtuldu.
+N Old bronze instruments were usually melted down, so being lost at sea is what saved this one.
+K Bronze was valuable, after all, and old instruments were usually melted down. // The Antikythera mechanism may have been saved precisely because it was lost at sea.
+X E | Deniz suyu bronzu korumadı; alet "corroded" bulundu. | The device was found corroded, so sea water did not protect the metal.
+D bc_cikarim
+Q According to the passage, Hamming began to think about correcting errors because ----.
+P r5
+T neden-sonuc
+- he had been asked to build a faster computer
+- the machine could not tell when something had gone wrong
+- his calculations took longer than a single weekend
+- his colleagues had made several serious mistakes in their own calculations
+* he lost his work whenever the machine found a mistake at weekends
+E Hafta sonu makine hatalı işi bırakıp sıradakine geçiyordu ve Hamming'in işi yarım kalıyordu.
+N At weekends the machine abandoned a job when it found an error, so his work was lost.
+K At weekends it simply abandoned the job and went on to the next. After losing his work in this way more than once, Hamming asked himself
+X B | Tersi: makine hatayı fark edebiliyordu, düzeltemiyordu. | The machine could notice errors; it could not correct them.
+Q What is the disadvantage of sending information three times, according to the passage?
+P r5
+T ayrinti
+- It often leads to the wrong result.
+* It uses more resources than necessary.
+- It works only with short messages.
+- It is no use when nobody is present.
+- It needs a special kind of machine.
+E "reliable but wasteful": güvenilir ama savurgan.
+N "reliable but wasteful": it works, but it uses too much.
+K The simplest solution, sending every piece of information three times and trusting the majority, was reliable but wasteful.
+X A | Yöntem için "reliable" deniyor. | The method is called reliable.
+Q The writer mentions QR codes in order to ----.
+P r5
+T amac
+- warn readers that they are easily damaged
+- explain how a telephone reads a picture
+- compare two ways of storing music
+* give an everyday example of error correction
+- show that Hamming's idea has been forgotten
+E Kirli ya da yırtık kodun okunabilmesi, hata düzeltmenin günlük hayattaki örneği.
+N A dirty code that can still be read is an everyday example of errors being corrected.
+K They explain why a scratched disc can still play music and why a torn or dirty QR code can often still be read.
+X A | Kodların zarar görebilmesi değil, yine de okunabilmesi vurgulanıyor. | The point is not that codes get damaged but that they can still be read.
