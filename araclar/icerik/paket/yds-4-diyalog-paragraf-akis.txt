@@ -243,14 +243,14 @@ n The example shows things that survived because they were thrown away.
 @@ yds-akis-01 | YDS | akis | B2 | genel | 2026-YDS/1
 h Konusu yakın görünen ama paragrafın sorusuna cevap vermeyen cümleyi ara. | Look for the sentence that seems related but doesn't serve the point of the paragraph.
 ? mcq! yapi | Which sentence breaks the flow of the paragraph?
-p (I) Coral reefs cover less than one per cent of the ocean floor, yet about a quarter of all marine species depend on them. (II) The corals themselves are tiny animals that live in partnership with even tinier algae. (III) When the water becomes too warm, this partnership breaks down and the corals turn white. (IV) If the heat does not last long, the algae may return and the reef can recover. (V) Beaches with white sand are generally more popular with tourists than dark ones.
+p (I) The ridges on our fingertips are formed several months before we are born. (II) Our genes decide the general pattern, but the small details depend on chance events in the womb. (III) That is why even identical twins, who share the same genes, can be told apart by their fingerprints. (IV) Once it is complete, the pattern stays the same for life, although the finger itself grows. (V) Many people prefer to unlock their phones with a finger rather than with a password.
 - I | Konuyu tanıtıyor. | It introduces the topic.
-- II | Ortaklığı tanıtıyor; III buna gönderme yapıyor. | It introduces the partnership that III refers to.
-- III | *this partnership* II'ye bağlı. | *this partnership* depends on II.
-- IV | *the heat* III'teki ısınma. | *the heat* refers back to III.
+- II | Desenin nasıl oluştuğunu açıklıyor; III buna bağlanıyor. | It explains how the pattern arises, and III builds on it.
+- III | *That is why* II'nin sonucunu veriyor. | *That is why* gives the result of II.
+- IV | *it* ve *the pattern* önceki cümlelere bağlı. | *it* and *the pattern* refer back.
 * V
-e Mercanların beyazlaması anlatılırken plaj kumunun beyazlığına ve turistlere atlıyor: yalnız kelime benzerliği.
-n Only the word *white* connects it with the rest; the paragraph is about reefs, not beaches.
+e Desenin nasıl oluştuğu anlatılırken telefon alışkanlığına atlıyor: ortak olan yalnız *finger* kelimesi.
+n Only the word *finger* connects it with the rest; the paragraph is about how the pattern forms, not about phones.
 ? mcq! yapi | Which sentence breaks the flow of the paragraph?
 p (I) Many students prepare for an exam by reading their notes several times. (II) The notes feel more and more familiar, and familiarity is easily mistaken for knowledge. (III) Paper notebooks are cheaper than laptops, although they are heavier to carry. (IV) Experiments show that trying to recall the material without looking leads to better results. (V) The effort of recalling, uncomfortable as it is, seems to be what makes the memory stronger.
 - I | Konuyu, yani yaygın yöntemi veriyor. | It introduces the common method.

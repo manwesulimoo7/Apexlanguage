@@ -1178,25 +1178,25 @@ n To give examples: *For example*.
 e Neden önce söylenirse araya virgül girer.
 n When the reason comes first, use a comma.
 #3
-M The first pencils came from England. In the 1560s, people found a strange black material in the hills of Borrowdale. It looked like metal, but it wasn't. Because it was very soft, it broke easily, so people put it inside pieces of wood. They thought it was a kind of lead. Although scientists later showed that it was carbon, we still say “lead” when we talk about pencils.
-? mcq | Why did people put the material inside wood?
-* It broke easily.
-- It looked like metal. | Görünüşü ile tahta arasında bağ kurulmuyor. | Its look isn't linked to the wood.
-- It was made of lead. | Kurşun olduğunu sandılar, tahtanın nedeni bu değil. | They thought it was lead, but that isn't the reason for the wood.
-- It was very expensive. | Fiyattan söz edilmiyor. | The price isn't mentioned.
-k Because it was very soft, it broke easily, so people put it inside pieces of wood
-e *so* sonucu gösteriyor: kolay kırıldığı için tahtanın içine koydular.
-n *so* shows the result: it broke easily, so they used wood.
-? tfng | Pencil “lead” is really lead.
+M In 1905 Frank Epperson was eleven years old. One evening he mixed some sweet powder with water because he wanted a drink. But he forgot the cup outside, and the wooden stick was still in it. The night was very cold, so the drink froze. In the morning Frank pulled it out by the stick and ate it. It was delicious! He made more and sold them to people in his street. Although it was a very good idea, he didn't start a real business until 1923. Later his children gave his ice a new name: the Popsicle.
+? mcq | Why did the drink freeze?
+* It was a very cold night.
+- There was a stick in it. | Çubuk yalnız içinde unutulmuş. | The stick was only left in it.
+- Frank put it in a fridge. | Bardak dışarıda kaldı. | The cup was outside.
+- It was too sweet. | Tatlı olması dondurmaz. | Sweet drinks don't freeze for that reason.
+k The night was very cold, so the drink froze
+e *so* sonucu gösteriyor: hava çok soğuktu, bu yüzden dondu.
+n *so* shows the result: the night was cold, so it froze.
+? tfng | Frank started a real business when he was a child.
 = F
-k scientists later showed that it was carbon
-x T | Bugün hâlâ *lead* dediğimiz için doğru sanılabilir, ama bilim insanları karbon olduğunu gösterdi. | We still say *lead*, but scientists showed it was carbon.
-e Malzeme karbon. *Although* bu gerçekle günlük dilin çeliştiğini gösteriyor.
-n It is carbon. *Although* contrasts this fact with everyday language.
-? fill | ____ it wasn't lead, people still use the word “lead”.
+k he didn't start a real business until 1923
+x T | Çocukken yalnız sokağındakilere sattı; asıl iş 1923'te başladı. | As a child he only sold them in his street; the real business began in 1923.
+e *didn't … until 1923*: gerçek iş on sekiz yıl sonra başladı.
+n *didn't … until 1923*: the real business began eighteen years later.
+? fill | ____ he was only eleven, his idea was very good.
 = Although / Though / Even though
-k Although scientists later showed that it was carbon, we still say “lead”
-e Gerçek ile alışkanlık çelişiyor: *Although*.
-n The fact and the habit don't match: *Although*.
-% Encyclopaedia Britannica: Pencil | https://www.britannica.com/technology/pencil-writing-implement
+k Although it was a very good idea, he didn't start a real business until 1923
+e Yaşı küçük ama fikri iyi: beklenmeyen bir karşıtlık, *Although*.
+n Young, but with a good idea: an unexpected contrast, so *Although*.
+% NPR: How An 11-Year-Old Boy Invented The Popsicle | https://www.npr.org/sections/thesalt/2015/07/22/425294957/how-an-11-year-old-boy-invented-the-popsicle
 s Bağlaç sorusunda önce boşluğun iki yanını oku ve ilişkiyi tek kelimeyle söyle: neden, sonuç, karşıtlık. Sonra seçeneklere bak. | In linker questions, read both sides first and name the relation in one word: reason, result or contrast. Then look at the options.

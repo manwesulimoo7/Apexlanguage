@@ -434,7 +434,7 @@ D gr_x6_passive_reporting
 #P r1
 In the small hours of 3 September 1967, every car, bus and bicycle on the roads of Sweden came to a stop. Drivers carefully crossed to the other side, waited, and at five o'clock moved off again on the right. The change had not been popular. In a referendum twelve years earlier, about 83 per cent of voters had chosen to keep driving on the left. Parliament went ahead all the same, pointing out that Sweden's neighbours all drove on the right and that most Swedish cars already had the steering wheel on the left, so that drivers had a poor view when they wanted to overtake. Four years of preparation followed. Some 350,000 signs were moved or replaced, a thousand new buses were bought, and the country was flooded with reminders, from leaflets to underwear printed with the letter H, for höger, "right". There was even a hit song about it. Many expected chaos. On the first Monday, however, only 125 accidents were reported, fewer than on an ordinary Monday, and nobody was killed. For a while the roads were actually safer than before, presumably because everyone was paying attention. Two years later the figures were back to normal. The lesson is an uncomfortable one: people may drive best when they do not feel entirely safe.
 #P r2
-Crows have a reputation for intelligence, and researchers at the University of Washington in Seattle have good reason to believe it. A team led by the biologist John Marzluff put on identical rubber masks, caught a small number of crows on the campus, marked them with rings and let them go. When someone wearing the same mask later walked across the campus, crows followed and scolded the person loudly, whereas a different mask was largely ignored. What surprised the team was how the reaction developed. One might expect it to fade as birds forgot or died. Instead, the share of crows that scolded the mask grew from about a quarter in the first weeks to two thirds nearly three years later, far more birds than had ever been caught. Some had evidently learned by joining the noisy crowd that gathers when one crow raises the alarm. Others were young birds whose parents had scolded the mask in front of them; many went on doing so when they were alone. Information gained in this way is cheap, since the bird takes no risk, but it is also less exact. Crows that had been trapped themselves could tell the dangerous face from harmless ones more precisely than those that had learned about it from others.
+A common cuckoo never builds a nest of its own. The female waits until a smaller bird, such as a reed warbler, has left its nest, removes one of the eggs and lays her own in its place, often in about ten seconds. The young cuckoo usually hatches first. Within a day or two, although it is still blind and naked, it pushes everything else in the nest over the edge, eggs and chicks alike, so that it is raised alone. This creates a problem, however. Parent birds decide how much food to bring partly by looking at the open mouths in front of them, and the cuckoo, which soon needs as much as a whole family of warblers, can show only one. In 1998 researchers from Cambridge discovered how it solves this. They put single chicks of larger species, such as blackbirds, into warblers' nests. The foster parents looked after them, yet brought them less food than they would have brought a cuckoo of the same weight. Size, then, was not the answer. But when a loudspeaker beside the nest played the calls of a young cuckoo, or those of a whole brood of warblers, the parents began to work as hard as they did for a real cuckoo. The cuckoo's rapid call sounds like many chicks begging at once. What it cannot show with its mouth, it suggests with its voice.
 #P r3
 In September 1940 four teenagers exploring a wood in south-western France came upon a cave whose walls were covered with paintings of horses, bulls and deer. The paintings at Lascaux, which are thought to be up to twenty thousand years old, had survived because the cave had been sealed off from the outside world. That changed in 1948, when it was opened to the public. Before long more than a thousand visitors were passing through it every day, bringing with them heat, moisture and the carbon dioxide in their breath. Growths and tiny crystals began to spread over the walls, and in 1963 the cave was closed for good. Its admirers have had to make do with copies ever since. The first, which reproduces only part of the cave, was opened nearby in 1983; a far more complete one, based on laser scans and accurate to within a few millimetres, followed in 2016. Some critics dismiss such places as theme parks. Others reply that hardly any visitor could tell the difference, and that we accept copies without complaint in other fields: nobody refuses to read a novel because it is not the author's manuscript. What can be said without hesitation is that the copies have achieved something the original could not. They have let millions of people in without doing the paintings any harm.
 #P r4
@@ -493,56 +493,70 @@ K people may drive best when they do not feel entirely safe
 X B | "Two years later the figures were back to normal" bunu çürütüyor. | "Two years later the figures were back to normal" rules this out.
 X A | Geçici iyileşme sağ şeride değil dikkate bağlanıyor. | The passage explains the improvement by attention, not by the side of the road.
 D bc_cikarim
-Q The second mask made it possible to see that ----.
-P r2
-T amac
-- the researchers could not be told apart
-- crows are able to recognise one another
-- the crows were afraid of everyone on the campus
-- masks of any kind frighten birds in the wild
-* the crows were reacting to one particular face
-E Farklı maskeye aldırmamaları, tepkinin maskeye değil o yüze olduğunu gösteriyor.
-N The birds ignored the other mask, so they were not simply reacting to masks.
-K crows followed and scolded the person loudly, whereas a different mask was largely ignored
-X A | Öyle olsaydı ikinci maskeye de tepki verirlerdi. | In that case they would have reacted to the second mask too.
-Q The researchers were surprised because ----.
+Q It is stated in the passage that the young cuckoo ----.
 P r2
 T ayrinti
-- the trapped birds forgot the face within a few weeks
-- the crows attacked people who were not wearing a mask
-* more and more crows reacted to the mask as time passed
-- only the trapped birds scolded the person in the mask
-- most of the trapped birds died during the study
-E Tepkinin sönmesi beklenirken oran çeyrekten üçte ikiye çıktı.
-N They expected the reaction to fade, but the share grew from a quarter to two thirds.
-K the share of crows that scolded the mask grew from about a quarter in the first weeks to two thirds nearly three years later
-X D | "far more birds than had ever been caught" bunu dışlıyor. | "far more birds than had ever been caught" rules this out.
-D bc_sayi
-Q It is clear from the passage that some young crows ----.
+- is fed by its real mother during the first few days
+- learns to build a nest from the birds that raise it
+- leaves the nest as soon as it is able to see
+- comes out of the egg later than the other chicks
+* gets rid of the other eggs and chicks in the nest
+E "pushes everything else in the nest over the edge": yuvadaki her şeyi dışarı atıyor.
+N It pushes everything else in the nest over the edge, eggs and chicks alike.
+K it pushes everything else in the nest over the edge, eggs and chicks alike
+X A | Yavruyu üvey anne baba besliyor; dişi yumurtlayıp gidiyor. | The foster parents feed it; the female only lays the egg.
+X B | Guguk hiç yuva yapmaz: "never builds a nest of its own". | A cuckoo "never builds a nest of its own".
+X C | Yuvadan ne zaman ayrıldığı söylenmiyor. | The passage does not say when it leaves the nest.
+X D | "usually hatches first" tersini söylüyor. | "usually hatches first" says the opposite.
+D bc_kapsam
+Q The young cuckoo has a problem because ----.
+P r2
+T neden-sonuc
+- its foster parents soon notice that it is a stranger
+- the other chicks in the nest take most of the food
+* one open mouth is too weak a sign for the food it needs
+- its call is too quiet to be heard by the parent birds
+- it is too heavy for the nest of such a small bird
+E Anne baba ağız sayısına bakıyor; guguk bir aile kadar yiyor ama tek ağız gösterebiliyor.
+N Parents look at the open mouths; the cuckoo needs food for a family but can show only one mouth.
+K the cuckoo, which soon needs as much as a whole family of warblers, can show only one
+X A | Yabancı olduğunu fark ettikleri söylenmiyor; ona bakmayı sürdürüyorlar. | They are not said to notice; they go on feeding it.
+X B | Öteki yavruları kendisi atmıştı. | It has already pushed the other chicks out.
+X D | Sesi çözümün kendisi; hızlı ve çok yavru gibi duyuluyor. | Its call is the solution: it sounds like many chicks.
+X E | Yuvanın dayanıklılığından söz edilmiyor. | The strength of the nest is not mentioned.
+D bc_neden
+Q The researchers put blackbird chicks into the nests in order to ----.
+P r2
+T amac
+- compare how quickly the chicks of different species grow
+- see whether warblers would throw a large chick out
+- protect them from the cuckoos that lived in the area
+- teach the warblers how to recognise a young cuckoo
+* find out whether size alone would bring more food
+E Sonuç cümlesi amacı ele veriyor: "Size, then, was not the answer."
+N The conclusion shows the purpose: "Size, then, was not the answer."
+K brought them less food than they would have brought a cuckoo of the same weight. Size, then, was not the answer.
+X A | Büyüme hızı ölçülmedi. | Growth was not measured.
+X B | Atıp atmayacakları değil, ne kadar yem getirdikleri incelendi. | The question was how much food they brought.
+X C | Koruma amacı yok; bu bir deney. | It was an experiment, not protection.
+X D | Eğitimden söz edilmiyor. | No teaching is mentioned.
+D bc_cikarim
+Q It can be understood from the passage that parent birds ----.
 P r2
 T cikarim
-- scolded the mask only while their parents were present
-- learned to ignore the warning calls of other crows
-- were caught together with both of their parents
-- were better at recognising faces than older birds
-* recognised a danger that they had never met themselves
-E Anne babaları maskeye bağırırken öğrendiler; yalnızken de aynısını yaptılar.
-N They learned from their parents and scolded the mask even when they were alone.
-K Others were young birds whose parents had scolded the mask in front of them; many went on doing so when they were alone.
-X D | "when they were alone" bunun tersini söylüyor. | "when they were alone" says the opposite.
+* are guided by what they hear as well as by what they see
+- bring the same amount of food to the chicks of any species
+- can tell a cuckoo from their own chicks by its rapid call
+- work harder for a silent chick than for a noisy one
+- stop feeding a cuckoo once it is larger than they are
+E Hem açık ağızlara bakıyorlar hem de hoparlörden gelen sesle daha çok çalışıyorlar.
+N They look at the open mouths, but they also worked harder when they heard the calls.
+K when a loudspeaker beside the nest played the calls of a young cuckoo, or those of a whole brood of warblers, the parents began to work as hard
+X B | Karatavuk yavrusuna daha az yem getirdiler. | They brought the blackbird chicks less food.
+X C | Ses onları uyarmıyor, kandırıyor. | The call deceives them; it does not warn them.
+X D | Ses eklenince daha çok çalıştılar. | They worked harder when the calls were played.
+X E | Böyle bir bilgi yok. | The passage does not say this.
 D bc_cikarim
-Q According to the passage, learning from others is ----.
-P r2
-T karsilastirma
-* safer than learning from experience but less exact
-- more exact than learning from experience but slower
-- of little use to birds that live in large cities
-- possible only among the members of one family
-- both more dangerous and less reliable than experience
-E "cheap ... no risk" güvenli olduğunu, "less exact" daha az kesin olduğunu söylüyor.
-N "takes no risk" means safer, and "less exact" means not as precise.
-K Information gained in this way is cheap, since the bird takes no risk, but it is also less exact.
-X D | Kalabalığa katılarak öğrenen, aileden olmayan kargalar da vardı. | Some learned by joining a noisy crowd, not only from their parents.
 Q The paintings at Lascaux were well preserved when they were found because ----.
 P r3
 T neden-sonuc

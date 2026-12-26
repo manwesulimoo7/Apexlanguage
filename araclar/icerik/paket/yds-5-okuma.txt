@@ -42,45 +42,45 @@ e Toz miktarı bir önceki yılın yağışına bağlı görünüyor: iklim değ
 n If the dust depends on rainfall, a change in climate could change it.
 
 @@ yds-okuma-02 | YDS | okuma | B2 | genel | 2026-YDS/1
-P Until the middle of the nineteenth century, noon was a local matter. It came when the sun stood highest above the town, which meant that clocks in Bristol were about ten minutes behind those in London. Nobody minded. A coach journey took so long that ten minutes made no difference. The railway changed this. A timetable in which every station followed its own clock was not merely confusing but dangerous, since two trains on the same track had to agree about what time it was. In 1840 the Great Western Railway therefore ordered all its stations to keep London time. Other companies followed, but the towns did not always do so willingly. In Bristol the clock on the Corn Exchange was given a second minute hand, so that merchants could read both the time of the sun and the time of the trains; it can still be seen there. For forty years the country lived with this double arrangement. Only in 1880 did Parliament make the time of the railways the legal time of Great Britain.
-W coach=posta arabası; confusing=kafa karıştırıcı; track=ray, hat; willingly=isteyerek; minute hand=yelkovan; merchants=tüccarlar; arrangement=düzen; Parliament=parlamento
-% Network Rail: 180 years of railway time | https://www.networkrail.co.uk/stories/180-years-of-railway-time/
-? mcq neden-sonuc | Why did nobody mind the different times before the railway?
-* Travel was too slow for the difference to matter.
-- Clocks were too expensive for ordinary people. | Saat fiyatından söz edilmiyor. | The price of clocks isn't mentioned.
-- People in Bristol never travelled to London. | Yolculuk vardı ama uzun sürüyordu. | People did travel, but it took a long time.
-- London kept the same time as Bristol. | On dakikalık fark vardı. | There was a difference of ten minutes.
-- The sun was considered less reliable than clocks. | Öğle zamanı güneşe göre belirleniyordu. | Noon was fixed by the sun.
-k A coach journey took so long that ten minutes made no difference.
-e Yolculuk zaten çok uzun; on dakika fark etmiyor.
-n The journey was so long that ten minutes didn't matter.
-? mcq amac | The author mentions two trains on the same track in order to
-* explain why different times could cause accidents
-- show that the railway network was still very small | Ağın büyüklüğü konu değil. | The size of the network isn't the point.
-- complain about the companies that built the lines | Şikâyet yok. | There's no complaint.
-- prove that trains were faster than coaches | Hız karşılaştırması burada yapılmıyor. | Speed isn't compared here.
-- describe how timetables were printed in 1840 | Baskı işinden söz edilmiyor. | Printing isn't mentioned.
-k not merely confusing but dangerous
-e *dangerous* sözünün gerekçesi: aynı hattaki iki trenin saati uyuşmalı.
-n It explains the word *dangerous*.
-? mcq ayrinti | The second minute hand on the clock in Bristol
-* allowed people to see local time and railway time
-- was added because the first one was not accurate | İlk yelkovan doğruydu; güneş saatini gösteriyordu. | The first hand was right: it showed sun time.
-- was removed when the law was changed in 1880 | Hâlâ görülebiliyor. | It can still be seen.
-- showed merchants when the next train would leave | Tren saatini değil, demiryolunun kullandığı saati gösteriyordu. | It showed the time used by the railways, not departures.
-- was paid for by the Great Western Railway | Kimin ödediği söylenmiyor. | We aren't told who paid for it.
-k could read both the time of the sun and the time of the trains
-e İki yelkovan, iki saat: güneşin ve trenlerin zamanı.
-n One hand for the sun, one for the trains.
-? mcq cikarim | It can be understood from the passage that the law of 1880
-* made official what the railways had been doing for years
-- was passed because the railways demanded different times | Demiryolları tek bir saat istiyordu. | The railways wanted one time.
-- forced the railways to give up London time | Tersine, o saat yasal oldu. | On the contrary, it became the legal time.
-- was welcomed by every town in the country | Kentlerin isteksizliği anlatılıyor. | The towns weren't always willing.
-- introduced clocks into public buildings | Saatler zaten vardı. | The clocks already existed.
-k For forty years the country lived with this double arrangement.
-e 1840'ta başlayan uygulama 1880'de yasal olmuş.
-n The companies had used London time since 1840; the law only confirmed it.
+P Look at the top row of letters on almost any English keyboard and you will read QWERTY. The popular explanation for this odd arrangement is that it was designed to slow people down. On early typewriters, it is said, the metal arms that struck the paper jammed when neighbouring keys were pressed one after the other, so letters that often occur together were moved apart. The story is neat but doubtful. If it were true, one would not expect to find E and R side by side, since they form one of the most frequent pairs in English. In 2011 two researchers from Kyoto University offered another account. Among the first people to use the machines, they pointed out, were telegraph operators, who had to type messages while they were still listening to them in Morse code. The letters seem to have been moved again and again at the request of these users, for example so that signals which were easily confused could be found close together. Whatever its origin, the arrangement survived because of business rather than merit. In 1893 the five largest manufacturers joined forces and adopted it, and by the time a serious rival appeared in the 1930s, hardly anyone wanted to learn to type twice.
+W arrangement=düzen; jammed=sıkıştı; neighbouring=komşu, yan yana; neat=derli toplu; doubtful=kuşkulu; account=açıklama; operators=işletmenler; at the request of=-in isteğiyle; merit=üstünlük, değer; joined forces=güçlerini birleştirdi; adopted=benimsedi; rival=rakip
+% Smithsonian Magazine: The Legend of the QWERTY Keyboard | https://www.smithsonianmag.com/arts-culture/fact-of-fiction-the-legend-of-the-qwerty-keyboard-49863249/
+? mcq amac | The writer mentions the letters E and R in order to
+* show a weakness in the popular explanation
+- prove that the metal arms never jammed | Sıkışmadıklarını söylemiyor; açıklamanın tutmadığını gösteriyor. | It doesn't say that they never jammed, only that the explanation fails.
+- explain why English is difficult to type | Zorluktan söz edilmiyor. | Difficulty isn't the point.
+- describe the work of telegraph operators | Onlar daha sonra anlatılıyor. | They're described later.
+- recommend a better arrangement of the keys | Öneri yok, yalnız eleştiri var. | There's no recommendation, only a criticism.
+k If it were true, one would not expect to find E and R side by side
+e Sık yan yana gelen iki harf klavyede de yan yana: “ayrıldılar” açıklaması buna takılıyor.
+n A frequent pair sits side by side, which the theory of separated letters can't explain.
+? mcq neden-sonuc | According to the researchers from Kyoto, the arrangement was influenced by
+* people who typed while listening to Morse code
+- the wish to make typists work more slowly | Bu, yazarın kuşkuyla karşıladığı yaygın açıklama. | This is the popular story that the writer doubts.
+- the five companies that joined forces in 1893 | Onlar hazır düzeni benimsedi. | They adopted an arrangement that already existed.
+- the order of the letters in the alphabet | Alfabeden söz edilmiyor. | The alphabet isn't mentioned.
+- a rival keyboard that was easier to learn | Rakip 1930'larda ortaya çıktı. | The rival appeared in the 1930s.
+k The letters seem to have been moved again and again at the request of these users
+e *these users* = telgraf işletmenleri: mesajı dinlerken yazıyorlardı.
+n *these users* are the telegraph operators, who typed as they listened.
+? mcq cikarim | It can be understood from the passage that telegraph operators
+* could not wait for the end of a message before they began to type
+- worked for the companies that produced typewriters | Kullanıcıydılar; üretici oldukları yazmıyor. | They were users; the text doesn't say that they worked for the makers.
+- asked for a machine that would slow them down | Hızlı yazabilmek için değişiklik istediler. | Their requests were meant to help them type quickly.
+- found Morse code easier than ordinary writing | Böyle bir karşılaştırma yok. | There's no such comparison.
+- invented the metal arms that struck the paper | Makineyi onlar yapmadı. | They didn't build the machine.
+k who had to type messages while they were still listening to them in Morse code
+e *while they were still listening*: dinleme bitmeden yazmaya başlıyorlardı.
+n *while they were still listening* means that they typed before the message was over.
+? mcq neden-sonuc | The passage suggests that QWERTY is still in use mainly because
+* it had become the standard before its rival appeared
+- it allows people to type faster than any other layout | *business rather than merit*: üstünlüğünden değil. | *business rather than merit* says that quality wasn't the reason.
+- telegraph operators refused to use other machines | Böyle bir direnişten söz edilmiyor. | No such refusal is mentioned.
+- the rival keyboard was more expensive | Fiyat metinde yok. | Price isn't in the text.
+- the law forced manufacturers to keep it | Yasa değil, şirketlerin birleşmesi. | It was a merger, not a law.
+k by the time a serious rival appeared in the 1930s, hardly anyone wanted to learn to type twice
+e 1893'te beş büyük üretici benimsedi; 1930'larda artık herkes buna alışmıştı.
+n The five largest makers adopted it in 1893; by the 1930s everybody had learned it.
 
 @@ yds-okuma-03 | YDS | okuma | C1 | genel | 2026-YDS/1
 P A placebo is usually thought to work by deception: the patient feels better because he believes that the sugar pill is a real drug. In 2010 a group of doctors at Harvard decided to find out what would happen without the lie. They divided eighty people who suffered from a painful bowel disorder into two groups. One group received no treatment. The other was given pills from a bottle clearly marked “placebo”, together with an honest explanation: the pills contained no medicine, but taking them regularly might nevertheless set off a natural healing response. After three weeks 59 per cent of those who had taken the pills reported adequate relief, compared with 35 per cent of the others. The authors were careful not to claim too much. The trial was small and short, and the patients had joined it knowing that it was about the mind and the body. Nor could a placebo shrink a tumour or cure an infection. What the result does suggest is that the ritual of treatment, the regular pill and the attention of a doctor, may have an effect of its own.

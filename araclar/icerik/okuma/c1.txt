@@ -69,71 +69,71 @@ k not that a line had been crossed, but that so few people had agreed beforehand
 e *not that … but that …*: çizginin yerinin önceden belirlenmemiş olması.
 n *not that … but that …*: nobody had agreed where the line was.
 
-@@ o_c1_forest | C1 | doga | g | Do Trees Really Talk? | Ağaçlar Gerçekten Konuşur mu? | YOKDIL,IELTS,TOEFL
-P It is one of the loveliest scientific stories of our time. Beneath the forest floor, we are told, trees are joined by a web of fungi through which they feed their young, warn their neighbours and keep the dying alive a little longer. The oldest among them, the “mother trees”, recognise their own children and send them more. The story has inspired bestsellers, a scene in one of the highest-earning films in history and countless school projects. There is only one difficulty. We do not actually know whether most of it is true.
-P The foundation is solid. Nearly all trees live in partnership with fungi whose threads, finer than hair, enter or surround their roots. The fungus delivers water and minerals; the tree pays in sugar. Since one fungus can be attached to several roots, it is reasonable to ask whether something might travel from tree to tree. In 1997 the Canadian ecologist Suzanne Simard gave a famous answer. She put two kinds of carbon, each with its own label, into young birches and firs growing side by side, and later found carbon from one in the other. The journal Nature put the study on its cover with an irresistible phrase: the wood-wide web.
-P The phrase travelled faster than the evidence. In 2023 three researchers, Justine Karst, Melanie Jones and Jason Hoeksema, all of whom had worked on such networks themselves, went back to the original field studies and asked what each of them had really shown. Their conclusions were sobering. Networks of this kind have been mapped in only a handful of forests, because it is extremely difficult to trace a thread through living soil without destroying it. Carbon can indeed appear in a neighbour, but in most experiments it might equally well have moved through the soil water. As for mother trees that favour their own seedlings, the authors could not find a single published field study that supported the claim.
-P More uncomfortable still was what they discovered about their own profession. They followed the most influential papers through the literature and checked how other scientists had quoted them. Unsupported statements had doubled in twenty-five years. Studies with positive results were cited far more often than those that had found nothing. No one had lied. Each author had simply rounded the last one up a little, “may” becoming “can”, and “can” becoming “do”.
-P Does it matter, if the story makes people care about forests? Karst and her colleagues think it does. Forests are managed on the basis of what we believe about them, and a rule designed for trees that nurse their young may be a poor rule for trees that compete with them. There is also a risk to trust. A public that has been told a fairy tale as science may, when it learns the truth, stop listening to both.
-P Simard has defended her work and argues that the forest cannot be understood by looking at one thread at a time. The debate is healthy, and it is far from over. Perhaps the most interesting question, though, concerns us rather than the trees. Fungi that trade, cheat, connect and compete in the dark are strange enough. Why did we need them to be a family?
-W fungi=mantarlar; dying=ölmekte olan; bestsellers=çok satanlar; threads=iplikçikler; minerals=mineraller; birches=huş ağaçları; firs=köknarlar; irresistible=karşı konulmaz; sobering=ayıltıcı, düşündürücü; handful=bir avuç; trace=izini sürmek; seedlings=fidanlar; cited=atıf yapıldı; rounded the last one up=bir öncekini yukarı yuvarlamıştı; nurse=beslemek, bakmak; fairy tale=masal; cheat=hile yapmak
-% Karst, Jones and Hoeksema (2023), Nature Ecology & Evolution | https://doi.org/10.1038/s41559-023-01986-1
-% Simard et al. (1997), Nature | https://doi.org/10.1038/41557
+@@ o_c1_wolves | C1 | doga | g | Did Wolves Change the Rivers? | Nehirleri Kurtlar mı Değiştirdi? | YOKDIL,IELTS,TOEFL
+P Few comebacks have been celebrated like this one. In the winter of 1995, almost seventy years after the last packs had been killed, wolves were set free in Yellowstone National Park. What is said to have followed has become a modern parable. The wolves frightened the elk away from the valleys; willows and aspens, no longer nibbled to the ground, shot up; beavers returned to dam the streams; songbirds came to the trees and fish to the ponds. Even the rivers, it is claimed, changed their course. Millions of people have watched a short film that tells the tale in under five minutes.
+P Parts of it are beyond dispute. While their enemies were absent, elk had multiplied, and generations of them had fed on the young willows along the streams. After 1995 their numbers fell steeply, and in some valleys the willows did grow taller. Whether the one caused the other is harder to say. Cougars and bears were recovering in the same years, hunters outside the park were shooting elk, and the weather was not always kind to them.
+P In 2001 ecologists from Colorado State University began an experiment that would keep them busy for two decades. Beside four small streams they put fences round some plots so that no elk could reach the willows. In some of the fenced plots, and in some of the open ones too, they built low dams of the kind that beavers make, which raised the water under the ground. Where there was both a fence and a dam, the willows grew more than three times as tall as in the untouched plots nearby. Where nothing had been done, they stayed short, although wolves were hunting all around them.
+P The explanation lies in what had happened while the wolves were away. Without tall willows the beavers had left; without beavers the dams had collapsed; without dams the streams had cut deep into their beds, and the water had sunk beyond the reach of young roots. The wolves could be brought back in crates. The water could not. Bison, meanwhile, which wolves rarely dare to attack, have taken over much of the browsing that elk used to do. The valley had settled into a new condition, and removing the original cause was not enough to undo it.
+P None of this is an argument against wolves. Tom Hobbs, who led the study, puts the lesson in a single sentence: “The conservation message is don't lose them in the first place.” The trouble with the parable is not that it praises predators but that it promises a shortcut. A manager who believes it may release a few animals, step back and wait for the rivers to heal.
+P Stories with a single hero are easy to remember, and for that reason alone they deserve a second look. Yellowstone took most of a century to come apart. It would be strange if a few dozen wolves could put it back together in as many years.
+W comebacks=geri dönüşler; packs=sürüler; parable=ibretlik hikâye; elk=kanada geyiği; willows=söğütler; aspens=titrek kavaklar; nibbled=kemirilmiş; beyond dispute=tartışmasız; steeply=hızla; plots=deneme parselleri; sunk=çekilmiş, alçalmış; crates=sandıklar; browsing=dal ve yaprak yeme; settled into=yerleşmişti; undo=geri almak; conservation=doğa koruma; predators=yırtıcılar; shortcut=kestirme yol; come apart=dağılmak
+% Hobbs et al. (2024), Ecological Monographs | https://doi.org/10.1002/ecm.1598
+% Colorado State University, news release | https://www.eurekalert.org/news-releases/1033613
 ? mcq ana-fikir | What is the main point of the text?
-* A popular idea about forests goes well beyond the evidence.
-- Trees and fungi have no real relationship. | Ortaklık “sağlam temel” olarak anlatılıyor. | The partnership is described as solid.
-- Suzanne Simard invented her results. | “Kimse yalan söylemedi.” | *No one had lied.*
-- Forests should be left completely alone. | Böyle bir öneri yok. | There's no such advice.
-k We do not actually know whether most of it is true.
-e Hikâye güzel ama kanıt o kadar ileri gitmiyor.
-n The story is lovely, but the evidence doesn't go that far.
-? mcq cikarim | What can be inferred about the three researchers?
-* They were not outsiders who disliked the field.
-- They were jealous of Simard. | Kıskançlığa dair bir ipucu yok. | Nothing suggests jealousy.
-- They had never worked in a forest. | *all of whom had worked on such networks themselves*. | They had worked on these networks.
-- They wanted to write a bestseller. | Dayanağı yok. | Nothing supports this.
-k all of whom had worked on such networks themselves
-e Kendileri de bu ağlar üzerinde çalışmış kişiler.
-n They had worked on such networks themselves.
-? mcq kesinlik | What do the authors say about carbon found in a neighbouring tree?
-* It could have reached the tree in another way.
-- It proves that trees feed each other. | *might equally well have moved through the soil water*. | It might have moved through soil water.
-- It was a mistake in the measurements. | Ölçüm hatası denmiyor. | They don't call it an error.
-- It was never found at all. | *Carbon can indeed appear in a neighbour*. | It can indeed appear.
-k in most experiments it might equally well have moved through the soil water
-e Karbon geçiyor ama yolu belli değil.
-n Carbon does move, but the route isn't certain.
-? fill esanlam | In twenty-five years the share of unsupported claims became ____ as large. (tek kelime)
-= twice
-k Unsupported statements had doubled in twenty-five years.
-e *doubled = became twice as large*.
-n *doubled* = became twice as large.
-? mcq esanlam | “Each author had simply rounded the last one up a little” describes how
-* small exaggerations added up over time
-- scientists copied each other's numbers incorrectly | Sayılar değil, kesinlik sözleri değişti. | It's about certainty, not numbers.
-- papers became longer | Uzunluktan söz edilmiyor. | Length isn't mentioned.
-- one person changed the results | Bir kişi değil, zincirleme. | It was a chain, not one person.
-k “may” becoming “can”, and “can” becoming “do”
-e *may → can → do*: her adımda biraz daha kesin.
-n Each step made the claim a little stronger.
-? mcq neden-sonuc | Why do Karst and her colleagues think that accuracy matters here?
-* Wrong beliefs may lead to wrong decisions about forests.
-- Fungi will die if people misunderstand them. | Böyle bir neden verilmiyor. | That isn't given as a reason.
-- School projects are based on them. | Yalnız popülerliğin örneği. | That's only an example of popularity.
-- Forests make a lot of money. | Paradan söz edilmiyor. | Money isn't mentioned.
-k Forests are managed on the basis of what we believe about them
-e Ormanlar inandıklarımıza göre yönetiliyor.
-n Forests are managed according to what we believe.
-? ynng tutum | The writer finds the real behaviour of fungi uninteresting.
-= N
-k Fungi that trade, cheat, connect and compete in the dark are strange enough.
-e *strange enough*: gerçek hâli de yeterince şaşırtıcı.
-n *strange enough* means that the truth is already fascinating.
-? par yapi | Which paragraph describes how scientists quoted earlier studies?
+* The return of the wolves could not simply undo the damage.
+- Wolves should never have been brought back to Yellowstone. | *None of this is an argument against wolves.* | The writer says that this isn't an argument against wolves.
+- Yellowstone's rivers changed their course because of elk. | Nehirlerle ilgili iddia hikâyenin parçası, metnin savı değil. | The claim about rivers belongs to the popular story.
+- A long experiment has shown that willows prefer dry ground. | Deney tersini gösterdi: suya erişim gerekiyordu. | The experiment showed the opposite: they needed water.
+k removing the original cause was not enough to undo it
+e Hikâye “kurtlar her şeyi düzeltti” diyor; metin bunun yetmediğini anlatıyor.
+n The popular story says that wolves repaired everything; the text explains why that wasn't enough.
+? mcq kesinlik | What does the writer say about the fall in elk numbers after 1995?
+* Several things may have caused it besides the wolves.
+- It was entirely the work of the wolves. | *Whether the one caused the other is harder to say.* | The writer lists other possible causes.
+- It had been planned by the managers of the park. | Plandan söz edilmiyor. | No plan is mentioned.
+- It has been exaggerated by the makers of the film. | *fell steeply*: düşüş tartışmasız. | *fell steeply* is among the facts that nobody disputes.
+k Cougars and bears were recovering in the same years, hunters outside the park were shooting elk
+e Düşüş kesin, nedeni tek değil: puma, ayı, avcı, hava.
+n The fall is certain, but wolves weren't the only possible reason.
+? mcq neden-sonuc | What did the experiment show about the willows?
+* They needed both protection and water to recover.
+- They grew tall wherever wolves were hunting. | *they stayed short, although wolves were hunting all around them*. | They stayed short although wolves were hunting there.
+- They could do without water once the elk had gone. | En çok, hem çit hem su olan yerde uzadılar. | They grew best where there was a fence and a dam.
+- They were damaged by the dams that people built. | Barajlar suyu yükselterek yardım etti. | The dams helped by raising the water.
+k Where there was both a fence and a dam, the willows grew more than three times as tall
+e *both a fence and a dam*: otlanmama ve su birlikte.
+n *both a fence and a dam*: no browsing and enough water.
+? fill esanlam | When the beavers left, their dams were not repaired and ____. (tek kelime)
+= collapsed
+k without beavers the dams had collapsed
+e *collapse* = çökmek: bakan kalmayınca barajlar yıkıldı.
+n *collapse* = fall down; nobody was there to repair them.
+? mcq cikarim | What does the writer mean by “The water could not”?
+* Releasing animals doesn't bring the water in the ground back up.
+- Water is too heavy to be carried to the park. | Taşımakla ilgili değil; yerin altına çekilen su anlatılıyor. | It isn't about carrying; the water had sunk into the ground.
+- The streams had been polluted by the elk. | Kirlilikten söz edilmiyor. | Pollution isn't mentioned.
+- Wolves do not like to cross deep streams. | Kurtların suyla ilişkisi konu değil. | The text doesn't discuss wolves and water.
+k the water had sunk beyond the reach of young roots. The wolves could be brought back in crates. The water could not.
+e Kurt sandıkla getirilir, alçalan yeraltı suyu getirilemez.
+n You can return wolves in crates, but not the water that has sunk.
+? mcq amac | Why does the writer mention bison?
+* to show that other animals now eat the young trees
+- to give another example of the wolves' favourite food | *which wolves rarely dare to attack*. | Wolves rarely dare to attack them.
+- to explain why the beavers left the valleys | Kunduzlar söğütler kısaldığı için gitti. | The beavers left because the tall willows had gone.
+- to prove that the park has too many visitors | Ziyaretçiler konu değil. | Visitors aren't discussed.
+k have taken over much of the browsing that elk used to do
+e Geyik azaldı ama bizonlar aynı işi sürdürüyor: söğütler yine uzayamıyor.
+n Elk are fewer, but bison do the same thing, so the willows still can't grow.
+? ynng tutum | The writer thinks that the popular story could lead to poor decisions.
+= Y
+k A manager who believes it may release a few animals, step back and wait for the rivers to heal.
+e Kestirmeye inanan yönetici gerekeni yapmadan bekleyebilir.
+n A manager who trusts the shortcut may do nothing else.
+? par yapi | Which paragraph explains how one loss led to another?
 = D
-k They followed the most influential papers through the literature and checked how other scientists had quoted them.
-e D paragrafı atıfların izini sürüyor.
-n Paragraph D follows the papers through the literature.
+k Without tall willows the beavers had left; without beavers the dams had collapsed
+e D paragrafı zinciri kuruyor: söğüt → kunduz → baraj → su.
+n Paragraph D gives the chain: willows, beavers, dams, water.
 
 @@ o_c1_heat | C1 | toplum | g | Alone Among Millions | Milyonların İçinde Yalnız | YOKDIL,YDS,IELTS
 P In July 1995 a wave of heat settled over Chicago and stayed for a week. At night the bricks gave back what they had taken in by day. By the time it ended, more than seven hundred people had died who would otherwise have lived. Many were found alone, behind doors that had been locked from the inside. In some cases nobody came to claim the body.

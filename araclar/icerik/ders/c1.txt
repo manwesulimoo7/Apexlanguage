@@ -491,29 +491,29 @@ n Past condition, present result.
 e Şu anki özellik (*weren't shy*), geçmiş sonuç (*would have spoken*).
 n A present quality with a past result.
 #3
-M The potato reached Europe from the Andes in the sixteenth century, and at first farmers distrusted it. Without it, European cities would probably be smaller today, since no other crop gave so much food from so little land. The story has a darker side. In the 1840s many Irish families lived on potatoes alone. If they had grown several varieties, the disease that arrived in 1845 would have destroyed only part of the harvest. About a million people died, and if that had not happened, Ireland might have a much larger population now.
-? mcq | According to the text, why was the disease of 1845 so destructive?
-* People depended on potatoes and had little variety.
-- Farmers distrusted the potato. | Güvensizlik ilk dönemler için söyleniyor. | The distrust was in the early period.
-- Potatoes need a lot of land. | *so much food from so little land* tersini söylüyor. | The text says the opposite.
-- European cities were too small. | Şehirler ayrı bir konu. | Cities are a different point.
-k many Irish families lived on potatoes alone. If they had grown several varieties, the disease that arrived in 1845 would have destroyed only part of the harvest
-e *If they had grown several varieties*: yetiştirmediler, bu yüzden bütün ürün gitti.
-n *If they had grown several varieties*: they hadn't, so the whole harvest was at risk.
-? mcq | Which sentence describes a present result of a past event?
-* Ireland might have a much larger population now.
-- The disease would have destroyed only part of the harvest. | Sonuç da geçmişte. | The result is also in the past.
-- Farmers distrusted it. | Koşul değil, geçmiş bir gerçek. | It's a past fact, not a condition.
-- About a million people died. | Geçmiş bir gerçek. | A past fact.
-k if that had not happened, Ireland might have a much larger population now
-e *now* bugünkü sonucu gösterir.
-n *now* marks a present result.
-? tfng | Potatoes gave more food per field than other crops.
-= T
-k no other crop gave so much food from so little land
-e *no other crop gave so much food from so little land*.
-n *no other crop gave so much food from so little land*.
-% Nunn & Qian (2011), Quarterly Journal of Economics | https://doi.org/10.1093/qje/qjr009
+M The fire that broke out in a London bakery in the early hours of 2 September 1666 destroyed 13,200 houses in four days. The summer had been dry, the houses were made of wood and a strong wind was blowing. If the wind had dropped on the first night, the old St Paul's Cathedral might still be standing today. The architect Christopher Wren saw a chance to build a modern city with wide, straight streets. If his plan had been accepted, London would look rather like Paris now. But people needed their homes back quickly, and it was too difficult to bring all the owners together. The city was rebuilt on its old lines, this time largely in brick and stone.
+? mcq | Why was Wren's plan never carried out?
+* People could not wait, and there were too many owners to deal with.
+- Wren wanted to build the new houses of wood. | Ahşap, yangından önceki evlerdi. | Wood was the material of the old houses.
+- The fire had left most of the streets untouched. | 13.200 ev yok oldu. | It destroyed 13,200 houses.
+- London already looked like Paris at that time. | Bu, gerçekleşmemiş bir sonuç. | This is an unreal result, not a fact.
+k people needed their homes back quickly, and it was too difficult to bring all the owners together
+e İki neden *But* ile başlayan cümlede: acele ve mal sahipleri.
+n The sentence with *But* gives both reasons: time and the owners.
+? mcq | Which sentence describes a present result of a past event that didn't happen?
+* London would look rather like Paris now.
+- The city was rebuilt on its old lines. | Geçmişte gerçekten olan bir şey. | This really happened in the past.
+- The summer had been dry. | Geçmiş bir gerçek, koşulun sonucu değil. | A past fact, not the result of a condition.
+- People needed their homes back quickly. | Geçmiş bir gerçek. | A past fact.
+k If his plan had been accepted, London would look rather like Paris now.
+e *had been accepted* geçmiş, *would look … now* bugün: karma koşul.
+n *had been accepted* is past and *would look … now* is present: a mixed conditional.
+? tfng | The old St Paul's Cathedral survived the fire.
+= F
+k If the wind had dropped on the first night, the old St Paul's Cathedral might still be standing today.
+e *might still be standing*: bugün ayakta değil, çünkü rüzgâr dinmedi.
+n *might still be standing* means that it isn't: the wind didn't drop.
+% London Museum: The Great Fire of London | https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/
 s Koşul sorusunda önce sonuç tarafındaki zaman kelimesini bul: *now, today, still* varsa *would have* seçeneklerini ele. | In conditionals find the time word in the result first: with *now, today, still*, cross out the *would have* options.
 
 @@ gr_x5_subjunctive | C1 | The subjunctive | İstek kipi: suggest that he go
@@ -1024,29 +1024,29 @@ n Exactly the person: *the very person*.
 e *half as high as*: yarısı.
 n *half as high as*: half of it.
 #3
-M Why do some cities feel so much hotter than the fields around them? The darker the surface, the more sunlight it absorbs, and a city is nothing but dark surfaces: roads, roofs, car parks. At night the difference can be even greater, because concrete gives back slowly what it took in by day. The answer is not so much air conditioning as shade. Measurements in several cities show that streets with old trees can be up to eight degrees cooler than bare ones, and the wider the crown of the tree, the stronger the effect.
-? mcq | Which solution does the writer prefer?
-* shade
-- air conditioning | *not so much air conditioning as shade*: klima değil gölge. | It says shade rather than air conditioning.
-- darker roofs | Koyu yüzey daha çok ısınır. | Darker surfaces absorb more heat.
-- wider roads | Yollar koyu yüzeylerden sayılıyor. | Roads are listed among the dark surfaces.
-k The answer is not so much air conditioning as shade
-e *not so much A as B* kalıbında tercih B'dir.
-n In *not so much A as B*, B is preferred.
-? mcq | According to the text, which tree cools a street most?
-* a tree with a wide crown
-- the tallest tree | Boy değil taç genişliği veriliyor. | It mentions the width of the crown, not height.
-- a young tree | *streets with old trees* yazıyor. | It says *streets with old trees*.
-- a tree with dark leaves | Yaprak renginden söz edilmiyor. | Leaf colour isn't mentioned.
-k the wider the crown of the tree, the stronger the effect
-e *the wider … the stronger*: taç genişledikçe etki artıyor.
-n *the wider … the stronger*: a wider crown has more effect.
-? tfng | The temperature difference between city and countryside disappears at night.
+M What does silence sound like? In 2015 a room at the headquarters of Microsoft was named the quietest place in the world. Six layers of concrete and steel keep the outside out, and the walls, the floor and the ceiling are covered with soft wedges that swallow every echo. What visitors notice first, however, is not so much silence as themselves. They hear their hearts, their breathing, even the grinding of their own bones. The quieter the room, the louder the body becomes. Rarely does anyone stay for an hour. It is not the darkness that disturbs them, for the lights may be on, but the missing echo: without it, the brain no longer knows how large the space around it is.
+? mcq | What do visitors notice first?
+* the sounds of their own bodies
+- the size of the room | Yankı olmayınca büyüklük anlaşılmıyor. | Without an echo, the size can't be judged.
+- the silence itself | *not so much silence as themselves*: sessizlikten çok kendileri. | It says themselves rather than the silence.
+- the thickness of the walls | Duvarlar yalnız odayı anlatırken geçiyor. | The walls only appear in the description of the room.
+k What visitors notice first, however, is not so much silence as themselves.
+e *not so much A as B* kalıbında öne çıkan B'dir: kendileri.
+n In *not so much A as B*, B is stressed: themselves.
+? mcq | According to the text, what is hard to bear in the room?
+* the lack of an echo
+- the darkness | *It is not the darkness that disturbs them.* | The text says that it isn't the darkness.
+- the loud machines | Odada makine yok. | There are no machines in the room.
+- the cold air | Sıcaklıktan söz edilmiyor. | Temperature isn't mentioned.
+k It is not the darkness that disturbs them, for the lights may be on, but the missing echo
+e *It is not A that …, but B*: vurgu yankının yokluğunda.
+n *It is not A that …, but B* puts the stress on the missing echo.
+? tfng | Most visitors stay in the room for more than an hour.
 = F
-k At night the difference can be even greater
-e *even greater*: gece fark daha da büyüyebiliyor.
-n *even greater*: at night the difference can grow.
-% U.S. EPA: Using Trees and Vegetation to Reduce Heat Islands | https://www.epa.gov/heatislands/using-trees-and-vegetation-reduce-heat-islands
+k Rarely does anyone stay for an hour.
+e *Rarely does anyone*: neredeyse hiç kimse.
+n *Rarely does anyone* means almost nobody.
+% CNN Style: Inside the world's quietest room | https://amp.cnn.com/cnn/style/article/anechoic-chamber-worlds-quietest-room
 s IELTS Task 1'de *twice as high as, by far the highest, half as many* kalıpları veri karşılaştırmasını güçlendirir. | In IELTS Task 1, *twice as high as, by far the highest, half as many* make comparisons stronger.
 
 @@ gr_x6_future_in_past | C1 | Future in the past | Geçmişten geleceğe bakmak: was going to, would

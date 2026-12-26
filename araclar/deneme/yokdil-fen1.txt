@@ -644,7 +644,7 @@ Almost a quarter of the land in the Northern Hemisphere is covered by permafrost
 #P r3
 Bats hunt in the dark by sending out high-pitched calls and listening for the echoes. Many moths have ears that warn them of an approaching bat, and some tiger moths go a step further: they answer with rapid clicks of their own. What the clicks are for was long a matter of debate. They might startle the bat, warn it that the moth tastes bad, or interfere with its sonar. To decide between these possibilities, researchers in the United States let bats hunt a clicking species again and again over several days. If the clicks merely startled the hunters, the effect should wear off once they got used to the sound. If the clicks were a warning, inexperienced bats should at first catch the moths and only later learn to leave them alone. Neither pattern appeared: success rates were poor from the start and stayed poor. Moths whose sound organs had been removed, by contrast, were caught and eaten without hesitation, so a bad taste could not be the explanation. The clicks, it seems, blur the echoes, and the bat, no longer sure how far away its dinner is, misses it by a hair's breadth.
 #P r4
-In 1901 divers working on a Roman shipwreck near the Greek island of Antikythera brought up a lump of corroded bronze. Among the statues found at the same site it attracted little attention until someone noticed that it contained gear wheels. For decades the finely cut teeth puzzled scholars, since nothing so complicated was supposed to have existed two thousand years ago. Only when the fragments were examined with powerful X-rays, which also revealed hundreds of hidden letters, did the purpose of the device become clear. By turning a handle, it appears, its owner could follow the movements of the Sun and the Moon and find out when an eclipse was likely. About thirty gears have survived, and others must have been lost. What is perhaps most surprising is what happened next, namely nothing: for roughly a thousand years no machine of comparable complexity is known to have been made. Whether the knowledge died out or was passed on through objects that have disappeared, historians cannot yet say. Bronze was valuable, after all, and old instruments were usually melted down. The Antikythera mechanism may have been saved precisely because it was lost at sea.
+Why is ice slippery? For more than a century, school books gave a simple answer: the blade of a skate presses on the ice, the pressure lowers its melting point, and the skater glides on a thin film of water. The calculation does not support this. The pressure of a skate lowers the melting point by only about three degrees, yet people skate happily at minus ten. Friction was suggested next, since rubbing produces heat; but ice is slippery even when one is standing still on it. In 2018 a team from Amsterdam and Mainz offered a more convincing explanation. The molecules on the surface of ice have fewer neighbours to hold on to than those inside it. They are therefore only loosely attached, and they roll about like tiny balls; the warmer the ice, the more of them move. The researchers pulled steel balls across ice at many temperatures. At minus one hundred degrees there was a great deal of friction, whereas at minus seven the balls slid most easily. Closer to the melting point, friction rose again, because the ice became so soft that whatever was moving across it began to dig into the surface. Minus seven happens to be the temperature at which speed-skating rinks are kept. The people who look after them had found the right answer long before the physicists.
 #P r5
 In the late 1940s Richard Hamming, a mathematician at Bell Laboratories in the United States, used to run his calculations at weekends, when no one was there to look after the computer. The machine was able to notice when something had gone wrong; on weekdays it then stopped and flashed its lights until someone came to help. At weekends it simply abandoned the job and went on to the next. After losing his work in this way more than once, Hamming asked himself why a machine that could detect an error could not also find out where it was and put it right. The simplest solution, sending every piece of information three times and trusting the majority, was reliable but wasteful. Hamming's idea, published in 1950, was to add a few carefully chosen check digits, each of which covered a different group of the data. If something went wrong, the pattern of failed checks pointed straight to the digit at fault. More powerful codes of the same kind are now everywhere. They explain why a scratched disc can still play music and why a torn or dirty QR code can often still be read.
 #B Okuduğunu anlama | Reading comprehension | Soruları parçaya göre cevaplayın.
@@ -758,43 +758,53 @@ E Ses organı alınan güveler duraksamadan yendi; demek ki tatları kötü değ
 N Moths without sound organs were eaten without hesitation, so they cannot have tasted bad.
 K Moths whose sound organs had been removed, by contrast, were caught and eaten without hesitation, so a bad taste could not be the explanation.
 X B | Başarı oranı baştan sona aynı kaldı. | Success rates stayed the same throughout.
-Q According to the passage, the device puzzled scholars for a long time because ----.
+Q According to the passage, the oldest explanation is not satisfactory because ----.
 P r4
 T neden-sonuc
-- its gears had been damaged by the divers
-- it had been hidden inside a bronze statue
-- the letters that could be read on it belonged to an unknown language
-* they did not think that such complex machines had existed at that time
-- most of its gears had been stolen from the site
-E "nothing so complicated was supposed to have existed two thousand years ago": o çağda bu kadar karmaşık bir şey beklenmiyordu.
-N Nothing so complicated was supposed to have existed two thousand years ago.
-K For decades the finely cut teeth puzzled scholars, since nothing so complicated was supposed to have existed two thousand years ago.
-X B | Heykellerle aynı yerde bulundu, içinde değil. | It was found at the same site as the statues, not inside one.
-Q It can be understood from the passage that the X-rays ----.
+- it was never written down in a school book
+- a skate does not press on the ice at all
+- rubbing the ice produces too much heat
+* ice is slippery even when it is too cold for pressure to melt it
+- it was suggested by people who had never tried to skate
+E Basınç erime noktasını ancak üç derece düşürüyor; oysa insanlar -10'da da kayıyor.
+N Pressure lowers the melting point by only about three degrees, yet people skate at minus ten.
+K The pressure of a skate lowers the melting point by only about three degrees, yet people skate happily at minus ten.
+X A | Tersine, bir yüzyıldan uzun süre okul kitaplarında yer aldı. | On the contrary, school books gave it for over a century.
+X B | Bastığı kabul ediliyor; etkisi yetmiyor. | It does press on the ice, but the effect is too small.
+X C | Sürtünme ikinci açıklama; o da başka nedenle reddediliyor. | Friction is the second explanation, rejected for another reason.
+X E | Açıklamayı yapanlar hakkında böyle bir bilgi yok. | Nothing is said about who suggested it.
+D bc_neden
+Q It can be understood from the passage that the molecules on the surface of ice ----.
 P r4
 T cikarim
-- proved that the ship was Roman
-* showed details that could not be seen on the surface
-- damaged some of the fragments
-- were used to find the missing gears
-- made it possible to start the machine again after two thousand years
-E Röntgen "hidden letters" ortaya çıkardı: yüzeyden görülmeyen yazılar.
-N The X-rays revealed "hidden letters", that is, details not visible from outside.
-K Only when the fragments were examined with powerful X-rays, which also revealed hundreds of hidden letters, did the purpose of the device become clear.
-X D | Kayıp dişliler hâlâ kayıp: "others must have been lost". | The missing gears are still missing.
-Q With the last sentence of the passage, the writer suggests that ----.
-P r4
-T cikarim
-- the device would have been far more useful to people living on land
-- the sailors threw the device into the sea on purpose
-* it would probably have been melted down if it had stayed on land
-- other ships of that time carried similar machines
-- sea water protects bronze better than a museum can
-E Eski bronz aletler eritiliyordu; batık olduğu için bu alet eritilmekten kurtuldu.
-N Old bronze instruments were usually melted down, so being lost at sea is what saved this one.
-K Bronze was valuable, after all, and old instruments were usually melted down. // The Antikythera mechanism may have been saved precisely because it was lost at sea.
-X E | Deniz suyu bronzu korumadı; alet "corroded" bulundu. | The device was found corroded, so sea water did not protect the metal.
+- stop moving when the ice becomes warmer
+* are held less firmly than those below them
+- have more neighbours than those inside the ice
+- are of a different kind from the rest of the ice
+- turn into water as soon as someone stands on them
+E Yüzeydekilerin tutunacağı komşu daha az: "only loosely attached".
+N They have fewer neighbours to hold on to, so they are only loosely attached.
+K The molecules on the surface of ice have fewer neighbours to hold on to than those inside it. They are therefore only loosely attached
+X A | "the warmer the ice, the more of them move": ısındıkça daha çoğu hareket ediyor. | "the warmer the ice, the more of them move" says the opposite.
+X C | Metin daha az komşuları olduğunu söylüyor. | The passage says that they have fewer neighbours.
+X D | Aynı molekül; farkı yalnız konumu. | They are the same molecules in a different position.
+X E | Üstünde durmak buzu eritmiyor; bu açıklama reddedildi. | Standing on ice does not melt it; that idea was rejected.
 D bc_cikarim
+Q We learn from the passage that ice just below its melting point ----.
+P r4
+T ayrinti
+- is as slippery as ice at minus one hundred degrees
+- is what speed-skating rinks try to provide
+* causes more friction because it is soft
+- has no loose molecules left on its surface
+- makes steel balls slide more easily than ever
+E Erime noktasına yakın buz yumuşuyor, kayan şey yüzeye gömülüyor, sürtünme artıyor.
+N Near the melting point the ice is so soft that moving objects dig into it, and friction rises.
+K Closer to the melting point, friction rose again, because the ice became so soft
+X A | -100 derecede sürtünme çok yüksek; metin iki durumu eşit saymıyor. | At minus one hundred there was a great deal of friction, and the two are not called equal.
+X B | Pistler -7 derecede tutuluyor. | Rinks are kept at minus seven.
+X D | Isındıkça daha çok molekül serbest kalıyor. | The warmer the ice, the more molecules move.
+X E | Bilyeler en kolay -7 derecede kaydı. | The balls slid most easily at minus seven.
 Q According to the passage, Hamming began to think about correcting errors because ----.
 P r5
 T neden-sonuc

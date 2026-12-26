@@ -391,29 +391,29 @@ n *demand declined = people want less*.
 e *ahead of schedule = earlier than planned*.
 n *ahead of schedule = earlier than planned*.
 #3
-M Until 1967 people in Sweden drove on the left, while their neighbours drove on the right. In a vote in 1955 most Swedes had said no to a change, but the government went ahead eight years later. Early on Sunday 3 September 1967 all traffic had to stop at ten to five. Cars moved carefully to the other side, waited, and at five o'clock started again. Thousands of signs had been moved during the night. Accidents actually fell in the first weeks, probably because everybody was driving with great care, but within a few years the numbers were back to normal.
+M Green Bank is a very quiet village in the mountains of West Virginia, in the United States. Fewer than 150 people live there, and their mobile phones do not work. This is not because the village is too far away. Next to it stands one of the largest radio telescopes in the world, which listens to weak signals from space. A phone or a wireless connection nearby could hide those signals, so both are banned. If a signal that should not be there appears, a man gets into his car, follows it to the house and asks the owner to switch the machine off. Visitors who want to ring home have to look for a telephone with a wire. Some people find this hard to live with; others have moved to Green Bank because of it.
 ? mcq | Which sentence says the same as the text?
-* Most voters were against the new rule.
-- Most voters wanted to drive on the right. | Oylamada çoğunluk hayır dedi. | Most people said no.
-- There was no vote about the change. | 1955'te oylama yapıldı. | There was a vote in 1955.
-- The vote was held in 1967. | Oylama 1955'te, değişim 1967'de. | The vote was in 1955.
-k In a vote in 1955 most Swedes had said no to a change
-e *said no to a change = were against the new rule*.
-n *said no to a change = were against the new rule*.
-? tfng | For a short time after the change, the roads were safer.
+* You may not use a mobile phone near the telescope.
+- The village is too far away for a phone signal. | *This is not because the village is too far away.* | The text says that this isn't the reason.
+- Only visitors are allowed to use mobile phones. | Ziyaretçiler de telli telefon arıyor. | Visitors have to look for a telephone with a wire too.
+- People in Green Bank have never seen a mobile phone. | Telefonları var, ama çalışmıyor. | They have phones, but the phones don't work.
+k A phone or a wireless connection nearby could hide those signals, so both are banned.
+e *are banned = you may not use*: yasak, başka sözlerle.
+n *are banned* = *you may not use*.
+? tfng | For some people, the quiet is a reason to live in Green Bank.
 = T
-k Accidents actually fell in the first weeks
-e *Accidents fell* = yollar daha güvenliydi; *in the first weeks* = kısa süre.
-n *Accidents fell in the first weeks* = the roads were safer for a short time.
-? mcq | “the government went ahead” means that it
-* made the change in spite of the vote
-- won the race | Yarış yok. | There's no race.
-- changed its mind | Kararından vazgeçmedi. | It didn't change its mind.
-- left the country | Böyle bir şey yok. | Nothing like that happened.
-k most Swedes had said no to a change, but the government went ahead eight years later
-e *go ahead* = devam etmek, uygulamak; *but* oylamaya rağmen olduğunu gösterir.
-n *go ahead* = carry on with a plan; *but* shows it was in spite of the vote.
-% Wikipedia: Dagen H | https://en.wikipedia.org/wiki/Dagen_H
+k others have moved to Green Bank because of it
+e *have moved … because of it* = burada yaşamalarının nedeni bu.
+n *have moved … because of it* = it is their reason for living there.
+? mcq | “switch the machine off” means to
+* stop it working
+- take it outside | *take out* olurdu. | That would be *take it out*.
+- sell it | Satmakla ilgisi yok. | It has nothing to do with selling.
+- mend it | *mend, repair* “onarmak” demek. | *mend* and *repair* mean something else.
+k asks the owner to switch the machine off
+e *switch off* = kapatmak; makine kapanınca sinyal de kesilir.
+n *switch off* = stop a machine; then the signal stops too.
+% VOA Learning English: An American Town without Wi-Fi or Mobile Phones | https://learningenglish.voanews.com/amp/an-american-town-without-wi-fi-or-mobile-phones/3805178.html
 s IELTS ve TOEFL okuma soruları neredeyse bütünüyle eşanlam avıdır; YDS'nin “en yakın anlam” soruları da öyle. | IELTS and TOEFL reading questions are almost entirely a paraphrase hunt, and so are the YDS restatement questions.
 
 @@ bc_tfng | B2 | True, False or Not Given? | Doğru, Yanlış, Verilmemiş: farkı ne? | bec:verilmemis
@@ -833,30 +833,30 @@ n *cause* + object + *to*.
 e *thought to be* + *in part*: olası ve kısmi neden.
 n *thought to be* + *in part*: a likely, partial cause.
 #3
-M In April 1815 Mount Tambora, in what is now Indonesia, erupted with enormous force. Gas from the volcano spread through the upper air and for more than a year reflected part of the sun's light back into space. As a result, the summer of 1816 hardly arrived in much of Europe and North America. Snow fell in June, harvests failed and the price of bread and oats rose sharply. In a cold, wet house by Lake Geneva a group of friends, kept indoors by the weather, passed the time by inventing ghost stories; Mary Shelley's became Frankenstein. Some writers add that the lack of oats for horses led a German baron to invent an early bicycle, but there is little evidence for this link.
-? mcq | What was the direct cause of the cold summer?
-* Gas in the upper air reflected sunlight.
-- Harvests failed. | Bu soğuğun sonucu. | This was a result of the cold.
-- Snow fell in June. | Bu soğuğun bir belirtisi. | This was a sign of the cold.
-- Oats became expensive. | Bu da bir sonuç. | This was a result too.
-k Gas from the volcano spread through the upper air and for more than a year reflected part of the sun's light back into space. As a result
-e Zincir: patlama → gaz → güneş ışığının yansıması → soğuk yaz.
-n The chain is eruption → gas → reflected light → cold summer.
-? mcq | How are the weather and Frankenstein connected?
-* The rain kept the friends inside, where they invented stories.
-- The story is about a volcano. | Hikâyenin konusu verilmiyor. | The text doesn't say what the story is about.
-- Mary Shelley disliked cold weather. | Duygusu söylenmiyor. | Her feelings aren't mentioned.
-- The book caused people to stay indoors. | Ok ters çevrilmiş. | The arrow is reversed.
-k a group of friends, kept indoors by the weather, passed the time by inventing ghost stories
-e *kept indoors by the weather* nedeni veriyor.
-n *kept indoors by the weather* gives the reason.
-? tfng | It has been shown that expensive oats caused the invention of the bicycle.
+M The Aral Sea, in Central Asia, was once the fourth largest lake in the world. In the 1960s the two rivers that fed it were diverted to water cotton fields in the desert. With so little water coming in, the lake shrank year after year. What remained grew saltier, the fish disappeared, and the fishing towns lost their living. Then came a second problem. Wind carried salty dust from the bare lake bed onto the fields, so farmers needed even more river water to wash the soil. The weather changed as well: without the lake to soften them, winters became colder and summers hotter. Doctors in the region report many illnesses, and the dust is an obvious suspect. The drinking water is poor too, however, and it is difficult to separate the two.
+? mcq | What was the direct cause of the shrinking of the lake?
+* The water of its rivers was used for cotton fields.
+- The summers became hotter. | Bu, gölün küçülmesinin sonucu. | This was a result of the shrinking.
+- The lake became too salty for fish. | Bu da bir sonuç: su azalınca tuz arttı. | This was a result too: less water meant more salt.
+- The wind carried its water away. | Rüzgâr suyu değil, tozu taşıdı. | The wind carried dust, not water.
+k the two rivers that fed it were diverted to water cotton fields in the desert
+e Zincir: nehirler çevrildi → göle su gelmedi → göl küçüldü.
+n The chain is rivers diverted → no water coming in → smaller lake.
+? mcq | Why did farmers begin to need more water than before?
+* Salty dust had settled on their soil.
+- They had started to raise fish. | Balıkçılık bitti, başlamadı. | Fishing ended; it didn't begin.
+- Cotton prices were rising quickly. | Fiyattan söz edilmiyor. | Prices aren't mentioned.
+- The winters were too cold for cotton. | Soğuk ayrı bir sonuç, sulamayla bağlanmıyor. | The cold is a separate result; it isn't linked to watering.
+k Wind carried salty dust from the bare lake bed onto the fields, so farmers needed even more river water to wash the soil
+e *so* bağı kuruyor: tuzlu toz → toprağı yıkamak → daha çok su.
+n *so* makes the link: salty dust → washing the soil → more water.
+? tfng | It has been proved that the dust causes most of the illnesses in the region.
 = F
-x NG | Metin bu bağdan söz ediyor ve kanıtın çok az olduğunu söylüyor. | The text does discuss this link and says there's little evidence for it.
-k there is little evidence for this link
-e *there is little evidence for this link*: gösterilmiş değil.
-n *there is little evidence for this link*, so it hasn't been shown.
-% UCAR: Mount Tambora and the Year Without a Summer | https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer
+x NG | Metin bu bağdan söz ediyor: toz “şüpheli”, ama iki nedeni ayırmak zor. | The text does discuss this link: the dust is a suspect, but the two causes are hard to separate.
+k it is difficult to separate the two
+e *suspect* ve *difficult to separate*: kanıtlanmış değil.
+n *suspect* and *difficult to separate* show that it hasn't been proved.
+% NASA Earth Observatory: World of Change, Shrinking Aral Sea | https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/
 s YDS'de *result in / result from, due to, thanks to, owing to* hem bağlaç hem edat sorusudur. IELTS Task 1'de grafikte görünmeyen bir nedeni yazma. | YDS tests *result in / result from, due to, thanks to, owing to* often. In IELTS Task 1 don't write a cause that the chart doesn't show.
 
 @@ bc_anafikir | B2 | Main idea or just a detail? | Ana fikir mi, ayrıntı mı? | bec:ana-fikir
@@ -947,24 +947,24 @@ n The last sentence joins the two halves into one idea.
 e *For example* ayrıntı habercisidir.
 n *For example* signals a detail.
 #3
-M In the great hotels and apartment houses of the nineteenth century, the best rooms were on the first floor or two. Nobody rich wanted to climb six flights of stairs, so the space under the roof was left to servants and poor artists. Then came the passenger lift. Within a few decades the order was reversed: the higher the floor, the better the air, the quieter the room and the higher the price. The attic, once a symbol of poverty, was given a new name, the penthouse. We usually say that the lift allowed cities to grow upwards, but it also turned the meaning of up and down on its head.
+M Before electric washing machines, the family laundry meant carrying water, rubbing, rinsing and wringing, often for a whole day. The new machine promised to give that day back, and in one sense it did: each load needed far less effort. Yet when historians added up the hours that full-time housewives in America spent on housework, they found that the total had hardly changed between the 1920s and the 1960s. Shirts that had once been worn for days were now washed after one. Sheets were changed more often, the paid helper had disappeared, and the picture of a clean home became stricter with every new appliance. We usually say that machines save time, but they can also change our idea of how much work is enough.
 ? mcq | What is the main idea of the text?
-* The lift changed which floors people value.
-- The lift made tall buildings possible. | Yazar bunu “genelde söylediğimiz” diye anıp asıl fikre geçiyor. | The writer mentions this as what we usually say and moves on to the real point.
-- Servants lived under the roof. | Doğru ama tek bir ayrıntı. | It's true, but it's one detail.
-- Hotels in the nineteenth century were uncomfortable. | Metin bunu söylemiyor. | The text doesn't say this.
-k it also turned the meaning of up and down on its head
-e Son cümledeki *but it also* asıl fikri veriyor: yukarı ile aşağının değeri tersine döndü.
-n *but it also* in the last sentence gives the real point: the value of up and down was reversed.
-? mcq | Why does the writer mention the penthouse?
-* as an example of how the top floor gained status
-- to give the date of an invention | Tarih verilmiyor. | No date is given.
-- to show that artists became rich | Sanatçıların zenginleştiği yazmıyor. | It doesn't say the artists became rich.
-- to describe how lifts work | Çalışma biçimi anlatılmıyor. | How lifts work isn't described.
-k The attic, once a symbol of poverty, was given a new name, the penthouse.
-e Yoksulluk simgesi çatı katı pahalı bir yere dönüştü: ana fikrin örneği.
-n The attic went from poverty to luxury: an example of the main idea.
-% Andreas Bernard, Lifted: A Cultural History of the Elevator (NYU Press) | https://nyupress.org/9780814787168/lifted/
+* A machine can raise our standards instead of saving us time.
+- Washing by hand used to be very hard work. | Doğru ama yalnız giriş ayrıntısı. | It's true, but it's only an opening detail.
+- Washing machines were too expensive for most families. | Fiyattan söz edilmiyor. | The price isn't mentioned.
+- Housewives in the past worked harder than they do now. | Metin tersini gösteriyor: toplam saat değişmemiş. | The text shows that the total hours hardly changed.
+k they can also change our idea of how much work is enough
+e Son cümledeki *but they can also* asıl fikri veriyor; öncekiler onun kanıtı.
+n *but they can also* in the last sentence gives the real point; the rest supports it.
+? mcq | Why does the writer mention shirts?
+* as an example of a standard that went up
+- to explain how the machine works | Makinenin çalışması anlatılmıyor. | How it works isn't described.
+- to show that clothes had become cheaper | Ucuzlamadan söz edilmiyor. | Nothing is said about cheaper clothes.
+- to describe what people wore at work | Konu giyim değil, yıkama sıklığı. | The point is how often they were washed, not what people wore.
+k Shirts that had once been worn for days were now washed after one.
+e Gömlek ana fikrin örneği: makine gelince daha sık yıkanmaya başladı.
+n The shirts illustrate the main idea: with the machine, people washed more often.
+% Cowan (1976), The “Industrial Revolution” in the Home, Technology and Culture | https://hss.sas.upenn.edu/sites/default/files/Industrial%20Revolution%20in%20the%20Home.pdf
 s IELTS başlık eşleştirme, TOEFL “main topic”, YDS “the passage is mainly about” soruları aynı beceriyi ölçer. | IELTS matching headings, TOEFL “main topic” and YDS “the passage is mainly about” all test this skill.
 
 @@ bc_ynng | C1 | Yes, No, Not Given: the writer's view | Yazar buna katılır mı? Evet, Hayır, Verilmemiş | bec:tutum
@@ -1156,32 +1156,33 @@ n *any of us* includes the author.
 e Kapanma, metnin beş adım ötesinde.
 n Closing down is several steps beyond the text.
 #3
-M In 1901 sponge divers brought up a lump of green bronze from a Roman shipwreck near the Greek island of Antikythera. For decades it lay in the Athens museum, listed among the less interesting finds. X-rays later revealed at least thirty gears inside, cut by hand more than two thousand years ago. By turning a handle, its owner could predict eclipses and follow the Moon. The teeth are so fine, and the design so sure of itself, that few engineers believe it was a first attempt. Yet nothing like it is known from the next thousand years. Bronze, of course, was always worth melting down.
-? mcq | What do most engineers think about the device?
-* Similar devices had probably been made before.
-- It was made by a beginner. | *so sure of itself* tersini söyler. | *so sure of itself* says the opposite.
-- It was never finished. | Çalıştığı anlatılıyor. | The text describes how it worked.
-- It is a modern copy. | İki bin yıldan eski olduğu yazıyor. | It's more than two thousand years old.
-k few engineers believe it was a first attempt
-e *few engineers believe it was a first attempt* → öncekiler olmalı.
-n *few engineers believe it was a first attempt* → there were probably earlier ones.
-? mcq | Why does the writer end with the sentence about bronze?
-* to suggest why other devices may not have survived
-- to explain why the device is green | Rengi baştan verilmiş, neden sorulmuyor. | The colour is mentioned earlier but isn't the point here.
-- to say how much the device cost | Fiyat verilmiyor. | No price is given.
-- to show that the device was melted | Cihaz müzede. | The device is in the museum.
-k Yet nothing like it is known from the next thousand years. Bronze, of course, was always worth melting down.
-e İki cümle yan yana: benzeri bulunmuyor, çünkü tunç eritilip yeniden kullanılmış olabilir.
-n The two sentences together suggest that others may have been melted and reused.
-? mcq | What can we infer about the museum in the early years?
-* It did not realise how important the object was.
-- It refused to show the object. | *listed among the finds*: kayıtlıydı, sergilenmesi reddedilmedi. | It was listed; nobody refused to show it.
-- It bought the object from the divers. | Satın almadan söz edilmiyor. | Buying isn't mentioned.
-- It knew about the gears. | Dişliler sonradan röntgenle bulundu. | The gears were found later by X-ray.
-k listed among the less interesting finds
-e *less interesting finds* arasında duruyordu: değeri anlaşılmamıştı.
-n It was listed among the *less interesting finds*, so its value wasn't understood.
-% Freeth et al. (2006), Nature | https://doi.org/10.1038/nature05357
+M In September 1991 two German hikers, high in the mountains between Austria and Italy, saw the upper half of a man sticking out of the melting ice. The first people who came to free him used a jackhammer. A few days later an archaeologist looked at the axe that had been lying beside him. Its blade was pure copper. The man had been dead for more than five thousand years. He had with him a bow that was not yet finished, and in his stomach was a large meal of ibex, deer and wheat. Ten years passed before an X-ray showed an arrowhead deep in his left shoulder. The axe, which must have been worth a small fortune, had been left where it fell.
+? mcq | What does the jackhammer tell us?
+* Nobody realised yet how old the body was.
+- The body was found in summer. | Eylülde bulundu; aletin mevsimle ilgisi yok. | It was September, and the tool says nothing about the season.
+- The ice was softer than usual. | Yumuşak buzda böyle bir alete gerek olmazdı. | Soft ice wouldn't need such a tool.
+- The hikers had brought heavy tools with them. | Aleti yürüyüşçüler değil, sonradan gelenler kullandı. | It was used by those who came later, not by the hikers.
+k The first people who came to free him used a jackhammer. A few days later an archaeologist looked at the axe
+e Beş bin yıllık bir bulguya kimse böyle davranmaz: değerini henüz bilmiyorlardı.
+n Nobody would treat a find from five thousand years ago like that, so its age wasn't known yet.
+? mcq | Why does the writer mention that the axe had been left behind?
+* to suggest that he wasn't killed for his possessions
+- to prove that he died in an accident | Omuzdaki ok bunu dışlıyor. | The arrow in his shoulder rules this out.
+- to explain how the hikers noticed him | Onu buzdan çıkan gövdesiyle fark ettiler. | They noticed his body, not the axe.
+- to show that copper was common at that time | *worth a small fortune* tersini söylüyor. | *worth a small fortune* says the opposite.
+k The axe, which must have been worth a small fortune, had been left where it fell.
+e Çok değerli bir şey alınmamış: neden soygun olmasa gerek.
+n Something so valuable wasn't taken, so robbery is unlikely.
+? mcq | What can we infer from the large meal?
+* He probably didn't feel in danger shortly before he died.
+- He had been hungry for several days. | Açlık hakkında ipucu yok. | Nothing suggests that he had been hungry.
+- He lived mainly by growing wheat. | Bir öğünden yaşam biçimi çıkarılamaz. | One meal can't tell us how he lived.
+- He had stolen the food from his enemies. | Metinde buna dayanak yok. | The text gives no support for this.
+k in his stomach was a large meal of ibex, deer and wheat
+e Kaçan biri oturup büyük bir öğün yemez. *probably* sözü çıkarımı ölçülü tutuyor.
+n Someone running for his life doesn't sit down to a large meal. *Probably* keeps the inference careful.
+% Smithsonian Magazine: Testimony From the Iceman | https://www.smithsonianmag.com/science-nature/testimony-from-the-iceman-75198998/
+% Live Science: Ötzi the Iceman | https://www.livescience.com/otzi-the-iceman
 s TOEFL'da “What can be inferred”, YDS'de “It can be understood from the passage” diye sorulur. Doğru şık neredeyse her zaman en ölçülü olandır. | TOEFL asks “What can be inferred”, YDS “It can be understood from the passage”. The right option is nearly always the most careful one.
 
 @@ bc_uzun | C1 | Taking a long sentence apart | Uzun cümleyi çözmek: özneyi ve asıl fiili bul | bec:yapi

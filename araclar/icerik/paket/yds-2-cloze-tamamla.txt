@@ -46,48 +46,51 @@ e *By* + geçmiş nokta: o tarihe kadar tamamlanmış iş = *had become*.
 n *By* + a past point → past perfect.
 
 @@ yds-cloze-02 | YDS | cloze | B2 | genel | 2026-YDS/1
-P On a still summer night the centre of a large city can be several degrees warmer than the countryside (1) ____ it. The reason lies mainly in the materials (2) ____ cities are built. Asphalt and concrete absorb heat during the day and release it slowly after sunset, (3) ____ fields and woods cool down quickly. Traffic, factories and air conditioners add heat of (4) ____ own. Planting trees, painting roofs white and leaving open spaces for the wind can all help, but such measures are most effective when they (5) ____ before a district is built rather than afterwards.
-% U.S. Environmental Protection Agency: Heat Islands | https://www.epa.gov/heatislands
+P Large ships are extremely noisy, and their engines produce the same low notes that whales use to call one another. Nobody knew whether this did the animals any harm (1) ____ an unexpected silence fell on the sea. In the days after 11 September 2001, (2) ____ far fewer ships were allowed to sail, the noise in Canada's Bay of Fundy dropped sharply. By chance, scientists (3) ____ samples of right whales' droppings there at the time, and these contained fewer stress hormones than before. In later years, when the traffic did not stop, the level of the hormones did not fall (4) ____. The finding suggests that whales (5) ____ under stress for years without anyone noticing it.
+% Rolland et al. (2012), Proceedings of the Royal Society B | https://doi.org/10.1098/rspb.2011.2429
 ? mcq | (1)
-* surrounding
-- surrounded | Kırsal alan kenti çevreler; edilgen anlam ters. | The countryside surrounds the city, not the other way round.
-- surrounds | Cümlede ikinci çekimli fiil olur; bağlaç yok. | This would be a second main verb without a link.
-- to surround | Amaç bildirir. | This would express purpose.
-- having surrounded | Önce biten bir iş yok. | No earlier action is meant.
-e *the countryside which surrounds it* kısalınca *surrounding it*.
-n *which surrounds it* is shortened to *surrounding it*.
-? mcq | (2)
-* of which
-- which | *are built* arkasında *of* eksik kalırdı. | The preposition *of* would be missing.
-- whose | Arkasında ait olunan isim yok. | No possessed noun follows in this sense.
-- in that | *in that* “şu bakımdan ki” demektir. | *in that* means “because”.
-- by whom | *whom* insan içindir. | *whom* is for people.
-e *build something of a material* → *the materials of which cities are built*.
-n Cities are built *of* materials, so *of which*.
-? mcq | (3)
-* whereas
-- because | Tarlaların soğuması asfaltın ısı bırakmasının nedeni değil. | Fields cooling down isn't the cause.
-- so that | Amaç yok. | No purpose is expressed.
+* until
+- unless | Koşul değil, zaman anlatılıyor. | This is about time, not a condition.
 - in case | Önlem anlamı yok. | No precaution is meant.
-- unless | Koşul yok. | There's no condition.
-e Yavaş soğuyan kent ile çabuk soğuyan kır karşılaştırılıyor: *whereas* = oysa.
-n Slow cooling in the city is contrasted with quick cooling outside: *whereas*.
+- as long as | “-dığı sürece” anlamı cümleyi bozar. | “For as long as” makes no sense here.
+- since | *knew* basit geçmiş; *since* ile *had known* gerekirdi. | *since* would need a perfect tense, not *knew*.
+e *Nobody knew … until*: sessizlik çökene kadar kimse bilmiyordu.
+n *Nobody knew … until*: the silence was the moment when they found out.
+? mcq | (2)
+* when
+- which | Cümlenin öznesi zaten var; zaman zarfı gerekiyor. | The clause already has a subject; a time word is needed.
+- where | Yer değil, *the days* anlatılıyor. | It refers to *the days*, not to a place.
+- whose | Arkasında ait olunan bir isim yok. | No possessed noun follows.
+- whom | İnsan için kullanılır. | It's used for people.
+d gr_x2_relative_clauses
+e *In the days …, when …*: günleri niteleyen zaman cümleciği.
+n *when* describes *the days*.
+? mcq | (3)
+* were collecting
+- are collecting | *at the time* 2001'i gösteriyor. | *at the time* means 2001.
+- have been collecting | *at the time* bitmiş bir zaman; present perfect olmaz. | The time is finished, so a present perfect is impossible.
+- will be collecting | Gelecek değil. | It isn't the future.
+- collect | Geçmişte süren bir iş anlatılıyor. | A past activity in progress is described.
+d gr_x6_past_continuous
+e *at the time* + o sırada süren iş: *were collecting*.
+n An activity in progress *at the time*: past continuous.
 ? mcq | (4)
-* their
-- its | Özne üç öge: çoğul. | The subject is plural.
-- them | *own* önünde iyelik sıfatı gerekir. | *own* needs a possessive.
-- theirs | *theirs own* denmez. | *theirs* can't come before *own*.
-- whose | Yeni bir cümlecik açılmıyor. | No relative clause begins here.
-e *of their own* = kendilerine ait. *Traffic, factories and air conditioners* çoğul.
-n *of their own*, because the subject is plural.
+* either
+- neither | Fiil zaten olumsuz; iki olumsuz birlikte olmaz. | The verb is already negative.
+- too | Olumsuz cümlenin sonunda *too* kullanılmaz. | *too* isn't used at the end of a negative sentence.
+- nor | Cümle sonunda duramaz. | It can't stand at the end.
+- both | İki şeyi birden gösterir; burada yeri yok. | It refers to two things together.
+e Olumsuz cümlede “de/da”: *did not stop … did not fall either*.
+n In a negative sentence “also” is *either*.
 ? mcq | (5)
-* are planned
-- plan | Önlemler plan yapmaz, planlanır. | Measures don't plan; they are planned.
-- will plan | Hem etken hem de *when* cümlesinde *will* olmaz. | It's active, and *will* isn't used after this *when*.
-- were planning | Zaman ve çatı yanlış. | Both the tense and the voice are wrong.
-- had been planned | Genel bir doğru anlatılıyor, geçmişten önceki bir olay değil. | This is a general truth, not an earlier past event.
-e *they = measures*: edilgen, geniş zaman.
-n *they* = the measures, so a passive present is needed.
+* had been living
+- are going to live | *for years without anyone noticing* geçmişe bakıyor. | *for years without anyone noticing* looks back.
+- living | Çekimli fiil gerekiyor. | A finite verb is needed.
+- to have lived | *that* cümleciği mastar almaz. | A *that*-clause can't take an infinitive.
+- will have lived | Gelecekte bitecek bir iş değil. | It isn't about a future point.
+d gr_x6_past_perfect
+e Fark edilmeden önce yıllarca süren durum: *had been living*.
+n A situation that had gone on for years before it was noticed.
 
 @@ yds-cloze-03 | YDS | cloze | B2 | genel | 2026-YDS/1
 P An octopus has about five hundred million neurons, a number in the same range as that of a dog. (1) ____, only about a third of them are in its brain; the rest are spread through its eight arms. Each arm can taste, touch and even solve simple problems (2) ____ waiting for instructions from above. In captivity octopuses (3) ____ to open jars, to recognise individual keepers and to squirt water at lamps that annoy them. What makes all this so remarkable is that our last common ancestor with them, a small worm-like creature, lived more than five hundred million years (4) ____. Intelligence, it (5) ____, has been invented on this planet at least twice.

@@ -377,28 +377,29 @@ n The process of becoming accustomed: *getting used to*.
 e Yürümek tekrarlanan bir iş: *We would walk…* da doğru.
 n Walking is a repeated action, so *We would walk…* also works.
 #3
-M For centuries, ice was a luxury. Before electric fridges, people in New England used to cut thick blocks of ice from frozen lakes and sell them as far away as India. Workers would cover the ice with sawdust, because it kept the cold in. Many buyers in hot countries were not used to cold drinks and did not know what to do with the ice. The trade had to teach them, and slowly they got used to the idea.
-? mcq | Why did the workers use sawdust?
-* It stopped the ice from melting quickly.
-- It made the ice cleaner. | Temizlikten söz edilmiyor. | The text doesn't mention cleaning.
-- Buyers in India asked for it. | Alıcıların isteği anlatılmıyor. | It doesn't say buyers asked for it.
-- It was a kind of ice. | *sawdust* talaş demektir. | *sawdust* is dust from cut wood.
-k Workers would cover the ice with sawdust, because it kept the cold in
-e *kept the cold in* soğuğu içeride tuttu, yani buz geç eridi.
-n *kept the cold in* means the ice melted more slowly.
-? mcq | “Many buyers … were not used to cold drinks” means that cold drinks
-* were new and strange to them.
-- were not used by anyone in the past. | Bu *didn't use to drink* gibi bir anlam değil; alışkanlık değil, alışkın olmama anlatılıyor. | It's about not being accustomed, not about past use.
-- were too expensive for them. | Fiyat hakkında bilgi yok. | There's no information on price.
-- were forbidden in their countries. | Yasaktan söz edilmiyor. | Nothing says they were forbidden.
-k Many buyers in hot countries were not used to cold drinks and did not know what to do with the ice
-e *not used to* + isim: alışkın değillerdi, onlara yabancıydı.
-n *not used to* + noun: it was unfamiliar.
-? fill | People ____ to cut ice from lakes, but now we have fridges.
+M Before alarm clocks were cheap, many workers in British towns used to pay somebody to wake them. This person, the knocker-up, would walk through the dark streets and tap on the bedroom windows with a long stick. In London a woman called Mary Smith used to shoot dried peas at the glass instead. It wasn't a job for everyone: you had to be used to getting up in the middle of the night. Slowly, families got used to having a clock of their own. By 1960 only a few knocker-ups were still working, most of them in small towns.
+? mcq | Why did people pay a knocker-up?
+* They had no alarm clock at home.
+- They wanted somebody to clean their windows. | Pencereye temizlemek için değil, uyandırmak için vuruluyordu. | The windows were tapped, not cleaned.
+- They were afraid of the dark streets. | Korkudan söz edilmiyor. | Nobody is said to be afraid.
+- They worked during the night. | Gece çalışan knocker-up'tı. | It was the knocker-up who worked at night.
+k Before alarm clocks were cheap, many workers in British towns used to pay somebody to wake them
+e Çalar saat pahalıydı, işe geç kalmamak için birine para veriyorlardı.
+n Alarm clocks were expensive, so people paid someone to wake them.
+? mcq | “You had to be used to getting up in the middle of the night” means that it had to be
+* normal for you.
+- something you did only in the past. | Bu *used to get up* olurdu. | That would be *used to get up*.
+- forbidden for other people. | Yasak anlamı yok. | There's no idea of a ban.
+- your very first job. | İlk iş olmasıyla ilgisi yok. | It has nothing to do with a first job.
+k you had to be used to getting up in the middle of the night
+e *be used to* + *-ing*: alışkın olmak.
+n *be used to* + *-ing*: it is normal for you.
+? fill | People ____ to pay someone to wake them, but now they use their phones.
 = used
-k people in New England used to cut thick blocks of ice from frozen lakes
-e Artık yapılmayan eski iş: *used to cut*.
-n Something people no longer do: *used to cut*.
+k many workers in British towns used to pay somebody to wake them
+e Artık yapılmayan eski iş: *used to pay*.
+n Something people no longer do: *used to pay*.
+% JSTOR Daily: Who (and What) Was a Knocker-Upper? | https://daily.jstor.org/who-and-what-was-a-knocker-upper
 s Seçeneklerde *used to do* ile *be used to doing* yan yana durur. Boşluktan önce *am / is / are / get* varsa *-ing* seç. | Exams put *used to do* next to *be used to doing*. If *am / is / are / get* comes before the gap, choose *-ing*.
 
 @@ g_conditionals | B1 | If: real and unreal conditions | Koşul cümleleri: olur, olsa olur

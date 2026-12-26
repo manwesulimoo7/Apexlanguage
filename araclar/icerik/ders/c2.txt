@@ -81,29 +81,30 @@ n In a nominalised phrase the doer comes after *by*.
 e Yoğunluk amaç değil araçtır.
 n Density is a tool, not a goal.
 #3
-M On 26 April 1956 a converted oil tanker, the Ideal X, left Newark for Houston with fifty-eight metal boxes on its deck. The replacement of loose cargo by standard containers looked like a small change, yet its effect on trade was enormous. The loading of a ship had once required days of heavy work; now it took hours. The fall in handling costs, from almost six dollars a ton to about sixteen cents, made distance far less important than before. It also brought the disappearance of thousands of jobs on the docks.
-? mcq | What made distance less important?
-* a drop in the cost of moving cargo on and off ships
-- faster ships | Gemi hızından söz edilmiyor. | Ship speed isn't mentioned.
-- the discovery of new routes | Yeni rota yok. | There are no new routes in the text.
-- cheaper oil | Gemi eski bir petrol tankeriydi, petrol fiyatı geçmiyor. | The ship was a former tanker; oil prices aren't mentioned.
-k The fall in handling costs, from almost six dollars a ton to about sixteen cents, made distance far less important than before.
-e *The fall in handling costs … made distance far less important*: özne isimleşmiş neden.
-n The nominalised subject *The fall in handling costs* is the cause.
-? mcq | Which sentence says the same as the last one in the text?
-* Thousands of dock workers lost their jobs because of it.
-- Thousands of new jobs appeared on the docks. | *disappearance* “yok olma” demek. | *disappearance* means they were lost.
-- Dock workers left their jobs because the work was heavy. | Ayrılma nedeni ağır iş değil, konteyner. | The cause is the container, not heavy work.
-- Dock workers stopped using containers. | Böyle bir bilgi yok. | The text doesn't say this.
-k It also brought the disappearance of thousands of jobs on the docks.
-e *the disappearance of jobs* → *jobs disappeared*. İsmi fiile açınca anlam netleşir.
-n Unpack the noun: *the disappearance of jobs* → *jobs disappeared*.
-? fill | Loading a ship took days. → The ____ of a ship took days.
-= loading
-k The loading of a ship had once required days of heavy work
-e *the loading of a ship*.
-n *the loading of a ship*.
-% Marc Levinson, The Box (Princeton University Press) | https://press.princeton.edu/books/paperback/9780691170817/the-box
+M For nearly a century two dams on the Elwha River, in the north-west of the United States, produced electricity and blocked the way of the salmon. Their removal, which lasted from 2011 to 2014, was the largest project of its kind until then. The release of the sand and mud that had collected behind the walls changed the coast as well. For years the disappearance of the beaches near the river's mouth had worried local people; now the arrival of this material led to the growth of broad new ones. The return of the salmon came next. In September 2014 three of them were seen above the upper dam, for the first time in 102 years.
+? mcq | What made the new beaches grow?
+* material that the dams had been holding back
+- the building of a wall on the coast | *walls* barajın duvarları; kıyıya duvar yapılmadı. | *The walls* are the dams; nothing was built on the coast.
+- the return of the salmon to the river | Balıklar daha sonra döndü. | The fish came back later.
+- the electricity produced by the river | Elektriğin kumsalla ilgisi yok. | Electricity has nothing to do with the beaches.
+k the arrival of this material led to the growth of broad new ones
+e *the release of the sand and mud*: isimleşmiş neden, kumsalların büyümesine yol açıyor.
+n The nominalised cause is *the release of the sand and mud*; it led to new beaches.
+? mcq | “For years the disappearance of the beaches … had worried local people” means that for years people had been worried because
+* the beaches were vanishing.
+- they were not allowed to use the beaches. | Yasaktan söz edilmiyor. | No ban is mentioned.
+- the beaches were becoming too crowded. | Kalabalık yok; kumsal kayboluyor. | There's no crowd; the beach itself was going.
+- strangers were building on the beaches. | Yapılaşma metinde yok. | Building isn't in the text.
+k the disappearance of the beaches near the river's mouth had worried local people
+e İsmi fiile aç: *the disappearance of the beaches* → *the beaches were disappearing*.
+n Unpack the noun: *the disappearance of the beaches* → *the beaches were disappearing*.
+? fill | It took three years to remove the dams. → The ____ of the dams took three years.
+= removal
+k Their removal, which lasted from 2011 to 2014
+e *remove* → *the removal of the dams*.
+n *remove* → *the removal of the dams*.
+% U.S. Geological Survey: Fact Sheet 2018-3025 | https://pubs.usgs.gov/fs/2018/3025/fs20183025.pdf
+% National Park Service: First Salmon Return to the Upper Elwha in 102 Years | https://home.nps.gov/olym/learn/news/three-chinook-spotted-above-glines-canyon.htm
 s YDS okuma sorularında uzun özneler çoğu zaman isimleşmiş cümledir: *The gradual disappearance of…* gördüğünde kafanda “… yavaş yavaş kayboldu” diye aç. | Long subjects in YDS reading are often nominalised clauses: unpack *The gradual disappearance of…* as “… gradually disappeared”.
 
 @@ gr_x6_conditional_inversion | C2 | Were it not for, had it not been for, should you | Olmasaydı: devrik koşullar
@@ -396,27 +397,26 @@ n *raise a question*. *rise* takes no object.
 e *highly unlikely* sabit bir eşleşme.
 n *highly unlikely* is a fixed pair.
 #3
-M In 1985 three British scientists published a short paper that raised the alarm around the world: every spring, the ozone layer above Antarctica was losing much of its strength. The evidence was compelling, and the gases in fridges and spray cans soon attracted the blame. Within two years governments had reached an agreement, the Montreal Protocol, to phase the gases out. The treaty is widely regarded as a success. The hole still opens each year, but scientists expect the layer over Antarctica to make a full recovery by about 2066.
-? mcq | What happened by 1987?
-* Countries agreed to stop using certain gases step by step.
-- The ozone hole closed. | Delik hâlâ her yıl açılıyor. | The hole still opens each year.
-- The scientists changed their conclusion. | Böyle bir bilgi yok. | The text doesn't say this.
-- Fridges were banned. | Yasaklanan gazlar, buzdolapları değil. | It was the gases, not fridges.
-k Within two years governments had reached an agreement, the Montreal Protocol, to phase the gases out.
-e *reached an agreement … to phase the gases out*: aşamalı olarak bırakma anlaşması.
-n *phase out* means to stop using something step by step.
-? fill | Bir fiil yaz: The paper ____ the alarm. (metindeki gibi)
-= raised
-k published a short paper that raised the alarm around the world
-e *raise the alarm*: tehlikeyi haber vermek.
-n *raise the alarm*: to warn people of danger.
-? tfng | Scientists believe the ozone layer over Antarctica has already recovered.
-= F
-k scientists expect the layer over Antarctica to make a full recovery by about 2066
-e İyileşme gelecekte bekleniyor, delik hâlâ açılıyor.
-n Recovery is expected in the future; the hole still opens.
-% Farman, Gardiner and Shanklin (1985), Nature | https://doi.org/10.1038/315207a0
-% WMO: Scientific Assessment of Ozone Depletion 2022 | https://ozone.unep.org/science/assessment/sap
+M In the early twentieth century ships killed about 25,000 humpback whales in the western South Atlantic in little more than ten years. In the end only some 450 were left, and few people held out much hope for them. Protection came into force in the 1960s, and in the 1980s the member countries of the International Whaling Commission reached an agreement to stop commercial whaling altogether. The decision paid off. In 2019 researchers estimated the population at 25,000 and drew the conclusion that it had made an almost full recovery. New threats are taking shape, however: warmer seas may reduce the supply of krill, on which the whales depend.
+? mcq | What happened in the 1980s?
+* Countries agreed to stop hunting whales for profit.
+- The number of whales fell to its lowest point. | En düşük sayı koruma başlamadan önceydi. | The lowest point came before protection began.
+- Researchers counted 25,000 whales. | Bu 2019'da oldu. | That was in 2019.
+- Warmer seas reduced the supply of krill. | Bu, geleceğe dönük bir olasılık. | This is a possible future threat.
+k reached an agreement to stop commercial whaling altogether
+e *reach an agreement* anlaşmaya varmak; *commercial* kazanç için yapılan.
+n *reach an agreement* means to agree after talks; *commercial* means done for profit.
+? fill | Bir fiil yaz: Researchers ____ the conclusion that the whales had recovered. (metindeki gibi)
+= drew
+k drew the conclusion that it had made an almost full recovery
+e *draw a conclusion*: sonuç çıkarmak. *make a conclusion* denmez.
+n *draw a conclusion*; we don't say *make a conclusion*.
+? tfng | There are now almost as many humpback whales in this region as before the hunting.
+= T
+k it had made an almost full recovery
+e *an almost full recovery*: eski sayısına yaklaştı.
+n *an almost full recovery* means that the number is close to what it used to be.
+% University of Washington News: Humpback whale population on the rise | https://www.washington.edu/news/2019/10/21/humpback-whale-population-on-the-rise-after-near-miss-with-extinction/
 s YDS ve YÖKDİL'in ilk soruları büyük ölçüde eşdizim bilgisidir. Boşluğun iki yanındaki kelimeye bakıp “hangi fiil bu isimle yaşar?” diye sor. | The first YDS and YÖKDİL questions largely test collocation. Look at the words around the gap and ask which verb lives with this noun.
 
 @@ gr_x6_cohesion | C2 | Cohesion | Metni birbirine bağlayan ipler
@@ -501,29 +501,29 @@ n *The main reason* explains the fact in the first sentence.
 e Çoğul isim: *These laws*.
 n Plural noun: *These laws*.
 #3
-M In July 1799 French soldiers repairing a fort near Rashid, in Egypt, noticed a broken black stone in an old wall. It carried the same text in three scripts: hieroglyphs, a later Egyptian script and Greek. Since scholars could read the last of these, they hoped it would unlock the first. That hope took more than twenty years to come true. The breakthrough came in 1822, when Jean-François Champollion showed that many of the picture signs stood for sounds. His discovery gave a voice back to a civilisation that had been silent for fourteen centuries.
-? mcq | “the last of these” refers to
-* Greek
-- the broken stone | *these* üç yazıyı karşılıyor. | *these* refers to the three scripts.
-- hieroglyphs | Onlar ilk sayılan. | They're the first in the list.
-- French soldiers | Askerler okunmaz. | You can't read soldiers.
-k It carried the same text in three scripts: hieroglyphs, a later Egyptian script and Greek.
-e Listenin sonuncusu Yunanca.
-n The last item in the list is Greek.
-? mcq | What was “that hope”?
-* that the Greek text would help them read hieroglyphs
-- that they would find another stone | Başka taş umudu geçmiyor. | No second stone is mentioned.
-- that the fort would be repaired | Bu, askerlerin işi. | That was the soldiers' job.
-- that the stone was valuable | Değerinden söz edilmiyor. | Its value isn't mentioned.
-k they hoped it would unlock the first
-e *it* Yunancayı, *the first* hiyeroglifi karşılıyor.
-n *it* is the Greek text and *the first* is hieroglyphs.
-? tfng | Before 1822 nobody in the modern world could read ancient Greek.
+M On 4 December 1872 the crew of the Dei Gratia saw another ship drifting in the Atlantic near the Azores. She was the Mary Celeste, and there was nobody on board. The two men who were sent across found torn sails, some water below deck, seventeen hundred barrels of alcohol and an empty space where the boat should have been. The last of these suggests that the people had left the ship by choice, and in a hurry. Why they did so has never been settled. Some have blamed sea monsters. A more sensible theory is that fumes from the barrels made the captain afraid of an explosion. If that fear was the reason, it was a tragic mistake: the ship stayed afloat, and those who had left her were never seen again.
+? mcq | “The last of these” refers to
+* the missing boat
+- the torn sails | Listenin ilk öğesi. | They're the first item in the list.
+- the barrels of alcohol | Listede sondan bir önceki. | They come just before the last item.
+- the water below deck | Listenin ikinci öğesi. | It's the second item.
+k an empty space where the boat should have been
+e *these* bulunan dört şeyi karşılıyor; sonuncusu botun boş yeri.
+n *these* are the four things they found; the last is the empty space of the boat.
+? mcq | In “Why they did so”, the words “did so” stand for
+* left the ship
+- blamed sea monsters | Bu sonraki cümlede, başkalarının yaptığı şey. | That comes later, and other people did it.
+- sent two men across | Bunu Dei Gratia'nın tayfası yaptı. | The crew of the Dei Gratia did that.
+- repaired the sails | Onarımdan söz edilmiyor. | No repair is mentioned.
+k the people had left the ship by choice, and in a hurry. Why they did so has never been settled.
+e *did so* bir önceki cümledeki eylemi tekrar etmeden taşır: *had left the ship*.
+n *did so* repeats the action of the sentence before: *had left the ship*.
+? tfng | An explosion destroyed the ship after the crew had left.
 = F
-k Since scholars could read the last of these
-e Bilginler Yunanca okuyabiliyordu, anahtar buydu.
-n Scholars could read Greek; that was the key.
-% British Museum: Everything you ever wanted to know about the Rosetta Stone | https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone
+k the ship stayed afloat
+e Patlama yalnız bir korkuydu; gemi yüzmeye devam etti.
+n The explosion was only a fear; the ship stayed afloat.
+% Royal Museums Greenwich: The mystery of the Mary Celeste | https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste
 s Paragraf tamamlama ve akışı bozan cümle soruları bu ipleri sınar: boşluktan sonraki cümle *this, such, these methods* ile başlıyorsa cevap onun neyi karşıladığını taşır. | Paragraph completion and irrelevant-sentence questions test these threads: if the next sentence starts with *this, such, these methods*, the answer contains what it refers to.
 
 @@ gr_x6_ellipsis_substitution | C2 | Ellipsis and substitution | Tekrarı atmak: so do I, if so, the one
