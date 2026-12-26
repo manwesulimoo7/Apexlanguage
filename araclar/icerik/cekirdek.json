@@ -1,0 +1,415 @@
+{
+ "okuma": [
+  {
+   "id": "a_morning_routine",
+   "lv": "A2",
+   "title": "My Morning Routine",
+   "body": "I wake up at seven o'clock every morning. First, I get out of bed and open the window to let in some fresh air. Then I wash my face and brush my teeth in the bathroom.\n\nAfter that, I make a cup of tea and eat a simple breakfast, usually bread with cheese and a banana. While I eat, I listen to the radio and check the weather. At half past seven, I get dressed and pack my bag. I leave the house at eight o'clock and walk to the bus stop near my home.",
+   "items": [
+    {
+     "q": "What time does the writer wake up?",
+     "opts": [
+      "At seven o'clock",
+      "At eight o'clock",
+      "At half past seven",
+      "At six o'clock"
+     ],
+     "ans": 0,
+     "tr": "Metin: yazar her sabah saat yedide uyanır.",
+     "en": "The text says the writer wakes up at seven every morning."
+    },
+    {
+     "q": "What does the writer do first after getting out of bed?",
+     "opts": [
+      "Makes tea",
+      "Opens the window",
+      "Packs the bag",
+      "Walks to the bus stop"
+     ],
+     "ans": 1,
+     "tr": "Yataktan kalktıktan sonra ilk olarak pencereyi açar.",
+     "en": "After getting out of bed, the first thing they do is open the window."
+    },
+    {
+     "q": "How does the writer go to the bus stop?",
+     "opts": [
+      "By car",
+      "By bus",
+      "On foot",
+      "By bike"
+     ],
+     "ans": 2,
+     "tr": "Yazar evden çıkıp otobüs durağına yürür.",
+     "en": "The writer leaves the house and walks to the bus stop."
+    }
+   ]
+  },
+  {
+   "id": "a_yawn",
+   "lv": "B1",
+   "title": "Why We Yawn",
+   "body": "Almost everyone yawns, and so do many animals, from cats to birds. Yet scientists still do not fully agree on why we do it.\n\nFor a long time, people believed that yawning brought more oxygen into the body. However, experiments have cast doubt on this idea, because breathing faster does not reliably stop us from yawning.\n\nA more recent theory is that yawning helps cool the brain. When we are tired, brain temperature rises slightly, and the deep breath of a yawn may bring in cooler air. This could explain why yawns become more frequent when we are sleepy or bored.\n\nThere is also a social side. Yawning is famously contagious: seeing, or even reading about, a yawn can trigger one. Many researchers think this reflects empathy, since people who are more socially connected tend to ‘catch’ yawns more easily.",
+   "items": [
+    {
+     "q": "What was the traditional explanation for yawning?",
+     "opts": [
+      "Cooling the brain",
+      "Bringing more oxygen into the body",
+      "Showing empathy",
+      "Stretching the muscles"
+     ],
+     "ans": 1,
+     "tr": "Metin: uzun süre insanlar esnemenin vücuda daha çok oksijen aldığına inandı.",
+     "en": "The text: for a long time people believed yawning brought more oxygen into the body."
+    },
+    {
+     "q": "According to the cooling theory, why do we yawn more when tired?",
+     "opts": [
+      "Brain temperature rises slightly",
+      "The lungs shrink",
+      "We need less air",
+      "The room gets colder"
+     ],
+     "ans": 0,
+     "tr": "Yorgunken beyin sıcaklığı hafifçe yükselir; esnemek serin hava getirir.",
+     "en": "When tired, brain temperature rises slightly; yawning brings in cooler air."
+    },
+    {
+     "q": "What does ‘contagious’ suggest about yawning?",
+     "opts": [
+      "It is dangerous",
+      "It spreads from one person to another",
+      "It is very rare",
+      "It cures boredom"
+     ],
+     "ans": 1
+    }
+   ]
+  },
+  {
+   "id": "a_griffin",
+   "lv": "B2",
+   "title": "The Griffin and the Fossil",
+   "body": "The griffin — a creature with the body of a lion and the head and wings of an eagle — was described by ancient Greek writers as guarding gold in the deserts of Central Asia. For centuries it was dismissed as pure fantasy.\n\nIn the twentieth century, the folklorist Adrienne Mayor proposed a striking idea. The regions linked to griffin stories are rich in the fossils of Protoceratops, a beaked, four-legged dinosaur whose bones lie exposed in the desert. Mayor suggested that ancient nomads, encountering these remains, may have reconstructed them as a living beast.\n\nThe argument is attractive because it connects a myth to a concrete observation rather than to imagination alone. Critics, however, urge caution. More recent work has questioned how closely the classical griffin actually matches the fossil, and notes that the creature appears in art long before some of the supposed encounters.\n\nWhat remains valuable is the underlying question: how often do real natural objects, when misread, leave their trace in legend? Whether or not the griffin fits, the method — reading myths as possible responses to the physical world — has opened a productive field of inquiry.",
+   "items": [
+    {
+     "q": "How was the griffin traditionally regarded before Mayor's work?",
+     "opts": [
+      "As a real animal",
+      "As pure fantasy",
+      "As a kind of dinosaur",
+      "As a species of eagle"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is Mayor's central proposal?",
+     "opts": [
+      "Griffins still exist today",
+      "Nomads reconstructed Protoceratops fossils as a living creature",
+      "The Greeks invented dinosaurs",
+      "Gold deposits attract eagles"
+     ],
+     "ans": 1,
+     "tr": "Mayor: göçebeler çöldeki Protoceratops kemiklerini görüp yaşayan bir yaratık olarak yeniden kurmuş olabilir.",
+     "en": "Mayor: nomads who saw Protoceratops bones in the desert may have reconstructed them as a living creature."
+    },
+    {
+     "q": "What objection do critics raise?",
+     "opts": [
+      "The fossils are fake",
+      "The griffin appears in art before some supposed encounters",
+      "Mayor never published her work",
+      "Deserts contain no fossils"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does the author say remains valuable?",
+     "opts": [
+      "Proving griffins were real",
+      "The question of how nature, when misread, shapes legend",
+      "Selling desert gold",
+      "Ignoring all myths"
+     ],
+     "ans": 1
+    }
+   ]
+  }
+ ],
+ "dinleme": [
+  {
+   "id": "l_cafe",
+   "lv": "A2",
+   "title": "At a café",
+   "accent": "en-US",
+   "script": "Good morning! What can I get you? — I'd like a medium coffee, please. — Sure. Anything to eat? — Yes, one cheese sandwich. — For here or to go? — To go, please. — That's six dollars fifty. — Here you are. — Thank you. Have a nice day!",
+   "items": [
+    {
+     "q": "What does the customer order to drink?",
+     "opts": [
+      "Tea",
+      "A medium coffee",
+      "Orange juice",
+      "Water"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Does the customer eat in the café?",
+     "opts": [
+      "Yes",
+      "No, it's to go",
+      "Not mentioned",
+      "Only a drink"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How much is the total?",
+     "opts": [
+      "$5.60",
+      "$16.50",
+      "$6.50",
+      "$6.15"
+     ],
+     "ans": 2
+    }
+   ]
+  },
+  {
+   "id": "l_voicemail",
+   "lv": "B1",
+   "title": "A voicemail about a change of plan",
+   "accent": "en-GB",
+   "script": "Hi Sam, it's Laura. Listen, about tomorrow's meeting — we've had to push it back. Instead of nine in the morning, it'll now start at half past eleven. Also, it won't be in room two; we've moved to the big conference room on the third floor. Could you let the others know? Thanks, see you then.",
+   "items": [
+    {
+     "q": "What is the new start time?",
+     "opts": [
+      "9:00",
+      "11:00",
+      "11:30",
+      "10:30"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Where will the meeting be held?",
+     "opts": [
+      "Room 2",
+      "The big conference room, 3rd floor",
+      "Laura's office",
+      "Online"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What does Laura ask Sam to do?",
+     "opts": [
+      "Cancel it",
+      "Book a room",
+      "Tell the others",
+      "Call her back"
+     ],
+     "ans": 2
+    }
+   ]
+  },
+  {
+   "id": "l_bees",
+   "lv": "B2",
+   "title": "Mini-lecture: why pollinators matter",
+   "accent": "en-US",
+   "script": "Today I want to focus on pollinators, and bees in particular. Roughly a third of the crops we eat depend, to some degree, on animal pollination, and bees do the bulk of that work. The concern is that bee populations have declined in many regions, driven by a combination of pesticide use, habitat loss, and disease. The point I want to stress is that this is not only an environmental issue; it is, fundamentally, a question of food security.",
+   "items": [
+    {
+     "q": "About how much of our crops rely on animal pollination?",
+     "opts": [
+      "All of them",
+      "About a third",
+      "Half",
+      "A tenth"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Which is NOT named as a cause of decline?",
+     "opts": [
+      "Pesticides",
+      "Habitat loss",
+      "Climate change",
+      "Disease"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "What is the speaker's main point?",
+     "opts": [
+      "Bees are interesting",
+      "It is mainly about money",
+      "It is fundamentally about food security",
+      "Pesticides are useful"
+     ],
+     "ans": 2
+    }
+   ]
+  },
+  {
+   "id": "l_directions",
+   "lv": "A2",
+   "title": "Asking for directions",
+   "accent": "en-GB",
+   "script": "Excuse me, how do I get to the train station? — Sure. Go straight ahead and take the second left. The station is on your right, next to a big supermarket. — Is it far? — No, about a five-minute walk. — Thank you so much! — No problem.",
+   "items": [
+    {
+     "q": "Which turning should the person take?",
+     "opts": [
+      "First left",
+      "Second left",
+      "First right",
+      "Second right"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is next to the station?",
+     "opts": [
+      "A park",
+      "A supermarket",
+      "A hospital",
+      "A school"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How long is the walk?",
+     "opts": [
+      "About 5 minutes",
+      "About 15 minutes",
+      "About an hour",
+      "Not mentioned"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l_hotel",
+   "lv": "B1",
+   "title": "Booking a hotel room",
+   "accent": "en-US",
+   "script": "Good afternoon, Seaside Hotel. — Hi, I'd like to book a double room for two nights, please. — Of course. When would you like to check in? — This Friday, the 14th. — A double room is ninety dollars per night, breakfast included. Shall I book it? — Yes, please. — Could I have your name? — It's Daniel Kaya, K-A-Y-A. — Perfect, you're all set. See you Friday.",
+   "items": [
+    {
+     "q": "What type of room does the caller want?",
+     "opts": [
+      "Single",
+      "Double",
+      "Twin",
+      "Suite"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "How much is the room per night?",
+     "opts": [
+      "$19",
+      "$90",
+      "$140",
+      "$80"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is included in the price?",
+     "opts": [
+      "Parking",
+      "Dinner",
+      "Breakfast",
+      "Nothing"
+     ],
+     "ans": 2
+    }
+   ]
+  },
+  {
+   "id": "l_coffee",
+   "lv": "B2",
+   "title": "Mini-lecture: the spread of coffee",
+   "accent": "en-US",
+   "script": "Let's trace how coffee became a global drink. The plant is native to the highlands of Ethiopia, but it was in the Arabian Peninsula, by the fifteenth century, that coffee was first cultivated and traded on a large scale. From the ports of Yemen it moved into the wider Ottoman world, where coffee houses quickly became centres of conversation and, occasionally, of political suspicion. By the seventeenth century the drink had reached Europe, and the familiar pattern repeated itself: the café as a hub of news, debate, and commerce.",
+   "items": [
+    {
+     "q": "Where is the coffee plant originally from?",
+     "opts": [
+      "Yemen",
+      "Ethiopia",
+      "Brazil",
+      "Turkey"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Where was it first cultivated on a large scale?",
+     "opts": [
+      "Europe",
+      "Ethiopia",
+      "The Arabian Peninsula",
+      "India"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Coffee houses are described as centres of —",
+     "opts": [
+      "sport",
+      "conversation and debate",
+      "religion only",
+      "farming"
+     ],
+     "ans": 1
+    }
+   ]
+  },
+  {
+   "id": "l_cogload",
+   "lv": "C1",
+   "title": "Mini-lecture: cognitive load and learning",
+   "accent": "en-GB",
+   "script": "Today I want to introduce cognitive load theory, which starts from a simple premise: our working memory is severely limited, capable of holding only a handful of elements at any moment. Learning falters not because the material is intrinsically too hard, but because instruction often overloads this fragile system. The pedagogical implication is counter-intuitive. Stripping away extraneous detail, and presenting information in carefully sequenced chunks, frequently produces deeper understanding than a richer, more elaborate presentation would. In short, less can be more, provided that what remains is well structured.",
+   "items": [
+    {
+     "q": "What is the central limitation the theory begins from?",
+     "opts": [
+      "Poor eyesight",
+      "Limited working memory",
+      "Lack of motivation",
+      "Slow reading speed"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "According to the speaker, learning often fails because —",
+     "opts": [
+      "material is intrinsically impossible",
+      "instruction overloads working memory",
+      "students don't try",
+      "memory is unlimited"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "What is the 'counter-intuitive' implication?",
+     "opts": [
+      "Add more detail",
+      "Remove extraneous detail and sequence chunks",
+      "Test less often",
+      "Speak faster"
+     ],
+     "ans": 1
+    }
+   ]
+  }
+ ]
+}
