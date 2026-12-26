@@ -248,7 +248,7 @@ n *Lee* is his first name; the list uses family names.
 k Then he laughs.
 e Kızmıyor, gülüyor.
 n He laughs, so he isn't angry.
-? mcq sira | Put them in order. What happens after Maya looks at the list the second time?
+? mcq sira | What does Maya do right after she looks at the list the second time?
 * She says sorry.
 - She gives him the key. | Anahtarı en sonda veriyor. | She gives him the key at the end.
 - She asks his name. | Adını en başta soruyor. | She asks his name first.

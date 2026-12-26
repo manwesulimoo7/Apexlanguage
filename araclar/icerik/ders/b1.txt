@@ -192,12 +192,13 @@ n Two of four is half.
 k have been complaining about noise for months // has received more than three hundred letters since January
 e *for months* süre, *three hundred letters* sayı: süreç ve sonuç.
 n *for months* is a length, *three hundred letters* a number: process and result.
-? tfng | The shopkeeper has written a letter to the city.
+? tfng | The work on the sea wall will be finished this year.
 = NG
-x F | “Şikâyet etmeyeceğim” diyor ama daha önce yazıp yazmadığını bilmiyoruz. | The shopkeeper won't complain, but we don't know about earlier letters.
-k so I won't complain
-e Bundan sonrası için konuşuyor. Önceden mektup yazıp yazmadığı metinde yok.
-n It's about the future. The text doesn't say whether there was an earlier letter.
+x T | İki bölümün bittiğini biliyoruz, kalanının ne zaman biteceği söylenmiyor. | We know that two sections are ready, not when the rest will be.
+x F | Bu yıl bitmeyeceğini söyleyen bir cümle de yok. | No sentence says that it won't be finished this year either.
+k So far they have finished two of the four sections
+e *So far* bugüne kadarını anlatıyor. İşin ne zaman biteceği metinde yok.
+n *So far* tells us about the time until now. No end date is given.
 s *all day, for hours, how long* süreci; *three times, twelve, already* sonucu işaret eder. Seçeneklerde ikisi yan yana durur. | *all day, for hours, how long* signal the process; *three times, twelve, already* signal the result. Exams put both forms side by side.
 
 @@ gr_x6_past_perfect | B1 | Past perfect | Geçmişten önceki geçmiş: had done

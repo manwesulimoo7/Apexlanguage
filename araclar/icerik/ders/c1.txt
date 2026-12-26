@@ -78,7 +78,7 @@ n *Not until* + time + *did* + subject + verb.
 e “-mamıştım”: *had been*, başta *Never* olduğu için *had I been*.
 n Past perfect with *Never* first: *had I been*.
 #3
-M Rarely has a single photograph changed so much. In December 1968 the crew of Apollo 8 were circling the Moon when William Anders noticed the Earth rising above the grey horizon. No sooner had he asked for colour film than the view began to slip away, and he had seconds to press the button. The mission had been planned in enormous detail, yet at no point had anyone thought to schedule a picture of home. Only when the film was developed did the world see how small it looked.
+M Rarely has a single photograph changed so much. In December 1968 the crew of Apollo 8 were circling the Moon when William Anders noticed the Earth rising above the grey horizon. No sooner had he asked for colour film than the view began to slip away, and he had seconds to press the button. The mission had been planned in enormous detail, yet at no point had anyone thought to schedule a picture of home. Only when the film had come home and been developed did the world see how small it looked.
 ? mcq | What does “at no point had anyone thought to schedule a picture of home” mean?
 * Nobody had planned to photograph the Earth.
 - The crew were not allowed to photograph the Earth. | Yasak değil, plan eksikliği anlatılıyor. | It's about a missing plan, not a ban.
@@ -97,9 +97,9 @@ e *No sooner … than*: film ister istemez görüntü kaymaya başladı.
 n *No sooner … than*: as soon as he asked, the view began to disappear.
 ? tfng | People on Earth saw the photograph before the crew returned.
 = F
-k Only when the film was developed did the world see how small it looked
-e *Only when the film was developed*: ancak film yıkandıktan sonra, yani dönüşten sonra.
-n The world saw it *only when the film was developed*, which needed the film back on Earth.
+k Only when the film had come home and been developed did the world see how small it looked
+e *Only when the film had come home*: dünya fotoğrafı ancak film döndükten ve yıkandıktan sonra gördü.
+n *Only when the film had come home*: the world saw the photograph after the film was back and developed.
 % NASA: Apollo 8, Earthrise | https://www.nasa.gov/image-article/apollo-8-earthrise/
 s Devrik cümle okurken yardımcı ile fiilin arasındaki kelime öznedir. YDS çevirilerinde *Only when… did…* “ancak … -ince” diye çevrilir. | In an inverted sentence, the word between the helper and the verb is the subject. *Only when… did…* is translated as “ancak … -ince”.
 
@@ -260,10 +260,10 @@ n An event before the opening: *had entered*.
 = have been studying / have studied
 e *Since* + süren iş: *have been studying*.
 n *Since* + ongoing: *have been studying*.
-? hata | [By the time] [the rescue boat arrives], [the crew had spent] [three days at sea].
+? hata | [By the time] [the rescue boat arrives tomorrow], [the crew had spent] [three days at sea].
 = 3 | the crew will have spent
-e *arrives* geleceği anlatıyor: *will have spent*.
-n *arrives* points to the future: *will have spent*.
+e *arrives tomorrow* geleceği anlatıyor: *will have spent*.
+n *arrives tomorrow* points to the future: *will have spent*.
 ? mcq | Many studies have looked at memory. In 2015, one team ____ 90 pianists.
 * tested
 - has tested | *In 2015* bitmiş bir zaman. | *In 2015* is a finished time.
@@ -914,10 +914,10 @@ n *paintings that are signed*, and this is one of them.
 e *no matter what* = *whatever*.
 n *no matter what* = *whatever*.
 ? dizi | Suyun donduğu nokta sıfır derecedir.
-= The / point / at / which / water / freezes / is / zero / degrees.
+= The / point / at / which / water / freezes / is / zero / degrees. // The point where water freezes is zero degrees. // The point which water freezes at is zero degrees. // The point that water freezes at is zero degrees.
 + that; where
-e *at the point* → *the point at which*.
-n *at the point* → *the point at which*.
+e *freeze at a point* → *the point at which*. *the point where* da doğrudur; akademik metinde ilki yaygındır.
+n *freeze at a point* → *the point at which*. *the point where* is also right; the first is common in academic texts.
 #3
 M The deep sea is one of the few environments that remain almost unexplored. Expeditions regularly bring back animals, many of which have no scientific name. In 2016 a team near Hawaii photographed a pale octopus at a depth at which no octopus of its kind had been seen before. Whoever first saw it on the screen laughed and called it Casper, after the cartoon ghost. The extent to which mining companies could damage such places is unknown, in which case, some biologists argue, the wise decision is to wait.
 ? mcq | What do some biologists recommend?

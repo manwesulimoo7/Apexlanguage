@@ -318,7 +318,7 @@ k we can miss something unexpected even though it is in full view
 e **Even though** zıtlık kurar: göremiyoruz, *oysa* apaçık ortada. Bu zıtlık "tamamen görünür" anlamını gerektirir.
 n **Even though** creates a contrast: we miss it *although* it can be seen perfectly well. The contrast requires the meaning "completely visible".
 ? mcq cikarim | What do the recordings of eye movements suggest?
-* The doctors did not miss the gorilla because they were looking elsewhere.
+* Looking in the wrong place was not the reason why the doctors missed it.
 - The doctors had seen the gorilla but refused to mention it. | Bilerek söylemediklerine dair bir ipucu yok; "did not notice" durumu anlatılıyor. | Nothing suggests that they kept silent on purpose.
 - The scans were shown too quickly to be examined. | Görüntülerin süresi hakkında bilgi verilmiyor. | No information is given about how long the scans were shown.
 - The doctors with the best eyesight found the gorilla. | Görme gücü karşılaştırılmıyor. | Eyesight is not compared.

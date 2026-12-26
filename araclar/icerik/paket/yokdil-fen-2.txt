@@ -434,14 +434,14 @@ p (I) A cuttlefish can change the colour and pattern of its skin in less than a 
 e Konu kılık değiştirme ve renk körlüğü; kanın rengi başka bir bilgi.
 n The paragraph is about camouflage and colour-blindness; the blood is a separate fact.
 ? mcq! yapi | Which sentence breaks the flow of the paragraph?
-p (I) The Great Red Spot, a giant storm on Jupiter, has been watched by astronomers for well over a century. (II) In the late 1800s it was so wide that three Earths could have been placed side by side in it. (III) The two Voyager spacecraft, which photographed it in 1979, also carried a golden record with music and greetings from Earth. (IV) Their pictures showed that the storm had already shrunk to a little over half of its former width. (V) By 2014 it had become smaller still, and nobody can yet say with certainty why.
+p (I) The Great Red Spot, a giant storm on Jupiter, has been watched by astronomers for well over a century. (II) In the late 1800s it was so wide that three Earths could have been placed side by side in it. (III) The four largest moons of the planet were discovered by Galileo in 1610. (IV) Pictures sent back by two spacecraft in 1979 showed that the storm had already shrunk to a little over half of its former width. (V) By 2014 it had become smaller still, and nobody can yet say with certainty why.
 - I | Konuyu veriyor. | It introduces the topic.
 - II | Küçülmenin başlangıç noktası. | It gives the starting point for the shrinking.
 * III
 - IV | *already shrunk* II'deki ölçüyle karşılaştırıyor. | *already shrunk* compares it with the size in II.
 - V | *smaller still* IV'ün devamı. | *smaller still* continues from IV.
-e Paragraf fırtınanın küçülmesini anlatıyor; uzay aracındaki altın plak başka bir konu.
-n The paragraph is about the shrinking storm; the golden record is a different subject.
+e Paragraf fırtınanın küçülmesini anlatıyor; Jüpiter'in uyduları başka bir konu.
+n The paragraph is about the shrinking storm; Jupiter's moons are a different subject.
 
 @@ yokdil-cloze_fen-03 | YOKDIL | cloze | B2 | fen | 2026-YÖKDİL/2
 P In February 1977 a team of geologists travelled to the Pacific to look for hot springs on the sea floor, (1) ____ existence had been predicted but never proved. They found them at a depth of 2,500 metres, and with them something that nobody had expected: giant clams, white crabs and long red worms, all living in total darkness. The team was so (2) ____ for this that there was not a single biologist on board, and part of the samples (3) ____ in vodka. Life on Earth had always been thought to depend (4) ____ sunlight. Here, however, bacteria draw their energy from chemicals in the hot water, and all the other animals live, directly or indirectly, on the bacteria. The discovery has even changed the search for life on other worlds, (5) ____ the light of the Sun may be extremely weak.

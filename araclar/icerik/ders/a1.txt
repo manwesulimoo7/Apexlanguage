@@ -475,10 +475,10 @@ n The aunt owns it, so we use *has*.
 = 1 | There are
 e *some eggs* çoğul olduğu için *There are* gerekir.
 n *some eggs* is plural, so we need *There are*.
-? fill | There aren't ____ taxis here at night.
+? fill | There aren't ____ taxis here at night. Not one!
 = any
-e Olumsuz cümlede çoğul isimden önce *any* gelir.
-n In a negative sentence, use *any* before a plural noun.
+e Olumsuz cümlede çoğul isimden önce *any* gelir: “hiç”. *Not one!* “çok” (many) anlamını dışarıda bırakıyor.
+n In a negative sentence, use *any* before a plural noun. *Not one!* rules out *many*.
 ? mcq | A: Is there a cash machine here?\nB: Yes, ____ next to the café.
 * there's one
 - it has | Bir sahiplik yok, yer anlatılıyor. | There's no owner, only a place.
@@ -714,11 +714,12 @@ M Kemal is a night guard at a museum. He starts work at ten in the evening and g
 k He doesn't sleep in the morning; he takes his daughter to school first
 e *first* “önce” demektir: sabah önce kızını okula götürüyor.
 n *first* shows what he does before anything else.
-? tfng | Kemal has two daughters.
+? tfng | Kemal's daughter likes the museum.
 = NG
-x F | Metin tek bir kızından söz ediyor ama başka çocuğu olup olmadığını söylemiyor. Yanlış diyebilmek için “tek çocuğu var” gibi bir cümle gerekirdi. | The text mentions one daughter but doesn't say she is the only one. To choose False you'd need a sentence such as “he has one child”.
-e *his daughter* deniyor ama kaç kızı olduğu yazmıyor.
-n It says *his daughter*, but not how many he has.
+x T | Sessiz odaları seven Kemal; kızının ne düşündüğü yazmıyor. | Kemal likes the quiet rooms; we don't know what his daughter thinks.
+x F | “Sevmiyor” diyebilmek için de bir cümle gerekir. Kızı yalnız okula giderken anılıyor. | For False you also need a sentence. The text only says that he takes her to school.
+e Kızından yalnız okul için söz ediliyor. Müzeyi sevip sevmediği hakkında bilgi yok.
+n The daughter is mentioned only because of school. Nothing is said about her and the museum.
 ? fill | Kemal ____ (not / like) the old clocks.
 = doesn't like / does not like
 k I don't like the old clocks
@@ -1129,13 +1130,13 @@ M Dear Eda, thank you for your letter. I'd like to come to Izmir in June, but I 
 k I don't like very hot weather, so I want to travel in the first week
 e *so* sonucu bağlar: sıcağı sevmiyor, bu yüzden ilk hafta.
 n *so* links the reason and the result.
-? tfng | Anna's sister is coming to Izmir too.
+? tfng | Anna's sister lives in Vienna.
 = NG
-x F | Metin kardeşin gelmeyeceğini söylemiyor. Yalnız sabun istediğini biliyoruz. Yanlış diyebilmek için “kardeşim gelmiyor” gibi bir bilgi gerekirdi. | The text doesn't say she isn't coming. We only know she wants soap. For False you'd need “my sister isn't coming”.
-x T | Kardeşten söz ediliyor diye geldiğini düşünme, böyle bir bilgi yok. | She is mentioned, but nothing says she is coming.
+x T | Anna Viyana'dan yazıyor, ama kız kardeşinin nerede yaşadığı söylenmiyor. | Anna is writing from Vienna, but the text doesn't say where her sister lives.
+x F | Başka bir şehirde yaşadığı da yazmıyor. Yanlış diyebilmek için “My sister lives in Graz” gibi bir bilgi gerekirdi. | It doesn't name another city either. For False you'd need something like “My sister lives in Graz”.
 k My sister wants me to bring her some soap
-e Kardeşin yolculuğu hakkında bilgi yok.
-n There's no information about the sister travelling.
+e Kız kardeş yalnız sabun istiyor. Nerede yaşadığı hakkında bilgi yok.
+n The sister only wants some soap. There's no information about where she lives.
 ? fill | Anna asks Eda: “Would you ____ anything from Vienna?”
 = like
 k Would you like anything from Vienna?

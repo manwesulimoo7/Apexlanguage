@@ -87,13 +87,13 @@ M In 1974, some farmers in China wanted water, so they started to dig a well. Th
 k some farmers in China wanted water, so they started to dig a well
 e *so* amacı bağlar: su istedikleri için kazdılar.
 n *so* gives the reason: they wanted water.
-? tfng | The farmers found water after they found the head.
+? tfng | The farmers wanted to sell the head to the museum.
 = NG
-x T | Metin o gün su bulmadıklarını söylüyor, sonrası için bilgi vermiyor. | It says they didn't find water in the well, and nothing about later.
-x F | *They didn't find any water* kuyuyu kazdıkları ânı anlatıyor. Sonradan bulup bulmadıkları yazmıyor. | *They didn't find any water* is about digging the well. What happened later isn't told.
-k They didn't find any water. Instead, they found a head made of clay.
-e Baş bulunduktan sonra su bulunup bulunmadığına dair bilgi yok.
-n There's no information about water after they found the head.
+x T | Müzeye haber verdiler; para istediklerini metin söylemiyor. | They told the museum, but the text doesn't mention money.
+x F | Satmak istemediklerini söyleyen bir cümle de yok. | No sentence says that they didn't want to sell it either.
+k The farmers told the museum, and a team of archaeologists came to the field.
+e Çiftçiler müzeye haber verdi. Başı satmak isteyip istemedikleri hakkında bilgi yok.
+n The farmers told the museum. Nothing is said about selling the head.
 ? fill | The archaeologists ____ (come) to the field after that.
 = came
 k a team of archaeologists came to the field
@@ -171,10 +171,10 @@ n The long action is *was having a shower*; the event is *rang*.
 - Because | Sebep değil, aynı anda oluş anlatılıyor. | It isn't a reason; it's the same time.
 e Aynı anda süren iki iş: *While*.
 n Two actions in progress together: *While*.
-? fill | It ____ (rain) hard, so we stayed at home.
+? fill | When I opened the curtains this morning, it ____ (rain) hard.
 = was raining
-e Evde kalma kararının arkasındaki süren durum: *was raining*.
-n The background situation: *was raining*.
+e Perdeyi açtığım anda yağmur zaten sürüyordu: *was raining*.
+n The rain was already in progress at that moment: *was raining*.
 #3
 M On 9 August 1928 a girl was playing near a river when she saw something shining in the mud. She called her father, who was fixing his boat. It was a small gold ring. While they were cleaning it, they read a name on the inside. They took the ring to the village, and an old woman began to cry. It was her wedding ring; she lost it in the flood ten years earlier.
 ? mcq | What was the father doing when the girl called him?
@@ -551,10 +551,10 @@ n *advice* is uncountable and takes no *-s*.
 - any | *only* ile olumlu cümlede *any* gelmez. | *any* doesn't fit a positive sentence with *only*.
 e Sayılan çoğul isim: *a few seats*.
 n A countable plural: *a few seats*.
-? hata | [The luggages] [are] [already] [on the plane].
+? hata | [The luggages] [is] [already] [on the plane].
 = 1 | The luggage
-e *luggage* sayılmaz: *The luggage is already on the plane.* Fiil de *is* olur.
-n *luggage* is uncountable, so *The luggage*, and the verb becomes *is*.
+e *luggage* sayılmaz ve çoğul eki almaz: *The luggage is already on the plane.*
+n *luggage* is uncountable and has no plural form: *The luggage is already on the plane.*
 ? fill | We don't have ____ milk. Can you buy some?
 = any / much
 e Olumsuz cümlede *any* gelir. *much* da olur: “çok süt yok”.
@@ -978,7 +978,7 @@ n A change over time: *better and better*.
 e *old* kısa: *the oldest*. “Şehrin” burada *in the city*.
 n *old* is short: *the oldest*. Use *in* with places.
 #3
-M Three friends compared their trips to work. Pelin's bus takes 40 minutes, Onur's train takes 25, and Jale's bike ride takes 15. The bus is the cheapest, but it is also the slowest. The train is much more comfortable than the bus. Jale says her ride isn't as easy as it was in summer, because the mornings are getting darker and darker.
+M Three friends compared their trips to work. Pelin's bus takes 40 minutes, Onur's train takes 25, and Jale's bike ride takes 15. The bus is cheaper than the train, but it is also the slowest of the three. The train is much more comfortable than the bus. Jale says her ride isn't as easy as it was in summer, because the mornings are getting darker and darker.
 ? mcq | Who has the longest trip?
 * Pelin
 - Onur | 25 dakika, otobüsten kısa. | 25 minutes is shorter than the bus.
@@ -989,9 +989,9 @@ e 40 dakika en uzunu. Metin ayrıca otobüse *the slowest* diyor.
 n 40 minutes is the longest, and the text calls the bus *the slowest*.
 ? tfng | The train is more expensive than cycling.
 = NG
-x T | Mantıklı görünebilir ama metin yalnız otobüsün en ucuz olduğunu söylüyor, bisikletin maliyetini vermiyor. | It may sound logical, but the text doesn't give the cost of cycling.
+x T | Mantıklı görünebilir ama metin yalnız otobüsle treni karşılaştırıyor, bisikletin maliyetini vermiyor. | It may sound logical, but the text doesn't give the cost of cycling.
 x F | Bunu çürüten bir cümle de yok. | Nothing in the text contradicts it either.
-k The bus is the cheapest, but it is also the slowest
+k The bus is cheaper than the train
 e Tren ile bisikletin fiyatı karşılaştırılmıyor.
 n The text doesn't compare the cost of the train and the bike.
 ? fill | Jale's ride was ____ (easy) in summer than it is now.

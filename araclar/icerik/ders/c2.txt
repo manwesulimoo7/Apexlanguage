@@ -272,10 +272,10 @@ n *little evidence* means almost no evidence.
 e Kip fiilden sonra *to* gelmez.
 n No *to* after a modal.
 ? dizi | Bunun nedeni büyük olasılıkla iklim.
-= The / climate / is / likely / to / be / the / cause.
+= The / climate / is / likely / to / be / the / cause. // The cause is likely to be the climate.
 + probable; may be
-e *is likely to be*.
-n *is likely to be*.
+e “Büyük olasılıkla” = *is likely to be*. *likely* sıfattır, bu yüzden önünde *is* ister.
+n *is likely to be*: *likely* is an adjective here, so it needs *is*.
 ? mcq | Choose the version an examiner would prefer.
 * Social media may contribute to anxiety among some teenagers.
 - Social media always destroys every teenager's mind. | *always, every, destroys* kanıtlanamaz. | *always, every* and *destroys* can't be supported.

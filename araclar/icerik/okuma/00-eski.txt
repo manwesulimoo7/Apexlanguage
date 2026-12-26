@@ -205,14 +205,14 @@ k which suggests that conscious belief is not the whole story
 k increasingly studied as a genuine biological phenomenon
 ?5 ayrinti
 k the powerful influence of the mind upon the body
-? ynng tutum | Doctors should give patients placebos instead of real medicines.
+? ynng verilmemis | Children respond to placebos more strongly than adults do.
 = NG
-x Y | Yazar plaseboyu önemsiyor, ama gerçek ilacın yerine geçmesini savunmuyor. | The writer values the placebo effect but never recommends replacing real medicines.
-x N | Yazar buna karşı olduğunu da söylemiyor; yalnız gerçek tedavilerin daha etkili kılınabileceğini belirtiyor. | The writer does not argue against it either; the text only says real treatments could be made more effective.
-k Understanding it better could help doctors make real treatments more effective
-e Yazar, plaseboyu anlamanın gerçek tedavileri güçlendirebileceğini söylüyor. İlaç yerine plasebo verilmeli mi sorusuna değinmiyor.
-n The writer says understanding placebos could improve real treatments. Whether placebos should replace medicines is not discussed.
-i Yazar bir öneride bulunuyor mu, yoksa bir olasılıktan mı söz ediyor? | Does the writer recommend this, or only mention a possibility?
+x Y | Metin hiçbir yerde çocuklarla yetişkinleri karşılaştırmıyor. | The text never compares children with adults.
+x N | Etkinin kimde daha zayıf olduğu değil, hangi belirtilerde daha zayıf olduğu yazıyor. | It says for which symptoms the effect is weaker, not for which people.
+k The effect tends to be strongest for symptoms closely tied to perception
+e Metin etkiyi belirtilere göre karşılaştırıyor (ağrı, uyku, tümör), yaşa göre değil. Çocuklardan hiç söz edilmiyor.
+n The text compares symptoms (pain, sleep, tumours), not ages. Children are never mentioned.
+i Metin neyi neyle karşılaştırıyor: belirtileri mi, insanları mı? | What does the text compare: symptoms or people?
 ? mcq yapi | Why does the writer describe the "dummy group" in clinical trials?
 * To show that improvement can appear without any active drug
 - To argue that such trials treat patients unfairly | Adalet ya da etik tartışması metinde yok. | The text contains no argument about fairness or ethics.
@@ -407,9 +407,9 @@ k many people assumed that such behaviour was unique to humans
 k intelligence in nature can take forms we never expected
 ? tfng ayrinti | A longer dance means that the food is further away.
 = T
-k the length of the dance signals how far they must travel
-e Dansın uzunluğu gidilecek mesafeyi bildirir. "How far" ile "further away" aynı bilgidir.
-n The length of the dance shows how far the bees must fly, so a longer dance means a greater distance.
+k the longer the dance, the greater the distance
+e Dans uzadıkça mesafe de artıyor. "Greater distance" ile "further away" aynı bilgidir.
+n The longer the dance, the greater the distance: "greater distance" and "further away" say the same thing.
 i "Length" neyi bildiriyor? | What does the "length" signal?
 ? tfng kesinlik | Scientists now fully understand how bees read the dance in the dark.
 = F
@@ -489,12 +489,13 @@ k exposed to the vacuum and radiation of space itself
 k could one day help us store medicines without refrigeration
 ?5 tutum
 k Scientists are fascinated // The humble water bear, it turns out, may have lessons to teach us all.
-? tfng ayrinti | Tardigrades can survive extreme heat while they are active in water.
-= F
+? tfng verilmemis | Tardigrades can survive extreme heat while they are active in water.
+= NG
 x T | Isıya dayandıkları doğru, ama metin bunu kurumuş hâlleri için söylüyor. | They survive heat, but the text says this about their dried-out form.
+x F | Suda hareketliyken dayanamadıkları da yazmıyor; o hâl denenmiş mi, metin söylemiyor. | It doesn't say that they die when active either; we aren't told whether that was tested.
 k In this dried-out form, tardigrades have endured tests that sound like science fiction.
-e "In this dried-out form" (bu kurumuş hâldeyken) koşulu, dayanıklılığın suda hareketli hâlleri için söylenmediğini gösterir.
-n "In this dried-out form" limits the claim: the extreme tests were survived when dry, not while active in water.
+e "In this dried-out form" (bu kurumuş hâldeyken): deneyler kurumuş hayvanlar için anlatılıyor. Suda hareketli hâlleri hakkında bilgi yok.
+n "In this dried-out form": the tests are described for dried-out animals only. Nothing is said about active ones.
 i Testlerden önce gelen koşulu bul. | Find the condition stated before the tests.
 ? tfng kesinlik | Medicines are already stored without refrigeration thanks to tardigrades.
 = F
