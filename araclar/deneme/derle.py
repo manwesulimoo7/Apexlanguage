@@ -11,6 +11,18 @@ E ve N, "bicim" yazan denemelerde zorunludur. K parçada harfi harfine geçmelid
 """
 import re,json,glob,os,collections,sys,bolumlu
 D=os.path.dirname(os.path.abspath(__file__)); KOK=os.path.join(D,"..","..","kaynak"); K=os.path.join(KOK,"deneme"); os.makedirs(K,exist_ok=True)
+# bölüm yönergelerinin İngilizcesi (arayüz İngilizceyken gösterilir); yeni yönerge yazınca buraya da ekle
+YE={"Verilen cümleyi uygun şekilde tamamlayan ifadeyi bulun.":"Find the option that best completes the given sentence.",
+"Verilen cümlenin en yakın çevirisini bulun.":"Find the closest translation of the given sentence.",
+"Parçada numaralanmış yere uygun düşen sözcüğü ya da ifadeyi bulun.":"Find the word or phrase that fits the numbered gap in the passage.",
+"Cümleler sırasıyla okunduğunda parçanın anlam bütünlüğünü bozan cümleyi bulun.":"Read the sentences in order and find the one that breaks the unity of the paragraph.",
+"Cümlede boş bırakılan yerlere uygun düşen sözcüğü ya da ifadeyi bulun.":"Find the words or phrases that fit the gaps in the sentence.",
+"Cümlede boş bırakılan yere uygun düşen sözcüğü ya da ifadeyi bulun.":"Find the word or phrase that fits the gap in the sentence.",
+"Boş bırakılan yere, parçada anlam bütünlüğünü sağlamak için getirilebilecek cümleyi bulun.":"Find the sentence that fits the gap and keeps the paragraph coherent.",
+"Soruyu parçaya göre cevaplayın.":"Answer the question according to the passage.",
+"Soruları parçaya göre cevaplayın.":"Answer the questions according to the passage.",
+"Verilen cümleye anlamca en yakın cümleyi bulun.":"Find the sentence that is closest in meaning to the given one.",
+"Karşılıklı konuşmada boş bırakılan yeri tamamlayan ifadeyi bulun.":"Find the line that completes the dialogue."}
 DAG={"YDS":[6,10,10,10,6,20,5,4,4,5],"YOKDIL":[6,14,10,11,12,6,6,15]}   # gerçek sınavların soru dağılımı
 BECERI={"ana-fikir","ayrinti","cikarim","tutum","kesinlik","verilmemis","gonderim","kelime-baglam","yapi","neden-sonuc","karsilastirma","amac","esanlam","sira"}
 sys.dont_write_bytecode=True
@@ -22,7 +34,7 @@ def oku(f):
             a=[x.strip() for x in l[2:].split("|")]; d={"id":a[0],"sinav":a[1],"ad":a[2],"sure":int(a[3]),"puan":float(a[4]),"b":[],"m":{},"s":[]}
             for e in a[5:]: k,v=e.split("=",1); d[k.strip()]=v.strip()
             continue
-        if l.startswith("#B "): a=[x.strip() for x in l[3:].split("|")]; d["b"].append({"ad":a[0],"en":a[1],"y":a[2]}); p=None; continue
+        if l.startswith("#B "): a=[x.strip() for x in l[3:].split("|")]; d["b"].append({"ad":a[0],"en":a[1],"y":a[2],"ye":YE[a[2]]}); p=None; continue
         if l.startswith("#P "): p=l[3:].strip(); d["m"][p]=[]; continue
         if l.startswith("Q "): p=None; q={"b":len(d["b"])-1,"q":l[2:].strip(),"o":[],"a":None}; d["s"].append(q); continue
         if p is not None:
