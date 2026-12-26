@@ -2,7 +2,7 @@
    Çalıştır: node araclar/icerik/derle.mjs   (sonra node araclar/surum.mjs) */
 import fs from "node:fs";
 import path from "node:path";
-import { KAYNAK, DUZEY, KONU, BECERI, bloklar, bol, dosyalar, duz, sorular, sozluk, kelimeSay, Hata } from "./ortak.mjs";
+import { karistir, KAYNAK, DUZEY, KONU, BECERI, bloklar, bol, dosyalar, duz, sorular, sozluk, kelimeSay, Hata } from "./ortak.mjs";
 import { kopru } from "./kopru.mjs";
 
 const hatalar = [], dene = (f) => { try { return f(); } catch (e) { if (!(e instanceof Hata)) throw e; hatalar.push(e.message); return null; } };
@@ -215,7 +215,7 @@ function yazma() {
    a anlam (TR | EN)   y ailesi: form (tür) = karşılık ; …   c kalıp TR | pattern EN | eşdizim = karşılık ; …
    w karıştırılan | fark | difference   !! yanlış => doğru | neden | why   s örnek cümle | çeviri   N romandaki anlamı | in novels
    Her kelimenin en az iki ayrı biçimde üç görevi olur; anahtar "kd:kume:sıra" olduğundan soru yalnız kümenin sonuna eklenir. ---------- */
-const TURLER = ["n", "v", "adj", "adv", "prep", "phr"], kokte = (w) => w.toLowerCase().replace(/(?:e|y|ate|ise|ze)$/, "").slice(0, Math.max(3, w.length - 3));
+const TURLER = ["n", "v", "adj", "adv", "prep", "phr"], kokte = (w0) => ((w) => w.replace(/(?:e|y|ate|ise|ze)$/, "").slice(0, Math.max(3, w.length - 3)))(w0.toLowerCase().split(" ")[0]);      // "account for" gibi çok kelimeli başlıkta ilk kelime çekimlenir
 const esler = (v, yer) => v.split(" ; ").map((x) => { const k = x.indexOf(" = "); if (k < 1) throw new Hata(`${yer} "form = karşılık" bekleniyor: ${x}`); return [x.slice(0, k).trim(), x.slice(k + 3).trim()]; });      // karşılığın içinde noktalı virgül olabilir
 function kelime() {
   const K = [], gorulen = new Set();
@@ -244,7 +244,10 @@ function kelime() {
     konu.t.push({ id, lv, w: cikti, s });
   }); }
   if (!K.length) return K;
-  K.sort((a, b) => a.no - b.no); for (const k of K) yaz(`dosya/${k.f}.json`, { t: k.t });
+  K.sort((a, b) => a.no - b.no);
+  /* doğru şıkkın yeri konu içinde dengeli dağılsın: her dört soruda A, B, C, D birer kez, sırası karışık */
+  for (const k of K) { let yer = [], n = 0; for (const u of k.t) for (const q of u.s) { if (q.tur !== "mcq") continue; if (!yer.length) yer = karistir([0, 1, 2, 3], k.f + n++); const a = q.a, b = yer.pop(); if (a === b) continue; [q.o[a], q.o[b]] = [q.o[b], q.o[a]]; const x = {}; for (const [h, y] of Object.entries(q.x)) x[+h === a ? b : +h === b ? a : h] = y; q.x = x; q.a = b; } }
+  for (const k of K) yaz(`dosya/${k.f}.json`, { t: k.t });
   yaz("dosya/dizin.json", { d: K.map((k) => ({ f: k.f, ad: k.ad, oz: k.oz, set: k.t.length, kel: k.t.length * 3, q: k.t.reduce((a, x) => a + x.s.length, 0), l: k.t.map((x) => ({ id: x.id, lv: x.lv, w: x.w.map((w) => w.w), tr: x.w.map((w) => w.tr), q: x.s.length, b: x.s.map((s) => s.b) })) })) });
   return K;
 }

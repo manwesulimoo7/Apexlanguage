@@ -40,15 +40,15 @@ export function kopru({ okuma, paket, yazma, ders, kelime }, yaz) {
   for (const s of paket) if (s.p) for (const p of s.p) aday(p.replace(/^\s+/, ""), ["paket", s.id, s.lv, ""], 1);
   for (const y of yazma) for (const p of y.S) if (!p.startsWith("# ")) aday(p.replace(/^- /, ""), ["yazma", y.id, y.lv, y.ad], 2);
   for (const d of ders) for (const b of d.bol) for (const [en, tr] of b.o) aday(en, ["ders", d.id, d.lv, d.ad], 3, tr);
-  const yeri = (c, w, no) => { const l = [...c.matchAll(HARF)].filter((m) => { const e = kokBul(D, m[0]); return e && e.w.toLowerCase() === w; }), h = l.length ? l : [...c.matchAll(HARF)].filter((m) => m[0].toLowerCase().startsWith(w.slice(0, Math.max(3, w.length - 1)))); if (h.length !== 1) throw new Hata(`${no} "${w}" cümlede bir kez geçmeli: ${c}`); return [h[0].index, h[0].index + h[0][0].length]; };
+  const yeri = (c, w0, no) => { const w = w0.split(" ")[0], l = [...c.matchAll(HARF)].filter((m) => { const e = kokBul(D, m[0]); return e && e.w.toLowerCase() === w; }), h = l.length ? l : [...c.matchAll(HARF)].filter((m) => m[0].toLowerCase().startsWith(w.slice(0, Math.max(3, w.length - 1)))); if (h.length !== 1) throw new Hata(`${no} "${w}" cümlede bir kez geçmeli: ${c}`); return [h[0].index, h[0].index + h[0][0].length]; };
   /* elle yazılmış ayrımlar */
   let ayrim = 0;
   fs.readFileSync(path.join(BURASI, "kopru/ayrim.txt"), "utf8").split("\n").forEach((s, j) => {
     if (!s.trim() || s.startsWith("//")) return; const no = `kopru/ayrim.txt:${j + 1}`, x = bol(s);
     try { if (x.length !== 7) throw new Hata(`${no} yedi alan olmalı`); const [w, kt, ke, at, ae, c, t] = x; O.set(w, { c, b: yeri(c, w, no), t, r: [kt, ke, at, ae] }); ayrim++; } catch (e) { if (!(e instanceof Hata)) throw e; hatalar.push(e.message); }
   });
-  /* kelime dosyaları: cümlesi, çevirisi ve romandaki anlam notu dosyadan */
-  for (const k of kelime) for (const s of k.t) for (const w of s.w) { try { const o = O.get(w.w); if (o && o.r) throw new Hata(`kopru: "${w.w}" hem dosyada hem ayrim.txt'de`); O.set(w.w, { c: w.s[0], b: yeri(w.s[0], w.w, s.id), t: w.s[1], ...(w.n ? { n: w.n } : {}), d: [k.f, s.id] }); } catch (e) { if (!(e instanceof Hata)) throw e; hatalar.push(e.message); } }
+  /* kelime dosyaları: cümlesi, çevirisi ve romandaki anlam notu dosyadan ("lead to" kitapta "lead" diye işaretlenir) */
+  for (const k of kelime) for (const s of k.t) for (const w of s.w) { try { const ad = w.w.split(" ")[0], o = O.get(ad); if (o && o.r) { if (ad !== w.w) continue; throw new Hata(`kopru: "${w.w}" hem dosyada hem ayrim.txt'de`); } O.set(ad, { c: w.s[0], b: yeri(w.s[0], w.w, s.id), t: w.s[1], ...(w.n ? { n: w.n } : {}), d: [k.f, s.id] }); } catch (e) { if (!(e instanceof Hata)) throw e; hatalar.push(e.message); } }
   const g = {}; for (const [w, { p, ...o }] of [...O].sort((a, b) => (a[0] < b[0] ? -1 : 1))) (g[w[0]] = g[w[0]] || {})[w] = o;
   fs.mkdirSync(path.join(KAYNAK, "kopru"), { recursive: true }); for (const f of fs.readdirSync(path.join(KAYNAK, "kopru"))) if (/^[a-z]\.json$/.test(f) && !g[f[0]]) fs.rmSync(path.join(KAYNAK, "kopru", f));
   for (const h of Object.keys(g)) yaz(`kopru/${h}.json`, g[h]);

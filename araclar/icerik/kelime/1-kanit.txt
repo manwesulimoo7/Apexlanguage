@@ -1,5 +1,5 @@
 // Kelime dosyaları 1: kanıt ve iddia. Cümlelerin hepsi bu uygulama için yazıldı.
-@= kanit | 1 | Evidence and claims | Kanıt ve iddia | Kim neyi ne kadar kesin söylüyor? Okuma sorularının yarısı bu fiillerde gizli. | Who says what, and how surely? Half of all reading questions hide in these verbs.
+@= kanit | 1 | Evidence and claims | Kanıt ve iddia | Kim neyi ne kadar kesin söylüyor? Çıkarım ve tutum sorularında ipucu çoğu zaman bu fiillerdedir. | Who says what, and how surely? In questions about inference and attitude, the clue is often in these verbs.
 
 @@ kanit-1 | B1
 ## evidence | B1 | n | kanıt, delil
@@ -50,7 +50,7 @@ e "İddiada bulunmak" *make a claim* olur. *Make* konuşma eylemlerinin çoğuyl
 n To put forward a claim is to *make a claim*. *Make* goes with many speech acts: *make a suggestion, make a promise*.
 ? dizi kullanim | Dükkân, şehrin en eski fırını olduğunu öne sürüyor.
 = The shop / claims / to be / the oldest bakery / in the city.
-+ is claiming ; that is
++ claim ; that is
 e Özne aynı kaldığında *claim* + *to* kullanılır: *claims to be*. Uzun hâli *claims that it is* olurdu.
 n When the subject stays the same, use *claim to*: *claims to be*. The longer form would be *claims that it is*.
 ? mcq kelime-baglam | "The storm claimed three lives." What does this sentence mean?
@@ -181,7 +181,7 @@ n The noun of *confirm* is *confirmation*. After a preposition, as in *waiting f
 ## demonstrate | B2 | v | kanıtla göstermek; gösteri yapmak
 a Kanıt ya da örnekle açıkça göstermek. Kesinliği *suggest* ve *indicate*'ten yüksektir. | To show clearly with proof or an example. It is more certain than *suggest* or *indicate*.
 y demonstrate (v) = göstermek ; demonstration (n) = gösterim; protesto gösterisi ; demonstrable (adj) = kanıtlanabilir ; demonstrably (adv) = kanıtlanabilir biçimde ; demonstrator (n) = gösterici
-c demonstrate + yapı | demonstrate + structure | demonstrate that = … olduğunu göstermek ; demonstrate how = nasıl … gösterdiğini anlatmak ; demonstrate the need for = … gerektiğini göstermek
+c demonstrate + yapı | demonstrate + structure | demonstrate that = … olduğunu göstermek ; demonstrate how = nasıl … olduğunu göstermek ; demonstrate the need for = … gerektiğini göstermek
 c zarf + demonstrate | adverb + demonstrate | clearly demonstrate = açıkça göstermek ; repeatedly demonstrated = defalarca gösterilmiş
 c haber dilinde | in the news | demonstrate against = -e karşı gösteri yapmak ; a peaceful demonstration = barışçıl bir gösteri
 w perform | Türkçede ikisi de "gösteri yapmak"tır. *Demonstrate* sokaktaki protesto, *perform* sahnedeki gösteridir. | You *demonstrate* in the street to protest; you *perform* on a stage.
@@ -285,7 +285,7 @@ n The reason is negative (it hurts poorer families), so they are against it: *ar
 ? mcq kesinlik | "She is arguably the finest pianist of her generation." What does the writer mean?
 * Many would call her the best, though not everyone.
 - She often argues with other pianists. | *Arguably* kavgayla ilgili değildir; yargıyı yumuşatan bir zarftır. | *Arguably* has nothing to do with quarrels; it softens a judgement.
-- There is no doubt that she is the best. | Bu *undoubtedly* olurdu. | That would be *undoubtedly*.
+- There is no doubt at all that she is the best player. | Bu *undoubtedly* olurdu. | That would be *undoubtedly*.
 - She believes that she is the best. | Görüş piyanistin değil, yazarın görüşü. | The opinion is the writer's, not hers.
 e *Arguably* "savunulabilir ki, belki de" demektir: yazar görüşünü söyler, ama itiraz edilebileceğini de kabul eder.
 n *Arguably* means "you could make a good case for it": the writer gives an opinion and admits that others may disagree.

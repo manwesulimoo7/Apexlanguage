@@ -1,0 +1,352 @@
+// Kelime dosyaları 4: araştırma. Cümlelerin hepsi bu uygulama için yazıldı; anlatılan araştırmalar ve sayılar uydurmadır.
+@= arastirma | 4 | Research | Araştırma | Kime soruldu, nasıl ölçüldü, sonuç ne kadar güvenilir? Akademik metinlerin ortak dili. | Who was asked, how was it measured, and how far can we trust it? The shared language of academic texts.
+
+@@ arastirma-1 | B1
+## research | B1 | n, v | araştırma; araştırmak
+a Yeni bilgi bulmak için yapılan düzenli çalışma. Sayılamaz: *a research* ya da *researches* denmez. | Careful study to find new knowledge. It is uncountable: do not say *a research* or *researches*.
+y research (n, v) = araştırma; araştırmak ; researcher (n) = araştırmacı ; well-researched (adj) = iyi araştırılmış
+c fiil + research | verb + research | carry out research = araştırma yapmak ; conduct research into = … üzerine araştırma yapmak
+c research + fiil | research + verb | research has shown that = araştırmalar … gösterdi ; research into = … üzerine araştırma
+c sayarken | when counting | a piece of research = bir araştırma ; a body of research = araştırmaların bütünü ; recent research = son araştırmalar
+w study | *Research* sayılamaz ve genel çalışmayı anlatır. *Study* sayılabilir ve tek bir araştırmadır: *a 2019 study*. | *Research* is uncountable and general. A *study* is countable and is one particular piece of research: *a 2019 study*.
+!! make a research about bees => do research on bees | *Research* ile *do, carry out, conduct* kullanılır; *a* gelmez, konu *on* ya da *into* ile söylenir. | Use *do, carry out* or *conduct*; no *a*, and the topic follows *on* or *into*.
+s Much of the research on memory has been carried out with university students. | Bellek araştırmalarının çoğu üniversite öğrencileriyle yapıldı.
+? hata kullanim | [Last year] the university [published] [two important researches] [on] city bees.
+= 3 | two important studies
+e *Research* çoğul olmaz. Sayacaksan *two studies* ya da *two pieces of research* de.
+n *Research* has no plural. To count, say *two studies* or *two pieces of research*.
+? mcq esdizim | The team has ____ research into the causes of the disease for ten years.
+* conducted
+- made | "Araştırma yapmak" *make* yazdırır; doğrusu *do, carry out, conduct*. | Turkish suggests *make*, but the verbs are *do, carry out, conduct*.
+- given | *Give* ile *a lecture* ya da *advice* gelir. | You *give* a lecture or advice.
+- asked | *Ask* ile *a question* gelir. | You *ask* a question.
+e *Conduct research into* "… üzerine araştırma yapmak" demektir. *Experiment* ve *survey* de *conduct* alır.
+n You *conduct research into* something. *Experiment* and *survey* also go with *conduct*.
+? mcq kelime-baglam | "Little research has been done on the subject." What does the writer mean?
+* Few studies have looked at it.
+- One small study has looked at it. | *Little* burada "küçük" değil, "çok az" demektir. | Here *little* does not mean "small"; it means "not much".
+- The studies on it were not important. | Önemden değil, miktardan söz ediliyor. | The sentence is about how much, not how important.
+- Nobody thinks it is worth studying. | Neden az çalışıldığı söylenmiyor. | The sentence does not say why so little was done.
+e *Little* + sayılamayan isim "yok denecek kadar az" demektir. *A little research* olsaydı "biraz araştırma" olurdu.
+n *Little* + uncountable noun means "almost no". *A little research* would mean "some research".
+
+## sample | B1 | n | örneklem, örnek
+a Bir bütünü anlamak için ondan alınan küçük parça: bin seçmen, bir damla kan. | A small part taken to learn about the whole: a thousand voters, a drop of blood.
+y sample (n, v) = örnek; tadına bakmak ; sampling (n) = örnekleme
+c sıfat + sample | adjective + sample | a random sample = rastgele seçilmiş örneklem ; a representative sample = bütünü temsil eden örneklem
+c fiil + sample | verb + sample | take a blood sample = kan örneği almak ; collect samples = örnek toplamak
+c isimle | with a noun | sample size = örneklem büyüklüğü ; a sample of 500 people = 500 kişilik bir örneklem
+w example | *Example* bir kuralı açıklayan örnektir. *Sample* bütünü temsil etsin diye alınan parçadır. | An *example* explains a rule. A *sample* is a part taken to represent the whole.
+!! For sample, cats sleep a lot => For example, cats sleep a lot | "Örneğin" *for example*'dır. | The phrase is *for example*.
+s The sample was small, so the authors warn against drawing general conclusions. | Örneklem küçüktü; bu yüzden yazarlar genel sonuçlar çıkarılmaması için uyarıyor.
+N Romanda *He sampled the soup* "Çorbanın tadına baktı" demektir. Makalede *sample* bir bütünden alınan parçadır. | In a novel, *He sampled the soup* means he tried a little. In an article, a *sample* is a part that stands for the whole.
+? mcq karisan | The doctor took a blood ____ and sent it to the laboratory.
+* sample
+- example | *Example* bir kuralı açıklar; alınan kan ise bütünü temsil ediyor. | An *example* explains a rule; the blood stands for the whole body.
+- simple | "Basit" demektir; yazılışı benziyor. | It looks similar, but it means "easy".
+- pattern | "Desen, örüntü" demektir. | It means a repeated design.
+e Türkçede ikisi de "örnek"tir. Laboratuvara giden parça *sample*'dır.
+n Turkish uses one word for both, but the part that goes to a laboratory is a *sample*.
+? mcq cikarim | "The survey questioned 2,000 adults, all of them members of the same gym." What is the main weakness?
+* The sample is not representative.
+- The sample is much too small. | 2.000 kişi az değil; sorun sayı değil, kimlerin seçildiği. | 2,000 is not small; the problem is who was chosen.
+- The sample was chosen at random. | Rastgele seçilseydi hepsi aynı spor salonundan olmazdı. | A random sample would not all belong to one gym.
+- The sample included no adults at all. | *2,000 adults* deniyor. | The sentence says *2,000 adults*.
+e Spor salonuna gidenler bütün yetişkinleri temsil etmez. Büyük örneklem, iyi örneklem demek değildir.
+n Gym members do not represent all adults. A large sample is not always a good one.
+? dizi kullanim | Sonuçlar 500 kişilik rastgele bir örnekleme dayanıyor.
+= The results / are based / on a random sample / of 500 / people.
++ to a random sample ; base
+e *Be based on* "…-e dayanmak" demektir; kimlerden oluştuğu *a sample of* ile söylenir.
+n *Be based on* links the results to their source, and *a sample of* says who was in it.
+
+## survey | B1 | n, v | anket; incelemek
+a Çok kişiye aynı soruları sorarak bilgi toplama. Bir araziyi ölçmek ya da bir şeye baştan başa bakmak da olabilir. | Collecting information by asking many people the same questions. It can also mean measuring land or looking over something.
+y survey (n, v) = anket; incelemek ; surveyor (n) = arazi ölçümü yapan uzman
+c fiil + survey | verb + survey | carry out a survey = anket yapmak ; take part in a survey = ankete katılmak ; respond to a survey = ankete cevap vermek
+c survey + fiil | survey + verb | the survey found that = anket … buldu ; the survey revealed = anket … ortaya çıkardı
+c isimle | with a noun | a survey of 200 households = 200 hanelik bir anket
+w questionnaire | *Survey* araştırmanın bütünüdür. *Questionnaire* soruların yazılı olduğu kâğıttır. | A *survey* is the whole investigation. A *questionnaire* is the list of questions.
+!! We made a survey to 200 people => We carried out a survey of 200 people | *Carry out, conduct, do* kullanılır; kimlere sorulduğu *of* ile söylenir. | Use *carry out, conduct* or *do*, and *of* for the people who were asked.
+s According to a recent survey, most commuters would cycle if the roads were safer. | Yakın tarihli bir ankete göre, işe gidip gelenlerin çoğu yollar daha güvenli olsa bisiklete binerdi.
+N Romanda *He surveyed the room* "Odayı şöyle bir süzdü" demektir. Makalede *survey* çoğunlukla ankettir. | In a novel, *He surveyed the room* means he looked around it. In an article, a *survey* is usually a set of questions.
+? mcq kelime-baglam | "From the top of the hill she surveyed the damage." What did she do?
+* looked carefully at all of it
+- asked people questions about it | Bu, "anket yapmak" anlamıdır; tepenin üstünde tek başına. | That is the "questions" meaning, but she is alone on a hill.
+- repaired the worst parts of it | Onarmaktan söz edilmiyor. | Nothing is said about repairs.
+- worked out how to pay for it | Paradan söz edilmiyor. | Nothing is said about money.
+e *Survey* + manzara ya da zarar: "baştan başa bakmak, incelemek". İpucu *from the top of the hill*.
+n *Survey* + a view or damage means "look over the whole of it". The clue is *from the top of the hill*.
+? mcq cikarim | "Only 12 per cent of those invited responded to the survey." What is the problem?
+* We cannot be sure what the others think.
+- The other 88 per cent disagreed with it. | Cevap vermemek "hayır" demek değildir. | Not answering is not the same as saying no.
+- The survey had no more than twelve questions. | 12, soru sayısı değil, cevap verenlerin yüzdesi. | Twelve is the percentage of people, not the number of questions.
+- Twelve people were invited to take part. | 12 kişi değil, davet edilenlerin yüzde 12'si. | It is 12 per cent of those invited, not twelve people.
+e Cevap oranı düşükse, cevap vermeyenler farklı düşünüyor olabilir. Bu yüzden sonuç herkese genellenemez.
+n With a low response rate, those who did not answer may think differently, so the result does not speak for everyone.
+? fill esdizim | The survey was ____ out by telephone in three languages.
+= carried
+x made | *Make out* "güçlükle seçmek" demektir: *make out a face in the dark*. | *Make out* means "see with difficulty": *make out a face in the dark*.
+x given | *Give out* "dağıtmak" demektir. | *Give out* means "hand to many people".
+x taken | *Take out* "çıkarmak" demektir. | *Take out* means "remove".
+e *Carry out* "yapmak, yürütmek" demektir: *carry out a survey, an experiment, research*.
+n *Carry out* means "do, perform": *carry out a survey, an experiment, research*.
+
+@@ arastirma-2 | B1
+## data | B1 | n | veri
+a Ölçerek ya da sorarak toplanan bilgi. Akademik yazıda çoğul (*the data show*), günlük dilde tekil (*the data shows*) kullanılır; ikisi de doğrudur. | Information collected by measuring or asking. Academic writing often treats it as plural (*the data show*), everyday English as singular (*the data shows*); both are correct.
+y data (n) = veri ; database (n) = veri tabanı
+c fiil + data | verb + data | collect data = veri toplamak ; store data = veri saklamak
+c data + fiil | data + verb | the data show that = veriler … gösteriyor ; the data come from = veriler …-den geliyor
+c sıfat + data | adjective + data | raw data = ham veri ; reliable data = güvenilir veri ; a lack of data = veri eksikliği
+w information | *Data* ham sayılar ve kayıtlardır; yorumlanınca *information* olur. İkisi de *-s* almaz. | *Data* are raw facts and figures; once interpreted, they become *information*. Neither takes *-s*.
+!! many datas => a lot of data | *Data* zaten çoğul bir biçimdir; *-s* almaz. | *Data* is already a plural form, so it never takes *-s*.
+s The data were collected over six months from sensors placed under the bridge. | Veriler, köprünün altına yerleştirilen algılayıcılardan altı ay boyunca toplandı.
+? hata kullanim | [The researchers] [collected] [many datas] [from] hospitals in four countries.
+= 3 | a lot of data
+e *Data* çoğul eki almaz: *a lot of data*, *a large amount of data*.
+n *Data* takes no plural ending: *a lot of data*, *a large amount of data*.
+? mcq esdizim | Before anyone has checked or organised them, the figures are called ____ data.
+* raw
+- rough | *Rough* "kaba, yaklaşık"tır: *a rough estimate*. | *Rough* means "not exact": *a rough estimate*.
+- fresh | *Fresh* "taze, yeni"dir; işlenmemiş anlamına gelmez. | *Fresh* means "new", not "not yet processed".
+- plain | *Plain* "sade"dir: *plain English*. | *Plain* means "simple": *plain English*.
+e *Raw data* "ham veri"dir. *Raw* yiyecek için "çiğ" demektir: *raw fish*.
+n *Raw data* have not been processed yet. For food, *raw* means "not cooked": *raw fish*.
+? mcq kesinlik | "The data are consistent with the theory." What does the writer claim?
+* The figures do not go against the theory.
+- The figures prove that the theory is right. | *Consistent with* "çelişmiyor" demektir; ispat değildir. | *Consistent with* means "does not contradict"; it is not proof.
+- The figures were invented to fit the theory. | Böyle bir suçlama yok. | There is no such accusation.
+- The figures go against most of the theory. | Tam tersi söyleniyor. | The sentence says the opposite.
+e *Consistent with* temkinli bir ifadedir: veriler kurama uyuyor, ama başka kuramlara da uyabilir.
+n *Consistent with* is careful language: the data fit this theory, but they might fit another one too.
+
+## method | B1 | n | yöntem
+a Bir işi yapmanın düzenli, adımları belli yolu. Bir makalenin *Methods* bölümü araştırmanın nasıl yapıldığını anlatır. | An organised way of doing something, with clear steps. The *Methods* section of a paper tells you how the study was done.
+y method (n) = yöntem ; methodical (adj) = düzenli çalışan ; methodology (n) = yöntemlerin bütünü
+c sıfat + method | adjective + method | a traditional method = geleneksel bir yöntem ; teaching methods = öğretim yöntemleri
+c fiil + method | verb + method | develop a method = yöntem geliştirmek ; adopt a method = bir yöntemi benimsemek
+c method + of | method + of | a method of doing = … yapmanın bir yöntemi
+w way | *Way* günlük kelimedir ve *to* da alır: *a way to learn*. *Method* düzenli bir yoldur ve *of* + *-ing* ister: *a method of learning*. | *Way* is the everyday word and can take *to*: *a way to learn*. A *method* is organised and takes *of* + *-ing*: *a method of learning*.
+!! a method to teaching => a method of teaching | *Method*'dan sonra *of* + *-ing* gelir. | *Method* is followed by *of* + *-ing*.
+s The new method of dating the wood gave a result that was accurate to within ten years. | Ahşabın yaşını belirleyen yeni yöntem, en çok on yıl yanılan bir sonuç verdi.
+? fill kullanim | The book describes a simple method of ____ (learn) new words in groups of three.
+= learning
+x learn | Edattan sonra yalın fiil gelmez. | A bare verb cannot follow a preposition.
+x to learn | *Of*'tan sonra *to* gelmez; *-ing* gelir. | *Of* is not followed by *to*; use *-ing*.
+e *A method of* + *-ing*. Edatlardan sonra fiil her zaman *-ing* alır.
+n *A method of* + *-ing*. After a preposition, a verb always takes *-ing*.
+? mcq sozcuk | She is very ____: she checks every page twice and writes down each step.
+* methodical
+- medical | "Tıbbi" demektir; yazılışı benziyor. | It looks similar, but it means "about medicine".
+- mythical | "Efsanevi" demektir. | It means "existing only in stories".
+- method | *Very*'den sonra sıfat gerekir. | After *very* you need an adjective.
+e *Methodical* düzenli ve adım adım çalışan kişiyi anlatır. İki noktadan sonrası bunun örneğidir.
+n A *methodical* person works carefully, step by step. What follows the colon is an example.
+? mcq yapi | Which sentence would you expect in the *Methods* section of a paper?
+* Each child was tested twice in one week.
+- Our results support the earlier theory of sleep. | Bu, bulguları yorumlayan tartışma bölümünün cümlesidir. | This interprets the results, so it belongs to the discussion.
+- More work is needed on this question. | Bu, sonuç bölümünde ileriye bakan cümledir. | This looks ahead, so it belongs to the conclusion.
+- Little is known about how bees sleep. | Bu, girişte araştırmanın neden yapıldığını anlatır. | This explains why the study is needed, so it belongs to the introduction.
+e *Methods* "nasıl yapıldı?" sorusunu cevaplar: kim, kaç kez, hangi araçla. Çoğunlukla geçmiş zaman ve edilgen kullanılır.
+n *Methods* answers "how was it done?": who, how often, with what. It mostly uses the past tense and the passive.
+
+## measure | B1 | v, n | ölçmek; önlem
+a Fiil olarak "ölçmek". İsim olarak "ölçü"; çoğulda çoğu zaman "önlem" demektir: *safety measures*. | As a verb, to find the size or amount. As a noun, often plural, it means an action taken to deal with a problem: *safety measures*.
+y measure (v, n) = ölçmek; önlem ; measurement (n) = ölçüm ; measurable (adj) = ölçülebilir
+c ölçmek | finding a size | measure the effect of = … etkisini ölçmek ; accurately measure = doğru ölçmek ; take measurements = ölçüm yapmak
+c önlem | an action | take measures = önlem almak ; safety measures = güvenlik önlemleri ; strict measures = sıkı önlemler
+w precaution | *Measures* sorun çıktıktan sonra da alınır. *Precaution* yalnız olmadan önce alınan tedbirdir. | You can take *measures* after a problem appears. A *precaution* is taken before anything happens.
+!! The council got measures against floods => The council took measures against floods | "Önlem almak" *take measures*'tır. | The verb is *take*: *take measures*.
+s To measure the effect of light, the team grew the same plants in two different rooms. | Işığın etkisini ölçmek için ekip aynı bitkileri iki ayrı odada yetiştirdi.
+N Romanda *with measured steps* "ağır, ölçülü adımlarla" demektir. Makalede *measured* "ölçülmüş"tür. | In a novel, *with measured steps* means slowly and carefully. In an article, *measured* means that someone took a measurement.
+? mcq kelime-baglam | "New measures against noise will come into force in May." What are *measures* here?
+* rules and actions
+- sizes and amounts | *Come into force* "yürürlüğe girmek"tir; boyutlar yürürlüğe girmez. | *Come into force* means "start to apply"; sizes cannot do that.
+- tests and results | Gürültünün ölçülmesinden değil, ona karşı atılan adımlardan söz ediliyor. | The sentence is about acting against noise, not testing it.
+- lines and shapes | Çizim ya da biçim anlatılmıyor. | Nothing is being drawn.
+e *Measures against* + sorun: "…-e karşı önlemler". *Come into force* de bunların kural olduğunu gösteriyor.
+n *Measures against* + a problem are steps to stop it. *Come into force* shows that they are rules.
+? mcq esdizim | After the second accident, the company finally ____ measures to protect its drivers.
+* took
+- got | "Almak" *get* yazdırabilir; kalıp *take measures*'tır. | Turkish may suggest *get*, but the phrase is *take measures*.
+- did | *Do* ile *research* ya da *exercise* gelir. | *Do* goes with *research* or *exercise*.
+- held | *Hold* ile *a meeting* gelir. | You *hold* a meeting.
+e *Take measures, take steps, take action*: üçünde de fiil *take*'tir.
+n *Take measures, take steps, take action*: all three go with *take*.
+? fill sozcuk | The first ____ (measure) of the mountain's height was wrong by only nine metres.
+= measurement
+x measuring | *The first … of* kalıbında ölçümün sonucu anlatılıyor; ismi *measurement*'tır. | Here you need the noun for the result: *measurement*.
+x measure | *Measure* isim olarak "ölçü birimi, önlem"dir; ölçümün kendisi *measurement*'tır. | As a noun, *measure* is a unit or an action; the result of measuring is a *measurement*.
+e *Measure* + *-ment*: ölçme işi ve onun sonucu. *Take a measurement* "ölçüm yapmak"tır.
+n *Measure* + *-ment* names the act and its result. You *take a measurement*.
+
+@@ arastirma-3 | B2
+## participant | B2 | n | katılımcı
+a Bir deneye, ankete ya da etkinliğe katılan kişi. | A person who takes part in an experiment, a survey or an event.
+y participant (n) = katılımcı ; participate (v) = katılmak ; participation (n) = katılım
+c fiil + participants | verb + participants | recruit participants = katılımcı bulmak ; divide the participants into = katılımcıları … ayırmak
+c participants + fiil | participants + verb | participants were asked to = katılımcılardan … istendi ; participants reported that = katılımcılar … bildirdi
+c participate in | participate in | participate in a study = bir araştırmaya katılmak ; active participation in = …-e etkin katılım
+w attend | *Participate in* işin içinde olmaktır. *Attend* orada bulunmaktır: *attend a lecture*. | To *participate in* something is to be active in it. To *attend* it is to be there: *attend a lecture*.
+!! participate to a meeting => participate in a meeting | *Participate* ile *in* kullanılır; *attend* ise edat almaz. | *Participate* takes *in*; *attend* takes no preposition.
+s Half of the participants were told that the drink contained caffeine, although it did not. | Katılımcıların yarısına, öyle olmadığı hâlde, içeceğin kafein içerdiği söylendi.
+? hata kullanim | [More than 300 people] [participated to] [the beach clean-up] [on Sunday].
+= 2 | participated in
+e "Bir şeye katılmak" *to* yazdırır, ama *participate* ve *take part* *in* alır.
+n Both *participate* and *take part* are followed by *in*.
+? mcq amac | "Participants were randomly assigned to two groups." Why do researchers do this?
+* to make the two groups alike at the start
+- to let people choose the group that they prefer | *Randomly assigned* seçimi kişiye bırakmaz. | *Randomly assigned* means that people do not choose.
+- to give both groups exactly the same treatment | O zaman karşılaştıracak bir şey kalmazdı. | Then there would be nothing to compare.
+- to find out which people are the most able | Amaç seçmek değil, grupları dengelemek. | The aim is to balance the groups, not to pick the best.
+e Dağılım rastgele olunca gruplar baştan birbirine benzer; sonraki fark da denenen şeye bağlanabilir.
+n Random groups are similar at the start, so a later difference can be linked to what was tested.
+? fill sozcuk | The organisers want to increase the ____ (participate) of older people in the project.
+= participation
+x participant | *Participant* kişidir; artması istenen ise katılımdır. | A *participant* is a person; what should increase is the taking part.
+x participating | *The … of* arasında isim gerekir. | Between *the* and *of* you need a noun.
+e *Participate* fiilinin ismi *participation*'dır ve o da *in* alır: *participation in the project*.
+n The noun of *participate* is *participation*, and it also takes *in*: *participation in the project*.
+
+## analyse | B2 | v | çözümlemek, incelemek
+a Bir şeyi parçalarına ayırıp ne anlama geldiğini bulmak. Amerikan yazımı *analyze*'dır. | To examine the parts of something to find out what it means. The American spelling is *analyze*.
+y analyse (v) = çözümlemek ; analysis (n) = çözümleme ; analyst (n) = çözümleme uzmanı ; analytical (adj) = çözümleyici
+c analyse + isim | analyse + noun | analyse the data = verileri çözümlemek ; analyse the causes of = … nedenlerini incelemek
+c isim kalıpları | noun patterns | carry out an analysis of = … çözümlemesini yapmak ; a detailed analysis = ayrıntılı bir çözümleme ; in the final analysis = sonuç olarak bakıldığında
+w describe | *Describe* "ne gördüğünü söyle", *analyse* "neden ve nasıl olduğunu göster" demektir. | To *describe* is to say what you see. To *analyse* is to show how and why.
+!! make an analyse => carry out an analysis | *Analyse* yalnız fiildir. İsmi *analysis*, çoğulu *analyses*'tir. | *Analyse* is only a verb. The noun is *analysis*, plural *analyses*.
+s The laboratory analysed the old paint and found that it contained lead. | Laboratuvar eski boyayı inceledi ve içinde kurşun olduğunu buldu.
+? fill sozcuk | A detailed ____ (analyse) of the letters shows that two different people wrote them.
+= analysis
+x analyses | Bu çoğuldur; *a* ve *shows* tekil isim ister. | This is the plural; *a* and *shows* need a singular noun.
+x analysing | *A detailed*'dan sonra isim gerekir. | After *a detailed* you need a noun.
+e Tekili *analysis*, çoğulu *analyses*. *Crisis, basis, hypothesis* de böyledir.
+n Singular *analysis*, plural *analyses*. *Crisis, basis* and *hypothesis* work the same way.
+? mcq neden-sonuc | Which sentence analyses the figures instead of only describing them?
+* Sales fell in May because the road was closed.
+- Sales fell in May by about 15 per cent, to 4,000. | Ne kadar düştüğünü söylüyor, nedenini değil. | It says how much they fell, not why.
+- Sales fell in May but rose again in June. | Sırayı anlatıyor, neden vermiyor. | It gives the order of events, not a reason.
+- Sales were lower in May than in any other month. | Karşılaştırıyor ama açıklamıyor. | It compares but does not explain.
+e *Because* bir neden verir; bu çözümlemedir. IELTS Task 1'de ise grafikte olmayan bir neden yazma: orada iş betimlemektir.
+n *Because* gives a reason, and that is analysis. In IELTS Task 1, however, do not add reasons that the chart does not show: the task is to describe.
+? hata kullanim | [The team] [made an analyse of] [soil samples] [from twelve farms].
+= 2 | carried out an analysis of
+e İsmi *analysis*'tir ve *carry out* ile kullanılır. Kısa yolu fiildir: *analysed soil samples*.
+n The noun is *analysis*, and it goes with *carry out*. The short way is the verb: *analysed soil samples*.
+
+## findings | B2 | n | bulgular
+a Bir araştırmanın vardığı sonuçlar. Bu anlamda neredeyse her zaman çoğuldur. | What a study has found out. In this sense it is almost always plural.
+y findings (n) = bulgular ; find (v) = bulmak
+c sıfat + findings | adjective + findings | the main findings = başlıca bulgular ; surprising findings = şaşırtıcı bulgular ; conflicting findings = çelişen bulgular
+c fiille | with a verb | present the findings = bulguları sunmak ; support the findings = bulguları desteklemek ; the findings show that = bulgular … gösteriyor
+w discovery | *Findings* bir araştırmanın sonuçlarıdır. *Discovery* bilinmeyen bir şeyin bulunmasıdır: *the discovery of a new island*. | *Findings* are the results of a study. A *discovery* is finding something unknown: *the discovery of a new island*.
+!! the foundings of the study => the findings of the study | *Found* "kurmak" demektir; *founding* "kuruluş"tur. | To *found* is to start an institution; its *founding* is when it began.
+s The findings surprised even the authors, who had expected exactly the opposite. | Bulgular, tam tersini bekleyen yazarları bile şaşırttı.
+? mcq esdizim | The two studies produced ____ findings: one says that coffee helps memory, the other that it harms it.
+* conflicting
+- similar | İki noktadan sonra iki zıt sonuç var. | After the colon there are two opposite results.
+- combined | "Birleştirilmiş" demektir; sonuçlar ise birbirine karşı. | It means "put together", but these results disagree.
+- confident | "Kendinden emin" demektir ve insanlar için kullanılır. | It means "sure of oneself" and describes people.
+e *Conflicting findings* birbiriyle çelişen bulgulardır. *Conflicting evidence* ve *conflicting reports* da denir.
+n *Conflicting findings* disagree with each other. You can also say *conflicting evidence* and *conflicting reports*.
+? mcq karisan | The university was ____ in 1456 and is the oldest in the region.
+* founded
+- found | *Was found* "bulundu" demektir; üniversite kaybolmuş değildi. | *Was found* means that someone discovered it; the university was never lost.
+- funded | "Parası karşılandı" demektir: *funded by the state*. | It means "paid for": *funded by the state*.
+- fined | "Para cezası kesildi" demektir. | It means "made to pay money as a punishment".
+e *Find, found, found* "bulmak"; *found, founded, founded* "kurmak". Kuruluş yılı verilmiş: *in 1456*.
+n *Find, found, found* means "discover"; *found, founded, founded* means "start an institution". The clue is the year: *in 1456*.
+? dizi kullanim | Bulgular, küçük sınıfların her zaman daha iyi olmadığını gösteriyor.
+= The findings / show that / small classes / are not / always better.
++ shows that ; is not
+e *Findings* çoğuldur, fiil de çoğul olur: *show*. *Not always* "her zaman değil", yani bazen daha iyi demektir.
+n *Findings* is plural, so the verb is *show*. *Not always* leaves room for "sometimes".
+
+@@ arastirma-4 | B2
+## significant | B2 | adj | önemli; (istatistikte) anlamlı
+a Günlük dilde "önemli, büyük" demektir. İstatistikte "rastlantıyla açıklanması zor" demektir; farkın büyük olduğunu söylemez. | In everyday English it means "important, large". In statistics it means "unlikely to be due to chance"; it does not say that the difference is large.
+y significant (adj) = önemli; anlamlı ; significantly (adv) = önemli ölçüde ; significance (n) = önem ; insignificant (adj) = önemsiz
+c significant + isim | significant + noun | a significant increase = önemli bir artış ; play a significant role in = …-de önemli rol oynamak
+c istatistikte | in statistics | statistically significant = istatistiksel olarak anlamlı ; no significant difference = anlamlı bir fark yok ; significantly higher than = …-den anlamlı ölçüde yüksek
+w important | *Significant* bir değişimin ya da etkinin büyüklüğünü anlatır. İnsan için çoğunlukla *important* denir: *an important person*. | *Significant* describes the size of a change or an effect. For people we usually say *important*: *an important person*.
+!! a significant different => a significant difference | *A significant*'tan sonra isim gerekir: *difference*. | After *a significant* you need a noun: *difference*.
+s There was no significant difference between the two groups after a month. | Bir ay sonra iki grup arasında anlamlı bir fark yoktu.
+N Romanda *a significant look* "anlamlı bir bakış" demektir. Makalede *significant* sonucun rastlantı olmadığını ya da büyük olduğunu söyler. | In a novel, *a significant look* carries a hidden message. In an article, *significant* says that a result is large or not due to chance.
+? mcq kesinlik | "The difference was small but statistically significant." What does the writer mean?
+* It was small but probably not due to chance.
+- It was small but very important for everyone. | *Statistically* günlük "önemli" anlamını kapatır. | *Statistically* rules out the everyday meaning "important".
+- It was so small that we can safely ignore it. | *But* tersini söylüyor: küçük, ama rastlantı değil. | *But* says the opposite: small, yet real.
+- It was large enough to change people's lives. | *Small* deniyor. | The sentence says *small*.
+e İstatistikte *significant* farkın boyunu değil, rastlantıdan doğma olasılığının düşük olduğunu anlatır.
+n In statistics, *significant* is not about size: it says that chance alone is an unlikely explanation.
+? fill sozcuk | Few people understood the ____ (significant) of the discovery at the time.
+= significance
+x significantly | *The … of* arasında isim gerekir; bu bir zarftır. | Between *the* and *of* you need a noun; this is an adverb.
+x significant | Sıfat tek başına *the … of* arasında duramaz. | An adjective cannot stand alone between *the* and *of*.
+e *-ant* ile biten sıfatların ismi çoğu zaman *-ance* ile biter: *significant, significance; important, importance*.
+n Adjectives in *-ant* often have nouns in *-ance*: *significant, significance; important, importance*.
+? hata kullanim | [The new drug] [reduced pain] [significant] more than [the old one].
+= 3 | significantly
+e *More*'u güçlendiren kelime zarf olmalı: *significantly more*.
+n The word that strengthens *more* must be an adverb: *significantly more*.
+
+## variable | C1 | n, adj | değişken
+a Bir araştırmada değişebilen ve ölçülen etken: yaş, sıcaklık, süre. Sıfat olarak "sabit olmayan" demektir. | Something in a study that can change and be measured: age, temperature, time. As an adjective, it means "not staying the same".
+y variable (n, adj) = değişken ; vary (v) = değişmek ; variation (n) = değişiklik, çeşitlilik ; varied (adj) = çeşitli
+c fiil + variable | verb + variable | control the variables = değişkenleri denetim altında tutmak ; measure a variable = bir değişkeni ölçmek
+c sıfat + variable | adjective + variable | a key variable = temel bir değişken ; an independent variable = bağımsız değişken
+c sıfat olarak | as an adjective | variable weather = değişken hava
+w various | *Various* "çeşitli" demektir: *various reasons*. *Variable* "sabit olmayan"dır: *variable weather*. | *Various* means "several different": *various reasons*. *Variable* means "changing": *variable weather*.
+!! There are variable reasons for this => There are various reasons for this | Birden çok neden var; nedenler değişip durmuyor. | There are several reasons; the reasons do not keep changing.
+s Age was the only variable that made a clear difference to the results. | Sonuçlarda belirgin bir fark yaratan tek değişken yaştı.
+? mcq karisan | Shops in the centre closed for ____ reasons, from high rents to a lack of parking.
+* various
+- variable | "Sabit olmayan" demektir; burada nedenler değişmiyor, birden çok neden var. | It means "changing", but here there are simply several reasons.
+- variety | İsimdir; *a variety of reasons* olurdu. | It is a noun; it would be *a variety of reasons*.
+- vague | "Belirsiz" demektir; sayılan nedenler ise somut. | It means "unclear", but the reasons given are concrete.
+e *From … to …* iki örnek veriyor: nedenler çeşitli. *Various* çoğul isimle kullanılır.
+n *From … to …* gives two examples, so there are several kinds. *Various* goes with a plural noun.
+? mcq amac | "To test the effect of light, both groups of plants got the same water, soil and temperature." Why?
+* so that light was the only variable
+- so that light had no effect on them | Tam da ışığın etkisi ölçülmek isteniyor. | The effect of light is exactly what they want to measure.
+- so that both groups got the same light | Işık iki grupta farklı olmalı; yoksa karşılaştırma olmaz. | The light must differ, or there is nothing to compare.
+- so that both groups grew equally tall | Amaç aynı büyümeleri değil, farkı görmek. | The aim is to see a difference, not to prevent one.
+e Öteki her şey aynı tutulunca, ortaya çıkan fark yalnız ışıktan gelebilir. Buna *controlling the variables* denir.
+n If everything else is kept the same, any difference must come from the light. This is called *controlling the variables*.
+? fill sozcuk | Prices ____ (variable) from town to town, so check before you travel.
+= vary
+x varies | Özne *prices* çoğuldur; fiil -s almaz. | The subject *prices* is plural, so the verb takes no -s.
+x variate | Böyle bir fiil kullanılmaz; fiili *vary*'dir. | The verb is *vary*.
+e *Vary from … to …* "…-den …-e değişmek" demektir. *Prices vary widely* "çok değişiyor" olur.
+n *Vary from … to …* means "be different in each". *Prices vary widely* means the differences are large.
+
+## reliable | B2 | adj | güvenilir
+a Güvenebileceğin; her seferinde aynı sonucu veren. | That you can trust; giving the same result every time.
+y reliable (adj) = güvenilir ; rely on (v) = güvenmek, bağlı olmak ; reliability (n) = güvenilirlik ; unreliable (adj) = güvenilmez
+c reliable + isim | reliable + noun | a reliable source = güvenilir bir kaynak ; reliable information = güvenilir bilgi ; a reliable method = güvenilir bir yöntem
+c rely on | rely on | rely heavily on = …-e çok bağlı olmak ; rely on someone to do = birinin … yapacağına güvenmek
+w valid | *Reliable* her seferinde aynı sonucu verendir. *Valid* ölçmek istediğini gerçekten ölçendir. | A *reliable* test gives the same result each time. A *valid* one really measures what it is meant to measure.
+!! I rely in my brother => I rely on my brother | *Rely* ile *on* kullanılır. *Depend* de öyledir. | *Rely* takes *on*, and so does *depend*.
+s Old maps are a useful source but not always a reliable one. | Eski haritalar yararlı ama her zaman güvenilir olmayan bir kaynaktır.
+? mcq karisan | A scale that always shows two kilos too much gives the same result every time, so it is reliable but not ____.
+* accurate
+- constant | Hep aynı hatayı yapıyor; yani sabit. | It always makes the same mistake, so it is constant.
+- repeatable | Aynı sonuç her seferinde alınıyor; yani tekrarlanabilir. | You get the same result again and again, so it is repeatable.
+- available | "Elde bulunan" demektir; konu tartının doğru ölçmesi. | It means "that you can get"; the question is whether the scale is right.
+e *Reliable* tutarlı, *accurate* doğru demektir. Hep aynı yanlışı yapan tartı tutarlıdır, ama doğru değildir.
+n *Reliable* is about being consistent, *accurate* about being right. A scale with a constant error is consistent but wrong.
+? fill kullanim | The village relies ____ a single well for all its water.
+= on / upon
+x in | *Believe in* ile karışır; *rely* ile *on* kullanılır. | You *believe in* something, but you *rely on* it.
+x to | Türkçedeki "-e güvenmek" yüzünden akla gelir; *rely on* denir. | Turkish may suggest *to*, but the verb is *rely on*.
+x with | *Rely* ile *with* kullanılmaz. | *Rely* never takes *with*.
+e *Rely on X for Y*: "Y için X'e bağlı olmak". *Depend on X for Y* ile aynı kalıptır.
+n *Rely on X for Y* follows the same pattern as *depend on X for Y*.
+? mcq sozcuk | Journalists checked the ____ of the witness before they printed her story.
+* reliability
+- reliance | "Bağımlılık" demektir: *reliance on oil*. | It means "depending on something": *reliance on oil*.
+- reliable | *The … of* arasında isim gerekir. | Between *the* and *of* you need a noun.
+- relying | Tanığa güvenmek değil, tanığın güvenilir olup olmadığı araştırılıyor. | They check whether she can be trusted, not the act of trusting.
+e *-able* ile biten sıfatların ismi *-ability* ile biter: *reliable, reliability; available, availability*.
+n Adjectives in *-able* have nouns in *-ability*: *reliable, reliability; available, availability*.

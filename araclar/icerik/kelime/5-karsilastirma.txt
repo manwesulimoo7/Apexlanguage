@@ -1,0 +1,354 @@
+// Kelime dosyaları 5: karşılaştırma ve sınır. Cümlelerin hepsi bu uygulama için yazıldı.
+@= karsilastirma | 5 | Comparison and limits | Karşılaştırma ve sınır | Ne kadar benziyor, nerede ayrılıyor, kural nereye kadar geçerli? Anlamca yakın cümle sorularının çekirdeği. | How alike are they, where do they part, and how far does the rule go? The core of restatement questions.
+
+@@ karsilastirma-1 | B1
+## similar | B1 | adj | benzer
+a Tam aynı değil, ama birçok yönden aynı. | Not exactly the same, but the same in many ways.
+y similar (adj) = benzer ; similarity (n) = benzerlik ; similarly (adv) = benzer biçimde
+c similar + edat | similar + preposition | similar to = …-e benzer ; similar in size = boyutça benzer
+c zarf + similar | adverb + similar | remarkably similar = şaşırtıcı ölçüde benzer ; broadly similar = genel olarak benzer
+c isim kalıpları | noun patterns | a similarity between = … arasında bir benzerlik ; in a similar way = benzer biçimde
+w same | *Same* "aynısı" demektir: *the same as*. *Similar* "benzer"dir: *similar to*. | *Same* means "not different": *the same as*. *Similar* means "alike": *similar to*.
+!! similar with mine => similar to mine | "Benimkiyle benzer" *with* yazdırır; doğrusu *to*'dur. | The preposition is *to*, not *with*.
+s The two languages sound similar, but their grammar could hardly be more different. | İki dil kulağa benzer geliyor, ama dil bilgileri bundan daha farklı olamazdı.
+? mcq kullanim | The results were very similar ____ those of the first experiment.
+* to
+- with | Türkçedeki "ile benzer" yüzünden akla gelir. | Turkish suggests *with*, but English uses *to*.
+- as | *As* ile *the same* gelir: *the same as*. | *As* goes with *the same*: *the same as*.
+- than | *Than* karşılaştırma sıfatıyla gelir: *better than*. | *Than* follows a comparative: *better than*.
+e *Similar to*, *the same as*, *different from*: üç sıfat, üç ayrı edat.
+n *Similar to*, *the same as*, *different from*: three adjectives, three prepositions.
+? mcq kesinlik | "The two paintings are broadly similar." What does the writer leave open?
+* They may differ in some details.
+- They are the same in every detail. | *Broadly* "genel hatlarıyla" demektir; ayrıntı için söz vermez. | *Broadly* means "in general"; it promises nothing about details.
+- They were painted by the same person. | Kimin yaptığından söz edilmiyor. | Nothing is said about who painted them.
+- They have almost nothing in common. | *Similar* tam tersini söylüyor. | *Similar* says the opposite.
+e *Broadly, largely, generally* küçük farklara yer bırakır. "Tamamen aynı" diyen şık bu yüzden yanlıştır.
+n *Broadly, largely, generally* leave room for small differences, so an option that says "exactly the same" is wrong.
+? fill sozcuk | There is a striking ____ (similar) between the two stories.
+= similarity
+x similarities | *There is a* tekil isim ister. | *There is a* needs a singular noun.
+x similarly | Zarf değil isim gerekir. | You need a noun, not an adverb.
+e *A similarity between A and B*. Tersi *a difference between A and B*'dir.
+n *A similarity between A and B*; the opposite is *a difference between A and B*.
+
+## common | B1 | adj, n | yaygın; ortak
+a İki anlamı vardır: "sık görülen" ve "paylaşılan, ortak". | It has two meanings: "happening often" and "shared".
+y common (adj) = yaygın; ortak ; commonly (adv) = yaygın olarak ; uncommon (adj) = az rastlanan
+c yaygın | happening often | a common mistake = sık yapılan bir hata ; common knowledge = herkesin bildiği şey
+c ortak | shared | have a lot in common = çok ortak yanı olmak ; a common language = ortak bir dil ; a common ancestor = ortak bir ata
+w popular | *Common* "sık görülen", *popular* "sevilen" demektir. Grip *common*'dır, ama *popular* değildir. | *Common* means "often found"; *popular* means "liked". The flu is common but not popular.
+!! We have many common => We have a lot in common | "Çok ortak yanımız var" *have a lot in common* olur. | The phrase is *have a lot in common*.
+s Whales and hippos have a common ancestor, although they look nothing alike. | Balinalarla su aygırlarının ortak bir atası vardır, ama birbirlerine hiç benzemezler.
+N Eski romanlarda *a common man* "soylu olmayan, sıradan biri" demektir. Makalede *common* "yaygın" ya da "ortak"tır. | In older novels, *a common man* is an ordinary person without a title. In an article, *common* means "frequent" or "shared".
+? mcq karisan | Colds are more ____ in winter than in summer.
+* common
+- popular | *Popular* sevilen şeyler içindir; nezleyi kimse sevmez. | *Popular* is for things people like, and nobody likes a cold.
+- general | *General* "genel" demektir: *general knowledge*. | *General* means "not specific": *general knowledge*.
+- familiar | *Familiar* "tanıdık" demektir: *a familiar face*. | *Familiar* means "known to you": *a familiar face*.
+e "Daha yaygın" *more common* demektir. "Popüler" kelimesine kapılma: anlamı "sevilen"dir.
+n Something that happens more often is *more common*. *Popular* means "liked by many".
+? mcq kelime-baglam | "The two systems have a number of features in common." What does this mean?
+* They share several features.
+- Their features are found everywhere. | Bu, *common*'ın "yaygın" anlamıdır; *in common* "ortak" demektir. | That is the "frequent" meaning; *in common* means "shared".
+- They have the same number of parts. | *A number of* "birkaç" demektir; sayı eşitliği anlatmaz. | *A number of* means "several"; it says nothing about equal numbers.
+- Their features are easy to understand. | Kolaylıktan söz edilmiyor. | Nothing is said about being easy.
+e *Have … in common* "… ortak yanı olmak" demektir. Hiç ortak yan yoksa *have nothing in common* denir.
+n To *have something in common* is to share it. If there is nothing shared, say *have nothing in common*.
+? hata kullanim | [It is] [a common wrong] to think [that bats] [are blind].
+= 2 | a common mistake
+e "Yaygın bir yanlış" *a common mistake*'tir. *A wrong* isim olarak "haksızlık" demektir.
+n A thing many people get wrong is *a common mistake*. As a noun, *a wrong* means an injustice.
+
+## depend | B1 | v | bağlı olmak
+a Sonucun başka bir şeye göre değişmesi; ya da birine, bir şeye muhtaç olmak. | When a result changes with something else; or to need someone or something.
+y depend (v) = bağlı olmak ; dependent (adj) = bağımlı ; independent (adj) = bağımsız ; dependence (n) = bağımlılık
+c depend on | depend on | depend on the weather = havaya bağlı olmak ; depend largely on = büyük ölçüde …-e bağlı olmak ; depending on = …-e göre
+c sıfatlar | adjectives | dependent on = …-e bağımlı ; independent of = …-den bağımsız
+w rely | *Depend on* sonucun değişebileceğini söyler: *It depends on the price*. *Rely on* güvenmektir: *I rely on you*. | *Depend on* says that the result can change: *It depends on the price*. *Rely on* is about trust: *I rely on you*.
+!! It depends to the weather => It depends on the weather | "Havaya bağlı" *to* yazdırır; doğrusu *on*'dur. | The preposition is *on*, not *to*.
+s How quickly a wound heals depends on age, diet and sleep. | Bir yaranın ne kadar çabuk iyileştiği yaşa, beslenmeye ve uykuya bağlıdır.
+? fill kullanim | Ticket prices vary ____ (depend) on the season and the day of the week.
+= depending
+x depends | Cümlenin zaten çekimli bir fiili var: *vary*. | The sentence already has a main verb: *vary*.
+x dependent | "Bağımlı" demektir; "…-e göre" *depending on*'dur. | It means "needing something"; for "according to" use *depending on*.
+e *Depending on* "…-e göre" demektir ve fiilden sonra gelir: *vary depending on the season*.
+n *Depending on* means "according to" and follows the verb: *vary depending on the season*.
+? mcq sozcuk | The island now produces all its own electricity, so it is ____ of the mainland.
+* independent
+- dependent | Anlam ters: ada kendi elektriğini üretiyor. Edatı da *on* olurdu. | The meaning is the opposite, and it would take *on*.
+- dependable | "Güvenilir" demektir: *a dependable friend*. | It means "that you can trust": *a dependable friend*.
+- depending | "…-e göre" demektir ve *on* ister. | It means "according to" and needs *on*.
+e *Dependent on* ama *independent of*: sıfatın olumsuzunda edat da değişir.
+n *Dependent on*, but *independent of*: the preposition changes with the negative form.
+? mcq cikarim | "Whether the plan succeeds depends entirely on the price of oil." What follows from this?
+* The price of oil decides the result.
+- The plan is almost certain to succeed. | *Whether* sonucun belli olmadığını söylüyor. | *Whether* tells us that the result is open.
+- The plan will make oil more expensive. | Yön ters: petrol fiyatı planı etkiliyor. | The direction is reversed: oil affects the plan.
+- Several factors will decide the result. | *Entirely* tek bir etken olduğunu söylüyor. | *Entirely* says that there is only one factor.
+e *Depends entirely on* tek etkeni gösterir. *Depends partly on* olsaydı başka etkenlere yer kalırdı.
+n *Depends entirely on* points to a single factor. *Depends partly on* would leave room for others.
+
+@@ karsilastirma-2 | B2
+## differ | B2 | v | farklı olmak, ayrılmak
+a Bir ya da birkaç yönden aynı olmamak. Fiildir; önüne *is* gelmez. | To be unlike something in one or more ways. It is a verb, so *is* does not come before it.
+y differ (v) = farklı olmak ; difference (n) = fark ; different (adj) = farklı ; indifferent (adj) = umursamaz, kayıtsız
+c differ + edat | differ + preposition | differ from = …-den farklı olmak ; differ in = … bakımından ayrılmak ; opinions differ on = … konusunda görüşler ayrılıyor
+c differ + zarf | differ + adverb | differ greatly = çok farklı olmak ; differ slightly = biraz farklı olmak
+c isim kalıbı | noun pattern | make a difference = fark yaratmak
+w vary | *Differ* iki şeyin birbirinden farkını, *vary* bir grubun içindeki çeşitliliği anlatır: *Prices vary*. | *Differ* compares one thing with another; *vary* describes the range inside a group: *Prices vary*.
+!! My opinion is differ from yours => My opinion differs from yours | *Differ* fiildir, *is* almaz. *Is different from* da doğrudur. | *Differ* is a verb and takes no *is*. *Is different from* is also correct.
+s The two reports differ in one important way: only the second mentions the cost. | İki rapor önemli bir noktada ayrılıyor: maliyetten yalnız ikincisi söz ediyor.
+? hata kullanim | [The British and American versions] [are differ] [in only] [a few scenes].
+= 2 | differ
+e *Differ* tek başına çekimlenir: *they differ, it differs*. Sıfat kullanmak istersen *are different*.
+n *Differ* works on its own: *they differ, it differs*. With an adjective, say *are different*.
+? mcq sozcuk | He was completely ____ to the result: he did not even ask who had won.
+* indifferent
+- different | "Farklı" demektir ve *from* ile kullanılır. | It means "not the same" and takes *from*.
+- differing | "Birbirinden ayrılan" demektir: *differing views*. | It means "not in agreement": *differing views*.
+- differently | *Was*'tan sonra zarf değil sıfat gerekir. | After *was* you need an adjective, not an adverb.
+e *Indifferent* "farksız" değil, "umursamaz" demektir. İki noktadan sonrası bunu gösteriyor.
+n *Indifferent* does not mean "not different"; it means "not interested". What follows the colon shows this.
+? dizi kullanim | Paranın nasıl harcanacağı konusunda görüşler ayrılıyor.
+= Opinions / differ / on / how the money / should be spent.
++ are differ ; should spend
+e *Opinions differ on …* kompozisyon girişinde işe yarayan bir kalıptır. *On*'dan sonra *how* cümlesi düz sırayla gelir.
+n *Opinions differ on …* is a useful opening for an essay. After *on*, the *how* clause keeps normal word order.
+
+## contrast | B2 | n, v | karşıtlık; farkını göstermek
+a İki şey arasındaki belirgin fark. | A clear difference between two things.
+y contrast (n, v) = karşıtlık; farkını göstermek ; contrasting (adj) = birbirine zıt
+c kalıplar | set phrases | in contrast to = …-in aksine ; by contrast = buna karşılık ; in sharp contrast to = … ile taban tabana zıt
+c isim ve sıfat | noun and adjective | a striking contrast between = … arasında çarpıcı bir karşıtlık ; contrasting views = zıt görüşler
+w comparison | *Comparison* benzerliğe de farka da bakar. *Contrast* yalnız farka bakar. | A *comparison* looks at likeness and difference. A *contrast* looks only at difference.
+!! In contrast of the north, the south is dry => In contrast to the north, the south is dry | Kalıp *in contrast to* ya da *in contrast with*'tir. | The phrase is *in contrast to* or *in contrast with*.
+s The calm of the island was in sharp contrast to the noise of the port. | Adanın sakinliği, limanın gürültüsüyle taban tabana zıttı.
+? mcq karsilastirma | The north of the country is wet and green. The south, ____, gets almost no rain.
+* by contrast
+- in addition | *In addition* yeni bilgi ekler; burada bir karşıtlık var. | *In addition* adds a point, but here there is an opposite.
+- as a result | Güneyin kuru olması, kuzeyin yağışlı olmasının sonucu değil. | The dry south is not a result of the wet north.
+- for instance | *For instance* örnek verir; güney, yağışlı bir yere örnek olamaz. | *For instance* gives an example, and the south is no example of a wet place.
+e *By contrast* iki virgül arasında tek başına durur ve öncekiyle zıtlık kurar.
+n *By contrast* stands alone between commas and sets up an opposite.
+? fill kullanim | In contrast ____ her sister, who loves crowds, Maya prefers small groups.
+= to / with
+x of | *Of* bu kalıpta kullanılmaz. | *Of* is not used in this phrase.
+x from | *Different from* ile karışır. | This mixes it up with *different from*.
+x by | *By contrast* tek başına durur; arkasından isim gelmez. | *By contrast* stands alone; no noun follows it.
+e Arkasından isim geliyorsa *in contrast to*, cümle tek başına bağlanacaksa *by contrast*.
+n With a noun after it, use *in contrast to*; to link a whole sentence, use *by contrast*.
+? mcq tutum | "The report praises the new schools, in sharp contrast to last year's." What was last year's report like?
+* It was critical of the schools.
+- It praised the schools even more. | *In sharp contrast* iki raporun zıt olduğunu söylüyor. | *In sharp contrast* says that the two reports are opposites.
+- It did not mention the schools. | Zıtlık için geçen yılki raporun da okullardan söz etmesi gerekir. | For a contrast, last year's report must have discussed the schools.
+- It asked for more new schools. | Bu da olumlu bir tutum olurdu. | That would be a positive attitude too.
+e Bu yılki övüyor, geçen yılki onun zıddı; demek ki eleştiriyordu.
+n This year's report is positive and last year's was the opposite, so it was critical.
+
+## distinguish | B2 | v | ayırt etmek
+a İki şey arasındaki farkı görmek ya da göstermek. | To see or show the difference between two things.
+y distinguish (v) = ayırt etmek ; distinction (n) = ayrım ; distinct (adj) = ayrı, belirgin ; distinctive (adj) = ayırt edici ; distinguished (adj) = seçkin
+c distinguish | distinguish | distinguish fact from opinion = gerçeği görüşten ayırmak ; distinguish between two types = iki türü birbirinden ayırmak
+c distinction | distinction | draw a distinction between = … arasında ayrım yapmak ; a clear distinction = açık bir ayrım
+c sıfatlar | adjectives | a distinctive feature = ayırt edici bir özellik
+w recognise | *Recognise* daha önce gördüğünü tanımaktır. *Distinguish* iki şeyi birbirinden ayırmaktır. | To *recognise* something is to know it from before. To *distinguish* is to tell two things apart.
+!! distinguish right and wrong => distinguish right from wrong | Ya *distinguish A from B* ya da *distinguish between A and B* denir. | Say *distinguish A from B* or *distinguish between A and B*.
+s Even experts find it hard to distinguish the copy from the original. | Uzmanlar bile kopyayı aslından ayırt etmekte zorlanıyor.
+N Romanda *He could just distinguish a shape in the fog* "Siste bir karaltıyı ancak seçebiliyordu" demektir. Makalede ise iki şey birbirinden ayrılır. | In a novel, *He could just distinguish a shape in the fog* means he could hardly see it. In an article, two things are told apart.
+? fill kullanim | Very young children cannot always distinguish dreams ____ reality.
+= from
+x and | *And* için *between* gerekir: *between dreams and reality*. | *And* needs *between*: *between dreams and reality*.
+x with | "Gerçekle ayırt etmek" gibi düşünme; kalıp *A from B*'dir. | The pattern is *A from B*.
+x than | *Than* karşılaştırma sıfatıyla gelir. | *Than* follows a comparative.
+e *Distinguish A from B* ya da *distinguish between A and B*: iki kalıp karışmamalı.
+n *Distinguish A from B* or *distinguish between A and B*: keep the two patterns apart.
+? mcq karisan | She was a ____ historian who had won every major prize in her field.
+* distinguished
+- distinct | "Ayrı, belirgin" demektir: *two distinct groups*. | It means "separate, clear": *two distinct groups*.
+- distinctive | "Ayırt edici" demektir: *a distinctive voice*. | It means "easy to recognise": *a distinctive voice*.
+- distant | "Uzak" demektir. | It means "far away".
+e *Distinguished* insan için "seçkin, saygın" demektir. İpucu *won every major prize*.
+n Of a person, *distinguished* means "respected and successful". The clue is *won every major prize*.
+? mcq cikarim | "The law draws no distinction between cats and dogs." What follows from this?
+* The same rules apply to both animals.
+- The law protects cats better than dogs. | Ayrım yapılmadığına göre biri ötekinden üstün tutulmuyor. | With no distinction, neither is treated better.
+- Cats and dogs have to be kept apart. | *Distinction* "ayrım" demektir, "ayrı tutma" değil. | A *distinction* is a difference, not a physical separation.
+- The law does not mention either animal. | Ayrım yapmaması, söz etmediği anlamına gelmez. | Making no distinction does not mean saying nothing.
+e *Draw no distinction between A and B* "A ile B'ye aynı davranmak" demektir.
+n To *draw no distinction between A and B* is to treat them the same.
+
+@@ karsilastirma-3 | B2
+## typical | B2 | adj | tipik, alışılmış
+a Bir grubun ya da durumun olağan örneği olan. | Being a normal example of a group or situation.
+y typical (adj) = tipik ; typically (adv) = genellikle ; type (n) = tür ; atypical (adj) = alışılmadık
+c typical + isim | typical + noun | a typical example of = … tipik bir örneği ; a typical day = sıradan bir gün
+c edat ve zarf | preposition and adverb | be typical of = …-e özgü olmak ; typically last = genellikle … sürmek ; typically found in = genellikle …-de bulunan
+w traditional | *Traditional* gelenekten gelir. *Typical* yalnızca alışılmış olandır: *a typical Monday* bir gelenek değildir. | *Traditional* things come from custom. *Typical* ones are just usual: *a typical Monday* is no tradition.
+!! It is typical from him to be late => It is typical of him to be late | "Ondan beklenir" derken *of* kullanılır. | To say that something is just what we expect from a person, use *of*.
+s A typical working day in the harbour began long before sunrise. | Limanda sıradan bir iş günü gün doğmadan çok önce başlardı.
+? fill sozcuk | The journey ____ (typical) takes about forty minutes, but it can be longer in winter.
+= typically
+x typical | *Takes* fiilini niteleyen zarf gerekir. | You need an adverb to modify *takes*.
+x type | "Tür" demektir ve cümlede yeri yok. | It means "kind" and has no place in this sentence.
+e *Typically* "genellikle" demektir ve fiilin önüne gelir. *Usually* ile aynı işi yapar.
+n *Typically* means "usually" and goes before the verb.
+? mcq kullanim | Being an hour late without calling is typical ____ him.
+* of
+- from | "Ondan beklenir" *from* yazdırabilir; kalıp *typical of*'tur. | The phrase is *typical of*, not *from*.
+- with | *Typical* ile *with* kullanılmaz. | *Typical* does not go with *with*.
+- to | *Similar to* ile karışır. | This mixes it up with *similar to*.
+e *Typical of* + kişi: "tam ondan beklenecek davranış".
+n *Typical of* + a person: just what you would expect from them.
+? mcq kesinlik | "Rooms here are typically cheaper on weekdays." What does *typically* leave open?
+* A weekday can sometimes cost more.
+- Room prices never change at all. | *Cheaper on weekdays* fiyatların değiştiğini söylüyor. | *Cheaper on weekdays* tells us that prices change.
+- Weekends are always the cheapest time. | Cümle tam tersini söylüyor. | The sentence says the opposite.
+- Every weekday has exactly the same price. | Hafta içi günlerin kendi arasındaki farkından söz edilmiyor. | Nothing is said about differences between weekdays.
+e *Typically* "genellikle" demektir, "her zaman" değil. Kurala uymayan günlere yer bırakır.
+n *Typically* means "usually", not "always". It leaves room for exceptions.
+
+## rare | B2 | adj | nadir, az görülen
+a Çok seyrek olan ya da az bulunan. Et için "az pişmiş" demektir. | Not happening or not found often. Of meat, it means "cooked for only a short time".
+y rare (adj) = nadir ; rarely (adv) = nadiren ; rarity (n) = az bulunurluk
+c rare + isim | rare + noun | a rare disease = nadir bir hastalık ; a rare opportunity = ele az geçen bir fırsat ; on rare occasions = çok ender olarak
+c kalıplar | patterns | it is rare for = … olması nadirdir ; increasingly rare = giderek seyrekleşen
+w scarce | *Rare* az rastlanandır. *Scarce* ihtiyaca yetmeyendir: *Water is scarce in summer*. | *Rare* means "not often seen". *Scarce* means "not enough for what is needed": *Water is scarce in summer*.
+!! Rarely he speaks in class => Rarely does he speak in class | Cümle *rarely* ile başlarsa yardımcı fiil özneden önce gelir. | When a sentence begins with *rarely*, the auxiliary comes before the subject.
+s It is rare for this plant to flower more than once in ten years. | Bu bitkinin on yılda birden fazla çiçek açması nadirdir.
+? mcq karisan | After three years without rain, food became ____ and prices doubled.
+* scarce
+- rare | *Rare* az rastlanan bir tür ya da olay içindir; ihtiyaca yetmeyen şey *scarce*'tır. | *Rare* is for things seldom seen; something there is not enough of is *scarce*.
+- scared | "Korkmuş" demektir; yazılışı benziyor. | It looks similar but means "afraid".
+- spare | "Yedek" demektir: *a spare key*. | It means "extra": *a spare key*.
+e *Scarce* arzın ihtiyacı karşılamadığını söyler; fiyatların artması da bunun işaretidir.
+n *Scarce* means that there is not enough to meet the need. Rising prices are a sign of this.
+? dizi kullanim | Nadiren bu kadar açık bir cevap alırız.
+= Rarely / do we get / such / a clear / answer.
++ we get ; so
+e *Rarely, seldom, never* cümle başına gelince soru düzeni gelir: *do we get*. *Such* + *a* + sıfat + isim.
+n After *rarely, seldom, never* at the start, use question order: *do we get*. The pattern is *such* + *a* + adjective + noun.
+? mcq kelime-baglam | "He ordered his steak rare." How did he want it?
+* cooked for only a short time
+- cooked in an unusual way | Bu, "alışılmadık" anlamından çıkarılmış; et için anlam başkadır. | This comes from the "unusual" meaning; with meat it is different.
+- cooked until it was quite dry | Bu *well done* olurdu. | That would be *well done*.
+- served before all the others | Servis sırasından söz edilmiyor. | Nothing is said about the order of serving.
+e Et için *rare* "az pişmiş", *medium* "orta", *well done* "iyi pişmiş" demektir.
+n For meat, *rare* is lightly cooked, *medium* is in between, and *well done* is fully cooked.
+
+## exception | B2 | n | istisna
+a Genel kurala uymayan durum. | A case that does not follow the general rule.
+y exception (n) = istisna ; except (prep) = … hariç ; exceptional (adj) = olağanüstü ; exceptionally (adv) = olağanüstü derecede
+c kalıplar | set phrases | with the exception of = … dışında ; without exception = istisnasız ; be no exception = istisna olmamak
+c fiil ve sıfat | verb and adjective | make an exception for = … için istisna yapmak ; a notable exception = dikkat çekici bir istisna
+w expectation | Yazılışları benzer: *expectation* "beklenti" demektir. | They look alike, but an *expectation* is something you believe will happen.
+!! with the exception for Sundays => with the exception of Sundays | Kalıp *with the exception of*'tur. | The phrase is *with the exception of*.
+s Every shop in the street was closed, with the exception of a small bakery. | Küçük bir fırın dışında sokaktaki bütün dükkânlar kapalıydı.
+? mcq karisan | The film was good, but it did not live up to our ____.
+* expectations
+- exceptions | "İstisnalar" demektir; yazılışı benziyor. | It looks similar but means cases outside a rule.
+- exemptions | "Muafiyetler" demektir: *a tax exemption*. | It means "being free from a duty": *a tax exemption*.
+- explanations | "Açıklamalar" demektir. | It means "reasons that make something clear".
+e *Live up to expectations* "beklentileri karşılamak" demektir.
+n To *live up to expectations* is to be as good as people hoped.
+? mcq cikarim | "Small islands usually have few plant species, and this one is no exception." What do we learn about this island?
+* It has few plant species.
+- It has many plant species. | *No exception* kurala uyduğunu söyler. | *No exception* says that it follows the rule.
+- It has no plants at all. | *Few* "az" demektir, "hiç" değil. | *Few* means "not many", not "none".
+- It is larger than most. | Ada küçük adalar arasında sayılıyor. | It is counted among the small islands.
+e *Be no exception* "kurala uymak" demektir. Çifte olumsuza benzer; olumluya çevirerek oku: bu ada da öyle.
+n To be *no exception* is to follow the rule. It works like a double negative, so turn it round: this island is the same.
+? fill sozcuk | The winter of that year was ____ (exception) cold, even for the far north.
+= exceptionally
+x exceptional | *Cold* sıfatını güçlendiren zarf gerekir. | You need an adverb to strengthen *cold*.
+x except | "Hariç" demektir. | It means "not including".
+e *Exceptionally cold* "olağanüstü soğuk" demektir. *Unusually* ve *extremely* de aynı yere gelir.
+n *Exceptionally cold* means "unusually cold". *Unusually* and *extremely* fit the same place.
+
+@@ karsilastirma-4 | B2
+## extent | B2 | n | ölçü, derece; boyut
+a Bir şeyin ne kadar büyük ya da ne kadar doğru olduğu. *To what extent do you agree?* "Ne ölçüde katılıyorsun?" demektir. | How large something is or how far it is true. *To what extent do you agree?* asks how much you agree.
+y extent (n) = ölçü, derece ; extend (v) = uzatmak; yayılmak ; extensive (adj) = geniş, kapsamlı ; extensively (adv) = geniş ölçüde
+c to … extent | to … extent | to some extent = bir ölçüde ; to a large extent = büyük ölçüde ; to what extent = ne ölçüde
+c the extent of | the extent of | the extent of the damage = zararın boyutu ; the full extent of = … gerçek boyutu
+w extend | *Extend* fiildir: "uzatmak". *Extent* isimdir: "ölçü". Son harf türü değiştirir. | *Extend* is a verb, "make longer". *Extent* is a noun, "degree". The last letter changes the word class.
+!! in some extent => to some extent | Bu kalıplarda edat hep *to*'dur. | In these phrases the preposition is always *to*.
+s Nobody knew the full extent of the damage until the water went down. | Su çekilene kadar zararın gerçek boyutunu kimse bilmiyordu.
+? mcq yapi | An essay begins: "I agree with this view to some extent." What should the rest of it do?
+* give reasons for and against the view
+- give only reasons that support the view | O zaman *I completely agree* denirdi. | For that, the writer would say *I completely agree*.
+- show that the whole view is wrong | *Agree* kısmen de olsa katıldığını söylüyor. | *Agree* shows that the writer partly accepts it.
+- say that the question has no answer | Kararsızlık değil, kısmen katılma var. | The writer has an answer: partial agreement.
+e *To some extent* "bir ölçüde" demektir. Bu sözü veren yazı iki yanı da göstermelidir; yoksa giriş ile gövde uyuşmaz.
+n *To some extent* means "partly". An essay that promises this must show both sides, or the body will not match the introduction.
+? mcq karisan | The library has decided to ____ its opening hours during the exam period.
+* extend
+- extent | İsimdir; *to*'dan sonra fiil gerekir. | It is a noun, and *to* needs a verb here.
+- intend | "Niyet etmek" demektir. | It means "plan to do".
+- expend | "Harcamak" demektir: *expend energy*. | It means "use up": *expend energy*.
+e *Extend opening hours* "açık kalma süresini uzatmak" demektir.
+n To *extend opening hours* is to stay open longer.
+? fill kullanim | ____ a large extent, the success of the project was due to luck.
+= To
+x In | Türkçedeki "büyük ölçüde" *in* yazdırabilir; kalıp *to a large extent*'tir. | The phrase is *to a large extent*.
+x By | *By* farkı gösterir: *by a large margin*. | *By* gives a difference: *by a large margin*.
+x At | *Extent* ile *at* kullanılmaz. | *Extent* does not go with *at*.
+e *To a large extent, to some extent, to a certain extent*: edat hep *to*.
+n *To a large extent, to some extent, to a certain extent*: the preposition is always *to*.
+
+## limited | B2 | adj | sınırlı, kısıtlı
+a Miktarı ya da alanı az olan. Makalelerin sonunda araştırmanın zayıf yanlarına *limitations* denir. | Small in amount or range. At the end of a paper, the weak points of the study are called *limitations*.
+y limited (adj) = sınırlı ; limit (n, v) = sınır; sınırlamak ; limitation (n) = zayıf yan ; unlimited (adj) = sınırsız
+c limited + isim | limited + noun | limited resources = kısıtlı kaynaklar ; a limited number of = sınırlı sayıda …
+c kalıplar | patterns | be limited to = … ile sınırlı olmak ; set a limit on = …-e sınır koymak ; exceed the limit = sınırı aşmak
+c araştırmada | in research | the limitations of the study = araştırmanın zayıf yanları
+w restricted | *Limited* azdır. *Restricted* kuralla kısıtlanmıştır: *a restricted area* girilmesi yasak bölgedir. | *Limited* means "not much". *Restricted* means "controlled by rules": *a restricted area*.
+!! limited with two bags => limited to two bags | "İki çantayla sınırlı" *limited to* olur. | The preposition is *to*, not *with*.
+s Fresh water on the island is limited, so every house collects rain. | Adada tatlı su kısıtlı; bu yüzden her ev yağmur suyu topluyor.
+? mcq kullanim | Each passenger is limited ____ two pieces of luggage.
+* to
+- with | "İle sınırlı" *with* yazdırır; doğrusu *to*'dur. | Turkish suggests *with*, but the preposition is *to*.
+- for | *For* bu kalıpta kullanılmaz. | *For* is not used in this pattern.
+- on | *A limit on* olur, ama *limited* ile *to* gelir. | You can say *a limit on*, but *limited* takes *to*.
+e *Be limited to* "… ile sınırlı olmak" demektir; en üst sayıyı verir.
+n *Be limited to* gives the highest number allowed.
+? mcq yapi | "One limitation of the study is that all the participants were men." What is the writer doing?
+* admitting a weakness of the study
+- praising the men who took part in it | Övgü değil, eksik anlatılıyor. | This is about a gap, not praise.
+- explaining why only men were chosen | Neden verilmiyor. | No reason is given.
+- describing the main aim of the study | Amaç değil, sonucun nereye kadar geçerli olduğu anlatılıyor. | It is about how far the results apply, not about the aim.
+e *Limitation* araştırmanın zayıf yanıdır. Bütün katılımcılar erkekse sonuç kadınlar için geçerli olmayabilir.
+n A *limitation* is a weak point. If all the participants were men, the results may not apply to women.
+? fill sozcuk | The offer is not ____ (limit) to students: anyone can apply.
+= limited
+x limiting | "Kısıtlayıcı" demektir; burada teklifin kime açık olduğu söyleniyor. | It means "that restricts"; here we need who the offer is for.
+x limitless | "Sınırsız" demektir ve *to* almaz. | It means "without end" and does not take *to*.
+e *Not limited to* "yalnız … için değil" demektir. *Including but not limited to* resmî metinlerde çok geçer.
+n *Not limited to* means "not only for". *Including but not limited to* is common in official texts.
+
+## relevant | B2 | adj | konuyla ilgili
+a Eldeki konuya ya da soruya bağlı ve işe yarayan. | Connected with the question at hand, and useful for it.
+y relevant (adj) = ilgili ; irrelevant (adj) = ilgisiz ; relevance (n) = ilgi, geçerlilik
+c relevant + … | relevant + … | relevant information = ilgili bilgi ; relevant experience = işle ilgili deneyim ; relevant to = … ile ilgili
+c zarf + relevant | adverb + relevant | directly relevant = doğrudan ilgili ; completely irrelevant = tamamen ilgisiz
+w related | *Related* arada bir bağ olduğunu, *relevant* o soru için işe yaradığını söyler. Kuzenin *related*'dır, ama iş başvurunla *relevant* değildir. | *Related* says that there is a link; *relevant* says that it matters here. Your cousin is related to you but not relevant to your job application.
+!! relevant with the topic => relevant to the topic | "Konuyla ilgili" *with* yazdırır; doğrusu *to*'dur. | The preposition is *to*, not *with*.
+s Underline only the sentences that are relevant to the question. | Yalnız soruyla ilgili cümlelerin altını çiz.
+? mcq yapi | An essay asks whether cities should ban cars. Which sentence is irrelevant?
+* Cars were first built in the nineteenth century.
+- Traffic causes much of the noise in large cities. | Şehirde arabanın zararını gösteriyor; konuyla ilgili. | It shows a harm that cars do in cities, so it is relevant.
+- Some people cannot get to work without their cars. | Yasağa karşı bir gerekçe; konuyla ilgili. | It is a reason against a ban, so it is relevant.
+- Many city centres already have good public transport. | Arabanın yerine ne konabileceğini söylüyor; ilgili. | It shows what could replace cars, so it is relevant.
+e İlk arabanın tarihi doğru olabilir, ama "yasaklanmalı mı?" sorusuna cevap vermez. Akışı bozan cümle de böyle bulunur.
+n The date of the first cars may be true, but it does not help to answer the question. You find the odd sentence in a paragraph the same way.
+? hata kullanim | [Please] send us [any documents] [that are relevant with] [your application].
+= 3 | that are relevant to
+e *Relevant to* "… ile ilgili" demektir. *Related* da *to* alır.
+n It is *relevant to* something. *Related* also takes *to*.
+? mcq karisan | The two sisters are ____ to the painter: he was their great-uncle.
+* related
+- relevant | "Konuyla ilgili" demektir; akrabalık anlatmaz. | It means "useful for the question", not "in the same family".
+- relative | İsim olarak "akraba" demektir; *relatives of the painter* olurdu. | As a noun it would be *relatives of the painter*.
+- reliant | "Bağımlı" demektir ve *on* alır. | It means "depending" and takes *on*.
+e Akraba olmak *be related to* ile söylenir. İki noktadan sonrası akrabalığı anlatıyor.
+n To belong to the same family is to *be related to* someone. What follows the colon explains how.

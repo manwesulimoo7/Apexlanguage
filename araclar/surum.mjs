@@ -9,5 +9,7 @@ const bilgi = {
   ses: Math.round(K.reduce((a, x) => a + (x.sn || 0), 0) / 3600), madde: fs.readFileSync(kok + "sozluk/ozet.tsv", "utf8").split("\n").filter((l) => l && !l.includes("\t>")).length,
   cumle: top(oku("cumle/dizin.json").n), parca: top(oku("parca/dizin.json").n), cift: oku("sesler.json").s.reduce((a, x) => a + x.c.length, 0), deneme: D.length, soru: D.reduce((a, x) => a + x.n, 0),
   okuma: say("okuma"), ders: say("ders"), dinleme: say("dinleme"), paket: say("paket"), yazma: oku("yazma.json").t.length,
+  dosya: oku("dosya/dizin.json").d.reduce((a, x) => [a[0] + x.kel, a[1] + x.q], [0, 0]),                                       // [kelime, görev]
+  kopru: oku("kopru/dizin.json").w.split(" ").length,                                                                         // sınav cümlesi olan kelime
 };
 fs.writeFileSync(kok + "bilgi.json", JSON.stringify(bilgi)); console.log(bilgi);

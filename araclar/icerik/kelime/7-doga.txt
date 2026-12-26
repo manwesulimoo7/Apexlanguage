@@ -1,0 +1,345 @@
+// Kelime dosyaları 7: doğa ve sağlık. Cümlelerin hepsi bu uygulama için yazıldı; yer ve sayılar uydurmadır.
+@= doga | 7 | Nature and health | Doğa ve sağlık | Canlı nerede yaşar, neye uyum sağlar, ne onu tehdit eder? Fen ve sağlık metinlerinin ortak kelimeleri. | Where does it live, what does it adapt to, what threatens it? Words shared by science and health texts.
+
+@@ doga-1 | B1
+## environment | B1 | n | çevre; ortam
+a *The environment* doğal çevredir. *A calm environment* ise bir insanın içinde bulunduğu ortamdır. | *The environment* is the natural world. *A calm environment* is the conditions around a person.
+y environment (n) = çevre; ortam ; environmental (adj) = çevreyle ilgili ; environmentally (adv) = çevre bakımından ; environmentalist (n) = çevreci
+c fiil + environment | verb + environment | protect the environment = çevreyi korumak ; harm the environment = çevreye zarar vermek
+c sıfat + environment | adjective + environment | a harsh environment = zorlu bir ortam ; the working environment = çalışma ortamı
+c sıfat ve zarf | adjective and adverb | environmentally friendly = çevre dostu ; environmental damage = çevreye verilen zarar
+w surroundings | *Environment* canlıyı etkileyen koşulların tümüdür. *Surroundings* gözünle gördüğün yakın çevredir. | Your *environment* is everything that affects you. Your *surroundings* are what you see around you.
+!! protect environment => protect the environment | Doğal çevre anlamında hep *the* alır. | In the sense of the natural world, it always takes *the*.
+s Plants that grow in a dry environment often have small, thick leaves. | Kuru bir ortamda yetişen bitkilerin yaprakları çoğu zaman küçük ve kalındır.
+? fill sozcuk | The company was praised for its ____ (environment) friendly packaging.
+= environmentally
+x environmental | *Friendly* sıfatını niteleyen bir zarf gerekir. | You need an adverb to modify the adjective *friendly*.
+x environment | Burada *-ly* ile biten zarf gerekir: *environmentally friendly*. | Here you need the adverb in *-ly*: *environmentally friendly*.
+e *Environmentally friendly* "çevre dostu" demektir: zarf + sıfat.
+n *Environmentally friendly* means "not harmful to nature": adverb + adjective.
+? mcq kelime-baglam | "Children learn best in a calm environment." What does *environment* mean here?
+* the conditions around them
+- the natural world and its animals | Bu, *the environment* anlamıdır; burada *a calm environment* deniyor. | That is the meaning of *the environment*, but here it is *a calm environment*.
+- the weather outside | Havadan söz edilmiyor. | Nothing is said about the weather.
+- the way they behave | Çocukların davranışı değil, içinde bulundukları yer anlatılıyor. | It is about the place around them, not about their behaviour.
+e Tanımlığa bak: *the environment* doğa, *a … environment* bir ortamdır.
+n Look at the article: *the environment* is nature, *a … environment* is a set of conditions.
+? hata kullanim | [Cars that run on electricity] [are better] [for environment] [than older ones].
+= 3 | for the environment
+e Doğal çevre tektir, bu yüzden *the* alır: *good for the environment*.
+n There is only one natural environment, so it takes *the*: *good for the environment*.
+
+## species | B2 | n | tür
+a Aynı türden canlıların grubu. Tekili de çoğulu da *species*'tir: *one species, two species*. | A group of living things of the same kind. The singular and the plural are the same: *one species, two species*.
+y species (n) = tür ; subspecies (n) = alt tür
+c sıfat + species | adjective + species | an endangered species = soyu tehlikede olan bir tür ; an invasive species = istilacı bir tür ; a native species = yerli bir tür
+c kalıplar | patterns | a species of bird = bir kuş türü ; protect a species = bir türü korumak
+w kind | *Species* biyoloji terimidir. *Kind* her şey için kullanılır: *a kind of music*. | *Species* is a term in biology. *Kind* is for anything: *a kind of music*.
+!! this specie => this species | Sondaki *-s* çoğul eki değildir. | The final *-s* is not a plural ending.
+s More than forty species of fish live in this lake, and nine are found nowhere else. | Bu gölde kırktan fazla balık türü yaşıyor; dokuzu başka hiçbir yerde yok.
+? hata kullanim | [This specie] of frog [lives] only [on two islands] and is [rarely seen].
+= 1 | This species
+e *Species* tekilken de *-s* ile biter. *Series* ve *means* de böyledir.
+n *Species* ends in *-s* even in the singular. *Series* and *means* do the same.
+? mcq esdizim | The rabbits were brought from abroad and are now destroying local plants: they are an ____ species.
+* invasive
+- endangered | Tehlikede olan tavşanlar değil, yerli bitkiler. | The local plants are in danger, not the rabbits.
+- invisible | "Görünmez" demektir. | It means "impossible to see".
+- inventive | "Yaratıcı" demektir ve insanlar için kullanılır. | It means "good at new ideas" and describes people.
+e *An invasive species* dışarıdan gelip yerli türlere zarar veren türdür.
+n *An invasive species* comes from elsewhere and harms the local ones.
+? dizi kullanim | Adadaki türlerin yarısı tehlike altında.
+= Half of / the species / on the island / are / endangered.
++ is ; endanger
+e *Half of the species* çoğul bir özne olduğu için fiil *are* olur, isim ise değişmez.
+n *Half of the species* is a plural subject, so the verb is *are*, but the noun does not change.
+
+## survive | B1 | v | hayatta kalmak; günümüze kalmak
+a Zor koşullara rağmen yaşamayı sürdürmek. Bir belge ya da bina için "günümüze kalmak" demektir. | To stay alive in spite of difficulty. Of a document or building, it means "still exist today".
+y survive (v) = hayatta kalmak ; survival (n) = hayatta kalma ; survivor (n) = kurtulan kişi
+c survive + isim | survive + noun | survive the winter = kışı atlatmak ; survive a crash = kazadan sağ çıkmak ; survive on = … ile yaşamını sürdürmek
+c isim kalıpları | noun patterns | a struggle for survival = hayatta kalma mücadelesi ; the only survivor = tek kurtulan
+w live | *Live* "yaşamak"tır. *Survive* ölüm tehlikesini atlatmaktır. | To *live* is simply to be alive. To *survive* is to stay alive through danger.
+!! He survived from the accident => He survived the accident | "Kazadan" *from* yazdırır, ama *survive* doğrudan nesne alır. | *Survive* takes its object directly, with no *from*.
+s Only three copies of the map have survived, and all of them are in private hands. | Haritanın yalnız üç kopyası günümüze kaldı ve üçü de özel kişilerin elinde.
+? hata kullanim | All the passengers [survived from] [the crash], [although] two of them [were badly hurt].
+= 1 | survived
+e *Survive a crash, survive a war, survive the winter*: arada edat yok.
+n *Survive a crash, survive a war, survive the winter*: there is no preposition.
+? fill sozcuk | Body fat is essential for the ____ (survive) of animals that sleep through the winter.
+= survival
+x survivor | *Survivor* kurtulan kişidir; burada hayatta kalma işi anlatılıyor. | A *survivor* is a person or animal; here you need the act of staying alive.
+x surviving | *The … of* arasında kökleşmiş isim *survival*'dır. | Between *the* and *of* the established noun is *survival*.
+e *Survive* fiilinin ismi *survival*'dır. *Arrive, arrival; approve, approval* de böyledir.
+n The noun of *survive* is *survival*, like *arrive, arrival* and *approve, approval*.
+? mcq kelime-baglam | "Few of his letters survive." What does this mean?
+* Most of them have been lost.
+- He wrote only a few letters. | *Few … survive* kaç mektup yazdığını değil, kaçının kaldığını söyler. | It tells us how many still exist, not how many he wrote.
+- Few of them are interesting. | İlginç olup olmadıklarından söz edilmiyor. | Nothing is said about how interesting they are.
+- Many people have read them. | Okuyanlardan söz edilmiyor. | Nothing is said about readers.
+e Belge ve binalar için *survive* "günümüze kalmak"tır. *Few* "çok az" demektir; demek ki çoğu kaybolmuş.
+n For documents and buildings, *survive* means "still exist". *Few* means "not many", so most are gone.
+
+@@ doga-2 | B1
+## disease | B1 | n | hastalık
+a Belirli bir adı ve belirtileri olan hastalık: *heart disease*, *a tropical disease*. | A particular illness with a name and symptoms: *heart disease*, *a tropical disease*.
+y disease (n) = hastalık ; diseased (adj) = hastalıklı
+c sıfat + disease | adjective + disease | heart disease = kalp hastalığı ; a contagious disease = bulaşıcı bir hastalık ; a chronic disease = süreğen bir hastalık
+c fiil + disease | verb + disease | catch a disease = hastalık kapmak ; spread disease = hastalık yaymak ; prevent disease = hastalığı önlemek
+w illness | *Disease* adı konmuş hastalıktır. *Illness* hasta olma durumudur: *absent through illness*. | A *disease* has a name. *Illness* is the state of being ill: *absent through illness*.
+!! a heart illness => heart disease | Organ adlarıyla *disease* kullanılır ve *a* gelmez. | With the names of organs, use *disease* without *a*.
+s The disease spread quickly because the town had only one well. | Kasabada tek bir kuyu olduğu için hastalık hızla yayıldı.
+? fill kullanim | Clean water prevents many diseases from ____ (spread).
+= spreading / being spread
+x spread | *From*'dan sonra *-ing* gelir. | After *from* you need *-ing*.
+x to spread | *Prevent … from … -ing*: bu kalıpta *to* yoktur. | *Prevent … from … -ing*: there is no *to* in this pattern.
+e *Prevent, stop, keep* + nesne + *from* + *-ing*: "bir şeyin olmasını önlemek".
+n *Prevent, stop, keep* + object + *from* + *-ing*: make sure that something does not happen.
+? mcq karisan | The singer missed two concerts because of ____.
+* illness
+- disease | Adı konmuş bir hastalıktan değil, hasta olmaktan söz ediliyor. | The sentence is about being ill, not about a named disease.
+- sickly | Sıfattır: *a sickly child*. *Of*'tan sonra isim gerekir. | It is an adjective: *a sickly child*. After *of* you need a noun.
+- unwell | Sıfattır: *she felt unwell*. | It is an adjective: *she felt unwell*.
+e "Hastalık yüzünden" *because of illness* ya da *through illness* olur. Hastalığın adı söylenmiyorsa *illness* daha doğaldır.
+n For "because someone was ill", say *because of illness* or *through illness*. Without a name, *illness* is more natural.
+? mcq cikarim | "The disease is serious but not contagious." What follows from this?
+* You cannot catch it from a patient.
+- It is not dangerous to anybody. | *Serious* tehlikeli olduğunu söylüyor. | *Serious* tells us that it is dangerous.
+- Doctors already know how to cure it. | Tedavisinden söz edilmiyor. | Nothing is said about a cure.
+- Patients must be kept away from others. | Bulaşmadığına göre ayrı tutmak gerekmez. | It does not spread, so there is no need for that.
+e *Contagious* insandan insana bulaşan demektir. Ağır olmak ile bulaşıcı olmak ayrı şeylerdir.
+n *Contagious* means "passed from person to person". Being serious and being contagious are two different things.
+
+## treatment | B1 | n | tedavi; davranış
+a Bir hastalığı iyileştirmek için yapılanlar. İkinci anlamı bir insana nasıl davranıldığıdır. | What is done to help a patient. Its second meaning is the way someone is dealt with.
+y treatment (n) = tedavi; davranış ; treat (v) = tedavi etmek; davranmak ; treatable (adj) = tedavi edilebilir ; untreated (adj) = tedavi edilmemiş
+c tedavi | medical care | receive treatment = tedavi görmek ; respond to treatment = tedaviye cevap vermek ; an effective treatment for = … için etkili bir tedavi
+c davranış | behaviour | equal treatment = eşit davranış ; treat people with respect = insanlara saygıyla davranmak
+w cure | *Treatment* hastalıkla uğraşmaktır. *Cure* onu ortadan kaldırmaktır; her tedavi iyileştirmez. | *Treatment* is what doctors do. A *cure* makes the disease disappear; not every treatment does.
+!! The doctor cured him for two years => The doctor treated him for two years | İki yıl süren şey tedavidir; *cure* "iyileştirmek"tir. | What lasts two years is treatment; to *cure* is to make well.
+s Early treatment gives people with this illness a much better chance of recovery. | Erken tedavi, bu hastalığa yakalananların iyileşme şansını çok artırıyor.
+N Romanda *such treatment* çoğu zaman "böyle bir muamele" demektir. Sağlık metninde *treatment* "tedavi"dir. | In a novel, *such treatment* is often the way someone behaves to a person. In a health text, it is medical care.
+? mcq karisan | There is still no ____ for the disease, but doctors can make patients more comfortable.
+* cure
+- treatment | Hastayı rahatlatmak da tedavidir; olmayan şey kesin çözüm. | Making patients comfortable is a treatment; what is missing is a full recovery.
+- heal | Fiildir: *The cut healed*. *No*'dan sonra isim gerekir. | It is a verb: *The cut healed*. After *no* you need a noun.
+- care | *Care* "bakım"dır ve hastalar bakım görüyor. | *Care* means "looking after", and the patients are getting that.
+e *A cure for* hastalığı tamamen yok eden şeydir. *But* ile gelen ikinci bölüm, yapılabilenin yalnızca rahatlatmak olduğunu söylüyor.
+n *A cure for* a disease makes it go away. The part after *but* says that doctors can only make patients feel better.
+? mcq kelime-baglam | "The prisoners complained about their treatment by the guards." What was the complaint about?
+* how the guards behaved to them
+- which medicine the guards took | Hastalıktan ya da ilaçtan söz edilmiyor. | Nothing is said about illness or medicine.
+- how long they had to stay there | Süreden söz edilmiyor. | Nothing is said about time.
+- what the guards were paid | Paradan söz edilmiyor. | Nothing is said about money.
+e *Treatment by the guards* "gardiyanların davranışı"dır. *By* kimin davrandığını gösterir.
+n *Treatment by the guards* is the way the guards acted. *By* shows who did it.
+? fill sozcuk | If it is left ____ (treat), the infection can damage the heart.
+= untreated
+x treated | Anlam ters olur: zarar, tedavi edilmediğinde ortaya çıkar. | That reverses the meaning: the damage comes when nothing is done.
+x treating | *Left* + sıfat gelir; *treating* "tedavi eden" demektir. | *Left* is followed by an adjective; *treating* means "giving treatment".
+e *Left untreated* "tedavi edilmezse" demektir. Eksik olan yalnız sıfat değil, olumsuzluk ekidir de.
+n *Left untreated* means "if nobody treats it". The gap needs the negative prefix as well as the adjective.
+
+## symptom | B2 | n | belirti
+a Bir hastalığı gösteren işaret: ateş, öksürük, ağrı. Mecazda daha derin bir sorunun dışa vuran yanıdır. | A sign of an illness: fever, a cough, pain. In a wider sense, the visible side of a deeper problem.
+y symptom (n) = belirti ; symptomatic (adj) = belirti gösteren
+c fiil + symptom | verb + symptom | show symptoms = belirti göstermek ; relieve the symptoms = belirtileri hafifletmek
+c sıfat + symptom | adjective + symptom | mild symptoms = hafif belirtiler ; a common symptom of = … sık görülen belirtisi
+c mecaz | wider sense | a symptom of a deeper problem = daha derin bir sorunun belirtisi
+w side effect | *Symptom* hastalığın, *side effect* ilacın yarattığı etkidir. | A *symptom* comes from the illness; a *side effect* comes from the medicine.
+!! the symptoms for flu => the symptoms of flu | Belirti *of* ile bağlanır. | *Symptom* takes *of*.
+s The first symptoms usually appear within a week: a high temperature and a dry cough. | İlk belirtiler genellikle bir hafta içinde görülür: yüksek ateş ve kuru öksürük.
+? mcq karisan | The new pill works well, but sleepiness is a common ____.
+* side effect
+- symptom | Uyku hâli hastalıktan değil, haptan kaynaklanıyor. | The sleepiness comes from the pill, not from the illness.
+- treatment | Tedavi hapın kendisi. | The pill itself is the treatment.
+- cure | "Kesin çözüm" demektir; uyku hâli bir çözüm değil. | It means "something that makes you well"; sleepiness does not.
+e İlacın istenmeyen etkisi *side effect*'tir. *But* olumsuz bir yan geleceğini gösteriyor.
+n An unwanted effect of a medicine is a *side effect*. *But* tells you that something negative follows.
+? mcq neden-sonuc | "The medicine relieves the symptoms but does not treat the cause." What does this mean?
+* Patients feel better but are still ill.
+- Patients recover completely in the end. | *Does not treat the cause* hastalığın sürdüğünü söylüyor. | *Does not treat the cause* says that the illness remains.
+- The medicine makes most patients feel worse. | *Relieve* "hafifletmek" demektir. | To *relieve* is to make less painful.
+- Nobody knows what causes the disease. | Nedenin bilinip bilinmediği söylenmiyor. | Nothing is said about whether the cause is known.
+e Belirti sonuçtur, neden değil. Ateşi düşüren ilaç, ateşi yapan hastalığı bitirmeyebilir.
+n A symptom is a result, not a cause. A drug that lowers a fever may not end the illness behind it.
+? fill kullanim | A red rash is one of the first symptoms ____ the illness.
+= of
+x for | *A treatment for* olur, ama *a symptom of*. | You say *a treatment for* but *a symptom of*.
+x from | Belirti hastalıktan gelir, ama İngilizcede *of* kullanılır. | A symptom comes from an illness, but English uses *of*.
+e *A symptom of*, *a sign of*, *a cause of*; ama *a treatment for*, *a cure for*.
+n *A symptom of*, *a sign of*, *a cause of*, but *a treatment for*, *a cure for*.
+
+@@ doga-3 | B2
+## habitat | B2 | n | yaşam alanı
+a Bir bitkinin ya da hayvanın doğal olarak yaşadığı yer. | The place where a plant or an animal naturally lives.
+y habitat (n) = yaşam alanı ; inhabit (v) = (bir yerde) yaşamak ; inhabitant (n) = (bir yerin) sakini ; uninhabited (adj) = ıssız
+c sıfat + habitat | adjective + habitat | a natural habitat = doğal yaşam alanı ; a suitable habitat = uygun bir yaşam alanı
+c habitat ile | with habitat | habitat loss = yaşam alanı kaybı ; destroy a habitat = bir yaşam alanını yok etmek ; restore a habitat = bir yaşam alanını onarmak
+w habit | Yazılışları benzer: *habit* "alışkanlık" demektir. | They look alike, but a *habit* is something you do regularly.
+!! an inhabited island where nobody lives => an uninhabited island where nobody lives | Buradaki *in-* olumsuzluk eki değildir: *inhabited* "içinde yaşanan" demektir. | This *in-* is not negative: *inhabited* means "with people living there".
+s When a wet habitat dries out, frogs are among the first animals to disappear. | Sulak bir yaşam alanı kuruduğunda ilk yok olan hayvanlar arasında kurbağalar vardır.
+? mcq sozcuk | Nobody has ever lived there: the island is ____.
+* uninhabited
+- inhabited | *In-* burada olumsuz yapmaz; anlamı "içinde yaşanan"dır. | Here *in-* is not negative; it means "with people living there".
+- habitable | "Yaşanabilir" demektir; kimsenin yaşamadığını anlatmaz. | It means "fit to live in"; it does not say that nobody lives there.
+- inhibited | "Çekingen" demektir ve insanlar için kullanılır. | It means "too shy to act freely" and describes people.
+e *Inhabit* "yaşamak"tır. Olumsuzu *un-* ile yapılır: *uninhabited*. Sınavların sevdiği bir tuzaktır.
+n To *inhabit* a place is to live in it. The negative needs *un-*: *uninhabited*. It is a classic trap.
+? mcq karisan | Drinking coffee late at night is a hard ____ to break.
+* habit
+- habitat | "Yaşam alanı" demektir. | It means the place where an animal lives.
+- inhabitant | "Bir yerin sakini" demektir. | It means a person who lives somewhere.
+- habitual | Sıfattır; *a hard*'dan sonra isim gerekir. | It is an adjective, and after *a hard* you need a noun.
+e *Break a habit* "alışkanlığı bırakmak" demektir.
+n To *break a habit* is to stop doing it.
+? fill sozcuk | The ____ (inhabit) of the valley were moved to a new town before the dam was built.
+= inhabitants
+x inhabitant | Fiil *were*; çoğul gerekir. | The verb is *were*, so you need the plural.
+x habitats | "Yaşam alanları" demektir; taşınanlar ise insanlar. | It means "places to live in"; it was people who were moved.
+e *-ant* burada kişiyi gösterir: *inhabitant* bir yerde yaşayandır. *Participant, assistant* da öyle.
+n Here *-ant* names a person: an *inhabitant* lives in a place. Compare *participant, assistant*.
+
+## adapt | B2 | v | uyum sağlamak; uyarlamak
+a Yeni koşullara uyacak biçimde değişmek; bir şeyi yeni bir amaca göre değiştirmek. | To change so as to fit new conditions; to change something for a new purpose.
+y adapt (v) = uyum sağlamak; uyarlamak ; adaptation (n) = uyum; uyarlama ; adaptable (adj) = kolay uyum sağlayan
+c adapt + edat | adapt + preposition | adapt to = …-e uyum sağlamak ; be adapted from = …-den uyarlanmak
+c sıfat olarak | as an adjective | well adapted to = …-e iyi uyum sağlamış ; specially adapted for = … için özel olarak uyarlanmış
+c isim | noun | a film adaptation = film uyarlaması
+w adopt | *Adapt* "uyarlamak, uyum sağlamak"tır. *Adopt* "benimsemek, evlat edinmek"tir. | To *adapt* is to change. To *adopt* is to accept and start using, or to take a child into your family.
+!! adapt with the cold => adapt to the cold | *Adapt* ile *to* kullanılır. | *Adapt* takes *to*.
+s Camels have adapted to the desert in ways that still surprise biologists. | Develer çöle, biyologları hâlâ şaşırtan biçimlerde uyum sağlamıştır.
+? mcq karisan | The council voted by nine to four and ____ the new bus plan.
+* adopted
+- adapted | "Uyarladı" demektir; oylamayla bir plan kabul edilir. | It means "changed"; a vote accepts a plan.
+- admitted | "İtiraf etti, içeri aldı" demektir. | It means "said something was true" or "let someone in".
+- adept | "Usta" demektir ve sıfattır. | It is an adjective meaning "very skilled".
+e *Adopt a plan, adopt a policy, adopt a law*: oylanıp kabul edilen şeyler *adopt* ile söylenir.
+n *Adopt a plan, adopt a policy, adopt a law*: things accepted by a vote are *adopted*.
+? fill kullanim | It took the children only a few weeks to adapt ____ their new school.
+= to
+x with | "Okulla uyum" *with* yazdırabilir; doğrusu *to*'dur. | The preposition is *to*, not *with*.
+x in | *Adapt* ile *in* kullanılmaz; uyum sağlanan şey *to* ile gelir. | What you adapt to follows *to*, not *in*.
+e *Adapt to, adjust to, get used to*: üçü de "alışmak" yönündedir ve *to* alır.
+n *Adapt to, adjust to, get used to*: all three are about changing to fit, and all take *to*.
+? mcq cikarim | "The film was adapted from a short story." What do we know?
+* The story came first.
+- The film came first. | *Adapted from* kaynağı gösterir; kaynak öyküdür. | *Adapted from* names the source, and the source is the story.
+- The story was about a film. | Öykünün konusu söylenmiyor. | The topic of the story is not given.
+- The two have the same ending. | Uyarlarken son değişmiş olabilir. | The ending may have been changed.
+e *Adapted from X* "X'ten uyarlanmış"tır; önce X vardı. *Based on* da aynı yönü gösterir.
+n *Adapted from X* means that X existed first. *Based on* works the same way.
+
+## climate | B1 | n | iklim; genel hava
+a Bir yerin uzun yıllar boyunca süren hava koşulları. Mecazda bir toplumdaki genel havadır. | The weather of a place over many years. In a wider sense, the general mood in a society.
+y climate (n) = iklim ; climatic (adj) = iklimle ilgili
+c sıfat + climate | adjective + climate | a mild climate = ılıman bir iklim ; a harsh climate = sert bir iklim
+c climate ile | with climate | climate change = iklim değişikliği ; a climate of fear = korku ortamı ; the economic climate = ekonominin genel havası
+w weather | *Weather* bugünkü havadır, *climate* yılların ortalamasıdır. | *Weather* is what you see today. *Climate* is the average over many years.
+!! The climate was rainy yesterday => The weather was rainy yesterday | Tek bir günün havası *weather*'dır. | The conditions on one day are *weather*.
+s The mild climate of the coast allows farmers to grow vegetables all year round. | Kıyının ılıman iklimi çiftçilerin yıl boyunca sebze yetiştirmesini sağlıyor.
+? mcq karisan | We wanted to climb the mountain, but the ____ was terrible that morning.
+* weather
+- climate | *That morning* tek bir sabahtır; iklim yıllarla ölçülür. | *That morning* is a single day; climate is measured in years.
+- temperature | Sıcaklık *high* ya da *low* olur, *terrible* olmaz. | A temperature is *high* or *low*, not *terrible*.
+- whether | Okunuşu aynıdır, ama "…-ip …-mediği" anlamında bir bağlaçtır. | It sounds the same but is a linking word: *I wonder whether he knows*.
+e Bir sabahın havası *weather*'dır.
+n The conditions on one morning are the *weather*.
+? mcq kesinlik | "One cold winter does not show that the climate is getting cooler." Why not?
+* Climate is measured over many years.
+- Winters in the north are always cold. | Kuzeyden söz edilmiyor; ayrıca bu, iklim hakkında bir şey söylemez. | The north is not mentioned, and this would not answer the question.
+- A cold winter is difficult to measure. | Ölçmek zor değil; tek kış yeterli değil. | It is easy to measure; one winter is simply not enough.
+- The climate never changes at all. | İklim değişebilir; sorun bunun tek kıştan anlaşılamamasıdır. | It can change; the point is that one winter does not show it.
+e Tek örnekten genel sonuç çıkmaz. *Climate* uzun bir dönemin ortalamasıdır.
+n You cannot draw a general conclusion from one case. *Climate* is a long-term average.
+? dizi kullanim | Ülkenin güneyinde iklim çok daha kurudur.
+= The climate / is / much drier / in the south / of the country.
++ more drier ; weather
+e Karşılaştırma ya *-er* ile ya *more* ile yapılır, ikisiyle birden değil. *Much* farkı büyütür.
+n Use *-er* or *more*, never both. *Much* makes the difference bigger.
+
+@@ doga-4 | B2
+## risk | B1 | n, v | risk; göze almak
+a Kötü bir şeyin olma olasılığı. Sağlık haberlerinde çoğu zaman sayıyla verilir. | The chance that something bad will happen. Health news often gives it as a number.
+y risk (n, v) = risk; göze almak ; risky (adj) = riskli
+c isim kalıpları | noun patterns | at risk of = … tehlikesiyle karşı karşıya ; a risk factor = risk etkeni ; a low risk of = düşük … riski
+c fiil + risk | verb + risk | take a risk = risk almak ; run the risk of = … riskini göze almak ; increase the risk of = … riskini artırmak
+c fiil olarak | as a verb | risk losing = kaybetmeyi göze almak
+w danger | *Danger* tehlikenin kendisidir. *Risk* onun olma olasılığıdır ve ölçülebilir: *a 2% risk*. | A *danger* is the thing that can hurt you. A *risk* is how likely that is, and it can be measured: *a 2% risk*.
+!! risk to lose the game => risk losing the game | *Risk* fiilinden sonra *-ing* gelir. | The verb *risk* is followed by *-ing*.
+s Walking for half an hour a day lowers the risk of heart disease. | Günde yarım saat yürümek kalp hastalığı riskini düşürür.
+? fill kullanim | If you resign now, you risk ____ (lose) everything you have worked for.
+= losing
+x to lose | *Risk* mastar almaz; *-ing* alır. | *Risk* takes *-ing*, not an infinitive.
+x lose | İki yalın fiil yan yana gelmez. | Two bare verbs cannot stand together.
+e *Risk, avoid, consider, suggest*: arkalarından *-ing* gelen fiiller.
+n *Risk, avoid, consider, suggest* are all followed by *-ing*.
+? mcq karsilastirma | "The risk rose from 1 in 10,000 to 2 in 10,000." Which headline is true but misleading?
+* "Risk doubles"
+- "Risk rises by two per cent" | On binde bir artış, yüzde 0,01'dir; bu başlık yanlış. | A rise of 1 in 10,000 is 0.01 per cent, so this is false.
+- "Half of us now at risk" | On binde iki, yarı değildir; bu başlık yanlış. | Two in 10,000 is not half, so this is false.
+- "Risk stays the same" | Risk artmış; bu başlık yanlış. | The risk went up, so this is false.
+e Risk gerçekten iki katına çıktı, ama hâlâ çok küçük: on binde iki. "Kat" söyleyen haberde başlangıç sayısını ara.
+n The risk really doubled, but it is still tiny: 2 in 10,000. When news says "doubled", look for the starting number.
+? mcq esdizim | The old houses near the river are ____ risk of flooding.
+* at
+- in | *In danger of* ile karışır; *risk* ile *at* gelir. | This mixes it up with *in danger of*; *risk* takes *at*.
+- on | *On* bu kalıpta kullanılmaz. | *On* is not used in this phrase.
+- under | *Under threat* olur, ama *at risk*. | You say *under threat* but *at risk*.
+e *At risk of, in danger of, under threat of*: üç yakın anlam, üç ayrı edat.
+n *At risk of, in danger of, under threat of*: three close meanings, three prepositions.
+
+## sustainable | B2 | adj | sürdürülebilir
+a Kaynağı tüketmeden uzun süre devam edebilen. | Able to continue for a long time without using up what it depends on.
+y sustainable (adj) = sürdürülebilir ; sustain (v) = sürdürmek ; sustainability (n) = sürdürülebilirlik ; unsustainable (adj) = sürdürülemez ; sustained (adj) = kesintisiz
+c sustainable + isim | sustainable + noun | sustainable development = sürdürülebilir kalkınma ; sustainable farming = sürdürülebilir tarım
+c sustain + isim | sustain + noun | sustain life = yaşamı sürdürmek ; sustain an injury = yaralanmak ; sustain an effort = çabayı sürdürmek
+w renewable | *Renewable* kaynağın kendini yenilemesidir: güneş, rüzgâr, odun. *Sustainable* onu kullanma hızının uygun olmasıdır. | *Renewable* is about the resource: sun, wind, wood. *Sustainable* is about using it no faster than it grows back.
+!! sustained farming methods => sustainable farming methods | *Sustained* "kesintisiz süren", *sustainable* "sürdürülebilir" demektir. | *Sustained* means "going on without a break"; *sustainable* means "able to continue".
+s Catching so many young fish is not sustainable, because too few are left to breed. | Bu kadar çok genç balık avlamak sürdürülebilir değil, çünkü üreyecek çok az balık kalıyor.
+? mcq sozcuk | Each year the village takes twice as much water from the well as the rain puts back. This is ____.
+* unsustainable
+- sustainable | Su, yerine konandan hızlı azalıyor; böyle sürmez. | The water goes down faster than it is replaced, so it cannot go on.
+- renewable | Yağmur suyu yenilenir, ama sorun kullanım hızında. | Rainwater is renewable, but the problem is how fast it is used.
+- sustained | "Kesintisiz süren" demektir; sürüp süremeyeceğini söylemez. | It means "without a break"; it does not say whether this can continue.
+e Yenilenen bir kaynak bile, yenilendiğinden hızlı kullanılırsa tükenir: *unsustainable*.
+n Even a renewable source runs out if you use it faster than it is replaced: that is *unsustainable*.
+? mcq kelime-baglam | "The driver sustained serious injuries." What does *sustained* mean here?
+* suffered
+- treated | Yarayı tedavi eden sürücü değil, doktorlardır. | Doctors treat injuries; the driver had them.
+- avoided | Tam tersi: yaralanmış. | The opposite: the driver was hurt.
+- caused | Başkasına değil, kendine olan bir şey anlatılıyor. | It happened to the driver; it was not done to others.
+e *Sustain an injury* haber dilinde "yaralanmak"tır. *Sustain damage* da "zarar görmek" demektir.
+n In the news, to *sustain an injury* is to be hurt. To *sustain damage* is to be damaged.
+? fill sozcuk | Architects now think about the ____ (sustainable) of every material they use.
+= sustainability
+x sustaining | *The … of* arasında bir özelliğin ismi gerekir: *-ability*. | Between *the* and *of* you need the name of a quality: *-ability*.
+x sustainable | Sıfat tek başına *the … of* arasında duramaz. | An adjective cannot stand alone between *the* and *of*.
+e *-able* sıfatından *-ability* ismi: *sustainable, sustainability*.
+n Adjectives in *-able* give nouns in *-ability*: *sustainable, sustainability*.
+
+## pollution | B1 | n | kirlilik
+a Havanın, suyun ya da toprağın zararlı maddelerle kirlenmesi. Işık ve gürültü için de kullanılır. | Harmful substances in the air, water or soil. It is also used of light and noise.
+y pollution (n) = kirlilik ; pollute (v) = kirletmek ; polluted (adj) = kirlenmiş ; pollutant (n) = kirletici madde
+c isim + pollution | noun + pollution | air pollution = hava kirliliği ; noise pollution = gürültü kirliliği ; light pollution = ışık kirliliği
+c fiil ve sıfat | verb and adjective | cut pollution = kirliliği azaltmak ; a heavily polluted river = çok kirlenmiş bir nehir
+w dirt | *Dirt* ellerindeki kirdir. *Pollution* çevreye karışan zararlı maddedir. | *Dirt* is on your hands. *Pollution* is harmful material in the environment.
+!! an air pollution => air pollution | Sayılamaz; önüne *a* ya da *an* gelmez. | It is uncountable, so it takes no *a* or *an*.
+s Pollution in the harbour fell sharply once ships could no longer empty their tanks there. | Gemilerin tanklarını orada boşaltması yasaklanınca limandaki kirlilik hızla azaldı.
+? fill sozcuk | Mercury is a dangerous ____ (pollute) that stays in the water for years.
+= pollutant
+x pollution | *A* sayılabilen bir isim ister; *pollution* sayılamaz. | *A* needs a countable noun, and *pollution* is uncountable.
+x polluter | *Polluter* kirleten kişi ya da firmadır. | A *polluter* is the person or company that causes it.
+e *Pollutant* kirleten madde, *polluter* kirleten kişi ya da firma, *pollution* ise ortaya çıkan durumdur.
+n A *pollutant* is a substance, a *polluter* is a person or company, and *pollution* is the result.
+? mcq neden-sonuc | "After the road closed, air pollution fell in the centre but rose in the streets around it." What is the most likely reason?
+* Traffic moved to other streets.
+- People gave up driving altogether. | O zaman çevre sokaklarda da azalırdı. | Then it would have fallen in the other streets too.
+- The closed road was already clean. | Merkezde azaldığına göre yol temiz değildi. | It fell there, so the road was not clean before.
+- The streets around it were closed too. | Kapalı sokaklarda kirlilik artmazdı. | Pollution would not rise in closed streets.
+e Bir yerde azalıp yanında artıyorsa sorun çözülmemiş, yer değiştirmiştir. Böyle cümlelerde iki yarıyı birlikte oku.
+n If it falls in one place and rises next to it, the problem has moved, not disappeared. Read both halves together.
+? hata kullanim | [Many cities] [suffer from] [a heavy air pollution] [in winter].
+= 3 | heavy air pollution
+e *Pollution* sayılamaz: *a* gelmez. *Heavy* yerine *serious* ya da *severe* de olur.
+n *Pollution* is uncountable, so drop the *a*. *Serious* or *severe* would work as well as *heavy*.

@@ -1,0 +1,350 @@
+// Kelime dosyaları 6: toplum ve ekonomi. Cümlelerin hepsi bu uygulama için yazıldı; yer ve sayılar uydurmadır.
+@= toplum | 6 | Society and economy | Toplum ve ekonomi | Kim yararlanıyor, kim ödüyor, kim dışarıda kalıyor? Sosyal bilim metinlerinin ve yazma konularının kelimeleri. | Who gains, who pays, who is left out? The words of social science texts and essay topics.
+
+@@ toplum-1 | B1
+## issue | B1 | n, v | sorun, konu; yayımlamak
+a Üzerinde tartışılan önemli konu ya da sorun. Bir derginin "sayısı" da *issue*'dur. | An important subject or problem that people discuss. A single number of a magazine is also an *issue*.
+y issue (n) = sorun, konu; (dergi) sayı ; issue (v) = resmen vermek, yayımlamak
+c fiil + issue | verb + issue | raise an issue = bir konuyu gündeme getirmek ; address an issue = bir sorunu ele almak ; tackle an issue = bir sorunun üstüne gitmek
+c sıfat + issue | adjective + issue | a key issue = temel bir konu ; a controversial issue = tartışmalı bir konu
+c öteki anlamları | other meanings | the latest issue of = (derginin) son sayısı ; issue a warning = uyarı yayımlamak
+w topic | *Topic* yalnızca konuşulan konudur. *Issue* insanların farklı düşündüğü ya da çözüm bekleyen konudur. | A *topic* is simply what people talk about. An *issue* is something they disagree about or want to solve.
+!! I want to open this issue => I want to raise this issue | "Konuyu açmak" *open* yazdırır; İngilizcede konu *raise* edilir. | You *raise* an issue; you do not *open* it.
+s Several parents raised the issue of safety on the road outside the school. | Birkaç veli, okulun önündeki yolun güvenliği konusunu gündeme getirdi.
+N Eski romanlarda *He died without issue* "Çocuk bırakmadan öldü" demektir. Makalede *issue* "konu, sorun"dur. | In older novels, *He died without issue* means that he left no children. In an article, an *issue* is a subject or a problem.
+? mcq esdizim | At the meeting, a young nurse ____ the issue of unpaid overtime for the first time.
+* raised
+- opened | "Konuyu açtı" *opened* yazdırır; *issue* ile *raise* kullanılır. | Turkish suggests *opened*, but you *raise* an issue.
+- rose | *Rise* nesne almaz; burada *the issue* nesnedir. | *Rise* takes no object, but here *the issue* is the object.
+- lifted | *Lift* bir şeyi eliyle kaldırmak ya da yasağı kaldırmaktır. | You *lift* a box or a ban, not an issue.
+e *Raise an issue, raise a question, raise a point*: söz açmanın fiili *raise*'dir.
+n *Raise an issue, raise a question, raise a point*: the verb for bringing something up is *raise*.
+? mcq kelime-baglam | "The government issued a warning about the storm." What does *issued* mean here?
+* gave officially
+- argued about | Bu, "tartışılan konu" anlamından çıkarılmış. | This comes from the "subject people argue about" meaning.
+- had trouble with | Bu, "sorun" anlamından çıkarılmış; burada *issue* fiildir. | This comes from the "problem" meaning, but here *issue* is a verb.
+- refused to give | Tam tersi: uyarı verilmiş. | The opposite: the warning was given.
+e Fiil olarak *issue* "resmen vermek, yayımlamak"tır: *issue a warning, issue a passport*.
+n As a verb, *issue* means "give or publish officially": *issue a warning, issue a passport*.
+? dizi kullanim | Derginin son sayısı bu konuyu ele alıyor.
+= The latest issue / of the magazine / deals with / this / subject.
++ deals about ; number
+e Derginin "sayısı" *issue*'dur, *number* değil. *Deal with* "ele almak" demektir.
+n One number of a magazine is an *issue*. *Deal with* means "be about, discuss".
+
+## benefit | B1 | n, v | yarar; yararlanmak
+a Bir şeyin iyi sonucu. Fiil olarak iki yönlüdür: sen bir şeyden *benefit*, ya da o sana yarar sağlar. | A good result of something. The verb works both ways: you *benefit from* a thing, or it *benefits* you.
+y benefit (n, v) = yarar; yararlanmak ; beneficial (adj) = yararlı
+c isim kalıpları | noun patterns | the benefits of = … yararları ; for the benefit of = … yararına ; the benefits outweigh the costs = yararı zararından büyük
+c fiil kalıpları | verb patterns | benefit from = …-den yararlanmak ; benefit everyone = herkese yarar sağlamak
+c sıfat | adjective | beneficial to = …-e yararlı
+w advantage | *Advantage* seni ötekilerin önüne geçirir. *Benefit* iyi bir sonuçtur; ortada yarış olması gerekmez. | An *advantage* puts you ahead of others. A *benefit* is simply a good result; there is no competition.
+!! People benefit of the new law => People benefit from the new law | İsimden sonra *of* gelir (*the benefits of*), fiilden sonra *from*. | The noun takes *of* (*the benefits of*), the verb takes *from*.
+s Both old and young people benefit from living close to a park. | Yaşlılar da gençler de parka yakın oturmaktan yarar görüyor.
+? fill kullanim | Small farms will benefit most ____ the new water plan.
+= from / by
+x of | *Of* isimle gelir: *the benefits of the plan*. | *Of* goes with the noun: *the benefits of the plan*.
+x with | *Benefit* ile *with* kullanılmaz. | *Benefit* does not take *with*.
+e *Benefit from* "…-den yararlanmak" demektir. Türkçedeki "-den" burada işe yarar.
+n To *benefit from* something is to get something good out of it.
+? mcq tutum | "The benefits of the new road outweigh its costs." What does the writer think?
+* The road is worth building.
+- The road has no bad sides at all. | *Costs* sözü zararlı yanları olduğunu kabul ediyor. | *Its costs* admits that there are bad sides.
+- The road is far too expensive. | *Outweigh* yararın daha ağır bastığını söylüyor. | *Outweigh* says that the good side is heavier.
+- The road should be moved elsewhere. | Yerinden söz edilmiyor. | Nothing is said about where it goes.
+e *A outweighs B* "A, B'den ağır basar" demektir. Kompozisyonda iki yanı da tarttığını gösteren işe yarar bir kalıptır.
+n *A outweighs B* means that A matters more. In an essay it shows that you have weighed both sides.
+? mcq sozcuk | A short walk after dinner is ____ to people with this illness.
+* beneficial
+- benefit | *Is*'ten sonra sıfat gerekir: *beneficial to*. | After *is* you need an adjective: *beneficial to*.
+- beneficiary | "Yararlanan kişi" demektir; bir insan için söylenir. | It means a person who receives something good.
+- benevolent | "İyiliksever" demektir ve insanlar için kullanılır. | It means "kind" and describes people.
+e *Beneficial to* "…-e yararlı" demektir. Zıddı *harmful to*'dur; ikisi de *to* alır.
+n *Beneficial to* means "good for". The opposite is *harmful to*; both take *to*.
+
+## cost | B1 | n, v | maliyet, bedel; mal olmak
+a Bir şey için ödenen para; ayrıca onun uğruna kaybedilen zaman, sağlık ya da doğa. | The money paid for something; also what is lost because of it, such as time, health or nature.
+y cost (n, v) = maliyet; mal olmak ; costly (adj) = pahalıya mal olan
+c isim kalıpları | noun patterns | the cost of living = geçim gideri ; cover the cost of = … masrafını karşılamak ; at the cost of = … pahasına ; running costs = işletme giderleri
+c fiil | verb | cost a fortune = bir servete mal olmak ; cost him his job = onu işinden etmek
+w price | *Price* etikette yazan paradır. *Cost* bir şeyin sana toplam kaça geldiğidir: *the cost of the trip*. | The *price* is on the label. The *cost* is what you spend in total: *the cost of the trip*.
+!! It costed 40 euros => It cost 40 euros | Üç biçimi de aynıdır: *cost, cost, cost*. | All three forms are the same: *cost, cost, cost*.
+s Repairing the old bridge would cost more than building a new one. | Eski köprüyü onarmak, yenisini yapmaktan daha pahalıya mal olurdu.
+? fill kullanim | Last year the repairs ____ (cost) the school more than the new computers did.
+= cost
+x costed | "Mal olmak" anlamında geçmişi de *cost*'tur. | In this meaning the past form is also *cost*.
+x costs | *Last year* geçmiş zaman ister; üstelik özne çoğul. | *Last year* needs the past, and the subject is plural.
+e *Cost* geçmişte değişmez. *Put, cut, hit* de böyledir.
+n *Cost* does not change in the past. *Put, cut* and *hit* are the same.
+? mcq kelime-baglam | "The factory grew at the cost of the river." What does the writer mean?
+* The river was harmed as it grew.
+- The river paid for the factory with fish. | Burada para değil zarar anlatılıyor. | This is about harm, not about paying.
+- The factory cost less than the river. | İkisinin fiyatı karşılaştırılmıyor. | Nobody compares their prices.
+- The factory was built to save the river. | Tam tersi: büyüme nehrin zararına olmuş. | The opposite: the growth harmed the river.
+e *At the cost of* "… pahasına" demektir: bir şey kazanılırken başka bir şey kaybedilir.
+n *At the cost of* means that something is lost while something else is gained.
+? mcq esdizim | Rents have doubled, and with them the cost of ____ in the city.
+* living
+- life | "Hayat pahalılığı" *life* yazdırır; kalıp *the cost of living*'dir. | The fixed phrase is *the cost of living*.
+- lives | "Yaşamlar" demektir: *save lives*. | It is the plural of *life*: *save lives*.
+- alive | "Canlı, hayatta" demektir. | It means "not dead".
+e *The cost of living* bir yerde yaşamanın toplam gideridir: kira, yiyecek, ulaşım.
+n *The cost of living* is what it takes to live somewhere: rent, food, transport.
+
+@@ toplum-2 | B2
+## policy | B2 | n | politika, izlenen yol
+a Bir devletin, okulun ya da şirketin bir konuda izlediği yol. Siyaset anlamındaki "politika" *politics*'tir. | The plan or rule that a government, school or company follows. The struggle for power is *politics*.
+y policy (n) = politika, kural ; policymaker (n) = politika belirleyen kişi
+c fiil + policy | verb + policy | adopt a policy = bir politika benimsemek ; implement a policy = bir politikayı uygulamak
+c sıfat + policy | adjective + policy | foreign policy = dış politika ; a strict policy on = … konusunda sıkı bir kural
+c öteki anlamı | another meaning | an insurance policy = sigorta poliçesi
+w politics | *Policy* izlenen yoldur. *Politics* iktidar işidir; *-s* ile biter. | A *policy* is a plan of action. *Politics* is about power and always ends in *-s*.
+!! the education politics of the state => the education policy of the state | "Eğitim politikası" *policy*'dir. | A plan for education is a *policy*.
+s The school has a clear policy on mobile phones: they stay switched off all day. | Okulun cep telefonu konusunda net bir kuralı var: telefonlar bütün gün kapalı kalıyor.
+? mcq karisan | She left ____ at fifty, after twenty years in parliament, and became a teacher again.
+* politics
+- policy | *Policy* izlenen bir yoldur; bir meslek hayatı değildir. | A *policy* is a plan, not a career.
+- politician | "Politikacı" demektir; insan "politikacı"dan ayrılmaz. | It is a person; you leave a job, not a person.
+- political | Sıfattır; *left*'ten sonra isim gerekir. | It is an adjective, and *left* needs a noun.
+e Meslek ya da uğraş olarak siyaset *politics*'tir. *Parliament* ipucudur.
+n As a career, the word is *politics*. The clue is *parliament*.
+? mcq esdizim | It is easier to announce a policy than to ____ it.
+* implement
+- imply | "Sezdirmek" demektir. | It means "suggest without saying".
+- import | "İthal etmek" demektir. | It means "bring in from another country".
+- impress | "Hayran bırakmak" demektir ve nesnesi insandır. | You *impress* people, not plans.
+e *Implement* "uygulamaya koymak" demektir. *Policy, plan, reform* ile sık kullanılır.
+n To *implement* something is to put it into practice. It often goes with *policy, plan* and *reform*.
+? hata kullanim | [The government's] [new politic on] [public transport] [begins in June].
+= 2 | new policy on
+e Türkçedeki "politika" ikiye ayrılır: izlenen yol *policy*, siyaset *politics*. *Politic* diye bir isim kullanılmaz.
+n Turkish has one word for both. A plan is a *policy*, power is *politics*, and *politic* is not used as a noun.
+
+## demand | B2 | n, v | talep; ısrarla istemek
+a Ekonomide insanların satın almak istediği miktar. Fiil olarak hakkıymış gibi, sertçe istemektir. | In economics, how much people want to buy. As a verb, to ask firmly, as if you had a right to it.
+y demand (n, v) = talep; istemek ; demanding (adj) = çok emek isteyen
+c isim kalıpları | noun patterns | meet demand = talebi karşılamak ; a growing demand for = …-e artan talep ; in high demand = çok aranan
+c fiil ve sıfat | verb and adjective | demand an explanation = açıklama istemek ; a demanding job = zorlu bir iş
+w request | *Request* kibarca, *demand* sertçe istemektir. | To *request* is to ask politely; to *demand* is to ask firmly.
+!! They demanded for an apology => They demanded an apology | Fiil *for* almaz; isim alır: *a demand for an apology*. | The verb takes no *for*; the noun does: *a demand for an apology*.
+s Demand for bicycles rose so quickly that the shops ran out of them. | Bisiklete talep o kadar hızlı arttı ki dükkânlarda bisiklet kalmadı.
+N Romanda *he demanded* çoğu zaman "sertçe sordu" demektir. Makalede *demand* "talep"tir. | In a novel, *he demanded* often means he asked angrily. In an article, *demand* is what buyers want.
+? mcq sozcuk | Nursing is a ____ job: the hours are long and mistakes can be serious.
+* demanding
+- demanded | "İstenen" demektir; işin zorluğunu anlatmaz. | It means "asked for" and does not describe how hard the job is.
+- damaging | "Zarar veren" demektir; yazılışı benziyor. | It looks similar but means "harmful".
+- demand | *Job* isminin önünde sıfat gerekir. | You need an adjective before the noun *job*.
+e *Demanding* çok zaman ve emek isteyen işi, çocuğu ya da öğretmeni anlatır.
+n A *demanding* job, child or teacher needs a lot of time and effort.
+? hata kullanim | [The crowd] [demanded for] [an explanation] [from the mayor].
+= 2 | demanded
+e Fiil olarak *demand* doğrudan nesne alır. *Ask for* ile karıştığı için *for* eklenir.
+n The verb *demand* takes its object directly. The extra *for* comes from *ask for*.
+? mcq neden-sonuc | "Demand for umbrellas rises in autumn, while supply stays the same." What usually happens to the price?
+* It goes up.
+- It goes down. | Talep azalsaydı ya da arz artsaydı fiyat düşerdi. | That would happen if demand fell or supply rose.
+- It stays the same. | Arz aynı kalsa da daha çok kişi almak istiyor. | Supply is the same, but more people want to buy.
+- It goes up and down. | Talep yalnız bir yönde değişiyor: artıyor. | Demand moves in one direction only: up.
+e Aynı miktarda mala daha çok alıcı varsa fiyat genellikle yükselir. Ekonomi metinlerinin çoğu bu ilişkiyi bildiğini varsayar.
+n When more buyers want the same amount of goods, the price usually rises. Texts on economics expect you to know this link.
+
+## supply | B2 | n, v | arz, kaynak; sağlamak
+a Satışa sunulan ya da kullanıma ulaştırılan miktar: su, elektrik, ilaç. Çoğulu *supplies* "erzak, malzeme"dir. | The amount that is offered or delivered: water, electricity, medicine. The plural *supplies* means food and equipment.
+y supply (n, v) = arz; sağlamak ; supplier (n) = tedarikçi
+c isim kalıpları | noun patterns | supply and demand = arz ve talep ; the water supply = su şebekesi ; in short supply = kıt, yetersiz ; medical supplies = tıbbi malzeme
+c fiil kalıpları | verb patterns | supply a town with = bir kasabaya … sağlamak ; supply food to = …-e yiyecek sağlamak
+w provide | İkisi de "sağlamak"tır ve ikisi de *with* alır. *Supply* çoğunlukla düzenli ve büyük miktarda sağlamaktır. | Both mean "give what is needed" and both take *with*. *Supply* is usually regular and in large amounts.
+!! The farm supplies the city milk => The farm supplies the city with milk | Kime + *with* + ne: *supply the city with milk*. | Say who, then *with*, then what: *supply the city with milk*.
+s A single spring in the hills supplies the whole village with drinking water. | Tepelerdeki tek bir kaynak bütün köye içme suyu sağlıyor.
+? fill kullanim | The farm supplies the school kitchen ____ fresh vegetables every morning.
+= with
+x to | *To* için sıra değişir: *supplies fresh vegetables to the kitchen*. | *To* needs the other order: *supplies fresh vegetables to the kitchen*.
+x of | *A supply of* olur, ama fiil *with* ister. | You can say *a supply of*, but the verb takes *with*.
+x by | *By* edilgende yapanı gösterir: *supplied by the farm*. | *By* names the giver in the passive: *supplied by the farm*.
+e *Supply A with B* ya da *supply B to A*. *Provide* da aynı iki kalıbı alır.
+n *Supply A with B* or *supply B to A*. *Provide* follows a similar pattern.
+? mcq esdizim | Good teachers of physics are in ____ supply, so schools compete for them.
+* short
+- brief | *Brief* yalnız süre içindir: *a brief visit*. | *Brief* is only about time: *a brief visit*.
+- little | *In little supply* denmez; kalıp *in short supply*'dır. | The phrase is *in short supply*, not *little*.
+- weak | *Weak* güç içindir: *a weak signal*. | *Weak* is about strength: *a weak signal*.
+e *In short supply* "kıt, yetersiz" demektir. *So schools compete* bunun sonucudur.
+n *In short supply* means "not enough for the need". *So schools compete* is the result.
+? mcq sozcuk | We wrote to the ____ to complain that the paper had arrived two weeks late.
+* supplier
+- supply | Şikâyet bir kişiye ya da firmaya yazılır, mala değil. | You complain to a person or a company, not to the goods.
+- supplement | "Ek" demektir: *a magazine supplement*. | It means "something added": *a magazine supplement*.
+- supporter | "Destekçi" demektir. | It means a person who supports a team or an idea.
+e *-er* eki işi yapanı gösterir: *supplier* malı sağlayan firmadır.
+n The ending *-er* names the one who does it: a *supplier* is the company that delivers goods.
+
+@@ toplum-3 | B2
+## resource | B2 | n | kaynak
+a İşe yarayan ve kullanılabilen şey: su, para, zaman, kitap. Bilginin geldiği yer ise *source*'tur. | Something useful that you can use: water, money, time, books. The place information comes from is a *source*.
+y resource (n) = kaynak ; resourceful (adj) = çare bulan, becerikli
+c sıfat + resource | adjective + resource | natural resources = doğal kaynaklar ; renewable resources = yenilenebilir kaynaklar ; a valuable resource = değerli bir kaynak
+c fiil + resource | verb + resource | allocate resources to = …-e kaynak ayırmak ; waste resources = kaynakları boşa harcamak ; share resources = kaynakları paylaşmak
+w source | *Source* bir şeyin geldiği yerdir: *a source of income*. *Resource* elinde olup kullandığın şeydir. | A *source* is where something comes from: *a source of income*. A *resource* is something you have and use.
+!! according to several resources => according to several sources | Bilginin geldiği yer *source*'tur. | Information comes from a *source*.
+s Deep groundwater is a resource that can take thousands of years to refill. | Derin yer altı suyu, yeniden dolması binlerce yıl sürebilen bir kaynaktır.
+? mcq karisan | The article does not name the ____ of its information.
+* source
+- resource | *Resource* kullanılan bir varlıktır; bilginin geldiği yer *source*'tur. | A *resource* is something you use; information comes from a *source*.
+- course | "Gidiş, ders" demektir; yazılışı benziyor. | It looks similar but means "direction" or "class".
+- sauce | "Sos" demektir; okunuşu *source*'a yakındır. | It is something you put on food, though it sounds almost the same.
+e *The source of the information* bilginin kaynağıdır. Kaynakça için de *list of sources* denir.
+n *The source of the information* is where it came from. At the end of a paper you give *a list of sources*.
+? mcq sozcuk | She is very ____: when the lamp broke, she read by the light of her phone.
+* resourceful
+- respectful | "Saygılı" demektir. | It means "showing respect".
+- resentful | "Kırgın, içerlemiş" demektir. | It means "angry because something seems unfair".
+- resource | *Very*'den sonra sıfat gerekir. | After *very* you need an adjective.
+e *Resourceful* elindekiyle çözüm bulan kişiyi anlatır. İki noktadan sonrası bunun örneğidir.
+n A *resourceful* person finds ways to solve problems. What follows the colon is an example.
+? dizi kullanim | Okul, kaynaklarının çoğunu küçük sınıflara ayırıyor.
+= The school / allocates / most of / its resources / to small classes.
++ its sources ; for small classes
+e *Allocate resources to* "…-e kaynak ayırmak" demektir. *Most of* + *its* + isim.
+n To *allocate resources to* something is to give it money, time or people. *Most of* + *its* + noun.
+
+## community | B1 | n | topluluk, yerel halk
+a Aynı yerde yaşayan ya da ortak bir yanı olan insanlar. Biyolojide bir yerde birlikte yaşayan türlerdir. | People who live in the same place or have something in common. In biology, the species that live together in one place.
+y community (n) = topluluk ; communal (adj) = ortak kullanılan
+c sıfat + community | adjective + community | the local community = yerel halk ; the scientific community = bilim dünyası ; a close-knit community = birbirine sıkı bağlı bir topluluk
+c kalıplar | patterns | a sense of community = topluluk duygusu ; a member of the community = topluluğun bir üyesi
+w society | *Society* toplumun bütünüdür. *Community* onun içindeki daha küçük, birbirine bağlı gruptur. | *Society* is people in general. A *community* is a smaller group whose members are connected.
+!! an important person in community => an important person in the community | Genel anlamda *society* yalın kullanılır (*in society*); *community* ise *the* ister. | *Society* in general takes no article (*in society*), but *community* needs *the*.
+s When the only shop closed, the community opened one of its own. | Tek dükkân kapanınca köy halkı kendi dükkânını açtı.
+? mcq karisan | Modern ____ depends on electricity in almost every part of life.
+* society
+- community | Belirli bir gruptur ve *a* ya da *the* ister; burada toplumun bütünü anlatılıyor. | It is a particular group and needs an article; this sentence is about people in general.
+- association | "Dernek" demektir: *a sports association*. | It means an organised group: *a sports association*.
+- social | Sıfattır; cümlenin öznesi isim olmalı. | It is an adjective, and the subject must be a noun.
+e Genel olarak toplumdan söz ederken *society* yalın kullanılır: *in modern society*.
+n For people in general, use *society* without an article: *in modern society*.
+? mcq sozcuk | The discovery was welcomed by the ____ community, although some researchers asked for more tests.
+* scientific
+- scientist | Kişidir; *community*'yi niteleyen sıfat gerekir. | It is a person; you need an adjective before *community*.
+- scientifically | Zarf bir ismi nitelemez. | An adverb cannot describe a noun.
+- sceptical | "Kuşkucu" demektir; *welcomed* ile bağdaşmaz. | It means "full of doubt" and does not fit *welcomed*.
+e *The scientific community* "bilim dünyası"dır: bir alanda çalışan bilim insanlarının tümü.
+n *The scientific community* means scientists as a group.
+? dizi kullanim | Ortak bahçe, insanlara bir topluluk duygusu verdi.
+= The shared garden / gave / people / a sense of / community.
++ to people ; sensed
+e *A sense of community* kendini bir topluluğun parçası saymaktır. *Give* + kişi + şey: araya *to* girmez.
+n *A sense of community* is the feeling of belonging. *Give* + person + thing needs no *to*.
+
+## population | B1 | n | nüfus; (biyolojide) popülasyon
+a Bir yerde yaşayan insanların toplamı. Biyolojide bir yerdeki aynı türden canlıların tümüdür. | All the people who live in a place. In biology, all the animals or plants of one kind in an area.
+y population (n) = nüfus ; populated (adj) = nüfuslu, insan yaşayan ; overpopulation (n) = aşırı nüfus
+c sıfat + population | adjective + population | an ageing population = yaşlanan nüfus ; the local population = yerel halk
+c kalıplar | patterns | have a population of = … nüfusu olmak ; densely populated = yoğun nüfuslu ; thinly populated = seyrek nüfuslu
+w popularity | *Population* nüfustur. *Popularity* "sevilme, rağbet" demektir. | A *population* is a number of people. *Popularity* is being liked by many.
+!! a crowded population => a large population | Nüfus *large* ya da *small* olur. *Crowded* yer içindir: *a crowded street*. | A population is *large* or *small*. Places are *crowded*: *a crowded street*.
+s The town has a population of 9,000, which doubles every summer. | Kasabanın nüfusu 9.000; bu sayı her yaz iki katına çıkıyor.
+? mcq esdizim | With fewer births and longer lives, the country has an ____ population.
+* ageing
+- ancient | "Çok eski" demektir: *an ancient city*. | It means "very old, from long ago": *an ancient city*.
+- overcrowded | Yer için kullanılır: *an overcrowded train*. | It describes places: *an overcrowded train*.
+- outdated | "Modası geçmiş" demektir: *an outdated map*. | It means "no longer modern": *an outdated map*.
+e *An ageing population* yaşlıların payının arttığı nüfustur. İpucu *fewer births and longer lives*.
+n In *an ageing population*, the share of older people grows. The clue is *fewer births and longer lives*.
+? mcq karsilastirma | "City A has 2 million people and City B 1 million, but A covers four times the area." Which is more densely populated?
+* City B
+- City A | Nüfusu daha büyük, ama dört kat geniş bir alana yayılmış. | It has more people, but they are spread over four times the area.
+- They are equal | A'nın nüfusu iki kat, alanı ise dört kat; oranlar aynı değil. | A has twice the people but four times the area, so the figures differ.
+- It is impossible to say | Hem nüfus hem alan oranı verilmiş; hesaplanabilir. | Both the people and the area are given, so you can work it out.
+e Aynı büyüklükte bir alana B'de 1 milyon, A'da yarım milyon kişi düşüyor. *Densely populated* toplamı değil, sıklığı anlatır.
+n In an area of the same size, B has 1 million people and A half a million. *Densely populated* is about how close together people live, not how many there are.
+? fill sozcuk | The north of the island is thinly ____ (population): there is only one village.
+= populated
+x popular | "Sevilen" demektir. | It means "liked by many people".
+x populate | *Is*'ten sonra sıfat gerekir: *populated*. | After *is* you need an adjective: *populated*.
+e *Thinly populated* "seyrek nüfuslu", *densely populated* "yoğun nüfuslu" demektir.
+n *Thinly populated* means that few people live there; the opposite is *densely populated*.
+
+@@ toplum-4 | B2
+## employment | B2 | n | istihdam, iş
+a Ücretli işte çalışma. Sayılamaz: tek bir iş *a job*'dır. | Having paid work. It is uncountable: one piece of paid work is *a job*.
+y employment (n) = istihdam ; employ (v) = çalıştırmak; kullanmak ; employer (n) = işveren ; employee (n) = çalışan ; unemployed (adj) = işsiz
+c sıfat + employment | adjective + employment | full-time employment = tam zamanlı iş ; seasonal employment = mevsimlik iş
+c fiil + employment | verb + employment | find employment = iş bulmak ; provide employment for = …-e iş sağlamak
+c employ | employ | employ a method = bir yöntem kullanmak
+w job | *Job* sayılır: *two jobs*. *Employment* ve *work* sayılmaz: *look for employment*. | You can count a *job*: *two jobs*. *Employment* and *work* are uncountable: *look for employment*.
+!! find an employment => find employment | *Employment* önüne *an* gelmez. Tek bir iş için *a job* de. | *Employment* takes no *an*. For one position, say *a job*.
+s The new port will provide employment for about three hundred people. | Yeni liman yaklaşık üç yüz kişiye iş sağlayacak.
+N Romanda *He employed his time in reading* "Vaktini okuyarak geçirdi" demektir. Makalede *employ* "çalıştırmak" ya da "kullanmak"tır. | In a novel, *He employed his time in reading* means he spent it that way. In an article, to *employ* is to give work to or to use.
+? mcq sozcuk | The ____ of the hotel have asked their manager for longer breaks.
+* employees
+- employers | "İşverenler" demektir; mola isteyenler çalışanlardır. | They give the jobs; the people asking for breaks are the workers.
+- employment | İnsanları değil, iş durumunu anlatır. | It names the state of having a job, not people.
+- unemployed | "İşsizler" demektir; otelde çalışıyorlar. | It means "without a job", but they work at the hotel.
+e *-er* işi veren, *-ee* işi alandır: *employer, employee; trainer, trainee*.
+n The *-er* gives and the *-ee* receives: *employer, employee; trainer, trainee*.
+? mcq kelime-baglam | "The writer employs humour to make a serious point." What does *employs* mean here?
+* uses
+- hires | "İşe alır" demektir; mizah işe alınmaz. | You hire people, not humour.
+- pays for | Paradan söz edilmiyor. | Nothing is said about money.
+- avoids | Tam tersi: yazar mizahtan yararlanıyor. | The opposite: the writer makes use of humour.
+e Resmî yazıda *employ* "kullanmak" demektir: *employ a method, employ a technique*.
+n In formal writing, *employ* means "use": *employ a method, employ a technique*.
+? hata kullanim | [After college] he [found an employment] [in a bank] [near his home].
+= 2 | found employment
+e *Employment* sayılamaz. Doğrusu *found employment* ya da *found a job*'dır.
+n *Employment* is uncountable. Say *found employment* or *found a job*.
+
+## inequality | B2 | n | eşitsizlik
+a Paranın, hakların ya da fırsatların eşit dağılmaması. | When money, rights or chances are not shared equally.
+y inequality (n) = eşitsizlik ; equal (adj) = eşit ; equality (n) = eşitlik ; unequal (adj) = eşit olmayan ; equally (adv) = eşit biçimde
+c sıfat + inequality | adjective + inequality | social inequality = toplumsal eşitsizlik ; income inequality = gelir eşitsizliği ; growing inequality = artan eşitsizlik
+c fiil + inequality | verb + inequality | reduce inequality = eşitsizliği azaltmak ; tackle inequality = eşitsizliğin üstüne gitmek
+w difference | *Difference* yargı taşımaz: boy farkı. *Inequality* haksız bulunan farktır. | A *difference* carries no judgement, like a difference in height. An *inequality* is seen as unfair.
+!! the unequality of incomes => the inequality of incomes | Sıfat *un-*, isim *in-* alır: *unequal*, ama *inequality*. | The adjective takes *un-* and the noun *in-*: *unequal*, but *inequality*.
+s Free school meals were introduced to reduce inequality between rich and poor children. | Ücretsiz okul yemeği, zengin ve yoksul çocuklar arasındaki eşitsizliği azaltmak için başlatıldı.
+? fill sozcuk | The report describes the ____ (equal) between the two halves of the city: one has ten clinics, the other has none.
+= inequality
+x equality | "Eşitlik" demektir; on kliniğe karşı hiç klinik yok. | It means "being equal", but the figures are ten clinics and none.
+x unequality | Böyle bir kelime yok; sıfatı *unequal*, ismi *inequality*'dir. | There is no such word: the adjective is *unequal* and the noun *inequality*.
+e *Equal* sıfatından olumsuz isim *in-* ile yapılır: *inequality*. İki noktadan sonrası eşitsizliği gösteriyor.
+n The negative noun from *equal* takes *in-*: *inequality*. What follows the colon shows it.
+? mcq cikarim | "Average income rose by ten per cent, while income inequality also grew." Which is most likely?
+* The rich gained more than the poor.
+- The poor gained more than the rich. | O zaman eşitsizlik azalırdı. | Then inequality would have become smaller.
+- Everybody gained the same share. | Pay aynı olsaydı eşitsizlik büyümezdi. | With equal shares, inequality would not have grown.
+- Nobody earned more than before. | Ortalama yükseldiğine göre birileri daha çok kazandı. | The average rose, so some people earned more.
+e Ortalama yükselirken eşitsizlik de büyüyorsa artışın çoğu zenginlere gitmiştir. Ortalama tek başına bunu göstermez.
+n If the average and the inequality both rise, most of the gain went to the rich. The average alone does not show this.
+? mcq esdizim | The new tax is meant to ____ income inequality.
+* reduce
+- shorten | *Shorten* uzunluk ve süre içindir. | *Shorten* is for length and time.
+- lose | *Lose* "kaybetmek"tir; eşitsizlik kaybedilmez. | You do not *lose* inequality.
+- shrink from | "Çekinmek" demektir: *shrink from a fight*. | It means "avoid out of fear": *shrink from a fight*.
+e *Reduce inequality* en doğal birlikteliktir. *Narrow the gap between rich and poor* da aynı şeyi söyler.
+n *Reduce inequality* is the most natural pair. *Narrow the gap between rich and poor* says the same.
+
+## access | B2 | n, v | erişim; ulaşmak
+a Bir yere girebilme ya da bir şeyi kullanabilme olanağı. | The chance to enter a place or to use something.
+y access (n, v) = erişim; ulaşmak ; accessible (adj) = ulaşılabilir ; inaccessible (adj) = ulaşılamayan
+c fiil + access | verb + access | have access to = …-e erişimi olmak ; gain access to = …-e ulaşmak ; deny access to = …-e girişe izin vermemek
+c sıfatla | with adjectives | easy access to = …-e kolay ulaşım ; accessible to everyone = herkesin ulaşabildiği
+w excess | *Access* erişim, *excess* fazlalıktır: *excess weight*. Okunuşları da yakındır. | *Access* is the chance to use something; *excess* is too much of it: *excess weight*. They also sound alike.
+!! Students can access to the library => Students can access the library | Fiil *to* almaz; isim alır: *have access to the library*. | The verb takes no *to*; the noun does: *have access to the library*.
+s Many villages in the mountains still have no access to clean water. | Dağlardaki birçok köyün hâlâ temiz suya erişimi yok.
+? hata kullanim | [With this card], [you can access to] [every museum] [in the city].
+= 2 | you can access
+e Fiil olarak *access* doğrudan nesne alır. İsimle söylersen *you have access to every museum* olur.
+n The verb *access* takes its object directly. With the noun, say *you have access to every museum*.
+? mcq karisan | The airline charges extra for ____ baggage.
+* excess
+- access | "Erişim" demektir; okunuşu benziyor. | It sounds similar but means "the right to enter or use".
+- success | "Başarı" demektir. | It means "doing well".
+- process | "Süreç" demektir. | It means "a series of steps".
+e *Excess baggage* izin verilen ağırlığı aşan bagajdır.
+n *Excess baggage* weighs more than the ticket allows.
+? fill sozcuk | The beach is now ____ (access) to people in wheelchairs.
+= accessible
+x accessed | "Erişilmiş" anlamına gelir; burada bir özellik anlatılıyor. | It means "reached"; here you need a quality of the beach.
+x access | *Is*'ten sonra sıfat gerekir. | After *is* you need an adjective.
+e *Accessible to* "…-in ulaşabildiği" demektir. Binalar ve internet siteleri için de söylenir.
+n *Accessible to* means "easy for them to reach or use". It is also said of buildings and websites.
