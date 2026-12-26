@@ -1,0 +1,776 @@
+// B2 okuma parçaları
+
+@@ o_b2_plates | B2 | uzay | g | The Slowest Journey on Earth | Dünyanın En Yavaş Yolculuğu | YDS,YOKDIL,IELTS
+P Schoolchildren often notice something that scientists refused to take seriously for fifty years: on a map of the world, South America and Africa look like two pieces of the same puzzle. Alfred Wegener, a German weather scientist, noticed it too, but he did not stop there. In 1912 he presented a much bolder claim. The continents, he said, had once formed a single land and had been drifting apart ever since.
+P His evidence was impressive. Fossils of the same small reptile had been found on both sides of the South Atlantic, although it could not have swum across an ocean. Mountain chains that ended on one coast seemed to continue on the other. Rocks scratched by ancient ice lay in places that are now hot. Most geologists, however, remained unconvinced, and they had a good reason. Wegener could show that the continents had moved, but he could not explain how. The forces he suggested were far too weak. He died in Greenland in 1930, during an expedition, with his theory still outside the textbooks.
+P The missing piece came from the bottom of the sea. In the 1950s Marie Tharp, who was not allowed on the research ships because she was a woman, turned thousands of depth measurements into the first detailed maps of the ocean floor. She found a deep valley running along the middle of the Atlantic. Soon afterwards other researchers showed that hot rock rises there, cools and becomes new sea floor, pushing the older floor aside. The ocean was growing from the middle.
+P By the end of the 1960s the pieces had come together as the theory of plate tectonics. The outer shell of the Earth is broken into large plates that move a few centimetres a year, about as fast as fingernails grow. Where they pull apart, oceans open. Where they collide, mountains rise. Where they slide past each other, as they do along the North Anatolian Fault in Turkey, the movement is not smooth. The plates stick for decades, and then the stored energy is released in seconds.
+P Wegener was wrong about the cause and right about the fact. Science usually prefers it the other way round, which may explain why it took so long to forgive him.
+W bold=cesur; drifting apart=birbirinden uzaklaşan; reptile=sürüngen; unconvinced=ikna olmamış; expedition=keşif gezisi; depth=derinlik; ocean floor=okyanus tabanı; aside=kenara, yana; shell=kabuk; collide=çarpışmak; smooth=pürüzsüz, akıcı; stick=takılmak; released=açığa çıkar; forgive=affetmek
+% USGS: This Dynamic Earth, the story of plate tectonics | https://pubs.usgs.gov/gip/dynamic/dynamic.html
+? mcq neden-sonuc | Why did most geologists reject Wegener's idea?
+* He could not explain what moved the continents.
+- He had no evidence from fossils. | Fosiller en güçlü kanıtlarından biriydi. | Fossils were among his best evidence.
+- He was not German. | Alman bir meteorologdu. | He was a German weather scientist.
+- They had already proved another theory. | Başka bir kuramın kanıtlandığı yazmıyor. | The text doesn't say that.
+k Wegener could show that the continents had moved, but he could not explain how.
+e Olguyu gösterdi, mekanizmayı açıklayamadı.
+n He could show that they had moved but not how.
+? tfng ayrinti | Marie Tharp collected the depth measurements herself at sea.
+= F
+x NG | Metin gemilere alınmadığını söylüyor. | The text says that she wasn't allowed on the ships.
+k who was not allowed on the research ships because she was a woman
+e Gemilere alınmıyordu; başkalarının ölçümlerini haritaya çevirdi.
+n She wasn't allowed on the ships; she turned the measurements into maps.
+? mcq sira | Which of these happened last?
+* Plate tectonics was widely formed as a theory.
+- Tharp found the valley in the Atlantic. | 1950'ler. | That was in the 1950s.
+- Wegener died in Greenland. | 1930. | That was in 1930.
+- Wegener presented his idea. | 1912. | That was in 1912.
+k By the end of the 1960s the pieces had come together as the theory of plate tectonics.
+e Tarihleri diz: 1912, 1930, 1950'ler, 1960'ların sonu.
+n The order is 1912, 1930, the 1950s, the end of the 1960s.
+? fill kelime-baglam | The plates move about as fast as ____ grow.
+= fingernails / nails
+k about as fast as fingernails grow
+e Yılda birkaç santimetre: tırnağın uzama hızı.
+n A few centimetres a year, like fingernails.
+? mcq cikarim | What does the text imply about places like the North Anatolian Fault?
+* A long quiet period doesn't mean that the danger is over.
+- Earthquakes happen there every few weeks. | Plakalar onlarca yıl takılı kalıyor. | The plates stick for decades.
+- New sea floor is made there. | Bu, plakaların uzaklaştığı yerlerde olur. | That happens where plates pull apart.
+- The plates there have stopped for ever. | Takılıyorlar ama enerji birikiyor. | They stick, but energy is stored.
+k The plates stick for decades, and then the stored energy is released in seconds.
+e Sessiz geçen yıllarda enerji birikiyor.
+n During the quiet decades energy is being stored.
+? mcq esanlam | “Wegener was wrong about the cause and right about the fact.” Which is closest?
+* The continents did move, but not for the reason he gave.
+- The continents did not move, but his reason was good. | İki yarı yer değiştirmiş. | The two halves are reversed.
+- He was right about everything except the date. | Tarihten söz edilmiyor. | The date isn't the point.
+- His facts were wrong, so his theory failed. | Olgu doğruydu. | The fact was right.
+k Wegener was wrong about the cause and right about the fact.
+e *the fact* = kıtaların hareketi, *the cause* = önerdiği kuvvet.
+n *the fact* = the continents moved; *the cause* = the forces he suggested.
+? par yapi | Which paragraph describes a discovery that solved Wegener's problem?
+= C
+x D | D kuramın son hâlini anlatıyor; eksik parçanın bulunuşu C'de. | D gives the finished theory; the missing piece is found in C.
+k The missing piece came from the bottom of the sea.
+e *The missing piece* C paragrafında.
+n *The missing piece* is in paragraph C.
+
+@@ o_b2_currents | B2 | uzay | g | The Ocean's Slow River | Okyanusun Yavaş Nehri | YOKDIL,IELTS,TOEFL
+P If you could paint one litre of sea water red and follow it, you would need patience. It might sink near Greenland, creep along the bottom of the Atlantic, pass Antarctica and rise again in the North Pacific. The whole trip could take about a thousand years.
+P Oceanographers call this system the global conveyor belt. Unlike the waves and currents near the surface, which are pushed by the wind, it is driven by differences in density. Two things make water heavy: cold and salt. In the far North Atlantic both work together. Warm, salty water from the tropics arrives, gives its heat to the air and cools down. When sea ice forms, the salt stays behind in the water that has not frozen. The result is some of the densest water on the planet, and it sinks, pulling more water in behind it.
+P The conveyor matters for reasons that are easy to miss from the beach. It carries heat, and it is one of the reasons why winters in north-west Europe are milder than in parts of Canada at the same distance from the equator. It also carries food. Dead plants and animals fall to the bottom and break down there, and the rising water brings these nutrients back to the light, where tiny plants can use them. Without this service the surface of large parts of the ocean would be almost empty of life.
+P What could stop it? Paradoxically, warming could. As the ice of Greenland melts, it adds fresh water to exactly the place where the water needs to be salty in order to sink. Measurements suggest that the Atlantic part of the system may already have weakened, but instruments have watched it continuously only since 2004, and twenty years is a short time for a machine that takes centuries to turn. Most experts consider a sudden collapse in this century unlikely. Few of them would call it impossible.
+P The conveyor belt, of course, is only a picture. There is no belt, and the real paths are far messier than the neat red and blue ribbons on classroom posters. But the picture gets one thing right: what happens to the water in one place eventually arrives everywhere else.
+W creep=sürünmek, yavaşça ilerlemek; conveyor belt=taşıma bandı; density=yoğunluk; frozen=donmuş; milder=daha ılıman; equator=ekvator; nutrients=besin maddeleri; paradoxically=çelişkili görünse de; fresh water=tatlı su; continuously=kesintisiz; collapse=çöküş; messier=daha karışık; ribbons=şeritler; eventually=sonunda
+% NOAA Ocean Service: The Global Conveyor Belt | https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor2.html
+% NOAA Ocean Service: What is the Atlantic Meridional Overturning Circulation? | https://oceanservice.noaa.gov/facts/amoc.html
+? mcq karsilastirma | How does the conveyor belt differ from surface currents?
+* It is moved by density, not by wind.
+- It is much faster. | Turu yaklaşık bin yıl sürüyor. | One trip takes about a thousand years.
+- It carries no heat. | Isı taşıması önemli görevlerinden biri. | Carrying heat is one of its main jobs.
+- It is found only in the Pacific. | Bütün okyanuslardan geçiyor. | It passes through all the oceans.
+k Unlike the waves and currents near the surface, which are pushed by the wind, it is driven by differences in density.
+e *Unlike* karşılaştırmayı kuruyor: rüzgâr ile yoğunluk.
+n *Unlike* sets up the contrast: wind versus density.
+? mcq neden-sonuc | Why does freezing make the remaining water heavier?
+* The salt is left in it.
+- Ice is heavier than water. | Buz suda yüzer; metin tuzdan söz ediyor. | The text talks about salt, not about heavy ice.
+- It becomes warmer. | Soğuyor. | It becomes colder.
+- Plants stop growing in it. | Bitkilerle ilgisi yok. | It has nothing to do with plants.
+k When sea ice forms, the salt stays behind in the water that has not frozen.
+e Tuz donmayan suda kalıyor ve onu ağırlaştırıyor.
+n The salt stays behind and makes the water denser.
+? tfng ayrinti | The conveyor belt is the only reason for mild winters in north-west Europe.
+= F
+k it is one of the reasons why winters in north-west Europe are milder
+e *one of the reasons*: nedenlerden biri, tek neden değil.
+n It's *one of the reasons*, not the only one.
+? mcq gonderim | “Without this service” refers to
+* bringing nutrients back to the surface
+- carrying heat to Europe | Bu önceki cümlenin konusu. | That's the earlier point.
+- making the water salty | Tuz önceki paragrafta. | Salt is in the paragraph before.
+- cleaning the ocean floor | Temizlemekten söz edilmiyor. | Cleaning isn't mentioned.
+k the rising water brings these nutrients back to the light, where tiny plants can use them. Without this service
+e *this service* bir önceki cümledeki işi karşılıyor.
+n *this service* refers to the job in the sentence before.
+? mcq kesinlik | What do most experts think about a sudden collapse this century?
+* It probably won't happen, but it could.
+- It is certain. | *unlikely* diyor. | They call it *unlikely*.
+- It is impossible. | “İmkânsız diyen az.” | *Few of them would call it impossible.*
+- It has already happened. | Yalnız zayıflamış olabileceği söyleniyor. | It may only have weakened.
+k Most experts consider a sudden collapse in this century unlikely. Few of them would call it impossible.
+e *unlikely* ama imkânsız değil.
+n *unlikely* but not impossible.
+? mcq cikarim | Why does the writer mention the year 2004?
+* to show that the measurements cover a short time
+- to show when the system started | Sistem binlerce yıllık. | The system is far older.
+- to show when the ice began to melt | Erimeyle bağlantı kurulmuyor. | It isn't linked to the melting.
+- to praise modern instruments | Övgü değil, sınır anlatılıyor. | It's about a limit, not praise.
+k instruments have watched it continuously only since 2004, and twenty years is a short time for a machine that takes centuries to turn
+e *only since 2004 … a short time*: kesin konuşmak için erken.
+n *only since 2004* and *a short time*: it's too early to be sure.
+? tfng tutum | The writer thinks that the picture of a conveyor belt is perfectly accurate.
+= F
+k The conveyor belt, of course, is only a picture. There is no belt, and the real paths are far messier
+e Yazar benzetmenin sınırını söylüyor ama bir yanını doğru buluyor.
+n The writer says that it's only a picture, though it gets one thing right.
+
+@@ o_b2_whistle | B2 | dil | g | The Village That Speaks in Whistles | Islıkla Konuşan Köy | YDS,TOEFL
+P In the green, steep valleys above the Black Sea coast of Turkey, a neighbour may live only five hundred metres away and still be an hour's walk from your door. Shouting does not work well: the voice loses its shape in the wind. So the people of Kuşköy, the “bird village”, found another way. They whistle.
+P This is not a set of signals, like the whistle of a football referee. It is Turkish. Villagers turn the syllables of ordinary words into changes of pitch and send whole sentences across the valley: “Do you have any fresh bread?” or “Come and help with the hazelnuts tomorrow.” A strong whistle can be understood more than a kilometre away. Dozens of communities around the world, from the Canary Islands to Mexico, do something similar, nearly always in mountains or thick forest.
+P For Onur Güntürkün, a brain scientist who works in Germany, the village offered a rare chance. In most people the left half of the brain does the greater part of the work with language, while the right half is stronger in melody and pitch. Whistled Turkish is both at once. Which side would win? In 2015 his team visited the village with headphones and a laptop and played different syllables to the left and the right ear at the same time. When the syllables were spoken, people mostly reported what they had heard with the right ear, which is connected to the left side of the brain. When the same syllables were whistled, the difference disappeared. Both sides were sharing the job.
+P The result does not mean that language lives in both halves of every brain. It means that the brain is more flexible than the textbooks suggest: the form in which a language arrives can change where it is processed.
+P The village itself is less flexible. A phone call now does what a whistle used to do, and it does it without the whole valley listening. In 2017 UNESCO added the whistled language to its list of heritage in urgent need of protection. The school offers lessons, and there is a festival every summer. But a language is not kept alive by a festival. It needs somebody who runs out of bread.
+W whistle=ıslık; steep=dik; referee=hakem; syllables=heceler; pitch=ses yüksekliği, perde; hazelnuts=fındıklar; rare=nadir; melody=ezgi; headphones=kulaklık; disappeared=kayboldu; flexible=esnek; processed=işlenir; heritage=miras; in urgent need of=acilen … ihtiyacı olan; runs out of=… i biter
+% Güntürkün et al. (2015), Current Biology | https://doi.org/10.1016/j.cub.2015.06.067
+% UNESCO: Whistled language | https://ich.unesco.org/en/USL/whistled-language-00658
+? mcq neden-sonuc | Why did people in the village begin to whistle?
+* Voices don't carry clearly across the valleys.
+- They wanted to copy the birds. | Köyün adı kuşla ilgili ama neden bu değil. | The name is about birds, but that isn't the reason.
+- They needed a secret language. | Tersine, bütün vadi duyuyor. | The whole valley can hear it.
+- Football was popular there. | Hakem düdüğü yalnız bir karşılaştırma. | The referee's whistle is only a comparison.
+k Shouting does not work well: the voice loses its shape in the wind.
+e Bağırınca ses rüzgârda bozuluyor.
+n Shouted words lose their shape in the wind.
+? tfng ayrinti | The whistles are a list of fixed signals for a few situations.
+= F
+k This is not a set of signals, like the whistle of a football referee. It is Turkish.
+e Türkçenin kendisi; her cümle kurulabiliyor.
+n It's Turkish itself, and whole sentences are possible.
+? mcq amac | Why was the village useful for Güntürkün's research?
+* Whistled speech combines language and melody.
+- The people there had unusual brains. | Beyinlerinin farklı olduğu söylenmiyor. | The text doesn't say that.
+- He grew up in the village. | Böyle bir bilgi yok. | The text doesn't say this.
+- Nobody there used spoken Turkish. | Konuşulan hecelerle de deney yapıldı. | They also tested spoken syllables.
+k Whistled Turkish is both at once.
+e Dil (sol) ile ezgi (sağ) aynı anda.
+n It's language and melody at once.
+? mcq ayrinti | What happened when people heard whistled syllables?
+* Neither ear had an advantage.
+- They heard only with the right ear. | Bu, konuşulan hecelerdeki durum. | That was the result for spoken syllables.
+- They could not understand them. | Anlamadıkları yazmıyor. | The text doesn't say this.
+- The left half of the brain did all the work. | İki yarı işi paylaştı. | Both halves shared the job.
+k When the same syllables were whistled, the difference disappeared. Both sides were sharing the job.
+e Kulaklar arasındaki fark kayboldu.
+n The difference between the ears disappeared.
+? mcq kesinlik | Which conclusion would the writer accept?
+* The form of a language can affect how the brain handles it.
+- Everyone uses both halves of the brain equally for language. | Yazar bunu açıkça reddediyor. | The writer clearly rejects this.
+- The textbooks are completely wrong. | *more flexible than the textbooks suggest*: tümüyle yanlış demiyor. | It says more flexible, not completely wrong.
+- Whistling makes people more intelligent. | Zekâdan söz edilmiyor. | Intelligence isn't mentioned.
+k the form in which a language arrives can change where it is processed
+e *can change where it is processed*.
+n *can change where it is processed*.
+? tfng verilmemis | More young people have learned to whistle since the lessons began.
+= NG
+x T | Ders verildiği yazıyor, sonucu yazmıyor. | There are lessons, but the result isn't given.
+x F | Azaldığı da söylenmiyor. | It doesn't say that the number fell.
+k The school offers lessons, and there is a festival every summer.
+e Derslerin kaç gence ulaştığı verilmemiş.
+n We don't know how many young people have learned it.
+? mcq cikarim | What does the last sentence suggest?
+* A language survives only if people really need it.
+- The village doesn't have enough bread. | Ekmek ikinci paragraftaki örneğe gönderme. | The bread goes back to the example in paragraph 2.
+- Festivals should be stopped. | Festivalin yetmediğini söylüyor, zararlı demiyor. | It says festivals aren't enough, not that they're bad.
+- Bread is part of the festival. | Metin bunu söylemiyor. | The text doesn't say this.
+k But a language is not kept alive by a festival. It needs somebody who runs out of bread.
+e Gerçek bir ihtiyaç: komşudan ekmek istemek.
+n It needs a real reason to be used, like asking a neighbour for bread.
+
+@@ o_b2_dissonance | B2 | psikoloji | g | Twenty Dollars or One | Yirmi Dolar mı, Bir Dolar mı? | YOKDIL,TOEFL
+P Imagine an hour of the dullest work you can think of. You put twelve spools on a tray, empty the tray and fill it again. Then you turn forty-eight wooden pegs, one after another, a quarter of a turn at a time. In the 1950s students at Stanford University did exactly this. When they had finished, the researcher asked for a small favour. The next student was waiting outside. Would they tell her that the experiment had been fun?
+P Some were offered one dollar for this lie, others twenty, a large sum at the time. Later all of them were asked in private how much they had really enjoyed the task. Common sense says that the well-paid group should be the happier one. The opposite happened. Students who had received twenty dollars said honestly that the work had been boring. Those who had received only one said that it had been rather enjoyable.
+P The researchers, Leon Festinger and James Carlsmith, had expected this. Festinger believed that people cannot easily live with two thoughts that contradict each other. He called the uncomfortable feeling cognitive dissonance. The students knew two things: “The task was boring” and “I told someone it was fun.” For the twenty-dollar group there was no problem, because the money explained the lie. For the others one dollar was not enough of an excuse. They could not take back what they had said, so they changed the only thing that they still could: their opinion.
+P Once you know the idea, you see it everywhere. We become surer that a phone was the right choice after we have paid for it. Members of a club that was hard to join tend to value it more. Smokers who fail to give up often decide that the risk is smaller than they had thought.
+P The theory has had its critics. Some argued that the students were not uncomfortable at all, but simply looked at their own behaviour and drew a conclusion from it: “I said it was fun for one dollar, so perhaps it was.” And in a large project published in 2024, thirty-nine laboratories repeated a related experiment, and the expected effect did not appear clearly. The basic idea is still in every textbook, but the question of when exactly it works is open again.
+W dull=sıkıcı; spools=makaralar; tray=tepsi; pegs=tahta çiviler; favour=iyilik, rica; lie=yalan; sum=tutar; in private=baş başa; contradict=çelişmek; cognitive dissonance=bilişsel çelişki; excuse=bahane, gerekçe; take back=geri almak; tend to=eğiliminde olmak; critics=eleştirmenler; laboratories=laboratuvarlar
+% Festinger and Carlsmith (1959), Journal of Abnormal and Social Psychology | https://doi.org/10.1037/h0041593
+% Vaidis et al. (2024), Advances in Methods and Practices in Psychological Science | https://doi.org/10.1177/25152459231213375
+? mcq ayrinti | What were the students asked to do after the task?
+* say something that wasn't true
+- repeat the task | Tekrar istenmedi. | They weren't asked to repeat it.
+- pay for the experiment | Onlara para verildi. | They received money.
+- write a report | Rapordan söz edilmiyor. | A report isn't mentioned.
+k Would they tell her that the experiment had been fun?
+e Sıkıcı bir iş için “eğlenceliydi” demeleri istendi: yalan.
+n The task was dull, but they had to say it had been fun.
+? mcq karsilastirma | Which group said that they had enjoyed the task more?
+* the group that got one dollar
+- the group that got twenty dollars | Sıkıcı olduğunu dürüstçe söylediler. | They said honestly that it was boring.
+- both groups equally | Gruplar arasında fark var. | There was a difference.
+- the students waiting outside | Onlara bu sorulmadı. | They weren't asked.
+k Those who had received only one said that it had been rather enjoyable.
+e *only one* = bir dolar alanlar.
+n *only one* = the one-dollar group.
+? mcq neden-sonuc | According to Festinger, why did the one-dollar group change their opinion?
+* The money was too little to justify the lie.
+- They wanted to earn more money. | Daha çok kazanma isteğinden söz edilmiyor. | Nothing says so.
+- The researcher told them to. | Onlardan görüş değiştirmeleri istenmedi. | Nobody asked them to change it.
+- They had done an easier task. | Herkes aynı işi yaptı. | Everyone did the same task.
+k For the others one dollar was not enough of an excuse.
+e Bir dolar yalanı açıklamaya yetmiyordu; görüşlerini değiştirdiler.
+n One dollar couldn't explain the lie, so they changed their opinion.
+? fill kelime-baglam | *not enough of an excuse* → The money did not ____ the lie. (metinde yirmi dolar için kullanılan fiilin yalın hâli)
+= explain
+k because the money explained the lie
+e Yirmi dolar yalanı açıklıyordu (*explained*), bir dolar açıklamıyordu.
+n Twenty dollars explained the lie; one dollar didn't.
+? mcq amac | Why does the writer mention phones, clubs and smokers?
+* to show the idea in everyday life
+- to give the results of new experiments | Bunlar deney değil örnek. | They're examples, not experiments.
+- to criticise people who smoke | Eleştiri değil. | It isn't criticism.
+- to show that the theory is wrong | Tersine, kuramı destekleyen örnekler. | They support the theory.
+k Once you know the idea, you see it everywhere.
+e “Fikri bilince her yerde görürsün”: günlük örnekler.
+n “You see it everywhere”: everyday examples.
+? mcq tutum | How do the critics in paragraph 5 explain the results?
+* Students judged their feelings by looking at what they had done.
+- Students were too uncomfortable to answer. | Eleştirmenler rahatsızlık olmadığını savunuyor. | The critics say there was no discomfort.
+- Students had forgotten the task. | Unutmadan söz edilmiyor. | Forgetting isn't mentioned.
+- Students were lying in private too. | Böyle bir iddia yok. | Nobody claims this.
+k simply looked at their own behaviour and drew a conclusion from it
+e Rahatsızlık yok; davranışlarından sonuç çıkardılar.
+n There was no discomfort: they drew a conclusion from their own behaviour.
+? tfng kesinlik | The 2024 project proved that cognitive dissonance does not exist.
+= F
+x T | *did not appear clearly* yokluğun kanıtı değildir. | *did not appear clearly* isn't proof that it doesn't exist.
+k the expected effect did not appear clearly
+e Etki açıkça görülmedi; soru yeniden açıldı ama kuram çürütülmedi.
+n The effect wasn't clear, so the question is open again; it wasn't disproved.
+
+@@ o_b2_default | B2 | toplum | g | The Power of the Empty Box | Boş Kutunun Gücü | YOKDIL,IELTS
+P Every form has a box that nobody notices. “Tick here if you do not wish to receive our emails.” Most of us do not tick it. We have not decided to receive the emails. We have simply not decided anything, and somebody has quietly decided for us.
+P Economists call this a default: what happens if you do nothing. In 2003 two researchers, Eric Johnson and Daniel Goldstein, showed how strong defaults can be. They compared the number of people in European countries who had agreed to give their organs after death. In Germany, 12 per cent had agreed. In Austria, a country with a similar language and culture, almost 100 per cent had. The difference was not a matter of kindness. In Germany people had to tick a box to join. In Austria they had to tick a box to leave.
+P Why do we stay where we are put? Partly because of effort: even a small form is a form. Partly because we read the default as advice, as if somebody who knew better had chosen it. And partly because leaving feels like losing something, and losing hurts more than winning pleases.
+P Governments have learned to use this. Since 2012 most British workers have been placed in a pension plan automatically. They are free to leave, but about nine in ten stay. Supporters call such changes “nudges”: they push people gently towards a better choice without removing any other. Companies know the trick as well, and their idea of a better choice is not always ours. It takes one click to start a free trial, and sometimes an afternoon to end it.
+P The Austrian figure also deserves a second look. A name on a list is not an organ in a hospital. In practice doctors in many countries still ask the family, and countries with excellent organisation, such as Spain, do better than others with the same default. A default can fill a list overnight. It cannot replace the conversation that the list is supposed to be about.
+P The next time you see an empty box, then, it may be worth asking two questions. What will happen if I leave it empty? And who wanted it that way?
+W tick=işaretlemek; wish=istemek; default=varsayılan seçenek; organs=organlar; kindness=iyilikseverlik; effort=çaba; pension=emeklilik; automatically=kendiliğinden; nudges=dürtmeler, hafif itişler; gently=nazikçe; removing=kaldırmadan; trial=deneme süresi; deserves a second look=ikinci bir bakışı hak ediyor; replace=yerini almak; supposed to=… mesi beklenen
+% Johnson and Goldstein (2003), Science | https://doi.org/10.1126/science.1091721
+? mcq kelime-baglam | In this text a *default* is
+* the result of making no choice
+- a mistake in a form | *default* “varsayılan” demek, hata değil. | It isn't an error here.
+- a decision made after careful thought | Tersi: hiç karar vermemek. | It's the opposite: no decision at all.
+- a kind of email | E-posta yalnız örnek. | Emails are only an example.
+k Economists call this a default: what happens if you do nothing.
+e İki noktadan sonra tanımı veriyor: hiçbir şey yapmazsan olan.
+n The definition comes after the colon: what happens if you do nothing.
+? mcq neden-sonuc | Why was the figure so much higher in Austria?
+* People were included unless they said no.
+- Austrians are kinder than Germans. | “İyilikseverlik meselesi değildi.” | *The difference was not a matter of kindness.*
+- Austrians speak a different language. | Dil benzer. | The language is similar.
+- German hospitals refused organs. | Böyle bir bilgi yok. | The text doesn't say this.
+k In Austria they had to tick a box to leave.
+e Avusturya'da çıkmak için kutu işaretleniyor: varsayılan “evet”.
+n In Austria you had to tick a box to leave, so the default was yes.
+? mcq ayrinti | Which is NOT given as a reason for staying with the default?
+* We are afraid of the law.
+- It takes effort to change. | *even a small form is a form*: neden olarak sayılıyor. | This is given as a reason.
+- We think that it is a recommendation. | *we read the default as advice*. | This is given as a reason.
+- We don't like to lose things. | *leaving feels like losing something*. | This is given as a reason.
+k Partly because of effort: even a small form is a form.
+e Üç *partly because* var; yasa korkusu yok.
+n There are three *partly because* reasons, and the law isn't one of them.
+? tfng ayrinti | British workers must stay in the pension plan.
+= F
+k They are free to leave, but about nine in ten stay.
+e Ayrılmakta özgürler; onda dokuzu kalıyor.
+n They're free to leave, but most stay.
+? ynng tutum | Companies always use defaults for the good of their customers.
+= N
+k their idea of a better choice is not always ours
+e “Onların iyi seçim anlayışı her zaman bizimki değil.”
+n Their idea of a better choice *is not always ours*.
+? mcq cikarim | Why does the writer mention Spain?
+* to show that good organisation matters more than the default alone
+- to show that Spain has no default | Aynı varsayılana sahip ülkelerle karşılaştırılıyor. | It's compared with countries that have the same default.
+- to show that Spanish people are kinder | İyilikseverlik anlatılmıyor. | It isn't about kindness.
+- to show that lists are unnecessary | Listenin tek başına yetmediği söyleniyor. | It says that a list isn't enough on its own.
+k countries with excellent organisation, such as Spain, do better than others with the same default
+e Aynı varsayılan, farklı sonuç: fark düzenlemede.
+n The default is the same, but organisation makes the difference.
+? mcq ana-fikir | What is the main message?
+* Doing nothing is also a choice that someone may have designed.
+- Organ donation should be required by law. | Yazar böyle bir öneri yapmıyor. | The writer doesn't suggest this.
+- Forms should be shorter. | Formların uzunluğu yalnız bir ayrıntı. | That's only a detail.
+- Governments should stop using nudges. | Yazar yararlarını da sınırlarını da gösteriyor. | The writer shows both sides.
+k What will happen if I leave it empty? And who wanted it that way?
+e Son iki soru metnin özünü veriyor: boş bırakınca ne olur, bunu kim istedi?
+n The two final questions sum it up.
+
+@@ o_b2_bauhaus | B2 | sanat | g | The School Behind Your Chair | Sandalyenin Arkasındaki Okul | IELTS,YDS
+P Look around a modern office, a cheap furniture shop or a new metro station. The steel tubes, the plain white walls, the letters without decoration: much of what we call “normal” was once taught, argued about and laughed at in a German school that existed for only fourteen years.
+P The Bauhaus was founded in Weimar in 1919 by the architect Walter Gropius. The First World War had just ended, and he believed that artists and craftsmen should stop living in separate worlds. New students did not begin by copying famous paintings. They spent months playing with paper, wire, glass and wood in order to find out what each material could and could not do. Only then did they enter a workshop, where they were taught by two people at once, an artist and a master craftsman.
+P The most famous products came after 1925, when the school moved to Dessau and into a glass building that Gropius had designed. Marcel Breuer, a young teacher who rode his bicycle everywhere, looked at the handlebars one day and wondered why a chair could not be made from the same bent steel. It could. The school now wanted to design for everyone: lamps, cups and wallpaper that a factory could produce by the thousand.
+P Theory and practice did not always match. Gropius had promised that there would be no difference between “the beautiful and the strong sex”, but most women were sent to the weaving workshop, whatever they had hoped to study. Ironically, it became one of the few departments that earned money. And many of the objects designed for everyone were so expensive to make that only the rich could buy them.
+P The Nazis hated the school, which they called un-German. It moved to Berlin and closed in 1933. Closing it was the best way to spread it. Teachers and students left for the United States, Britain, Turkey, Israel and many other countries and took their ideas with them.
+P It is fair to ask whether the result is always a success. A style that was meant to free people from useless decoration can look cold when it is copied without care. Gropius might have answered that this proves his point. The students were never supposed to copy a style. They were supposed to ask what a thing is for.
+W founded=kuruldu; craftsmen=zanaatkârlar; wire=tel; workshop=atölye; handlebars=gidon; bent=bükülmüş; wallpaper=duvar kâğıdı; by the thousand=binlerce; weaving=dokuma; ironically=tuhaf bir biçimde, ironik olarak; departments=bölümler; spread=yaymak; decoration=süsleme; meant to=… mesi amaçlanan
+% UNESCO World Heritage Centre: Bauhaus and its Sites | https://whc.unesco.org/en/list/729/
+% The Metropolitan Museum of Art: The Bauhaus, 1919–1933 | https://www.metmuseum.org/toah/hd/bauh/hd_bauh.htm
+? mcq ayrinti | What did new students do first?
+* They experimented with materials.
+- They copied famous paintings. | *did not begin by copying*. | They did *not* begin by copying.
+- They designed a chair. | Atölyeden önce malzemelerle çalıştılar. | They worked with materials before entering a workshop.
+- They worked in a factory. | Fabrika yalnız ürünler için anılıyor. | Factories are only mentioned for the products.
+k They spent months playing with paper, wire, glass and wood in order to find out what each material could and could not do.
+e Aylarca malzemelerle oynadılar.
+n They spent months exploring materials.
+? fill neden-sonuc | The idea for the steel chair came from the ____ of a bicycle.
+= handlebars / handlebar
+k looked at the handlebars one day and wondered why a chair could not be made from the same bent steel
+e Breuer gidona bakıp aynı bükük çelikten sandalye düşündü.
+n Breuer looked at the handlebars and thought of a chair.
+? tfng ayrinti | Women at the school could study whatever they chose.
+= F
+k most women were sent to the weaving workshop, whatever they had hoped to study
+e Çoğu, ne istemiş olursa olsun dokumaya gönderildi.
+n Most were sent to weaving, *whatever they had hoped to study*.
+? mcq cikarim | What is ironic about the weaving workshop?
+* It was more successful with money than most others.
+- It produced the famous steel chair. | Sandalyeyi Breuer yaptı, dokumayla ilgisi yok. | The chair was by Breuer.
+- It was led by Gropius. | Böyle bir bilgi yok. | The text doesn't say this.
+- It was the first to close. | Kapanış bütün okul için. | The whole school closed.
+k Ironically, it became one of the few departments that earned money.
+e Küçümsenen atölye para kazanan az sayıdaki bölümden biri oldu.
+n The workshop women were sent to was one of the few that earned money.
+? mcq esanlam | “Closing it was the best way to spread it.” What does this mean?
+* The end of the school carried its ideas around the world.
+- The school should have closed earlier. | Yazar öyle bir öneri yapmıyor. | The writer doesn't suggest that.
+- The Nazis wanted to spread its ideas. | Naziler okuldan nefret ediyordu. | The Nazis hated the school.
+- The school opened again in Berlin. | Berlin'de kapandı. | It closed in Berlin.
+k Teachers and students left for the United States, Britain, Turkey, Israel and many other countries and took their ideas with them.
+e Dağılan hocalar ve öğrenciler fikirleri götürdü.
+n Teachers and students took the ideas with them.
+? ynng tutum | The writer thinks that every building in this style is a success.
+= N
+k A style that was meant to free people from useless decoration can look cold when it is copied without care.
+e Özensizce kopyalanınca soğuk durabildiğini söylüyor.
+n It *can look cold when it is copied without care*.
+? par yapi | Which paragraph shows the difference between the school's promises and reality?
+= D
+k Theory and practice did not always match.
+e D paragrafı *Theory and practice did not always match* ile başlıyor.
+n Paragraph D starts with *Theory and practice did not always match*.
+
+@@ o_b2_anatomy | B2 | sanat | g | The Artists Who Studied the Dead | Ölüleri İnceleyen Sanatçılar | YOKDIL,YDS
+P Around 1510, in a hospital in northern Italy, a man in his late fifties was cutting open the arm of a corpse by candlelight. He was not a doctor. He was the most famous painter in Italy, and he was in a hurry: without refrigeration a body lasted only a few days. By the end of his life Leonardo da Vinci claimed to have opened more than thirty of them.
+P Painters of the Renaissance had a practical reason to look under the skin. A shoulder is convincing only if you know what moves inside it. For Leonardo, however, the question soon became larger than painting. He drew the same bone from four sides, as an engineer would. He poured hot wax into the brain of an ox to learn the shape of the spaces inside it. He built a glass model of a heart valve and used water and grass seeds to watch how the blood turned. His explanation of how the valve closes was largely confirmed about 450 years later.
+P If he had published these drawings, medicine might have moved forward by decades. He never did. His plans for a book were interrupted, the doctor he may have been working with died of plague, and after his own death in 1519 the pages passed from hand to hand. Most scientists did not see them until around 1900.
+P The revolution came from somebody else. In 1543 Andreas Vesalius, a twenty-eight-year-old professor in Padua, published a huge illustrated book on the human body. For more than a thousand years European doctors had learned anatomy from the Greek writer Galen. Vesalius, who did the cutting himself instead of reading aloud while an assistant worked, noticed something awkward. Many of Galen's descriptions fitted monkeys and oxen better than people. Galen, it turned out, had rarely been allowed to open a human body at all.
+P The pictures in the book, probably made by artists from Titian's workshop, are strangely alive. Skeletons lean on a spade or think over a skull. They remind us that for a short time art and medicine were not two subjects but one way of looking. Today a surgeon uses a scan, and a painter can order a photograph. Both know much more than Leonardo did. It is less certain that they look as hard.
+W corpse=ceset; candlelight=mum ışığı; refrigeration=soğutma; convincing=inandırıcı; wax=balmumu; ox=öküz; valve=kapakçık; confirmed=doğrulandı; interrupted=yarıda kaldı; plague=veba; illustrated=resimli; reading aloud=yüksek sesle okuyan; awkward=rahatsız edici; skeletons=iskeletler; spade=kürek; skull=kafatası; surgeon=cerrah
+% Royal Collection Trust: Leonardo da Vinci, Anatomist | https://www.rct.uk/collection/themes/exhibitions/leonardo-da-vinci-anatomist
+% U.S. National Library of Medicine: Vesalius, De Humani Corporis Fabrica | https://www.nlm.nih.gov/exhibition/historicalanatomies/vesalius_home.html
+? mcq neden-sonuc | Why was Leonardo in a hurry?
+* The body would soon decay.
+- He had to finish a painting. | Resim teslimi geçmiyor. | A painting deadline isn't mentioned.
+- The hospital was closing. | Böyle bir şey yok. | The text doesn't say this.
+- He was ill. | Hastalığından söz edilmiyor. | His health isn't mentioned.
+k without refrigeration a body lasted only a few days
+e Soğutma yoktu, beden birkaç gün dayanıyordu.
+n Without refrigeration it lasted only a few days.
+? mcq ayrinti | How did he study the heart valve?
+* with a model, water and seeds
+- with hot wax | Balmumu öküz beyni için. | The wax was for the brain of an ox.
+- by reading Galen | Galen'i sorgulayan Vesalius. | Galen is linked with Vesalius.
+- by asking doctors | Deney yaptı. | He did an experiment.
+k He built a glass model of a heart valve and used water and grass seeds to watch how the blood turned.
+e Cam model, su ve çim tohumu.
+n A glass model, water and grass seeds.
+? mcq kesinlik | “medicine might have moved forward by decades” means that the writer
+* thinks this was possible but didn't happen
+- knows that this happened | *If he had published … might have* gerçekleşmemiş. | *If he had published* is unreal.
+- thinks this was impossible | *might* olasılık bildiriyor. | *might* shows possibility.
+- expects this in the future | Geçmiş anlatılıyor. | It's about the past.
+k If he had published these drawings, medicine might have moved forward by decades. He never did.
+e Geçmişte gerçekleşmemiş bir olasılık.
+n An unreal past possibility.
+? mcq karsilastirma | How was Vesalius different from other professors?
+* He cut the bodies himself.
+- He read Galen aloud. | Bunu ötekiler yapıyordu. | That's what others did.
+- He used only animals. | Hayvanlara dayanan Galen'di. | It was Galen who relied on animals.
+- He was much older. | 28 yaşındaydı. | He was twenty-eight.
+k who did the cutting himself instead of reading aloud while an assistant worked
+e *instead of*: ötekiler okurken yardımcı kesiyordu.
+n *instead of* shows the contrast: others read while an assistant cut.
+? mcq cikarim | Why were many of Galen's descriptions wrong?
+* They were based mainly on animals.
+- He was not interested in anatomy. | Bin yıl okutulan bir anatomi yazarı. | He was an authority on anatomy.
+- His books were badly translated. | Çeviriden söz edilmiyor. | Translation isn't mentioned.
+- He worked only at night. | Mum ışığı Leonardo için. | Candlelight is about Leonardo.
+k Many of Galen's descriptions fitted monkeys and oxen better than people.
+e Maymun ve öküze daha çok uyuyordu; insan bedeni açmasına pek izin verilmemişti.
+n They fitted monkeys and oxen, and he was rarely allowed to open a human body.
+? tfng ayrinti | Leonardo's drawings were widely known to scientists in the 1600s.
+= F
+k Most scientists did not see them until around 1900.
+e Çoğu bilim insanı 1900'e kadar görmedi.
+n Most scientists didn't see them until around 1900.
+? mcq tutum | What does the last sentence suggest?
+* Modern people may observe less carefully.
+- Modern surgeons know less. | “İkisi de Leonardo'dan çok daha fazlasını biliyor.” | Both *know much more than Leonardo did*.
+- Painters should become doctors. | Böyle bir öneri yok. | There's no such suggestion.
+- Photographs are always wrong. | Doğrulukları tartışılmıyor. | Their accuracy isn't questioned.
+k It is less certain that they look as hard.
+e *look as hard* = o kadar dikkatle bakmak; yazar bundan emin değil.
+n *look as hard* = look as carefully; the writer doubts it.
+
+@@ o_b2_eagle | B2 | doga | g | What Happens After the Spray | İlaçlamadan Sonra Olanlar | IELTS,YOKDIL
+P In the middle of the twentieth century DDT looked like a miracle. It was cheap, it killed mosquitoes and crop pests for months, and people could walk through a cloud of it without feeling ill. Its discoverer received a Nobel Prize in 1948. American farmers, city councils and ordinary families used it by the ton.
+P The first signs of trouble were silent. Robins disappeared from parks where trees had been sprayed. Fishermen noticed fewer ospreys. Bald eagles, the national bird of the United States, went on building nests, but the nests stayed empty. By 1963 there were only 417 known pairs left in the country outside Alaska.
+P How could a chemical that was sprayed on insects hurt a bird that never eats them? The answer lies in two properties of DDT. It breaks down very slowly, and it dissolves in fat rather than in water. An animal that swallows it cannot easily get rid of it. Rain washed the chemical into rivers, where it entered tiny plants. Small fish ate the plants, bigger fish ate the small ones, and at every step the dose grew. The eagle, at the top of the chain, received a concentrated meal. It did not die. Instead, its body lost the ability to put enough calcium into the eggs. The shells became so thin that the parents broke them by sitting on them.
+P The biologist Rachel Carson brought the evidence together in 1962 in a book called Silent Spring. The chemical industry attacked her as an emotional woman who wanted to return to the Middle Ages. In fact she had never asked for all pesticides to be banned. She asked that people should know what they were using, and use it with care. Ten years later the United States stopped almost all use of DDT on crops.
+P The eagles came back, slowly at first. In 2021 the government counted more than 71,000 nesting pairs. The case is not entirely closed, however. In some countries DDT is still sprayed in small amounts on the inside walls of houses, because malaria kills hundreds of thousands of people a year, most of them children. A substance can be a disaster in a field and a protection in a bedroom. The question is rarely whether something is good or bad. It is how much, where, and who pays for the mistake.
+W miracle=mucize; pests=zararlılar; robins=ardıç kuşları; ospreys=balık kartalları; nests=yuvalar; properties=özellikler; breaks down=parçalanır; dissolves=çözünür; get rid of=kurtulmak; dose=doz; concentrated=yoğunlaşmış; shells=kabuklar; pesticides=tarım ilaçları; banned=yasaklanmış; substance=madde; disaster=felaket
+% U.S. Fish and Wildlife Service: Bald Eagle | https://www.fws.gov/species/bald-eagle-haliaeetus-leucocephalus
+% U.S. EPA: DDT, a brief history and status | https://www.epa.gov/ingredients-used-pesticide-products/ddt-brief-history-and-status
+? mcq amac | Why does the writer mention the Nobel Prize?
+* to show how highly DDT was valued
+- to show that its discoverer was rich | Zenginlikten söz edilmiyor. | Wealth isn't mentioned.
+- to prove that DDT was safe | Metnin tamamı tersini gösteriyor. | The rest of the text shows the opposite.
+- to introduce Rachel Carson | Carson dördüncü paragrafta. | Carson appears in paragraph 4.
+k In the middle of the twentieth century DDT looked like a miracle.
+e Ödül, o günkü hayranlığın göstergesi.
+n The prize shows how much it was admired.
+? mcq neden-sonuc | What did DDT do to the eagles?
+* It made their eggs too weak.
+- It killed the adult birds quickly. | *It did not die.* | *It did not die.*
+- It stopped them from building nests. | Yuva yapmayı sürdürdüler. | They went on building nests.
+- It killed the fish they ate. | Balıklar taşıyıcıydı. | The fish carried the chemical.
+k The shells became so thin that the parents broke them by sitting on them.
+e Kabuklar inceldi, üstüne oturunca kırıldı.
+n The shells were so thin that they broke.
+? fill neden-sonuc | DDT dissolves in ____, so animals cannot easily get rid of it. (tek kelime)
+= fat
+x water | Suda çözünseydi vücuttan atılması kolay olurdu. | It dissolves in fat *rather than in water*.
+k it dissolves in fat rather than in water
+e *rather than in water*: yağda çözünüyor.
+n It dissolves in fat, not in water.
+? mcq sira | Put the chain in order.
+* tiny plants → small fish → bigger fish → eagle
+- small fish → tiny plants → eagle → bigger fish | Zincir bitkilerle başlıyor. | It starts with the plants.
+- eagle → bigger fish → small fish → tiny plants | Tam tersi. | That's the reverse.
+- bigger fish → small fish → eagle → tiny plants | Büyük balık küçüğü yiyor. | Bigger fish eat the small ones.
+k Small fish ate the plants, bigger fish ate the small ones, and at every step the dose grew.
+e Her basamakta doz artıyor; en tepede kartal var.
+n The dose grows at each step, with the eagle at the top.
+? tfng ayrinti | Rachel Carson wanted a total ban on pesticides.
+= F
+k In fact she had never asked for all pesticides to be banned.
+e *In fact* yanlış sanılanı düzeltiyor: bilinçli ve dikkatli kullanım istedi.
+n *In fact* corrects this: she asked for knowledge and care.
+? ynng tutum | DDT should never be used anywhere.
+= N
+k A substance can be a disaster in a field and a protection in a bedroom.
+e Yazar sıtmaya karşı ev içi kullanımı koruma sayıyor.
+n The writer calls it *a protection in a bedroom* where there is malaria.
+? mcq karsilastirma | About how many times more eagle pairs were there in 2021 than in 1963?
+* about 170 times
+- about 17 times | 417 × 17 ≈ 7.000 eder. | 417 × 17 is only about 7,000.
+- about 70 times | 417 × 70 ≈ 29.000 eder. | 417 × 70 is about 29,000.
+- about 700 times | 417 × 700 ≈ 290.000 eder. | 417 × 700 is about 290,000.
+k By 1963 there were only 417 known pairs left // In 2021 the government counted more than 71,000 nesting pairs.
+e 71.000 ÷ 417 ≈ 170.
+n 71,000 ÷ 417 is about 170.
+
+@@ o_b2_pump | B2 | saglik | g | The Pump on Broad Street | Broad Street'teki Pompa | YOKDIL,IELTS
+P On the last night of August 1854 cholera reached a crowded part of London called Soho. Within ten days more than five hundred people had died. Those who could leave left. A doctor named John Snow walked in the opposite direction, from door to door, with a notebook.
+P Most experts believed that cholera spread through bad air. Snow did not. The disease attacked the stomach, not the lungs, so he suspected something that people swallowed. In Soho he asked one question again and again: where do you get your water? Nearly all the victims lived near a public pump on Broad Street.
+P The cases that did not fit were the most useful. A brewery stood right beside the pump, but none of its seventy workers had caught the disease. They were given free beer and never drank the water. On the other hand an elderly widow had died in Hampstead, far from Soho. Snow learned that she used to live on Broad Street and liked the taste of its water so much that she had a bottle brought to her every day. Her niece had visited her, drunk from the bottle and died as well.
+P Snow persuaded the local authorities to remove the handle of the pump. This is where many books end the story: the handle came off and the deaths stopped. Snow himself was more honest. He wrote that the epidemic had already been falling, because so many people had fled, and that it was impossible to say whether the well was still dangerous on the day it was closed.
+P Nor did he win the argument at once. The authorities put the handle back, and a committee of scientists saw “no reason” to accept his idea. The breakthrough came partly from a man who disagreed with him. The young priest of the area, Henry Whitehead, set out to prove that Snow was wrong. Instead he found the first case, a baby in the house next to the pump, whose dirty nappies had been washed into a broken drain a metre from the well.
+P Snow died four years later, before his theory was accepted. His map of the deaths is now printed in every textbook on public health. What made him great, though, was not the map. It was the walking, and the habit of looking hardest at the cases that did not fit.
+W crowded=kalabalık; cholera=kolera; spread=yayılmak; suspected=şüphelendi; swallowed=yuttu; victims=kurbanlar; brewery=bira fabrikası; widow=dul kadın; niece=kız yeğen; persuaded=ikna etti; handle=kol; epidemic=salgın; fled=kaçtı; committee=kurul; priest=rahip; nappies=bebek bezleri; drain=lağım kanalı; well=kuyu
+% UCLA Department of Epidemiology: John Snow | https://www.ph.ucla.edu/epi/snow.html
+% Snow (1855), On the Mode of Communication of Cholera | https://archive.org/details/b28985266
+? mcq neden-sonuc | Why did Snow doubt the theory of bad air?
+* Cholera affected the stomach.
+- The air in Soho was clean. | Havanın temizliğinden söz edilmiyor. | The text doesn't say that.
+- Rich people had cleaner air. | Böyle bir karşılaştırma yok. | There's no such comparison.
+- He had read Whitehead's report. | Whitehead sonradan çalıştı. | Whitehead worked on it later.
+k The disease attacked the stomach, not the lungs, so he suspected something that people swallowed.
+e Akciğeri değil mideyi etkiliyordu: yutulan bir şey.
+n It attacked the stomach, not the lungs.
+? mcq cikarim | What did the brewery workers and the widow have in common?
+* Both supported Snow's idea about the water.
+- Both lived in Hampstead. | Yalnız dul kadın orada yaşıyordu. | Only the widow lived there.
+- Both died of cholera. | İşçiler hastalanmadı. | The workers weren't ill.
+- Both drank from the pump every day. | İşçiler suyu içmiyordu. | The workers never drank the water.
+k The cases that did not fit were the most useful.
+e Pompanın yanında olup içmeyenler sağ, uzakta olup içen öldü.
+n Those near the pump who didn't drink stayed well; someone far away who drank died.
+? tfng ayrinti | Snow claimed that removing the handle had ended the epidemic.
+= F
+k He wrote that the epidemic had already been falling, because so many people had fled
+e Kendisi salgının zaten azaldığını yazdı.
+n He wrote that it had already been falling.
+? mcq cikarim | What does the writer criticise in many books?
+* They make the story simpler than it was.
+- They don't mention Snow. | Tersine, her kitapta var. | He's in every textbook.
+- They say that Whitehead was right. | Böyle bir eleştiri yok. | There's no such criticism.
+- They print the wrong map. | Haritanın yanlış olduğu söylenmiyor. | It doesn't say that the map is wrong.
+k This is where many books end the story: the handle came off and the deaths stopped. Snow himself was more honest.
+e Kitaplar “kol söküldü, ölümler durdu” diye bitiriyor; gerçek daha karışık.
+n Books say the handle ended the deaths; the truth was less simple.
+? mcq gonderim | “a man who disagreed with him” is
+* Henry Whitehead
+- the doctor's assistant | Yardımcıdan söz edilmiyor. | There's no assistant.
+- the owner of the brewery | Bira fabrikasının sahibi geçmiyor. | The owner isn't mentioned.
+- a member of the committee | Kurul ayrı. | The committee is separate.
+k The young priest of the area, Henry Whitehead, set out to prove that Snow was wrong.
+e Hemen sonraki cümle kim olduğunu söylüyor.
+n The next sentence tells us who he was.
+? mcq sira | Which happened last?
+* Snow's theory was generally accepted.
+- The handle was put back. | Ölümünden önce. | That was before his death.
+- Whitehead found the first case. | Bu da kabulden önce. | That was before it was accepted.
+- Snow died. | Kuram o öldükten sonra kabul edildi. | It was accepted after his death.
+k Snow died four years later, before his theory was accepted.
+e *before his theory was accepted*: kabul en son.
+n He died *before his theory was accepted*.
+? par yapi | Which paragraph explains the importance of unusual cases?
+= C
+k The cases that did not fit were the most useful.
+e C paragrafı uymayan örneklerle başlıyor.
+n Paragraph C begins with the cases that didn't fit.
+
+@@ o_b2_taxi | B2 | saglik | g | The Taxi Driver's Brain | Taksi Şoförünün Beyni | YOKDIL,TOEFL
+P To drive one of London's black taxis you must pass a test that is simply called the Knowledge. Candidates have to learn about 25,000 streets and thousands of landmarks within ten kilometres of Charing Cross, and be able to describe the best route between any two of them without a map. It usually takes three to four years. More than half never finish.
+P In 2000 the neuroscientist Eleanor Maguire scanned the brains of sixteen drivers and compared them with those of other men of the same age. She was interested in the hippocampus, a small curved structure that helps us to remember places. The back part of it was larger in the drivers. Moreover, the longer a man had been driving, the larger it tended to be.
+P The study became famous, and it was often reported like this: driving a taxi makes your brain grow. But a photograph taken at one moment cannot show that. Perhaps people who are born with a larger hippocampus are better at finding their way and therefore become taxi drivers.
+P Maguire knew this, so she did what a photograph cannot do. She waited. In a second study she scanned seventy-nine people at the beginning of their training, together with thirty-one others who were not learning the streets. At the start there was no difference between any of them. Three to four years later thirty-nine of the trainees had passed the test. In their brains the back of the hippocampus had grown. In those who had failed, and in the others, nothing had changed.
+P This is some of the best evidence we have that an adult brain can be changed by learning, something that scientists had long considered unlikely. It is not a story of pure gain, however. The successful drivers did worse than the others on one test, which asked them to remember a new complicated drawing. The brain may have made space for the city by taking it from somewhere else.
+P And what of the rest of us, who follow a blue line on a screen? Nobody has yet shown that navigation apps make the hippocampus shrink, although headlines sometimes claim it. What the taxi drivers do show is more modest and more useful. The adult brain changes when we ask something difficult of it, again and again, for years. There is no shortcut on that map.
+W candidates=adaylar; landmarks=bilinen yerler, simge yapılar; route=yol, güzergâh; neuroscientist=sinirbilimci; scanned=görüntüledi; hippocampus=hipokampus; curved=kıvrık; tended to=eğilimindeydi; trainees=eğitim alanlar; gain=kazanç; complicated=karmaşık; shrink=küçülmek; headlines=manşetler; modest=mütevazı, ölçülü; shortcut=kestirme yol
+% Maguire et al. (2000), PNAS | https://doi.org/10.1073/pnas.070039597
+% Woollett and Maguire (2011), Current Biology | https://doi.org/10.1016/j.cub.2011.11.018
+? mcq neden-sonuc | Why could the first study NOT prove that driving changes the brain?
+* The difference might have existed before they became drivers.
+- It studied too many people. | On altı kişi, az bile. | There were only sixteen.
+- The drivers were older than the others. | Aynı yaştaydılar. | They were the same age.
+- The hippocampus has nothing to do with memory. | Yerleri hatırlamaya yarıyor. | It helps us to remember places.
+k Perhaps people who are born with a larger hippocampus are better at finding their way and therefore become taxi drivers.
+e Ok ters yönde de olabilirdi: büyük hipokampus → şoförlük.
+n The arrow could point the other way.
+? mcq ayrinti | How was the second study different?
+* It followed the same people over time.
+- It used photographs instead of scans. | Fotoğraf benzetme; iki çalışmada da tarama var. | The photograph is a comparison; both used scans.
+- It studied only people who failed. | Geçenler, kalanlar ve hiç çalışmayanlar vardı. | It included people who passed, failed or didn't train.
+- It was done in another city. | Başka şehirden söz edilmiyor. | No other city is mentioned.
+k Maguire knew this, so she did what a photograph cannot do. She waited.
+e Aynı kişileri baştan ve 3–4 yıl sonra ölçtü.
+n She scanned the same people at the start and years later.
+? tfng ayrinti | Trainees who failed also showed growth in the hippocampus.
+= F
+k In those who had failed, and in the others, nothing had changed.
+e Kalanlarda değişiklik yok.
+n Nothing changed in those who had failed.
+? mcq ayrinti | What was the disadvantage for successful drivers?
+* They were worse at one kind of visual memory.
+- They forgot the streets quickly. | Böyle bir bilgi yok. | The text doesn't say this.
+- They became slower drivers. | Hızdan söz edilmiyor. | Speed isn't mentioned.
+- Their brains became smaller. | Bir bölümü büyüdü. | A part of the brain grew.
+k The successful drivers did worse than the others on one test, which asked them to remember a new complicated drawing.
+e Yeni ve karmaşık bir çizimi hatırlamada daha kötüydüler.
+n They were worse at remembering a new complicated drawing.
+? tfng kesinlik | It has been shown that navigation apps make the hippocampus smaller.
+= F
+x T | Manşetler böyle diyor, metin değil. | Headlines claim it; the text doesn't.
+k Nobody has yet shown that navigation apps make the hippocampus shrink, although headlines sometimes claim it.
+e *Nobody has yet shown*: henüz gösterilmedi.
+n *Nobody has yet shown* this.
+? mcq kelime-baglam | “There is no shortcut on that map.” The writer means that
+* changing the brain takes long, hard practice
+- London has no direct roads | Mecaz; Londra yolları değil. | It's a metaphor, not about roads.
+- maps are not useful | Haritaların yararı tartışılmıyor. | The use of maps isn't discussed.
+- the Knowledge is easy | Tam tersi. | It's the opposite.
+k The adult brain changes when we ask something difficult of it, again and again, for years.
+e *shortcut* = kestirme; öğrenmenin kestirmesi yok.
+n *shortcut* = a quicker way; learning has none.
+? fill karsilastirma | Of the 79 trainees, ____ passed the test. (rakamla)
+= 39
+x 31 | 31, eğitim almayan karşılaştırma grubu. | 31 is the group that wasn't training.
+x 40 | 40, geçemeyen ya da bırakanlar (79 − 39). | 40 is the number who didn't pass.
+k Three to four years later thirty-nine of the trainees had passed the test.
+e 79 kişiden 39'u.
+n 39 of the 79 passed.
+
+@@ o_b2_dark_matter | B2 | uzay | g | The Weight of Nothing You Can See | Görünmeyenin Ağırlığı | YOKDIL,TOEFL
+P Astronomy has an embarrassing secret. When scientists add up everything in the universe that shines, reflects light or blocks it, all the stars, planets, gas and dust, they reach about five per cent of the total. The rest is missing from every photograph ever taken.
+P The first person to notice was Fritz Zwicky, a Swiss astronomer working in California. In 1933 he measured the speed of galaxies in a distant group and found that they were moving much too fast. The gravity of the visible stars was far too weak to hold them together. The group should have flown apart long ago. Zwicky suggested that some “dark matter” was holding it. Few people listened. He was famous for being difficult, and his numbers were uncertain.
+P Forty years later Vera Rubin brought the problem back. She had been refused a place at one university because it did not accept women for that course, and she had chosen the rotation of galaxies as her subject partly because it seemed quiet and unfashionable. In our solar system the outer planets move more slowly than the inner ones, since the Sun's pull is weaker far away. Rubin and her colleague Kent Ford expected the outer stars of a galaxy to behave in the same way. They did not. Stars at the edge were moving as fast as those near the centre. Galaxy after galaxy showed the same pattern. Either there was a great deal of invisible material, or our laws of gravity were wrong.
+P Most astronomers have chosen the first explanation. Dark matter also bends light, and the way in which distant galaxies look stretched allows researchers to map something that they cannot see. According to current estimates it makes up about 27 per cent of the universe, more than five times as much as ordinary matter. What it consists of, nobody knows. Detectors deep under mountains have been waiting for decades for a single particle to hit them. So far there has been no confirmed signal.
+P A minority of physicists therefore prefer the second explanation and are trying to rewrite the law of gravity. They have had some success with single galaxies, less with large groups. Rubin herself, who died in 2016, liked that possibility. She also liked to remind people how much there was still to learn. When it comes to the universe, she once said, we are out of kindergarten, but only in about third grade.
+W embarrassing=utandırıcı; shines=parlar; dust=toz; distant=uzak; gravity=kütle çekimi; flown apart=dağılmış; rotation=dönüş; unfashionable=gözde olmayan; edge=kenar; pattern=örüntü; invisible=görünmez; bends=büker; stretched=uzamış; estimates=tahminler; consists of=… den oluşur; detectors=algılayıcılar; particle=parçacık; minority=azınlık; kindergarten=anaokulu; third grade=üçüncü sınıf
+% NASA: Dark Matter | https://science.nasa.gov/dark-matter/
+% Rubin and Ford (1970), The Astrophysical Journal | https://doi.org/10.1086/150317
+? mcq neden-sonuc | Why did Zwicky think that something was missing?
+* The galaxies moved too fast for the gravity he could see.
+- The galaxies were too bright. | Parlaklık değil, hız sorun. | The problem was speed, not brightness.
+- The galaxies had already flown apart. | Dağılmamışlardı, oysa dağılmaları gerekiyordu. | They should have flown apart but hadn't.
+- His telescope was too small. | Teleskoptan söz edilmiyor. | The telescope isn't mentioned.
+k The gravity of the visible stars was far too weak to hold them together.
+e Görünen yıldızların çekimi onları tutmaya yetmiyordu.
+n The visible stars didn't have enough gravity to hold them.
+? mcq neden-sonuc | Why did few people listen to him?
+* His personality and his uncertain figures
+- He had made a mistake with the date. | Tarih hatasından söz edilmiyor. | No such mistake is mentioned.
+- He refused to publish his results. | Yayımlamadığı söylenmiyor. | The text doesn't say that.
+- He was a woman. | Üniversiteye alınmayan Rubin. | That refers to Rubin's experience.
+k He was famous for being difficult, and his numbers were uncertain.
+e Zor biri olarak biliniyordu, sayıları da kesin değildi.
+n He was *difficult* and his numbers were *uncertain*.
+? mcq amac | Why does the writer describe our solar system?
+* to show what Rubin expected to find
+- to show that it has no dark matter | Bunu söylemiyor. | The text doesn't say this.
+- to explain how planets are formed | Oluşumdan söz edilmiyor. | Planet formation isn't mentioned.
+- to compare the Sun with other stars | Güneş'in çekimi yalnız örnek. | The Sun's pull is only an example.
+k Rubin and her colleague Kent Ford expected the outer stars of a galaxy to behave in the same way. They did not.
+e *in the same way*: Güneş sistemindeki gibi dıştakiler yavaş olmalıydı.
+n They expected the outer stars to be slower, as in the solar system.
+? tfng karsilastirma | There is more dark matter than ordinary matter in the universe.
+= T
+k it makes up about 27 per cent of the universe, more than five times as much as ordinary matter
+e 27'ye 5: beş kattan fazla.
+n 27 per cent against 5.
+? tfng ayrinti | Underground detectors have found particles of dark matter.
+= F
+k So far there has been no confirmed signal.
+e Şimdiye dek doğrulanmış bir işaret yok.
+n There has been *no confirmed signal*.
+? mcq gonderim | “the second explanation” is that
+* our laws of gravity are wrong
+- there is invisible material | Bu birinci açıklama. | That's the first explanation.
+- dark matter bends light | Bu, birinciyi destekleyen bir gözlem. | That supports the first explanation.
+- the detectors do not work | Algılayıcılardan şüphe edilmiyor. | The detectors aren't blamed.
+k Either there was a great deal of invisible material, or our laws of gravity were wrong.
+e *Either … or*: ikinci seçenek yasaların yanlış olması.
+n *Either … or*: the second option is that the laws are wrong.
+? mcq cikarim | What did Rubin mean by “only in about third grade”?
+* We still understand very little.
+- Astronomy should be taught to children. | Okul bir benzetme; çocukların eğitimi anlatılmıyor. | School is a comparison; it isn't about teaching children.
+- Everything has been discovered. | Tam tersini söylüyor. | She means the opposite.
+- She started astronomy in third grade. | Kendi okul yıllarını anlatmıyor. | She isn't talking about her own school years.
+k She also liked to remind people how much there was still to learn.
+e Anaokulunu bitirdik ama daha üçüncü sınıftayız: öğrenecek çok şey var.
+n We've left kindergarten but are only in third grade, so there's a lot to learn.
+
+@@ o_b2_lectures | B2 | egitim | k | Should Lectures Be Recorded? | Dersler Kaydedilmeli mi? | IELTS,TOEFL
+P Our university is asking whether every lecture should be recorded and put online. Most students have already answered: yes, please, and by six o'clock. As someone who has taught here for nineteen years, I would like to say something in favour of the idea before I say something against it.
+P Recording is fair. Some of our students work at night, look after children or travel two hours each way. For those who are studying in their third language, the pause button is not a luxury. A colleague of mine watched a student write down the same sentence four times until it was right. No lecturer, however patient, can repeat a sentence four times for one person.
+P And yet the figures from the two departments that already record everything are not entirely cheerful. Attendance has dropped by almost half. That would not matter if those who stay at home watched the films. According to the library, a typical recording is opened by two thirds of the class, and closed after eleven minutes. In the week before the exam the numbers suddenly rise, and students try to watch thirty hours in three days. We have not replaced one way of learning with another. We have replaced it with a plan to learn later.
+P There is a second loss that is harder to measure. A lecture is a poor way of delivering information, and a book does it better. What it can do is show a person thinking aloud, making a mistake, being interrupted by a good question. When a camera is running, I make fewer jokes and fewer mistakes, and I notice that nobody interrupts. Students have told me that they do not want to be on film asking something stupid. Those stupid questions were often the best part of the hour.
+P So what should we do? I would keep the recordings but change the rules. Put them online after a week, not after an hour. Give them without delay to anyone who has a reason, and do not ask for a doctor's letter. And stop filming for the last fifteen minutes, so that we can all be stupid together.
+W in favour of=lehinde; fair=adil; luxury=lüks; patient=sabırlı; cheerful=iç açıcı; attendance=derse katılım; dropped=düştü; replaced=yerine koydu; delivering=aktarma; thinking aloud=sesli düşünen; interrupted=sözü kesilen; jokes=şakalar; without delay=gecikmeden
+? ynng tutum | Recording lectures has real advantages for some students.
+= Y
+k Recording is fair. Some of our students work at night, look after children or travel two hours each way.
+e İkinci paragraf bütünüyle bu yararları sayıyor.
+n The second paragraph gives these advantages.
+? mcq karsilastirma | What do the library figures show?
+* Many students open a recording but watch only a small part.
+- Two thirds of students watch every lecture to the end. | Açıp on bir dakika sonra kapatıyorlar. | They close it after eleven minutes.
+- Nobody uses the recordings. | Sınıfın üçte ikisi açıyor. | Two thirds of the class open them.
+- Students watch for thirty hours every week. | Otuz saat, sınavdan önceki üç günde. | Thirty hours is before the exam.
+k a typical recording is opened by two thirds of the class, and closed after eleven minutes
+e Üçte ikisi açıyor, on bir dakikada kapanıyor.
+n Two thirds open it, and it's closed after eleven minutes.
+? mcq esanlam | “We have replaced it with a plan to learn later” means that students
+* put off their studying
+- have a better timetable | Yazar olumlu konuşmuyor. | The writer isn't being positive.
+- learn more slowly but better | Daha iyi öğrendikleri söylenmiyor. | It doesn't say they learn better.
+- plan their careers | Meslekten söz edilmiyor. | Careers aren't mentioned.
+k We have not replaced one way of learning with another. We have replaced it with a plan to learn later.
+e “Sonra öğrenirim” planı = erteleme.
+n A plan to learn later = putting it off.
+? mcq neden-sonuc | Why do fewer students ask questions when there is a camera?
+* They are afraid of looking foolish on film.
+- They can't hear the lecturer. | Duyma sorunu geçmiyor. | Hearing isn't a problem in the text.
+- The lecturer doesn't allow questions. | Hoca soruları seviyor. | The lecturer likes questions.
+- They already know the answers. | Böyle bir bilgi yok. | Nothing says so.
+k Students have told me that they do not want to be on film asking something stupid.
+e Kayıtta aptalca bir soru sormuş olmak istemiyorlar.
+n They don't want to be filmed asking something stupid.
+? ynng tutum | A lecture is the best way to give students information.
+= N
+k A lecture is a poor way of delivering information, and a book does it better.
+e Yazar bunun için kitabın daha iyi olduğunu söylüyor.
+n The writer says that a book does it better.
+? ynng verilmemis | Other universities in the country have already stopped recording.
+= NG
+x Y | Yalnız kendi üniversitesindeki iki bölümden söz ediyor. | The writer only mentions two departments at this university.
+x N | Başka üniversiteler hakkında bilgi yok. | There's no information about other universities.
+k the two departments that already record everything
+e Başka üniversiteler metinde geçmiyor.
+n Other universities aren't mentioned.
+? mcq ana-fikir | What does the writer finally suggest?
+* Keep recording, but with some limits.
+- Stop all recordings at once. | *I would keep the recordings*. | The writer would keep them.
+- Put every lecture online after an hour. | Bir saat değil, bir hafta sonra. | After a week, not an hour.
+- Record only the last fifteen minutes. | Tersine, son on beş dakika çekilmesin. | The last fifteen minutes should not be filmed.
+k I would keep the recordings but change the rules.
+e *keep … but change the rules*.
+n *keep the recordings but change the rules*.
+
+@@ o_b2_repair | B2 | toplum | g | A Café Where Nobody Buys Anything New | Kimsenin Yeni Bir Şey Almadığı Kafe | IELTS,TOEFL
+P The toaster is eleven years old, and its owner is embarrassed. A new one would cost less than her lunch. Still, she has carried it across Amsterdam in a bag, and now a retired electrician is taking off the bottom with a screwdriver. “When did it last work?” he asks, like a doctor. Around them people are gluing chairs, sewing zips and drinking free coffee. This is a Repair Café.
+P The first one opened in 2009. Martine Postma, a Dutch journalist, had grown tired of writing about waste and wanted to do something about it. Her idea was simple. Once a month people with broken things would meet people who could repair them. Visitors would not hand over their object and leave. They would sit down and help. The evening was a success, and requests for advice began to arrive from other towns. Today there are more than two and a half thousand such cafés in the world.
+P Not everything can be saved. According to the organisation's own records, about two thirds of the objects leave the table repaired. Bicycles and clothes do best. Printers are the despair of every volunteer, and some modern devices are glued together in such a way that they cannot be opened without breaking them. The volunteers have begun to write down exactly what fails and why, and they share the data. The lists have become useful to campaigners who want the law to protect a “right to repair”. In 2024 the European Union passed rules that oblige producers to repair certain household products even after the guarantee has ended.
+P Does it make a difference to the planet? In terms of weight, very little. A few hundred kilos a year from each café disappear in an ocean of rubbish. The organisers do not hide this. For them the café works on something less visible. A person who has once seen the inside of a toaster looks at the next broken machine in a different way.
+P It also mixes people who would not normally meet. The one who knows how to repair a radio is often old and lives alone, and the one with the broken radio is often young and in a hurry. For an hour they need each other. The toaster, by the way, had a crumb stuck behind a spring. It took four minutes. She stayed for two hours.
+W embarrassed=utanmış; retired=emekli; screwdriver=tornavida; gluing=yapıştıran; zips=fermuarlar; waste=atık; hand over=teslim etmek; requests=istekler; despair=çaresizlik; devices=cihazlar; campaigners=kampanyacılar; oblige=zorunlu kılmak; guarantee=garanti; rubbish=çöp; crumb=kırıntı; spring=yay
+% Repair Café International: About | https://www.repaircafe.org/en/about/
+% European Union: Directive (EU) 2024/1799 on common rules promoting the repair of goods | https://eur-lex.europa.eu/eli/dir/2024/1799/oj
+? mcq ayrinti | What is expected from visitors to a Repair Café?
+* They take part in the repair.
+- They pay for the repair. | Ücretten söz edilmiyor; kahve bile ücretsiz. | No payment is mentioned; even the coffee is free.
+- They leave the object and come back. | *would not hand over their object and leave*. | They don't hand it over and leave.
+- They buy something new. | Başlık bunun tersini söylüyor. | The title says the opposite.
+k They would sit down and help.
+e Eşyayı bırakıp gitmiyor, oturup yardım ediyorlar.
+n They sit down and help.
+? mcq esanlam | “A new one would cost less than her lunch.” What does this tell us?
+* Repairing the toaster makes little financial sense.
+- Her lunch was very cheap. | Amaç öğlenin değil ekmek kızartıcının ucuzluğu. | The point is that toasters are cheap.
+- She can't afford a new toaster. | Tersine, yenisi çok ucuz. | A new one is very cheap.
+- She bought the toaster at lunchtime. | Yanlış okuma. | This misreads the sentence.
+k A new one would cost less than her lunch.
+e Yenisi çok ucuz; para açısından tamir gereksiz.
+n A new one is so cheap that repair saves no money.
+? fill ayrinti | The hardest objects to repair are ____. (tek kelime, metinden)
+= printers
+k Printers are the despair of every volunteer
+e *the despair of every volunteer* = gönüllülerin çaresizliği.
+n *the despair of every volunteer* means they're the worst.
+? mcq neden-sonuc | How do the volunteers help campaigners?
+* They collect information about what breaks.
+- They give them money. | Paradan söz edilmiyor. | Money isn't mentioned.
+- They write the laws. | Yasayı AB çıkardı. | The EU passed the rules.
+- They open new factories. | Fabrikadan söz edilmiyor. | Factories aren't mentioned.
+k The volunteers have begun to write down exactly what fails and why, and they share the data.
+e Neyin neden bozulduğunu yazıp paylaşıyorlar.
+n They record what fails and why and share it.
+? tfng tutum | The organisers say that the cafés greatly reduce the world's rubbish.
+= F
+k In terms of weight, very little. // The organisers do not hide this.
+e Ağırlık açısından etkisi çok az ve bunu gizlemiyorlar.
+n By weight it makes *very little* difference, and they don't hide it.
+? tfng verilmemis | The woman had bought her toaster in Amsterdam.
+= NG
+x T | Onu Amsterdam'da taşıdı, nereden aldığı yazmıyor. | She carried it across Amsterdam; the text doesn't say where she bought it.
+x F | Başka yerden aldığını söyleyen bir cümle de yok. | No sentence says that she bought it somewhere else.
+k Still, she has carried it across Amsterdam in a bag
+e Yaşı biliniyor (on bir), alındığı yer bilinmiyor.
+n We know its age, eleven years, but not where it was bought.
+? mcq cikarim | Why does the writer mention that she “stayed for two hours”?
+* to show that the visit was about more than the toaster
+- to show that the repair was difficult | Tamir dört dakika sürdü. | It took four minutes.
+- to show that the electrician was slow | Dört dakikada bitirdi. | He finished in four minutes.
+- to show that the coffee was good | Kahve asıl nokta değil. | The coffee isn't the point.
+k It took four minutes. She stayed for two hours.
+e Tamir dört dakika, sohbet iki saat: insanlar buluşuyor.
+n The repair took four minutes, but she stayed for the company.

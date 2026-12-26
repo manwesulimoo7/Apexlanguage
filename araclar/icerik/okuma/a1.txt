@@ -1,0 +1,358 @@
+// A1 okuma parçaları. k: kurgu, g: gerçek (kaynaklı)
+
+@@ o_a1_market | A1 | gunluk | k | At the Saturday Market | Cumartesi Pazarında
+P Every Saturday my grandfather and I go to the market. It opens at eight o'clock, but we get there at seven. My grandfather likes to help his friend Ali. Ali sells fruit and he has a lot of heavy boxes.
+P At nine we do our shopping. We buy tomatoes, eggs and bread. We never buy apples because we have two apple trees in our garden.
+P Before we go home, we drink tea with Ali. He always gives me an orange. “For the best worker,” he says. I am eleven years old. I only carry the small boxes!
+W market=pazar; heavy=ağır; boxes=kutular; never=hiçbir zaman; before=-den önce; worker=işçi, çalışan; carry=taşımak
+? mcq ayrinti | What time does the market open?
+* at eight o'clock
+- at seven o'clock | Yedide dede ile torun geliyor, pazar açılmıyor. | At seven they get there; the market isn't open yet.
+- at nine o'clock | Dokuzda alışveriş yapıyorlar. | At nine they do their shopping.
+k It opens at eight o'clock
+e *It* pazarı anlatıyor: sekizde açılıyor.
+n *It* is the market: it opens at eight.
+? mcq neden-sonuc | Why do they get there early?
+* to help Ali
+- to buy cheap fruit | Fiyattan söz edilmiyor. | The text doesn't talk about prices.
+- to drink tea | Çayı eve dönmeden önce, yani en sonda içiyorlar. | They drink tea at the end.
+k My grandfather likes to help his friend Ali.
+e Dede, arkadaşı Ali'ye yardım etmeyi seviyor.
+n His grandfather likes to help Ali with the boxes.
+? tfng ayrinti | They buy apples at the market.
+= F
+k We never buy apples because we have two apple trees in our garden.
+e Bahçelerinde elma ağacı var, bu yüzden hiç almıyorlar.
+n They have apple trees, so they never buy apples.
+? mcq sira | What do they do last at the market?
+* They drink tea.
+- They carry boxes. | Bunu ilk yapıyorlar, saat yedide. | They do this first, at seven.
+- They buy bread. | Alışverişi dokuzda, çaydan önce yapıyorlar. | They shop at nine, before the tea.
+k Before we go home, we drink tea with Ali.
+e Sıra: kutular, alışveriş, çay, ev.
+n The order is boxes, shopping, tea, home.
+? tfng verilmemis | Ali has a garden.
+= NG
+x T | Bahçe anlatıcının ailesinin. Ali'nin bahçesi olup olmadığı yazmıyor. | The garden belongs to the writer's family. The text doesn't say whether Ali has one.
+x F | “Ali'nin bahçesi yok” diyen bir cümle de yok. | No sentence says that Ali has no garden.
+e Ali meyve satıyor ama bahçesinden söz edilmiyor.
+n Ali sells fruit, but the text doesn't say anything about a garden.
+? fill ayrinti | The writer is ____ years old. (yazıyla ya da rakamla)
+= eleven / 11
+k I am eleven years old.
+e *I am eleven years old.*
+n The writer says so in the last paragraph.
+
+@@ o_a1_flatmate | A1 | egitim | k | My Flatmate Lina | Ev Arkadaşım Lina
+P My name is Deniz. I am a student in Vienna. I live in a small flat with Lina. She is from Norway and she studies music.
+P We are very different. I get up early and I like quiet mornings. Lina gets up at eleven. In the evening she plays the piano. I can't play an instrument, but I love her music.
+P On Sundays we cook together. I make soup, and Lina makes fish. After dinner we wash the dishes and speak English. Sometimes we don't know a word. Then we draw a picture, and we laugh a lot!
+W flat=daire; different=farklı; quiet=sessiz; instrument=çalgı; together=birlikte; wash the dishes=bulaşık yıkamak; draw a picture=resim çizmek; laugh=gülmek
+? mcq ayrinti | Where is Lina from?
+* Norway
+- Vienna | Viyana, ikisinin yaşadığı şehir. | Vienna is the city where they live.
+- Turkey | Metin Türkiye'den söz etmiyor. | The text doesn't mention Turkey.
+k She is from Norway and she studies music.
+e *She is from Norway.*
+n *She is from Norway.*
+? tfng karsilastirma | Deniz gets up before Lina.
+= T
+k I get up early and I like quiet mornings. Lina gets up at eleven.
+e Deniz erken, Lina on birde kalkıyor.
+n Deniz gets up early; Lina gets up at eleven.
+? mcq gonderim | “I love her music.” *her* =
+* Lina's
+- Deniz's | Deniz bir çalgı çalamıyor. | Deniz can't play an instrument.
+- the piano's | *her* bir kişiyi anlatır. | *her* is for a person.
+k I can't play an instrument, but I love her music.
+e Piyano çalan Lina.
+n Lina plays the piano.
+? mcq ayrinti | What do they do when they don't know a word?
+* They draw.
+- They use a phone. | Telefondan söz edilmiyor. | A phone isn't in the text.
+- They stop speaking. | Susmuyorlar, resim çizip gülüyorlar. | They don't stop; they draw and laugh.
+k Then we draw a picture, and we laugh a lot!
+e Kelimeyi bilmeyince resim çiziyorlar.
+n They draw a picture.
+? tfng verilmemis | Deniz studies music too.
+= NG
+x T | Müzik okuyan Lina. Deniz'in ne okuduğu yazmıyor. | Lina studies music. We don't know what Deniz studies.
+x F | Çalgı çalamıyor, ama ne okuduğu söylenmiyor. | Deniz can't play an instrument, but the text doesn't say what Deniz studies.
+k I am a student in Vienna.
+e Deniz öğrenci, ama bölümü verilmemiş.
+n Deniz is a student, but we don't know the subject.
+? fill ayrinti | On Sundays Lina makes ____.
+= fish
+x soup | Çorbayı Deniz yapıyor. | Deniz makes the soup.
+k I make soup, and Lina makes fish.
+e Çorba Deniz'den, balık Lina'dan.
+n Deniz makes soup and Lina makes fish.
+
+@@ o_a1_penguin | A1 | doga | g | The Father and the Egg | Baba ve Yumurta
+P The emperor penguin lives in Antarctica. It is the biggest penguin in the world. It can swim very well, but it can't fly.
+P In winter the mother has one egg. Then she is very hungry, so she walks to the sea to find fish. The sea is far away.
+P The father stays with the egg. He keeps it on his feet, because the ice is very cold. He stands there for about two months, and he doesn't eat. All the fathers stand close together. This way they are warm.
+P When the baby comes, the mother comes back with food. Now the father can go to the sea.
+W emperor penguin=imparator penguen; egg=yumurta; hungry=aç; far away=uzakta; feet=ayaklar; ice=buz; close together=birbirine yakın; food=yiyecek
+% Australian Antarctic Program: Emperor penguins | https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/
+? mcq ayrinti | Where is the egg?
+* on the father's feet
+- on the ice | Buz çok soğuk, bu yüzden ayaklarının üzerinde. | The ice is too cold for the egg.
+- in the sea | Denize anne gidiyor. | The mother goes to the sea.
+k He keeps it on his feet, because the ice is very cold.
+e *it* = yumurta. Baba onu ayaklarının üzerinde tutuyor.
+n *it* = the egg. The father keeps it on his feet.
+? mcq neden-sonuc | Why does the mother go to the sea?
+* She is hungry.
+- She is cold. | Isınmak için bir arada duranlar babalar. | It's the fathers who stand together to stay warm.
+- She wants to swim with the baby. | Yavru henüz yok. | There's no baby yet.
+k Then she is very hungry, so she walks to the sea to find fish.
+e *so* sonucu gösterir: aç, bu yüzden denize gidiyor.
+n *so* shows the result: she's hungry, so she goes to find fish.
+? tfng ayrinti | The father eats fish when he is with the egg.
+= F
+k He stands there for about two months, and he doesn't eat.
+e Yaklaşık iki ay hiçbir şey yemiyor.
+n He doesn't eat for about two months.
+? mcq sira | What happens first?
+* The mother walks to the sea.
+- The father walks to the sea. | Baba en sonda gidiyor. | The father goes at the end.
+- The mother comes back. | Yavru çıkınca dönüyor. | She comes back when the baby comes.
+k Now the father can go to the sea. // she walks to the sea to find fish
+e Önce anne gidiyor, dönünce baba gidebiliyor.
+n First the mother goes; the father goes when she comes back.
+? tfng esanlam | Emperor penguins are not good at swimming.
+= F
+k It can swim very well, but it can't fly.
+e *swim very well* = çok iyi yüzer. *not good at* bunun tersi.
+n *It can swim very well* is the opposite of *not good at swimming*.
+? fill neden-sonuc | The fathers stand close together to be ____.
+= warm
+k All the fathers stand close together. This way they are warm.
+e Isınmak için birbirlerine sokuluyorlar.
+n They stand close together to stay warm.
+
+@@ o_a1_messages | A1 | gunluk | k | Three Messages | Üç Mesaj | TOEFL
+P MESSAGE 1 — Hi Sam! The film starts at 7.30, not 7. Meet me at the bus stop at 6.45. Bring a jacket. The cinema is cold! Mia
+P MESSAGE 2 — Dear guests, There is no hot water today from 10 a.m. to 2 p.m. The swimming pool is open. We are sorry for the problem. Hotel Marina
+P MESSAGE 3 — FOR SALE: One red bicycle, two years old. It is a good bike, but it is too small for my son now. 40 euros. Call Mr Braun after 6 p.m.
+W bus stop=otobüs durağı; jacket=ceket, mont; guests=konuklar; hot water=sıcak su; swimming pool=yüzme havuzu; for sale=satılık; too small=fazla küçük; call=aramak
+? mcq ayrinti | What time do Sam and Mia meet?
+* 6.45
+- 7.00 | Mia “7 değil” diyor, bu eski film saati. | Mia says *not 7*. That's the wrong time for the film.
+- 7.30 | Bu filmin saati. | That's when the film starts.
+k Meet me at the bus stop at 6.45.
+e Buluşma 6.45, film 7.30.
+n They meet at 6.45; the film is at 7.30.
+? mcq neden-sonuc | Why does Sam need a jacket?
+* It is cold in the cinema.
+- It is cold at the bus stop. | Soğuk olan sinema. | It's the cinema that is cold.
+- Mia has no jacket. | Mia'nın montu hakkında bilgi yok. | We don't know about Mia's jacket.
+k Bring a jacket. The cinema is cold!
+e İkinci cümle nedeni söylüyor.
+n The second sentence gives the reason.
+? tfng ayrinti | Guests at Hotel Marina can have a hot shower at noon.
+= F
+k There is no hot water today from 10 a.m. to 2 p.m.
+e Öğlen (12), 10 ile 14 arasında: sıcak su yok.
+n Noon is between ten and two, so there's no hot water.
+? tfng ayrinti | The swimming pool is open today.
+= T
+k The swimming pool is open.
+e Yalnız sıcak su yok, havuz açık.
+n Only the hot water is off; the pool is open.
+? mcq amac | Why does Mr Braun write his message?
+* He wants to sell a bike.
+- He wants to buy a bike. | *FOR SALE* satılık demek. | *FOR SALE* means that he is selling it.
+- He lost a bike. | Kayıp bir şey yok. | Nothing is lost.
+k FOR SALE: One red bicycle, two years old.
+e *For sale* = satılık.
+n *For sale* means you can buy it.
+? mcq cikarim | Who had the red bike before?
+* Mr Braun's son
+- Mr Braun | Bisiklet artık oğluna küçük geliyor. | The bike is too small for his son now.
+- Mia | Mia birinci mesajı yazıyor. | Mia wrote the first message.
+k it is too small for my son now
+e *too small for my son now*: demek ki oğlu kullanıyordu.
+n *too small for my son now* tells us that his son used it.
+
+@@ o_a1_space | A1 | uzay | g | A Day on the Space Station | Uzay İstasyonunda Bir Gün
+P The International Space Station is a home in space. It goes around the Earth every ninety minutes. So the astronauts see sixteen sunrises a day!
+P Life there is not easy. There is no up or down. Astronauts sleep in bags on the wall. They can't have a shower, so they wash with a wet towel. They eat with a spoon, but bread is a problem. Small pieces fly everywhere. They eat flat bread, tortillas.
+P Every day they exercise for about two hours. Why? In space the body doesn't work hard, and the bones and muscles get weak.
+P After work they have free time. Many astronauts do the same thing. They look at the Earth from the window.
+W space=uzay; sunrises=gün doğumları; wall=duvar; wet towel=ıslak havlu; pieces=parçalar; exercise=egzersiz yapmak; bones=kemikler; muscles=kaslar; weak=zayıf; free time=boş zaman
+% NASA: International Space Station | https://www.nasa.gov/international-space-station/
+% NASA: Eating in space | https://www.nasa.gov/missions/station/iss-research/station-science-101-research-on-eating-in-space/
+? mcq ayrinti | How long does the station need to go around the Earth?
+* 90 minutes
+- 16 hours | On altı, günde görülen gün doğumu sayısı. | Sixteen is the number of sunrises.
+- one day | Bir günde on altı kez dönüyor. | It goes around sixteen times in a day.
+k It goes around the Earth every ninety minutes.
+e *every ninety minutes*: her doksan dakikada bir.
+n *every ninety minutes*.
+? mcq neden-sonuc | Why don't they eat normal bread?
+* Small pieces fly around.
+- They don't like it. | Sevip sevmedikleri yazmıyor. | The text doesn't say that.
+- It is too expensive. | Fiyattan söz edilmiyor. | It doesn't talk about money.
+k They eat with a spoon, but bread is a problem. Small pieces fly everywhere.
+e Kırıntılar her yere uçuyor.
+n The small pieces fly everywhere.
+? tfng ayrinti | Astronauts have a shower every day.
+= F
+k They can't have a shower, so they wash with a wet towel.
+e Duş alamıyorlar, ıslak havluyla temizleniyorlar.
+n They can't have a shower.
+? mcq amac | Why do they exercise?
+* to keep their bodies strong
+- to have fun | Eğlenmekten söz edilmiyor. | Fun isn't the reason in the text.
+- to sleep better | Uykuyla bağlanmıyor. | The text doesn't say this.
+k the bones and muscles get weak
+e Kemikler ve kaslar zayıflıyor; egzersiz bunu önlemek için.
+n Bones and muscles get weak in space, so they exercise.
+? tfng esanlam | In space you can sleep on a wall.
+= T
+k Astronauts sleep in bags on the wall.
+e Yukarı ve aşağı olmadığı için duvardaki torbalarda uyuyorlar.
+n They sleep in bags on the wall.
+? mcq ayrinti | What do many astronauts do in their free time?
+* They look at our planet.
+- They cook. | Yemek var ama boş zamanda yemek yapmaktan söz edilmiyor. | Cooking isn't in the text.
+- They exercise. | Egzersiz her günün zorunlu işi. | Exercise is part of the work day.
+k They look at the Earth from the window.
+e *the Earth* = *our planet*.
+n *the Earth* = our planet.
+
+@@ o_a1_hotel | A1 | is | k | First Day at the Hotel | Otelde İlk Gün
+P Today is Maya's first day at work. She works at the front desk of a small hotel. Her boss, Mr Costa, is friendly. He speaks slowly and he smiles a lot.
+P At ten a man comes in with two big bags. “Good morning,” says Maya. “What is your name, please?” “Lee,” he says. Maya looks at her list. There is no Mr Lee. She looks again. “I'm sorry, sir. You are not on my list.”
+P The man looks at the list too. Then he laughs. “My name is Lee Brown!” He is on the list, under B. Maya gives him the key to room 12.
+P “Good,” says Mr Costa. “You asked, you looked and you were polite. Now, how about a coffee?”
+W front desk=resepsiyon; boss=patron, yönetici; friendly=güler yüzlü; slowly=yavaşça; key=anahtar; polite=kibar; list=liste
+? mcq ayrinti | Where does Maya work?
+* in a hotel
+- in a café | Kahve yalnız sonda geçiyor. | Coffee is only at the end.
+- in a bank | Bankadan söz edilmiyor. | There's no bank.
+k She works at the front desk of a small hotel.
+e *a small hotel*'in resepsiyonunda çalışıyor.
+n She works at the front desk of a hotel.
+? mcq neden-sonuc | Why can't Maya find the man at first?
+* He says only his first name.
+- He is at the wrong hotel. | Adı listede var. | His name is on the list.
+- Maya has the wrong list. | Liste doğru, B harfinde. | The list is right: he's under B.
+k “My name is Lee Brown!” He is on the list, under B.
+e *Lee* onun adı, soyadı *Brown*. Liste soyadına göre.
+n *Lee* is his first name; the list uses family names.
+? tfng ayrinti | The man is angry.
+= F
+k Then he laughs.
+e Kızmıyor, gülüyor.
+n He laughs, so he isn't angry.
+? mcq sira | Put them in order. What happens after Maya looks at the list the second time?
+* She says sorry.
+- She gives him the key. | Anahtarı en sonda veriyor. | She gives him the key at the end.
+- She asks his name. | Adını en başta soruyor. | She asks his name first.
+k She looks again. “I'm sorry, sir. You are not on my list.”
+e İkinci kez bakıyor, sonra özür diliyor.
+n She looks again and then says “I'm sorry”.
+? tfng verilmemis | It is Mr Costa's first year at the hotel.
+= NG
+x T | İlk günü olan Maya. | It's Maya's first day, not Mr Costa's.
+x F | Kaç yıldır çalıştığı hiç yazmıyor. | The text never says how long he has worked there.
+k Today is Maya's first day at work.
+e Bay Costa'nın ne kadardır çalıştığı bilinmiyor.
+n We don't know how long Mr Costa has worked there.
+? fill ayrinti | The man's room number is ____.
+= 12 / twelve
+k Maya gives him the key to room 12.
+e *the key to room 12*.
+n *the key to room 12*.
+
+@@ o_a1_cats | A1 | doga | g | Why Do Cats Sleep So Much? | Kediler Neden Bu Kadar Çok Uyur?
+P Many cats sleep for twelve to sixteen hours a day. Are they lazy? No, they are not.
+P Cats are hunters. They run very fast, but only for a short time. Then they need a lot of rest. Your cat doesn't hunt. It eats from a bowl. But its body is still a hunter's body.
+P Cats are not awake all night. They are busy early in the morning and in the evening. At these times mice and birds are active too. That is why your cat wants to play at five in the morning!
+P Is your cat really sleeping? Look at its ears. Often the eyes are closed, but the ears move. The cat is listening.
+W lazy=tembel; hunters=avcılar; rest=dinlenme; hunt=avlanmak; bowl=kâse; awake=uyanık; busy=meşgul, hareketli; mice=fareler; active=hareketli; ears=kulaklar
+% Sleep Foundation: How Many Hours Do Cats Sleep? | https://www.sleepfoundation.org/animals-and-sleep/how-many-hours-do-cats-sleep
+? mcq ana-fikir | What is the text about?
+* why cats need so much sleep
+- how to teach a cat to sleep | Eğitmekten söz edilmiyor. | It isn't about teaching cats.
+- why cats like mice | Fareler yalnız bir ayrıntı. | Mice are only a detail.
+k Cats are hunters.
+e Başlık ve bütün paragraflar aynı soruyu yanıtlıyor: neden çok uyurlar?
+n The title and every paragraph answer the same question.
+? tfng ayrinti | Cats sleep a lot because they are lazy.
+= F
+k Are they lazy? No, they are not.
+e Yazar soruyu sorup hemen “hayır” diyor.
+n The writer asks the question and answers *No*.
+? mcq ayrinti | When are cats busy?
+* in the morning and in the evening
+- in the middle of the day | Metinde öğle geçmiyor. | The text doesn't say this.
+- all night | “Bütün gece uyanık değiller.” | *Cats are not awake all night.*
+k They are busy early in the morning and in the evening.
+e Sabah erken ve akşam.
+n Early in the morning and in the evening.
+? mcq gonderim | “At these times” means
+* early morning and evening
+- at night | Cümle bundan hemen önceki zamanları gösteriyor. | It points to the times in the sentence before.
+- twelve to sixteen hours | Bu uyku süresi. | That's how long they sleep.
+k They are busy early in the morning and in the evening. At these times mice and birds are active too.
+e *these* önceki cümleye gönderiyor.
+n *these* points back to the sentence before.
+? tfng esanlam | A cat with closed eyes can still hear you.
+= T
+k Often the eyes are closed, but the ears move. The cat is listening.
+e Gözler kapalı ama kulaklar oynuyor: dinliyor.
+n The eyes are closed, but the cat is listening.
+? tfng verilmemis | Old cats sleep more than young cats.
+= NG
+x T | Doğru olabilir, ama metin yaştan söz etmiyor. | It may be true, but the text doesn't talk about age.
+x F | Bunun tersini söyleyen bir cümle de yok. | No sentence says the opposite.
+e Metinde yaşlı ve genç kediler karşılaştırılmıyor.
+n The text doesn't compare old and young cats.
+
+@@ o_a1_blue_bike | A1 | gunluk | k | The Blue Bike | Mavi Bisiklet
+P Tom comes out of the library at four o'clock. He looks for his blue bike. It is not there! He is very sad. The bike was a present from his sister.
+P He walks home. It starts to rain. At home he tells his mother about the bike. “Did you lock it?” she asks. “Yes,” says Tom. Then he puts his hand in his pocket. There is no key. There is a bus ticket. He looks at it and laughs.
+P “Mum,” he says, “I didn't go to the library by bike today. It was cold, so I took the bus!” His mother opens the back door. The blue bike is in the garden, and it is very wet.
+W library=kütüphane; present=hediye; lock=kilitlemek; pocket=cep; ticket=bilet; back door=arka kapı; wet=ıslak
+? mcq ayrinti | Who gave Tom the bike?
+* his sister
+- his mother | Annesi yalnız soruyu soruyor. | His mother only asks the question.
+- a friend | Arkadaştan söz edilmiyor. | There's no friend in the story.
+k The bike was a present from his sister.
+e *a present from his sister*.
+n *a present from his sister*.
+? mcq neden-sonuc | Why was the bike not at the library?
+* Tom went there by bus.
+- Somebody took it. | Tom önce böyle sanıyor ama bisiklet bahçede. | Tom thinks so at first, but the bike is in the garden.
+- Tom locked it at home. | Kilitlediğini söylüyor ama bisiklet orada olmadığı için değil. | The reason is the bus, not the lock.
+k It was cold, so I took the bus!
+e Hava soğuktu, otobüse bindi.
+n It was cold, so he took the bus.
+? mcq cikarim | What helps Tom remember?
+* the bus ticket
+- the rain | Yağmur eve yürürken başlıyor ama hatırlatan bilet. | It rains, but the ticket is what helps him.
+- the key | Anahtar cebinde yok. | There's no key in his pocket.
+k There is a bus ticket. He looks at it and laughs.
+e Bilete bakınca gülüyor: hatırladı.
+n He looks at the ticket and laughs because he remembers.
+? tfng sira | It rains before Tom gets home.
+= T
+k He walks home. It starts to rain.
+e Eve yürürken yağmur başlıyor.
+n It starts to rain when he is walking home.
+? mcq ayrinti | Where is the bike?
+* in the garden
+- at the library | Orada değildi. | It wasn't there.
+- on the bus | Otobüse yalnız Tom bindi. | Only Tom was on the bus.
+k The blue bike is in the garden, and it is very wet.
+e Bisiklet bahçede, yağmurdan ıslanmış.
+n It's in the garden, and it's wet from the rain.
+? tfng ayrinti | Tom's mother is at home when he comes back.
+= T
+k At home he tells his mother about the bike.
+e Evde annesiyle konuşuyor.
+n He talks to his mother at home.
