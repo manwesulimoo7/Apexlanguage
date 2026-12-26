@@ -1,0 +1,336 @@
+// YDS: diyalog (63-67), paragraf tamamlama (72-75), akışı bozan cümle (76-80)
+
+@@ yds-diyalog-01 | YDS | diyalog | B2 | genel | 2026-YDS/1
+h Boşluktan sonraki replik en güçlü ipucudur: neye cevap veriyor? | The line after the gap is the best clue: what is it answering?
+? mcq konusan | Which line completes the dialogue?
+p Nora: I've decided to give up my German course.
+p Emre: Really? You were so enthusiastic in September.
+p Nora: ----
+p Emre: Then change the group, not the language. There's one for beginners on Tuesdays.
+* I know, but everyone in the class is miles ahead of me.
+- I know, but I can't afford the fees any more. | Grup değiştirmek ücret sorununu çözmez. | Changing the group wouldn't solve a money problem.
+- I still am, and the teacher says I'm one of the best. | O zaman başlangıç grubu önerilmezdi. | Then nobody would suggest a beginners' group.
+- September was a long time ago, and I hardly remember it. | Emre'nin önerisi bununla bağlantısız kalır. | Emre's advice wouldn't follow from this.
+- I've never really been interested in learning languages. | Eylülde çok istekliydi; ayrıca öneri düzeyle ilgili. | It contradicts September, and the advice is about level.
+k change the group, not the language. There's one for beginners
+e “Başlangıç grubu var” önerisi, sorunun düzey olduğunu gösteriyor.
+n A group *for beginners* is an answer to a problem with level.
+? mcq konusan | Which line completes the dialogue?
+p Journalist: Why did you decide to show the damaged vase instead of restoring it?
+p Curator: ----
+p Journalist: So the cracks are part of the exhibition?
+p Curator: In a way, they're the most honest thing in the room.
+* Because the damage is part of its story, and we didn't want to hide that.
+- Because we were afraid that visitors might break it a second time. | Çatlakların sergiye dâhil olmasını açıklamaz. | This wouldn't make the cracks part of the show.
+- Because our restorer is on holiday until the end of the month. | Pratik bir neden; “en dürüst şey” sözüne götürmez. | A practical reason wouldn't lead to *the most honest thing*.
+- We have restored it, in fact; it only looks old from a distance. | Çatlaklar hâlâ görünüyor. | The cracks can still be seen.
+- Because vases of this kind are very common in the region. | Yaygın oluşu çatlakları göstermeye neden değil. | Being common isn't a reason to show the damage.
+k So the cracks are part of the exhibition?
+e *So* bir önceki cümleden sonuç çıkarıyor: hasar hikâyenin parçasıysa çatlaklar da sergiye dâhil.
+n *So* draws a conclusion: if the damage is part of the story, the cracks belong to the show.
+? mcq konusan | Which line completes the dialogue?
+p Patient: I stopped taking the tablets on Thursday because I felt fine.
+p Doctor: ----
+p Patient: But the pain had gone completely.
+p Doctor: The pain goes first; the infection goes last.
+* That's when most people stop, and it's too early.
+- Good. There's no need to take medicine if you feel well. | Son repliğiyle çelişir. | This contradicts the doctor's last line.
+- Did the tablets make the pain worse at first? | Hasta *But* ile karşı çıkıyor; soruya cevap vermiyor. | The patient objects with *But*; it isn't an answer to a question.
+- Then you must have been given the wrong tablets. | Hasta iyileşmiş; ilaç yanlış değil. | The patient got better, so the tablets worked.
+- You should have stopped as soon as the pain went. | Doktor tam tersini düşünüyor. | The doctor thinks the opposite.
+k But the pain had gone completely.
+e Hasta *But* ile kendini savunuyor: demek ki doktor erken bıraktığını söylemiş.
+n The patient's *But* is a defence, so the doctor must have criticised the decision.
+? mcq konusan | Which line completes the dialogue?
+p Lena: Shall we move the meeting to Friday? Half the team is travelling on Wednesday.
+p Omar: Friday is fine with me, but what about the client?
+p Lena: ----
+p Omar: Perfect. Then I'll book the room for Friday morning.
+* She told me that any day this week would suit her.
+- She hasn't answered any of my messages so far. | Cevap yokken *Perfect* denmez. | Nobody would say *Perfect* to this.
+- She would prefer Wednesday, because she's away on Friday. | O zaman cuma günü için oda ayrılmaz. | Then they couldn't book a room for Friday.
+- She was very angry when we changed the date last time. | Olumsuz bir bilgi; *Perfect* ile uymaz. | This is bad news, so *Perfect* doesn't fit.
+- I'm not sure which client you are talking about. | Omar açıklama yapmadan odayı ayıramazdı. | Omar would first have to explain.
+k Perfect. Then I'll book the room for Friday morning.
+e *Perfect* ve cuma kararı: müşteri cuma gününe uygun.
+n *Perfect* shows that Friday also suits the client.
+? mcq konusan | Which line completes the dialogue?
+p Interviewer: Your book argues that boredom is good for children. Isn't that hard to sell to parents?
+p Author: ----
+p Interviewer: And what do they say when the week is over?
+p Author: Most of them tell me that by the third afternoon the children had built something.
+* It is, so I ask them to try seven days without any plans.
+- Not at all; most parents have already read the book. | *when the week is over* sorusuna zemin hazırlamıyor. | This doesn't prepare the question about *the week*.
+- It is, which is why I'm not going to write another one. | “Hafta” ve “onlar ne diyor” boşta kalır. | *the week* and *they* would refer to nothing.
+- I wouldn't know, because I've never spoken to any parents. | Sonraki replikte anne babaların anlattığını söylüyor. | In the next line parents tell the author things.
+- Children are never bored if their parents plan every hour. | Kitabın savunduğunun tersi. | This is the opposite of what the book argues.
+k what do they say when the week is over? // by the third afternoon
+e *the week* tanımlı: önceki cümlede yedi günlük bir deneme geçmeli.
+n *the week* refers back to a trial of seven days.
+
+@@ yds-diyalog-02 | YDS | diyalog | B2 | genel | 2026-YDS/1
+? mcq konusan | Which line completes the dialogue?
+p Tourist: Is it true that this cathedral took two hundred years to build?
+p Guide: A little more, in fact. The first architect never saw even the walls finished.
+p Tourist: ----
+p Guide: I think that's exactly what moved them. They were working for people they would never meet.
+* It must be strange to begin something you'll never see completed.
+- So he must have been disappointed with the finished building. | Bitmiş hâlini hiç görmedi. | He never saw it finished.
+- Then why did they choose such an expensive kind of stone? | Rehberin cevabı taşla ilgili değil. | The guide's answer isn't about the stone.
+- Two hundred years isn't very long for a building like this. | *that's exactly what moved them* neye gönderme yapar, belirsiz kalır. | *that* would have nothing to refer to.
+- Who paid the workers while the architect was away? | Cevap parayla ilgili değil. | The reply isn't about money.
+k that's exactly what moved them. They were working for people they would never meet
+e *that* bitmişini göremeyeceği bir işe başlamak: onları harekete geçiren tam da bu.
+n *that* = beginning something that you'll never see finished.
+? mcq konusan | Which line completes the dialogue?
+p Student: Excuse me, the catalogue says that this book is on the shelf, but it isn't.
+p Librarian: ----
+p Student: No, I didn't know there was one. Where is it?
+p Librarian: By the lift. Books that have just come back wait there for a day or so.
+* Have you looked on the returns trolley?
+- Have you got your library card with you? | “Öyle bir şey olduğunu bilmiyordum” kütüphane kartına uymaz. | A student would know that library cards exist.
+- Would you like to borrow a different book? | *Where is it?* bu soruya karşılık olmaz. | *Where is it?* wouldn't follow.
+- Are you sure you've written the title correctly? | *there was one* karşılıksız kalır. | *there was one* would refer to nothing.
+- Did you know that the catalogue is new? | Öğrenci kataloğu zaten kullanmış. | The student has already used the catalogue.
+k I didn't know there was one. // Books that have just come back wait there
+e *one* sayılabilir bir eşya; yeni gelen kitaplar orada bekliyor: iade arabası.
+n *one* must be a place for books that have just come back.
+? mcq konusan | Which line completes the dialogue?
+p Ayla: The landlord says that the rent will go up by half in March.
+p Jonas: Can he do that? I thought there was a legal limit.
+p Ayla: ----
+p Jonas: Then write to him before the end of the month and quote the law.
+* There is, and it's far below what he's asking for.
+- There used to be, but it was abolished last year. | Yasa kalkmışsa alıntılanamaz. | If the law is gone, it can't be quoted.
+- I've no idea what he does for a living. | Sorulan mesleği değil, yasal sınır. | The question is about the legal limit.
+- Yes, but the flat is worth every penny of it. | Memnunsa yasayı hatırlatmasına gerek yok. | Then there'd be no reason to quote the law.
+- March is a long way off, so I'm not worried. | *Then write to him* öğüdüne götürmez. | This wouldn't lead to *Then write to him*.
+k quote the law
+e Yasayı hatırlat diyorsa sınır var ve ev sahibi onu aşıyor.
+n Quoting the law helps only if there is a limit and he is above it.
+? mcq konusan | Which line completes the dialogue?
+p Maya: The results look almost too good.
+p Ben: That's what worries me. I ran the analysis twice and got the same figures.
+p Maya: ----
+p Ben: That would take weeks, but you're right. It's the only way to be sure.
+* Then we should collect a new sample and start from the beginning.
+- Then we can send the paper to the journal this afternoon. | Haftalar sürmez, emin olmayı da sağlamaz. | This wouldn't take weeks or make them sure.
+- Perhaps you should have used a faster computer. | Emin olmanın yolu bu değil. | A faster computer doesn't make the results safer.
+- Twice is enough; nobody is going to ask for more. | Ben *you're right* derken daha fazlasını kabul ediyor. | Ben agrees that more has to be done.
+- Why don't we simply leave out the best figures? | Haftalar sürmez ve dürüst değil. | It wouldn't take weeks, and it isn't honest.
+k That would take weeks, but you're right. It's the only way to be sure.
+e Haftalar süren ve emin olmayı sağlayan iş: yeni örneklem toplamak.
+n Only a new sample would take weeks and make them sure.
+? mcq konusan | Which line completes the dialogue?
+p Parent: He spends hours on his homework and still gets low marks.
+p Teacher: I've noticed that he reads his notes again and again.
+p Parent: ----
+p Teacher: It feels like it, but testing himself would work far better. He could close the book and write down what he remembers.
+* Isn't that the right way to study?
+- That's because he has lost all his notes. | Notları olmasa okuyamazdı. | He couldn't read notes that he has lost.
+- Why doesn't he ever read his notes, then? | Öğretmen tam tersini söyledi. | The teacher has just said the opposite.
+- I'm glad to hear that his marks are going up. | Notları düşük. | His marks are low.
+- Could you tell me when the next exam is? | *It feels like it* bu soruya cevap olmaz. | *It feels like it* doesn't answer this question.
+k It feels like it, but testing himself would work far better.
+e *It feels like it* = “öyleymiş gibi gelir”: doğru yol olup olmadığı sorulmuş.
+n *It feels like it* answers a question about whether this is the right way.
+
+@@ yds-paragraf-01 | YDS | paragraf | B2 | genel | 2026-YDS/1
+h Boşluktan sonraki cümledeki zamir ve bağlaçlar neye gönderme yapıyor? | What do the pronouns and linkers after the gap refer to?
+? mcq yapi | Which sentence completes the paragraph?
+p Most people think of glass as a modern material. ---- Obsidian, a natural glass that forms when lava cools quickly, was being shaped into blades long before anyone learnt to make glass in a furnace. Its edges are so sharp that even some modern surgeons have used it. Manufactured glass came much later, and for centuries it was reserved for beads and small bottles.
+* In fact, human beings have been using it for tens of thousands of years.
+- Today almost all windows in the world are made of it. | “Modern” sanılmasına karşı bir şey söylemiyor; sonrası geçmişi anlatıyor. | It doesn't correct the belief, and the next sentence is about the past.
+- It is produced by heating sand to a very high temperature. | Arkasından gelen doğal cam bunun tersi. | The next sentence is about glass that nobody produced.
+- However, it can be melted and used again any number of times. | Geri dönüşüm paragrafta yok. | Recycling isn't the topic.
+- For this reason it is rarely found in ancient graves. | Sonraki cümle çok eski kullanımdan söz ediyor. | The next sentence describes very ancient use.
+k long before anyone learnt to make glass in a furnace
+e İlk cümle bir yanılgı, ikinci cümle onu düzeltiyor: *In fact*. Obsidiyen buna kanıt.
+n *In fact* corrects the belief in the first sentence, and obsidian is the proof.
+? mcq yapi | Which sentence completes the paragraph?
+p When an author invents a country, the map often comes before the story. J. R. R. Tolkien said that he had started with a map and made the story fit. ---- Once a mountain range has been drawn between two cities, for example, nobody can ride from one to the other in an afternoon.
+* A map, in other words, sets limits that the plot has to respect.
+- Maps of real countries, on the other hand, are drawn by specialists. | Dağ örneği hayali haritayla ilgili. | The example is about an imaginary map.
+- Readers, however, rarely look at the maps in such books. | Örnek okurlarla ilgili değil. | The example isn't about readers.
+- His books have been translated into dozens of languages. | Harita ile öykü ilişkisinden kopuyor. | This leaves the topic of maps and plots.
+- Mountains are also common in the stories of other writers. | Örnek, dağların yaygınlığını göstermiyor. | The example isn't about how common mountains are.
+k Once a mountain range has been drawn between two cities, for example, nobody can ride
+e *for example* bir kuralı örnekliyor: harita öyküye sınır koyar.
+n *for example* illustrates a rule: the map limits the plot.
+? mcq yapi | Which sentence completes the paragraph?
+p It is not only in films that people who are lost walk in circles. Researchers in Germany asked volunteers to walk straight ahead through a large forest for several hours and followed them by satellite. ---- On cloudy days, by contrast, they crossed their own path again and again without noticing it.
+* Those who could see the sun kept to a fairly straight line.
+- Most of them had never been in such a forest before. | *by contrast* karşılaştırılacak bir durum ister. | *by contrast* needs something to compare with.
+- The receivers were small enough to be carried in a pocket. | Cihazın boyu bulutlu günlerle karşıtlık kurmaz. | The size of the device isn't the opposite of cloudy days.
+- Some of the volunteers refused to walk for such a long time. | *they* sonraki cümlede yürüyenler olmalı. | *they* must be the people who walked.
+- They were allowed to take food and water with them. | Bulutlu günlerle karşıtlık yok. | There's no contrast with cloudy days.
+k On cloudy days, by contrast
+e *On cloudy days, by contrast*: öncesinde güneşli durum anlatılmış olmalı.
+n *by contrast* + *cloudy* means that the missing sentence is about sunny conditions.
+? mcq yapi | Which sentence completes the paragraph?
+p Paper money was first used in China, where merchants had grown tired of carrying heavy strings of coins. They began to leave their coins with a trusted person and took a written receipt. ---- In the eleventh century the state took over the system and began to print notes of its own.
+* Before long, these receipts were passing from hand to hand like money.
+- The coins were made of copper and had a square hole in the middle. | Makbuzdan devlet parasına geçiş açıklanmıyor. | This doesn't lead from receipts to state notes.
+- In Europe, banknotes did not appear until the seventeenth century. | Sonraki *the system* boşta kalır. | *the system* would refer to nothing.
+- Printing with wooden blocks had already been invented there. | *the system* makbuzların dolaşması; baskı değil. | *the system* isn't printing.
+- Merchants, however, preferred to travel by river rather than by road. | Para konusundan kopuyor. | This leaves the topic of money.
+k the state took over the system
+e *the system*: elden ele dolaşan makbuzlar. Boşluk bu düzeni anlatmalı.
+n *the system* must be described in the gap: receipts used as money.
+? mcq yapi | Which sentence completes the paragraph?
+p It is often said that reading in poor light damages the eyes. Eye specialists disagree. ---- The muscles that help us to focus become tired, the eyes may feel dry, and we may even get a headache. After a good night's sleep, however, everything is back to normal.
+* What dim light does cause is temporary discomfort.
+- Children should therefore never be allowed to read in bed. | Uzmanlar zarar vermediğini söylüyor; *therefore* uymaz. | The specialists say that there's no damage.
+- The best light for reading is daylight from a window. | Sonraki belirtilere bağlanmıyor. | This doesn't lead to the symptoms that follow.
+- Many people nowadays prefer to read on a screen. | Konu loş ışık. | The topic is dim light.
+- Damage of this kind can be corrected with glasses. | Kalıcı hasar olmadığı söyleniyor. | The paragraph says that there's no lasting damage.
+k After a good night's sleep, however, everything is back to normal.
+e Sıralanan yorgunluk ve kuruluk geçici: *temporary discomfort*. *does cause* vurgusu “hasar değil ama şu” diyor.
+n The symptoms pass overnight, so they are *temporary discomfort*.
+
+@@ yds-paragraf-02 | YDS | paragraf | B2 | genel | 2026-YDS/1
+? mcq yapi | Which sentence completes the paragraph?
+p A good scientific name tells you more than a common one. The word “robin”, for example, means one bird in England and quite a different one in America. ---- Erithacus rubecula is the same small bird in Istanbul, in London and in Oslo.
+* A Latin name removes this kind of confusion.
+- The American bird is considerably larger. | Boyut, sonraki cümledeki Latince ada bağlanmıyor. | Size doesn't lead to the Latin name that follows.
+- Both birds have a reddish breast. | Neden Latince ada geçildiği açıklanmıyor. | This doesn't explain why a Latin name follows.
+- Common names, however, are easier to remember. | Sonraki örnek Latince adın üstünlüğünü gösteriyor. | The next example shows the advantage of Latin names.
+- Latin is no longer spoken anywhere in the world. | Adın her yerde aynı oluşuna hazırlamıyor. | This doesn't prepare *the same … in Istanbul, in London*.
+k Erithacus rubecula is the same small bird in Istanbul, in London and in Oslo.
+e Karışıklık (robin) → çözüm (Latince ad) → örnek (*Erithacus rubecula*).
+n Problem (*robin*), solution (a Latin name), example (*Erithacus rubecula*).
+? mcq yapi | Which sentence completes the paragraph?
+p Concrete is the most widely used building material in the world, and its success has a price. The cement that holds it together is made by heating limestone, a process that releases large amounts of carbon dioxide. ---- Engineers are therefore looking for recipes that replace part of it with ash, clay or waste from steelworks.
+* By most estimates it causes seven or eight per cent of all emissions.
+- The Romans made a concrete that could harden under water. | *therefore* için bir sorun gerekiyor. | *therefore* needs a problem.
+- Steel, by contrast, can be melted down and used again. | *part of it* çeliği gösterirdi. | *part of it* would then refer to steel.
+- Limestone can be found in almost every country. | Yerine başka şey aramayı açıklamaz. | This doesn't explain the search for a replacement.
+- Concrete buildings also stay cool in summer. | Olumlu bir özellik; *therefore* ile uymaz. | A positive point doesn't fit *therefore*.
+k Engineers are therefore looking for recipes that replace part of it
+e *therefore*: sorunun büyüklüğü mühendisleri arayışa itiyor.
+n *therefore* follows from the size of the problem.
+? mcq yapi | Which sentence completes the paragraph?
+p The first night in a strange bed is rarely restful. Sleep researchers call this the first-night effect, and they have discovered what lies behind it. ---- In this state the sleeper wakes more easily at an unfamiliar sound. By the second night the difference between the two halves has usually disappeared.
+* One half of the brain sleeps less deeply than the other.
+- Dolphins are able to sleep with one eye open. | *the sleeper* yunus değil, yabancı yatakta yatan insan. | *the sleeper* is the person in the strange bed, not a dolphin.
+- Many guests complain that the mattress is too hard. | *the two halves* boşta kalır. | *the two halves* would refer to nothing.
+- Some hotels offer their guests a choice of pillows. | *In this state* bir uyku durumuna gönderme yapıyor. | *In this state* refers to a state of sleep.
+- People who travel for business often sleep badly at home. | İlk gece etkisini açıklamıyor. | This doesn't explain the first-night effect.
+k By the second night the difference between the two halves has usually disappeared.
+e *the two halves* ve *In this state*: beynin iki yarısı farklı derinlikte uyuyor.
+n *the two halves* tells you what the missing sentence is about.
+? mcq yapi | Which sentence completes the paragraph?
+p Economists used to assume that people who are offered more choice are always better off. ---- In a well-known experiment, customers who were shown twenty-four kinds of jam stopped to look but seldom bought any; those who were shown six bought far more often. Later studies suggest, however, that the effect does not appear in every situation.
+* Too many options, however, can make a decision harder.
+- Supermarkets therefore offer more products than ever before. | Deney, fazla seçeneğin satışı azalttığını gösteriyor. | The experiment shows the opposite effect.
+- Jam is one of the oldest ways of preserving fruit. | Reçel yalnız deneyin malzemesi. | Jam is only the material of the experiment.
+- Most customers decide what to buy before they enter the shop. | Deneyde seçenek sayısının etkisi ölçülüyor. | The experiment measures the number of options.
+- Prices also play an important part in such decisions. | Fiyattan söz edilmiyor. | Prices aren't mentioned.
+k stopped to look but seldom bought any
+e Eski varsayım + karşı görüş (*however*) + onu destekleyen deney.
+n Old assumption, then an objection, then the experiment that supports it.
+? mcq yapi | Which sentence completes the paragraph?
+p Not every old object in a museum was made to last. ---- The shopping lists, invitations and school exercises found at the Roman fort of Vindolanda in northern England were written on thin pieces of wood and thrown away. The wet ground kept the air out, and so the rubbish of a few soldiers' families has become one of our best sources for daily life in the Roman army.
+* Some have survived precisely because somebody threw them away.
+- Stone inscriptions, on the other hand, were meant to be read for centuries. | Sonraki örnekler taş değil, atılmış tahta. | The examples that follow are thrown-away pieces of wood.
+- Museums usually show only a small part of their collections. | Sergileme konu değil. | What museums show isn't the topic.
+- Roman soldiers were often accompanied by their families. | İlk cümleyle bağı yok. | It has no link with the first sentence.
+- Wood, however, decays more slowly than any other material. | Yanlış; tahtayı koruyan havasız toprak. | That's false: the airless ground preserved it.
+k were written on thin pieces of wood and thrown away
+e Kalıcı olsun diye yapılmayan ama atıldığı için kalan şeyler: Vindolanda örneği.
+n The example shows things that survived because they were thrown away.
+
+@@ yds-akis-01 | YDS | akis | B2 | genel | 2026-YDS/1
+h Konusu yakın görünen ama paragrafın sorusuna cevap vermeyen cümleyi ara. | Look for the sentence that seems related but doesn't serve the point of the paragraph.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) Coral reefs cover less than one per cent of the ocean floor, yet about a quarter of all marine species depend on them. (II) The corals themselves are tiny animals that live in partnership with even tinier algae. (III) When the water becomes too warm, this partnership breaks down and the corals turn white. (IV) If the heat does not last long, the algae may return and the reef can recover. (V) Beaches with white sand are generally more popular with tourists than dark ones.
+- I | Konuyu tanıtıyor. | It introduces the topic.
+- II | Ortaklığı tanıtıyor; III buna gönderme yapıyor. | It introduces the partnership that III refers to.
+- III | *this partnership* II'ye bağlı. | *this partnership* depends on II.
+- IV | *the heat* III'teki ısınma. | *the heat* refers back to III.
+* V
+e Mercanların beyazlaması anlatılırken plaj kumunun beyazlığına ve turistlere atlıyor: yalnız kelime benzerliği.
+n Only the word *white* connects it with the rest; the paragraph is about reefs, not beaches.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) Many students prepare for an exam by reading their notes several times. (II) The notes feel more and more familiar, and familiarity is easily mistaken for knowledge. (III) Paper notebooks are cheaper than laptops, although they are heavier to carry. (IV) Experiments show that trying to recall the material without looking leads to better results. (V) The effort of recalling, uncomfortable as it is, seems to be what makes the memory stronger.
+- I | Konuyu, yani yaygın yöntemi veriyor. | It introduces the common method.
+- II | I'deki yöntemin kusurunu açıklıyor. | It explains the weakness of that method.
+* III
+- IV | Daha iyi yöntemi veriyor. | It gives the better method.
+- V | *The effort of recalling* IV'e bağlı. | *The effort of recalling* depends on IV.
+e Paragraf çalışma yöntemi hakkında; defterin fiyatı ve ağırlığı değil.
+n The paragraph is about methods of study, not about the price or weight of notebooks.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) The bicycle changed social life in the 1890s more than any other machine. (II) Modern racing bicycles weigh less than eight kilos and can cost as much as a small car. (III) For the first time, people who could not afford a horse could travel twenty miles on a Sunday. (IV) Women in particular gained a freedom that their mothers had not known. (V) Clothes, courtship and even the maps sold in village shops changed as a result.
+- I | Ana düşünce. | It gives the main idea.
+* II
+- III | Değişimin ilk örneği. | It's the first example of the change.
+- IV | İkinci örnek. | It's the second example.
+- V | *as a result* önceki değişimleri topluyor. | *as a result* sums up the changes.
+e Konu 1890'ların toplumsal değişimi; bugünkü yarış bisikletinin fiyatı değil.
+n The paragraph is about social change in the 1890s, not about modern racing bicycles.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) The human nose is far better than its reputation. (II) In one experiment, students followed a trail of chocolate scent across a field on their hands and knees, much as a dog would. (III) With a few days' practice they became faster and more accurate. (IV) Dark chocolate contains more cocoa and less sugar than milk chocolate. (V) We also seem to use smell to recognise members of our own family, usually without being aware of it.
+- I | Ana düşünce. | It gives the main idea.
+- II | İlk kanıt. | It's the first piece of evidence.
+- III | *they* II'deki öğrenciler. | *they* are the students in II.
+* IV
+- V | *also* ile ikinci kanıtı ekliyor. | *also* adds a second piece of evidence.
+e Çikolata yalnız deneyin kokusu; içindeki şeker oranı burnun yeteneğiyle ilgili değil.
+n Chocolate was only the scent in the experiment; its sugar content is irrelevant.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) Venice stands on millions of wooden posts that were driven into the mud. (II) The city's carnival attracts visitors from all over the world every winter. (III) Wood usually rots, but only where there is both water and air. (IV) In the dense mud of the lagoon there is almost no oxygen, so the organisms that destroy wood can hardly live there. (V) Over the centuries, minerals from the water have even made some of the posts harder.
+- I | Konuyu veriyor: tahta kazıklar. | It introduces the topic: wooden posts.
+* II
+- III | I'in doğurduğu soruya cevap veriyor. | It answers the question raised by I.
+- IV | III'teki kuralı Venedik'e uyguluyor. | It applies the rule in III to Venice.
+- V | *even* ile açıklamayı tamamlıyor. | *even* completes the explanation.
+e Paragraf kazıkların neden çürümediğini açıklıyor; karnaval yalnız aynı kentte.
+n The paragraph explains why the posts don't rot; the carnival only shares the city.
+
+@@ yds-akis-02 | YDS | akis | B2 | genel | 2026-YDS/1
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) Bears may spend several months of the year without eating, drinking or taking exercise. (II) A person who stayed in bed for so long would lose a great deal of muscle and bone. (III) Bears, however, get up in spring almost as strong as they were in autumn. (IV) Polar bears are the largest land predators in the world. (V) Researchers hope that understanding how the animals manage this will one day help patients and astronauts.
+- I | Konuyu veriyor. | It introduces the topic.
+- II | Karşılaştırma için insanı ekliyor. | It adds human beings as a comparison.
+- III | *however* II ile karşıtlık kuruyor. | *however* contrasts with II.
+* IV
+- V | *this* kas ve kemiği korumak. | *this* refers to keeping their strength.
+e Konu kış uykusunda gücün korunması; hangi ayının en büyük olduğu değil.
+n The point is how bears keep their strength, not which bear is the largest.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) The first dictionaries of English explained only difficult words. (II) Their authors saw no reason to define “dog” or “bread”, which everybody knew. (III) It was only in the eighteenth century that compilers began to include ordinary words as well. (IV) Samuel Johnson, whose dictionary appeared in 1755, showed how such words were used by quoting famous authors. (V) Many people today learn a second language with the help of an app.
+- I | Konuyu veriyor. | It introduces the topic.
+- II | *Their authors* I'e bağlı. | *Their authors* depends on I.
+- III | Değişimi anlatıyor. | It describes the change.
+- IV | *such words* III'teki sıradan kelimeler. | *such words* are the ordinary words in III.
+* V
+e Paragraf İngilizce sözlüklerin tarihini anlatıyor; dil uygulamaları başka bir konu.
+n The paragraph is about the history of dictionaries, not about language apps.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) In many towns, traffic lights are being replaced by roundabouts. (II) The word “traffic” originally meant trade rather than vehicles. (III) Drivers approach a roundabout more slowly, and they meet other cars at an angle instead of head-on. (IV) Serious accidents therefore become much rarer. (V) Since nobody has to wait at a red light on an empty road, less fuel is wasted, too.
+- I | Konuyu veriyor. | It introduces the topic.
+* II
+- III | Değişikliğin ilk etkisi. | It's the first effect of the change.
+- IV | *therefore* III'ün sonucu. | *therefore* gives the result of III.
+- V | *too* ikinci yararı ekliyor. | *too* adds a second advantage.
+e *traffic* kelimesinin kökeni, dönel kavşağın yararlarıyla ilgisiz.
+n The history of the word *traffic* has nothing to do with the advantages of roundabouts.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) Astronauts grow slightly taller in space. (II) On Earth, gravity presses the discs of the spine together. (III) The first woman in space, Valentina Tereshkova, flew alone in 1963. (IV) Without that pressure, the spine stretches by up to three per cent. (V) A few months after their return, however, the astronauts are back to their normal height.
+- I | Konuyu veriyor. | It introduces the topic.
+- II | Nedenin ilk yarısı. | It's the first half of the explanation.
+* III
+- IV | *that pressure* II'deki yerçekimi baskısı. | *that pressure* refers back to II.
+- V | Olayın sonunu veriyor. | It completes the story.
+e Boyun uzaması açıklanıyor; ilk kadın astronot tarih bilgisi.
+n The paragraph explains a change in height, not the history of space flight.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) Small shops can rarely compete with supermarkets on price. (II) What they can offer is advice, a personal greeting and products that are hard to find elsewhere. (III) Some of them have turned part of the shop into a café or a repair corner. (IV) The first shopping trolleys were introduced in Oklahoma in 1937. (V) Customers who come for a coffee or a mended jacket often leave with something else as well.
+- I | Sorunu veriyor. | It states the problem.
+- II | Karşılığını veriyor: *What they can offer*. | It gives the answer: *What they can offer*.
+- III | II'yi örnekliyor. | It gives an example of II.
+* IV
+- V | *a coffee or a mended jacket* III'e bağlı. | *a coffee or a mended jacket* depends on III.
+e Küçük dükkânların yolları anlatılıyor; alışveriş arabasının tarihi değil.
+n The paragraph is about what small shops can do, not about the history of trolleys.

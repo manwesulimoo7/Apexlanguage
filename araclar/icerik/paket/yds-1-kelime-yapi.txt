@@ -1,0 +1,423 @@
+// YDS: kelime bilgisi (1-6) ve dil bilgisi (7-16)
+
+@@ yds-kelime-01 | YDS | kelime | B2 | genel | 2026-YDS/1
+h Boşluğun hemen çevresine değil, cümlenin kalanındaki kanıta bak. | Look at the evidence in the rest of the sentence, not only at the words next to the gap.
+? mcq | The sudden ---- of honeybees from the valley left farmers with no choice but to pollinate their fruit trees by hand.
+* disappearance
+- abundance | Arı bol olsaydı elle tozlaştırmaya gerek kalmazdı. | With plenty of bees nobody would need to do the job by hand.
+- arrival | Arılar gelseydi iş onlara kalırdı. | If bees had arrived, they would have done the work.
+- protection | Korunan arılar çiftçiyi zorda bırakmaz. | Protecting the bees wouldn't create this problem.
+- resemblance | *resemblance* “benzerlik”; *from* ile kullanılmaz. | *resemblance* takes *to*, not *from*.
+e *no choice but to … by hand*: işi yapacak arı kalmamış. *disappearance* = yok oluş.
+n *no choice but to … by hand* shows that no bees were left to do it.
+? mcq | Critics of the dam argue that its benefits have been exaggerated, whereas its ---- for the villages downstream have hardly been discussed.
+* consequences
+- intentions | Barajın niyeti olmaz; insanların olur. | A dam has no intentions.
+- obstacles | *obstacles to* denir; anlam da “engeller” olurdu. | We say *obstacles to* something; the meaning doesn't fit either.
+- achievements | *whereas* faydaların karşıtını ister. | *whereas* asks for the opposite of benefits.
+- requirements | “Köyler için gereklilikleri” tartışmayla ilgisiz. | Requirements have nothing to do with this argument.
+e *whereas* iki tarafı karşı karşıya koyuyor: abartılan faydalar, konuşulmayan sonuçlar.
+n *whereas* sets the exaggerated benefits against the consequences that nobody discusses.
+? mcq | Although the vaccine does not completely ---- infection, it greatly reduces the risk of severe illness.
+* prevent
+- detect | Aşı hastalığı saptamaz; test saptar. | Tests detect an infection, vaccines don't.
+- spread | “Tamamen yaymaz” demek aşı için anlamsız. | A vaccine isn't expected to spread infection.
+- tolerate | *tolerate* “hoş görmek, dayanmak”; öznesi aşı olamaz. | A vaccine can't tolerate anything.
+- imitate | Taklit etmemesi, riskin azalmasıyla karşıtlık kurmaz. | This gives no contrast with reducing the risk.
+e *Although … not completely* + *greatly reduces*: tam önlemiyor ama ağır hastalığı azaltıyor.
+n It doesn't stop every infection, but it makes serious illness far less likely.
+? mcq | Linguists have managed to ---- the tablets only partly, since many of the signs occur just once.
+* decipher
+- abandon | “Kısmen terk etmek” işaretlerin seyrekliğiyle açıklanmaz. | Rare signs don't explain abandoning something partly.
+- compile | *compile* parçaları derleyip bir araya getirmektir. | *compile* means to collect parts into a whole.
+- dictate | *dictate* yazdırmak; tabletler zaten yazılı. | The tablets are already written; nobody can dictate them.
+- conceal | Dilbilimciler tabletleri gizlemeye çalışmaz. | Linguists have no reason to hide them.
+e Bir kez geçen işaretin anlamı bulunamaz; bu yüzden tabletler ancak kısmen çözülmüş. *decipher* = çözmek, okuyabilmek.
+n A sign that occurs once can't be worked out, so the tablets are only partly *deciphered*.
+? mcq | Because the two samples had been stored under different conditions, any direct comparison between them would be ----.
+* misleading
+- inevitable | Kaçınılmaz olması için bir neden verilmiyor. | Nothing suggests that a comparison can't be avoided.
+- beneficial | Farklı koşullar karşılaştırmayı yararlı değil güvenilmez yapar. | Different conditions make it unreliable, not useful.
+- temporary | Karşılaştırmanın geçici olması anlamsız. | A comparison isn't temporary or permanent.
+- persuasive | *Because* sonucu olumsuz bir yargı bekletiyor. | The reason given leads to a negative judgement.
+e Koşullar farklıysa fark örnekten mi koşuldan mı bilinmez: karşılaştırma yanıltıcı (*misleading*) olur.
+n With different storage we can't tell where a difference comes from, so comparing would mislead us.
+? mcq | The desert fox is remarkably well ---- to extreme heat, losing surplus warmth through its large ears.
+* adapted
+- devoted | *devoted to* “adanmış”; sıcağa adanılmaz. | *devoted to* is used for people or causes.
+- opposed | *opposed to* “karşı”; *well* ile de kullanılmaz. | *opposed to* means against; *well opposed* isn't said.
+- attached | *attached to* “bağlı”; kulak ayrıntısıyla ilgisiz. | Being fond of heat isn't what the ears explain.
+- related | *related to* “akraba, ilişkili”. | *related to* means connected with.
+e Büyük kulaklarla ısı atmak bir uyumdur: *well adapted to* = iyi uyum sağlamış.
+n Losing heat through large ears is an adaptation: *well adapted to*.
+? mcq | The committee ---- rejected the proposal; not a single member voted in favour of it.
+* unanimously
+- narrowly | *narrowly* “kıl payı”; oysa lehte hiç oy yok. | *narrowly* means by a few votes, but there were none in favour.
+- partially | Lehte tek oy yoksa ret kısmi değildir. | With no votes in favour, the rejection was complete.
+- mistakenly | Kararın yanlış olduğu söylenmiyor. | Nothing says that the decision was wrong.
+- hesitantly | Tereddüt eden bir üyeden söz edilmiyor. | No member seems to have hesitated.
+e *not a single member voted in favour*: herkes aynı oyu vermiş = oybirliğiyle (*unanimously*).
+n If not one member voted for it, everybody agreed: *unanimously*.
+? mcq | Health officials hope to ---- the source of the outbreak by interviewing everyone who attended the wedding.
+* track down
+- make up | *make up* “uydurmak”; görüşme yapmak uydurmanın yolu değil. | *make up* means to invent.
+- put off | *put off* “ertelemek”. | *put off* means to postpone.
+- hand over | *hand over* “teslim etmek”. | *hand over* means to give to somebody.
+- bring about | *bring about* “yol açmak”; kaynağa yol açılmaz. | *bring about* means to cause.
+e Herkesle konuşup kaynağı arıyorlar: *track down* = izini sürüp bulmak.
+n Interviewing everyone is a way of finding the source: *track down*.
+
+@@ yds-kelime-02 | YDS | kelime | B2 | genel | 2026-YDS/1
+? mcq | Despite its ---- to drought, the plant grows so slowly that few farmers are willing to cultivate it.
+* resistance
+- vulnerability | Zayıflık olsaydı *despite* değil *because of* gerekirdi. | A weakness would need *because of*, not *despite*.
+- contribution | Bitki kuraklığa katkıda bulunmaz. | A plant doesn't contribute to drought here.
+- objection | *objection to* “itiraz”; bitkinin itirazı olmaz. | Plants don't object to anything.
+- exposure | Kuraklığa maruz kalmak bir üstünlük değil. | Being exposed to drought isn't an advantage.
+e *Despite* iyi bir özellik bekletir: dayanıklı olmasına rağmen ekilmiyor.
+n *Despite* needs a good quality: it resists drought, but nobody wants to grow it.
+? mcq | A single tooth found in the cave provided the first ---- that humans had reached the island forty thousand years ago.
+* evidence
+- assumption | Diş bir varsayım sağlamaz; kanıt sağlar. | A tooth provides proof, not an assumption.
+- permission | *permission* “izin”. | *permission* means being allowed.
+- warning | Geçmiş bir olay için uyarı yapılmaz. | You don't warn people about the distant past.
+- complaint | *complaint* “şikâyet”. | *complaint* expresses dissatisfaction.
+e *provide evidence that …* yerleşik bir kullanım. *evidence* sayılamaz: *a piece of evidence*.
+n *provide evidence that …* is a fixed pattern; *evidence* is uncountable.
+? mcq | The government plans to ---- the tax on sugary drinks in stages so that producers have time to change their recipes.
+* introduce
+- evade | *evade a tax* vergi kaçırmaktır; hükümet yapmaz. | *evade a tax* is what dishonest taxpayers do.
+- recall | *recall* “geri çağırmak, anımsamak”. | *recall* means to remember or call back.
+- deserve | *deserve* “hak etmek”. | *deserve* means to be worthy of.
+- inherit | *inherit* “miras almak”. | *inherit* means to receive from someone who died.
+e *in stages* ve *have time to change*: yeni vergi aşama aşama yürürlüğe konuyor.
+n *in stages* and *have time to change* show that the tax is new: *introduce a tax*.
+? mcq | Sleep appears to ---- memories, turning the fragile traces of the day into something more lasting.
+* consolidate
+- erase | Virgülden sonrası tersini söylüyor: daha kalıcı oluyor. | The second half says that they become more lasting.
+- interrupt | Kesintiye uğratmak kalıcı kılmaz. | Interrupting doesn't make anything lasting.
+- invent | Anılar uydurulmuyor, güçleniyor. | They are strengthened, not made up.
+- neglect | İhmal, güçlenmenin karşıtı. | Neglect is the opposite of strengthening.
+e *turning … into something more lasting* tanımı veriyor: *consolidate* = pekiştirmek.
+n The second half explains the word: *consolidate* = make stronger and more lasting.
+? mcq | The evidence for the new treatment is still ----, consisting of no more than a handful of small trials.
+* scarce
+- abundant | *no more than a handful* tam tersini söylüyor. | *no more than a handful* says the opposite.
+- overwhelming | Birkaç küçük deneme ezici kanıt sayılmaz. | A few small trials aren't overwhelming.
+- superfluous | *superfluous* “gereğinden fazla”. | *superfluous* means more than is needed.
+- unanimous | *unanimous* oylama ve görüş için kullanılır. | *unanimous* describes votes or opinions.
+e *no more than a handful*: ancak bir avuç; kanıt az (*scarce*).
+n *no more than a handful* = very few, so the evidence is *scarce*.
+? mcq | What makes the disease so difficult to control is that patients are most ---- before they show any symptoms.
+* contagious
+- immune | Bağışıklık hastalığı denetlemeyi kolaylaştırırdı. | Immunity would make control easier.
+- aware | Belirti yokken hastalığın farkında olunmaz. | Without symptoms people don't know that they are ill.
+- resistant | Dirençli hasta sorun yaratmaz. | Resistant people wouldn't be a problem.
+- cautious | Temkinli olmaları denetimi zorlaştırmaz. | Careful patients would be easier to control.
+e Belirti yokken bulaştırıyorlar; bu yüzden denetim zor. *contagious* = bulaştırıcı.
+n They pass it on before anyone can see that they're ill: *contagious*.
+? mcq | The two species look ---- similar, yet genetic analysis shows that they are only distantly related.
+* strikingly
+- barely | “Neredeyse hiç benzemiyor” olsaydı *yet* gerekmezdi. | If they hardly looked alike, *yet* would make no sense.
+- mutually | *mutually* “karşılıklı”; *mutually exclusive* gibi kullanılır. | *mutually* means each to the other.
+- reluctantly | *reluctantly* “gönülsüzce”; eylem niteler. | *reluctantly* describes an unwilling action.
+- temporarily | Benzerliğin geçici olduğuna dair ipucu yok. | Nothing suggests that the similarity is short-lived.
+e *yet* karşıtlık kuruyor: görünüşte çarpıcı biçimde benzer, genetik olarak uzak.
+n *yet* contrasts a striking similarity with a distant relationship.
+? mcq | Once the funding had ----, the team was forced to leave the excavation unfinished.
+* run out
+- turned up | Para çıkagelseydi kazı sürerdi. | If money had appeared, they could have continued.
+- broken out | *break out* savaş, yangın, salgın için kullanılır. | *break out* is used for wars, fires and diseases.
+- set in | *set in* kötü hava ya da çürüme için: “bastırmak”. | *set in* is used for bad weather or decay.
+- taken over | *take over* “devralmak”. | *take over* means to gain control.
+e Kazı yarım kalmış, çünkü para bitmiş: *run out* = tükenmek.
+n They had to stop because no money was left: *run out*.
+
+@@ yds-kelime-03 | YDS | kelime | C1 | genel | 2026-YDS/1
+? mcq | The museum owes its collection largely to the ---- of a single merchant, who left it everything he had bought in forty years of travel.
+* generosity
+- reluctance | Gönülsüz biri her şeyini bırakmaz. | An unwilling man wouldn't leave everything.
+- negligence | İhmal bir koleksiyon kazandırmaz. | Carelessness doesn't create a collection.
+- rivalry | Rekabet edilen ikinci bir kişi yok. | There's no second person to compete with.
+- bankruptcy | İflas eden kişi miras bırakamaz. | A bankrupt man has nothing to leave.
+e *who left it everything*: her şeyini bağışlamış; bu cömertliktir.
+n Leaving everything to a museum is an act of *generosity*.
+? mcq | There is a growing ---- among economists that the old models cannot explain the present crisis.
+* consensus
+- dispute | *dispute* arkasından *that* değil *about/over* ister; anlam da ters. | *dispute* takes *about* or *over*, and means the opposite.
+- shortage | *shortage of* bir şeyin eksikliğidir. | We speak of a *shortage of* something.
+- prohibition | *prohibition* “yasak”. | *prohibition* means a ban.
+- deficiency | *deficiency in/of* “eksiklik”. | *deficiency* needs *in* or *of*.
+e *a growing consensus among … that …* = giderek yaygınlaşan görüş birliği.
+n *a growing consensus among … that …* = more and more of them agree.
+? mcq | Some bacteria can ---- for centuries in frozen soil and become active again as soon as it thaws.
+* survive
+- multiply | Çoğalıyor olsalar “yeniden etkin” olmazlardı. | If they were multiplying, they'd already be active.
+- dissolve | Çözünen bakteri yeniden etkinleşemez. | Something dissolved can't become active again.
+- decay | Çürüyen canlı geri dönmez. | A decayed organism doesn't come back.
+- expire | *expire* “ölmek, süresi dolmak”. | *expire* means to die or to end.
+e *become active again* için arada hayatta kalmış olmaları gerekir.
+n To become active again they must have stayed alive.
+? mcq | While the author does not ---- the importance of trade, to which she devotes two whole chapters, she insists that it was faith that first brought people to the city.
+* deny
+- stress | İki bölüm ayıran yazar önemi vurguluyor demektir. | Two whole chapters are a way of stressing it.
+- mention | İki bölüm boyunca söz ediyor. | She mentions it for two chapters.
+- recognise | Tanımasaydı iki bölüm ayırmazdı. | She clearly recognises it.
+- discuss | Tartıştığı açıkça söyleniyor. | The sentence says that she discusses it at length.
+e İki bölüm ayırdığına göre ticaretin önemini yadsımıyor (*does not deny*); yalnız inancı öne koyuyor.
+n Two chapters show that she accepts its importance: she doesn't *deny* it.
+? mcq | Life in the settlement was so ---- that even a slight delay in the supply ships could mean hunger.
+* precarious
+- prosperous | Bolluk içindeki yer küçük gecikmeyle aç kalmaz. | A rich place wouldn't go hungry so easily.
+- monotonous | Tekdüzelik açlıkla ilgili değil. | Boredom doesn't lead to hunger.
+- self-sufficient | Kendine yeten yerleşim gemiye bağlı olmazdı. | A self-sufficient place wouldn't need the ships.
+- peaceful | Huzur ile açlık arasında neden bağı yok. | Peace isn't a cause of hunger.
+e *so … that even a slight delay*: her şey pamuk ipliğine bağlı. *precarious* = güvencesiz, tehlikeli biçimde dengesiz.
+n When a small delay means hunger, life is *precarious* (not safe or certain).
+? mcq | The law is deliberately ---- so that judges can apply it to situations that nobody had foreseen.
+* flexible
+- rigid | Katı yasa öngörülmeyen duruma uymaz. | A rigid law couldn't be applied to new situations.
+- obsolete | Yasayı bilerek modası geçmiş yapmazlar. | Nobody makes a law out of date on purpose.
+- severe | Sertlik yeni durumlara uygulanmayı sağlamaz. | Severity doesn't help in unforeseen cases.
+- redundant | *redundant* “gereksiz”. | *redundant* means not needed.
+e *so that judges can apply it to* yeni durumlar: esnek olması gerekir.
+n To fit unforeseen situations a law must be *flexible*.
+? mcq | Satellite images show that the glacier, once thought to be stable, is in fact retreating ----.
+* steadily
+- mutually | *mutually* iki taraf ister. | *mutually* needs two sides.
+- allegedly | Uydu görüntüsü varken “iddiaya göre” denmez; *in fact* da buna engel. | Satellite images and *in fact* rule out a mere claim.
+- reluctantly | Buzulun isteği olmaz. | A glacier isn't willing or unwilling.
+- unanimously | *unanimously* oy ve karar için kullanılır. | *unanimously* is used for votes and decisions.
+e Durağan sanılan buzul düzenli biçimde geriliyor: *steadily* = durmadan, düzenli.
+n It was believed to be stable but is moving back without stopping: *steadily*.
+? mcq | The new finds ---- the theory that early farmers settled only along rivers: several of the sites are far from any water.
+* rule out
+- bear out | *bear out* “doğrulamak”; iki noktadan sonrası çürütüyor. | *bear out* means confirm, but the finds do the opposite.
+- stand for | *stand for* “simgelemek, açılımı olmak”. | *stand for* means to represent.
+- take after | *take after* aile büyüğüne benzemek. | *take after* means to resemble a parent.
+- fall behind | *fall behind* “geride kalmak”. | *fall behind* means to make too little progress.
+e *only along rivers* deniyordu, sudan uzak yerler bulundu: kuram elendi (*rule out* = olasılık dışı bırakmak).
+n Sites far from water make the theory impossible: *rule out*.
+
+@@ yds-yapi-01 | YDS | yapi | B2 | genel | 2026-YDS/1
+h İki boşluklu sorularda önce emin olduğun boşlukla şıkları ele. | In items with two gaps, first use the gap you're sure of to remove options.
+? mcq | By the time archaeologists ---- the tomb in 1922, robbers ---- it at least twice.
+* opened / had entered
+- have opened / entered | *in 1922* bitmiş bir zaman; *have opened* olamaz. | *in 1922* is finished time, so *have opened* is impossible.
+- were opening / will have entered | Geçmiş bir olayın öncesi gelecek zamanla anlatılmaz. | A future form can't describe something earlier in the past.
+- open / would enter | *1922* geçmiş zaman ister. | *1922* needs a past form.
+- had opened / have been entering | Önce olan soygun; *had* onun hakkı. | The robbery came first, so that verb needs *had*.
+d gr_x6_past_perfect
+e *By the time* + geçmiş, ondan önce tamamlanan iş *had + V3*: hırsızlar önce girmişti.
+n With *by the time* + past, the earlier action takes the past perfect.
+? mcq | If the two laboratories ---- their data earlier, the outbreak ---- in its first week.
+* had shared / might have been stopped
+- shared / will be stopped | *shared* bugünü ya da geleceği anlatır; olay geçmişte. | This would describe the present or future, but the event is past.
+- have shared / would be stopped | *if* cümlesinde bu yapı gerçek dışı geçmiş kurmaz. | *have shared* can't express an unreal past.
+- would share / had been stopped | *if* tarafında *would* kullanılmaz. | Don't use *would* in this *if* clause.
+- were sharing / is stopped | İki yarı farklı zamanlarda ve bağsız. | The two halves don't belong together.
+d gr_x2_conditionals
+e *earlier* ve *in its first week* geçmişte olmamış bir şeyi gösteriyor: *had + V3 … might have + V3*.
+n An unreal past needs *had + past participle* and *might have + past participle*.
+? mcq | The theory, ---- was ridiculed when it was first proposed, is now taught in every introductory course.
+* which
+- that | İki virgül arasındaki ek bilgide *that* kullanılmaz. | *that* can't introduce extra information between commas.
+- what | *what* kendinden önce isim almaz. | *what* never follows a noun like this.
+- whose | *whose* arkasından isim ister. | *whose* needs a noun after it.
+- whom | *whom* insan içindir ve nesne konumundadır. | *whom* is for people and for objects.
+d gr_x2_relative_clauses
+e Virgüllü ek bilgi + nesne (theory) + özne görevi: *which*.
+n Extra information between commas about a thing: *which*.
+? mcq | ---- the river had not changed its course, the harbour would probably still be in use today.
+* If
+- Unless | *Unless* zaten olumsuz; *not* ile birlikte anlam tersine döner. | *Unless* already means “if not”; with *not* the meaning is reversed.
+- Even though | Gerçek bir olay anlatır; *would still be* ile uyuşmaz. | It introduces a fact, which doesn't match *would still be*.
+- Whether | *Whether* tek başına koşul cümlesi kurmaz. | *Whether* can't start this kind of condition alone.
+- So that | *So that* amaç bildirir. | *So that* expresses purpose.
+d gr_x5_mixed_conditionals
+e Geçmiş koşul, bugünkü sonuç: *If … had not changed, … would still be … today*.
+n A past condition with a present result (mixed conditional) begins with *If*.
+? mcq | The tower has been designed to withstand an earthquake ---- magnitude exceeds 8.0.
+* whose
+- which | Arkasında *magnitude* var; iyelik gerekiyor. | A possessive is needed before *magnitude*.
+- that | *that magnitude* iyelik bildirmez. | *that* doesn't express possession.
+- where | *where* yer bildirir. | *where* refers to a place.
+- of which | *of which* isimden önce değil *the magnitude of which* biçiminde gelir. | It would have to be *the magnitude of which*.
+d gr_x6_advanced_relatives
+e “büyüklüğü 8'i aşan bir deprem”: iyelik için *whose*; cansız varlıklarda da kullanılır.
+n *an earthquake whose magnitude …*: *whose* works for things too.
+? mcq | Not until the last witness had spoken ---- how serious the accident had been.
+* did the jury realise
+- the jury realised | *Not until* başta ise ana cümle devrik olur. | After *Not until* at the start, the main clause is inverted.
+- the jury had realised | Devrik yapı yok. | There's no inversion.
+- has the jury realised | *had spoken* geçmişte; *has* uymaz. | *has* doesn't go with *had spoken*.
+- that the jury realised | *that* yalnız *It was not until … that* kalıbında gelir. | *that* belongs to *It was not until … that*.
+d gr_x2_inversion
+e *Not until + cümle, did + özne + yalın fiil*.
+n *Not until + clause, did + subject + base form*.
+? mcq | Many patients stop ---- the medicine as soon as they feel better, which allows the most resistant bacteria ----.
+* taking / to survive
+- to take / surviving | *stop to take* “almak için durmak” demektir. | *stop to take* means to pause in order to take.
+- taking / survive | *allow* nesneden sonra *to* ister. | *allow somebody* needs *to*.
+- to take / to survive | *stop* burada “bırakmak”: *-ing* gerekir. | *stop* meaning “give up” takes *-ing*.
+- having taken / survived | Ne *stop* ne *allow* bu biçimi alır. | Neither verb takes this form.
+d gr_x2_gerund_infinitive
+e *stop doing* = bırakmak; *allow somebody to do* = izin vermek.
+n *stop doing* = give up; *allow somebody to do something*.
+? mcq | Children who grow up ---- two languages do not usually confuse them, ---- they may mix words for a while.
+* with / although
+- in / because | Karıştırmamalarının nedeni kelime karıştırmaları olamaz. | Mixing words can't be the reason for not confusing them.
+- by / unless | *unless* koşul kurar; burada bir ödün var. | *unless* gives a condition, not a contrast.
+- at / so that | *so that* amaç bildirir. | *so that* expresses purpose.
+- for / in case | *in case* önlem bildirir. | *in case* expresses a precaution.
+d gr_x5_linking_devices
+e *grow up with* + dil; ikinci yarı ilkini yumuşatan bir karşıtlık: *although*.
+n *grow up with two languages*; the second half is a mild contrast: *although*.
+
+@@ yds-yapi-02 | YDS | yapi | B2 | genel | 2026-YDS/1
+? mcq | The success of the campaign depended largely ---- the willingness of local people to take part ---- it.
+* on / in
+- in / on | İkisi de yer değiştirmiş. | Both prepositions are in the wrong place.
+- from / at | *depend from* Türkçe “-den” etkisiyle yapılan bir yanlış. | *depend from* doesn't exist.
+- to / for | *depend to* yoktur. | *depend to* doesn't exist.
+- of / with | *independent of* ile karışıyor; *depend* *on* alır. | *of* goes with *independent*, not with *depend*.
+d ds_b2_prepositions_verbs
+e *depend on* (bağlı olmak) ve *take part in* (katılmak) kalıptır.
+n *depend on* and *take part in* are fixed combinations.
+? mcq | The minister insisted that the report ---- before the end of the month.
+* be published
+- is publishing | Rapor kendi kendini yayımlamaz; ayrıca istek yalın fiil ister. | A report can't publish itself, and a demand takes the base form.
+- has been publishing | Etken ve süren bir eylem; anlam bozuk. | This is active and continuous.
+- to be published | *insist that* arkasından özne + yalın fiil gelir, *to* gelmez. | After *insist that* + subject there's no *to*.
+- publishing | Cümlenin çekimli fiili kalmıyor. | The clause would have no verb.
+d gr_x5_subjunctive
+e *insist that* + özne + yalın fiil (istek kipi): *the report be published*.
+n After *insist that* (a demand) we use the base form: *be published*.
+? mcq | The manuscript is believed ---- in the ninth century, long before the monastery itself was founded.
+* to have been written
+- to be written | Bu biçim şimdiki ya da gelecek işi anlatır. | This refers to the present or future.
+- having been written | *is believed* arkasından *to* ister. | *is believed* must be followed by *to*.
+- to have written | El yazması yazılır, yazmaz: edilgen gerekir. | A manuscript is written; it doesn't write.
+- being written | *is believed* arkasından *-ing* gelmez. | *-ing* can't follow *is believed*.
+d gr_x6_passive_reporting
+e Geçmişteki bir iş + edilgen: *is believed to have been written*.
+n Earlier action + passive: *to have been written*.
+? mcq | ---- more slowly than had been expected, the population of the country still passed eighty million last year.
+* Growing
+- Grown | *Grown* “yetiştirilmiş” anlamı verir. | *Grown* would be passive.
+- To grow | *To grow* amaç bildirir. | *To grow* expresses purpose.
+- It grew | İki bağımsız cümle yalnız virgülle bağlanamaz. | Two full clauses can't be joined by a comma.
+- Having been grown | Edilgen; nüfus yetiştirilmez. | This is passive; a population isn't grown by anyone.
+d gr_x5_participle_clauses
+e Özne ortak (*the population*) ve etken: *Growing …* = “beklenenden yavaş artsa da”.
+n The subject of both parts is *the population*, and it is active: *Growing …*.
+? mcq | The new material is ---- light ---- a single person can carry a panel of ten square metres.
+* so / that
+- such / that | *such* isim ister: *such a light material*. | *such* needs a noun: *such a light material*.
+- too / to | *too … to* olumsuz sonuç ve fiil ister. | *too … to* gives a negative result and needs a verb.
+- as / as | Karşılaştırılan ikinci bir şey yok. | Nothing is being compared.
+- enough / that | *enough* sıfattan sonra gelir. | *enough* comes after the adjective.
+d gr_x6_so_such_too_enough
+e *so + sıfat + that + sonuç*.
+n *so + adjective + that + result*.
+? mcq | There is ---- evidence that the drug works, but ---- of it comes from independent researchers.
+* some / little
+- many / few | *evidence* sayılamaz; *many* olmaz. | *evidence* is uncountable, so *many* is wrong.
+- any / none | *any* olumlu cümlede bu anlamı vermez. | *any* doesn't work in this positive sentence.
+- a few / much | *a few* sayılabilir isim ister; *but* da azlık bekletiyor. | *a few* needs a countable noun, and *but* leads us to expect a small amount.
+- several / less | *several* sayılabilir çoğul ister. | *several* needs a plural noun.
+d gr_x5_quantifiers
+e *evidence* sayılamaz: *some evidence*, *little of it*. *but* olumsuz yanı getiriyor.
+n *evidence* is uncountable: *some evidence … little of it*.
+? mcq | She must ---- the letter, for she answered every question that was raised in it.
+* have read
+- read | Bu “okumalı” anlamı verir; olay geçmişte. | That would express an obligation in the present.
+- be reading | Şu an okuduğunu anlatır. | That would be a deduction about now.
+- have been read | Mektup kişiyi okumaz: edilgen olmaz. | She read the letter; she wasn't read.
+- had read | Modaldan sonra *had* gelmez. | *had* can't follow a modal.
+d gr_x6_past_modals
+e Kanıta dayalı geçmiş çıkarımı: *must have + V3* = “okumuş olmalı”.
+n A deduction about the past: *must have + past participle*.
+? mcq | ---- the cost of solar panels has fallen sharply, many households still cannot afford them.
+* Even though
+- Now that | *Now that* olumlu bir sonuç bekletir. | *Now that* would lead to a positive result.
+- Provided that | *Provided that* koşul bildirir. | *Provided that* gives a condition.
+- As if | *As if* “-mış gibi”. | *As if* expresses an unreal comparison.
+- In case | *In case* önlem bildirir. | *In case* expresses a precaution.
+d gr_x6_contrast_purpose
+e Fiyat düştü ama hâlâ alamıyorlar (*still*): karşıtlık = *Even though*.
+n *still cannot* contradicts the fall in price: *Even though*.
+
+@@ yds-yapi-03 | YDS | yapi | C1 | genel | 2026-YDS/1
+? mcq | For the past two decades the town ---- by about a thousand people a year, and by 2050 it ---- double its present size.
+* has been growing / will have reached
+- grew / reaches | *For the past two decades* bugüne uzanır; *grew* bitmiş der. | *For the past two decades* continues up to now.
+- is growing / has reached | *is growing* yirmi yıllık süreyle kullanılmaz; 2050 de geçmiş değil. | *is growing* doesn't go with a period, and 2050 isn't past.
+- had grown / would reach | Geçmişte bir dayanak noktası yok. | There's no past point of reference.
+- grows / had reached | Geniş zaman bu süreyi anlatmaz. | The present simple can't cover this period.
+d gr_x6_future_continuous
+e Geçmişten bugüne: *has been growing*. *by 2050*: o tarihe kadar tamamlanacak: *will have reached*.
+n Up to now: *has been growing*. Completed before a future point: *will have reached*.
+? mcq | The harder the researchers looked for a simple cause, ---- it became that there was none.
+* the clearer
+- clearer | İkinci yarıda da *the* gerekir. | The second half also needs *the*.
+- the clearest | Kalıp karşılaştırma ister, en üstünlük değil. | The pattern takes a comparative, not a superlative.
+- as clear | *as* eşi olmadan kullanılamaz. | *as* needs a second *as*.
+- the more clearly | *became* sıfat ister, zarf değil. | *became* takes an adjective, not an adverb.
+d gr_x6_emphatic_structures
+e *the + karşılaştırma …, the + karşılaştırma …*; *become* arkasından sıfat gelir.
+n *the harder …, the clearer …*; after *become* we use an adjective.
+? mcq | ---- for the wind that carried the ash out to sea, the eruption would have destroyed the whole city.
+* Had it not been
+- If it were | Olumsuzluk eksik: rüzgâr olmasaydı denmeli. | The negative is missing: the wind saved the city.
+- Should it be | Gelecekteki bir olasılığı anlatır. | This refers to a possible future event.
+- Unless it was | *would have destroyed* gerçek dışı geçmiş ister. | *would have destroyed* needs an unreal past.
+- Were it been | Böyle bir biçim yok. | This form doesn't exist.
+d gr_x6_conditional_inversion
+e *Had it not been for X* = “X olmasaydı” (geçmiş). Resmî devrik koşul.
+n *Had it not been for* = if it hadn't been for: a formal unreal past.
+? mcq | No sooner had the treaty been signed ---- both sides began to accuse each other of breaking it.
+* than
+- when | *when*, *Hardly had … when* kalıbına aittir. | *when* belongs to *Hardly had … when*.
+- that | *that* bu kalıpta yer almaz. | *that* isn't part of this pattern.
+- as | *as soon as* ile karışıyor. | This confuses it with *as soon as*.
+- before | *Scarcely had … before* ayrı bir kalıptır. | *before* goes with *scarcely*.
+d gr_x2_inversion
+e *sooner* bir karşılaştırmadır, eşi *than* olur: *No sooner had … than*.
+n *sooner* is a comparative, so it takes *than*.
+? mcq | Readers often assume that a long novel must be a profound ----.
+* one
+- it | *it* sıfat almaz: *a profound it* denmez. | You can't put an adjective before *it*.
+- so | *so* fiilin ya da cümlenin yerini tutar. | *so* replaces a clause, not a noun.
+- that | *that* öncesinde *a* + sıfat gelmez. | *that* can't follow *a* + adjective.
+- other | *a profound other* anlam vermez. | *other* doesn't replace the noun here.
+d gr_x6_ellipsis_substitution
+e *a profound novel* yerine *a profound one*: *one* sayılabilir ismi tekrar etmemek için.
+n *one* replaces the countable noun *novel*.
+? mcq | The gallery had the old paintings ---- by a specialist before ---- them on display.
+* cleaned / putting
+- to clean / to put | *before to* olmaz; *had* da *to* almaz. | Neither *had* nor *before* takes *to* here.
+- clean / put | Tablolar temizlemez, temizlenir: V3 gerekir. | The paintings are cleaned; they don't clean.
+- cleaning / having put | Tablolar etken olamaz. | The paintings can't be active.
+- be cleaned / putting | *have something* arkasından yalnız V3 gelir. | *have something* takes only the past participle.
+d gr_x5_causatives
+e *have something done* = yaptırmak; *before* + *-ing*.
+n *have something cleaned* and *before + -ing*.
+? mcq | What surprised the doctors most was ---- the patient had recovered without any treatment.
+* that
+- what | *what* ögesi eksik cümle ister; buradaki cümle tam. | *what* needs a clause with something missing; this one is complete.
+- which | Önünde gönderme yapacağı isim yok. | There's no noun for *which* to refer to.
+- of | *of* arkasından cümle gelmez. | *of* can't be followed by a full clause.
+- despite | *despite* arkasından cümle gelmez. | *despite* can't be followed by a clause.
+d gr_x5_noun_clauses
+e *What … was that + tam cümle*: “en çok şaşırtan, … olmasıydı”.
+n *What … was that + complete clause*.
+? mcq | Fish farming is often presented as a solution to overfishing; ----, many farmed species are themselves fed on wild fish.
+* however
+- therefore | İkinci bilgi ilkinin sonucu değil, sorunu. | The second fact isn't a result of the first.
+- similarly | Benzerlik değil çelişki var. | The two facts clash; they aren't alike.
+- for instance | İkinci cümle ilkine örnek değil. | The second clause isn't an example of the first.
+- in short | Özet değil, yeni bir bilgi. | It's new information, not a summary.
+d gr_x6_discourse_markers
+e Çözüm sanılan şey soruna katkı yapıyor: *however*.
+n The second fact goes against the first: *however*.

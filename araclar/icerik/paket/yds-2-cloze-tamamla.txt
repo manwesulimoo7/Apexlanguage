@@ -1,0 +1,377 @@
+// YDS: boşluklu paragraf (17-26) ve cümle tamamlama (27-36)
+
+@@ yds-cloze-01 | YDS | cloze | B2 | genel | 2026-YDS/1
+h Önce paragrafın tamamını oku, sonra boşluklara dön. | Read the whole paragraph first, then go back to the gaps.
+P When the potato (1) ____ in Europe from South America in the sixteenth century, few people were willing to eat it. It was not mentioned in the Bible, it grew (2) ____ the ground, and it belonged to the same family as several poisonous plants. Farmers fed it to their animals. The attitude changed only (3) ____ a series of failed grain harvests had shown how useful a second crop could be. A field of potatoes produced more than twice as (4) ____ food as a field of wheat, and the crop was safe from passing armies, who found it easier to take grain from a barn than to dig. By the end of the eighteenth century the potato, once considered fit only for pigs, (5) ____ the daily food of the poor across much of northern Europe.
+% William H. McNeill (1999), How the Potato Changed the World's History, Social Research | https://openalex.org/W2468814989
+? mcq | (1)
+* arrived
+- has arrived | *in the sixteenth century* bitmiş zaman; *has* olamaz. | *in the sixteenth century* is finished time, so *has* is impossible.
+- arrives | Cümlenin kalanı geçmişte: *were willing*. | The rest of the sentence is in the past.
+- had been arriving | Süregelen bir iş değil, tek bir olay. | It's a single event, not a continuing one.
+- would arrive | *When* cümleciğinde gelecek anlamı veremez. | *would* doesn't belong in this *when* clause.
+e *When … in the sixteenth century, few people were*: iki yarı da geçmiş zaman.
+n Both halves are past simple: *arrived … were*.
+? mcq | (2)
+* under
+- over | Yumru toprağın üstünde değil altında büyür. | Potatoes don't grow over the ground.
+- against | *against* “karşı, dayalı”. | *against* means opposed to or touching.
+- through | Topraktan geçmek değil, içinde büyümek söz konusu. | It doesn't pass through the ground.
+- between | *between* iki şeyin arası için. | *between* needs two things.
+e Toprağın altında büyümesi, insanların güvenmeme nedenlerinden biri. Son cümlelerdeki *dig* de bunu doğruluyor.
+n It grew *under* the ground; later the text says that soldiers would have to *dig*.
+? mcq | (3)
+* after
+- unless | *unless* koşul bildirir; burada zaman sırası var. | *unless* gives a condition, but this is a sequence.
+- so that | Kötü hasat bir amaç için olmadı. | The harvests didn't fail on purpose.
+- whereas | *only whereas* denmez; karşıtlık da yok. | *only whereas* isn't possible, and there's no contrast.
+- as though | Gerçek bir olay, “-mış gibi” değil. | It's a real event, not an imagined one.
+e *only after … had shown* = ancak … gösterdikten sonra. *had shown* önceki olayı bildiriyor.
+n *only after* + past perfect: first the bad harvests, then the change of attitude.
+? mcq | (4)
+* much
+- many | *food* burada sayılamaz. | *food* is uncountable here.
+- more | *as … as* arasında yalın biçim gelir. | Between *as … as* we use the base form.
+- most | En üstünlük bu kalıba girmez. | A superlative doesn't fit this pattern.
+- little | “İki kat az” demek yararını göstermezdi. | That would mean that potatoes were less useful.
+e *twice as much food as*: iki katı yiyecek. Sayılamaz isimle *much*.
+n *twice as much + uncountable noun + as*.
+? mcq | (5)
+* had become
+- has become | *By the end of the eighteenth century* geçmişte bir nokta. | The point of reference is in the past.
+- will have become | Gelecekte bir nokta için kullanılır. | That is for a point in the future.
+- becomes | Geçmişteki bir gelişme anlatılıyor. | The development is in the past.
+- would have become | Gerçekleşmemiş bir durumu anlatır. | That would mean that it didn't happen.
+e *By* + geçmiş nokta: o tarihe kadar tamamlanmış iş = *had become*.
+n *By* + a past point → past perfect.
+
+@@ yds-cloze-02 | YDS | cloze | B2 | genel | 2026-YDS/1
+P On a still summer night the centre of a large city can be several degrees warmer than the countryside (1) ____ it. The reason lies mainly in the materials (2) ____ cities are built. Asphalt and concrete absorb heat during the day and release it slowly after sunset, (3) ____ fields and woods cool down quickly. Traffic, factories and air conditioners add heat of (4) ____ own. Planting trees, painting roofs white and leaving open spaces for the wind can all help, but such measures are most effective when they (5) ____ before a district is built rather than afterwards.
+% U.S. Environmental Protection Agency: Heat Islands | https://www.epa.gov/heatislands
+? mcq | (1)
+* surrounding
+- surrounded | Kırsal alan kenti çevreler; edilgen anlam ters. | The countryside surrounds the city, not the other way round.
+- surrounds | Cümlede ikinci çekimli fiil olur; bağlaç yok. | This would be a second main verb without a link.
+- to surround | Amaç bildirir. | This would express purpose.
+- having surrounded | Önce biten bir iş yok. | No earlier action is meant.
+e *the countryside which surrounds it* kısalınca *surrounding it*.
+n *which surrounds it* is shortened to *surrounding it*.
+? mcq | (2)
+* of which
+- which | *are built* arkasında *of* eksik kalırdı. | The preposition *of* would be missing.
+- whose | Arkasında ait olunan isim yok. | No possessed noun follows in this sense.
+- in that | *in that* “şu bakımdan ki” demektir. | *in that* means “because”.
+- by whom | *whom* insan içindir. | *whom* is for people.
+e *build something of a material* → *the materials of which cities are built*.
+n Cities are built *of* materials, so *of which*.
+? mcq | (3)
+* whereas
+- because | Tarlaların soğuması asfaltın ısı bırakmasının nedeni değil. | Fields cooling down isn't the cause.
+- so that | Amaç yok. | No purpose is expressed.
+- in case | Önlem anlamı yok. | No precaution is meant.
+- unless | Koşul yok. | There's no condition.
+e Yavaş soğuyan kent ile çabuk soğuyan kır karşılaştırılıyor: *whereas* = oysa.
+n Slow cooling in the city is contrasted with quick cooling outside: *whereas*.
+? mcq | (4)
+* their
+- its | Özne üç öge: çoğul. | The subject is plural.
+- them | *own* önünde iyelik sıfatı gerekir. | *own* needs a possessive.
+- theirs | *theirs own* denmez. | *theirs* can't come before *own*.
+- whose | Yeni bir cümlecik açılmıyor. | No relative clause begins here.
+e *of their own* = kendilerine ait. *Traffic, factories and air conditioners* çoğul.
+n *of their own*, because the subject is plural.
+? mcq | (5)
+* are planned
+- plan | Önlemler plan yapmaz, planlanır. | Measures don't plan; they are planned.
+- will plan | Hem etken hem de *when* cümlesinde *will* olmaz. | It's active, and *will* isn't used after this *when*.
+- were planning | Zaman ve çatı yanlış. | Both the tense and the voice are wrong.
+- had been planned | Genel bir doğru anlatılıyor, geçmişten önceki bir olay değil. | This is a general truth, not an earlier past event.
+e *they = measures*: edilgen, geniş zaman.
+n *they* = the measures, so a passive present is needed.
+
+@@ yds-cloze-03 | YDS | cloze | B2 | genel | 2026-YDS/1
+P An octopus has about five hundred million neurons, a number in the same range as that of a dog. (1) ____, only about a third of them are in its brain; the rest are spread through its eight arms. Each arm can taste, touch and even solve simple problems (2) ____ waiting for instructions from above. In captivity octopuses (3) ____ to open jars, to recognise individual keepers and to squirt water at lamps that annoy them. What makes all this so remarkable is that our last common ancestor with them, a small worm-like creature, lived more than five hundred million years (4) ____. Intelligence, it (5) ____, has been invented on this planet at least twice.
+% Peter Godfrey-Smith, The Mind of an Octopus, Scientific American | https://www.scientificamerican.com/article/the-mind-of-an-octopus/
+? mcq | (1)
+* However
+- Therefore | İkinci bilgi ilkinin sonucu değil. | The second fact isn't a result of the first.
+- For instance | Örnek değil, beklenmedik bir sınırlama. | It isn't an example.
+- Similarly | Benzer bir durum anlatılmıyor. | Nothing similar is described.
+- Otherwise | “Aksi hâlde” bir koşul ister. | *Otherwise* needs a condition.
+e Köpek kadar nöronu var *ama* çoğu beyninde değil: *However*.
+n As many neurons as a dog, but most of them aren't in the brain: *However*.
+? mcq | (2)
+* without
+- despite | “Beklemesine rağmen” demek olurdu; oysa beklemiyor. | *despite waiting* would mean that it does wait.
+- besides | “Beklemenin yanı sıra” olurdu. | *besides waiting* would mean “as well as waiting”.
+- by | “Bekleyerek” çözmek anlamına gelirdi. | *by waiting* would be the method.
+- for | *for waiting* amaç ya da neden bildirir, uymaz. | *for waiting* makes no sense here.
+e Kol, yukarıdan talimat beklemeden kendi başına çözüyor: *without waiting*.
+n The arm acts by itself: *without waiting for instructions*.
+? mcq | (3)
+* have been known
+- are knowing | *know* bu biçimde kullanılmaz. | *know* isn't used in the continuous.
+- will know | Gelecek değil, gözlenmiş durumlar. | These things have already been observed.
+- knew | *knew to open* bu anlamı vermez. | *knew to open* doesn't have this meaning.
+- had known | Etken ve geçmişten önce; uymaz. | It's active and refers to an earlier past.
+e *have been known to do* = yaptığı görülmüştür. Genel deneyim bildirir.
+n *have been known to do something* = it has been seen to happen.
+? mcq | (4)
+* ago
+- before | *before* geçmişteki başka bir noktaya göre kullanılır. | *before* counts back from another point in the past.
+- since | *since* başlangıç noktası ister. | *since* needs a starting point.
+- later | Yönü ters. | This points the wrong way.
+- long | *long* tek başına zaman noktası vermez. | *long* doesn't fix a point in time.
+e Bugünden geriye sayıyoruz: *… years ago*.
+n Counting back from now: *… years ago*.
+? mcq | (5)
+* seems
+- denies | *it denies* ara cümle olarak kullanılmaz. | *it denies* can't be used like this.
+- prevents | Anlam vermez. | This makes no sense here.
+- requires | Zekâ bir şey istemiyor; çıkarım yapılıyor. | The writer is drawing a conclusion.
+- pretends | *pretend* “-mış gibi yapmak”; öznesi olur. | *pretend* needs somebody who pretends.
+e *it seems* = görünüşe göre. Yazar sonucu yumuşatarak söylüyor.
+n *it seems* softens the conclusion.
+
+@@ yds-cloze-04 | YDS | cloze | C1 | genel | 2026-YDS/1
+P Of the roughly seven thousand languages spoken today, (1) ____ half may have disappeared by the end of the century. A language dies not when its last word is forgotten but when parents (2) ____ speaking it to their children, usually because they believe that another one will give them a better start in life. The loss is not only sentimental. Small languages often contain detailed knowledge of plants, seas and weather that (3) ____ nowhere else. Some, such as Hawaiian, have been (4) ____ from the edge by schools in which every lesson is taught in them. (5) ____ such efforts succeed depends less on governments than on teenagers: a language is safe when it is used for jokes.
+% Discover Magazine: How to Resurrect Dying Languages | https://www.discovermagazine.com/how-to-resurrect-dying-languages-42593
+? mcq | (1)
+* as many as
+- as far as | Uzaklık ya da “kadarıyla” için. | *as far as* is for distance or limits.
+- as well as | “-in yanı sıra” demektir. | *as well as* means “in addition to”.
+- as long as | “-diği sürece” demektir. | *as long as* means “provided that”.
+- as soon as | “-er -mez” demektir. | *as soon as* means “immediately after”.
+e *as many as half* = yarısı kadarı bile; sayının büyüklüğünü vurguluyor.
+n *as many as* stresses that a number is surprisingly high.
+? mcq | (2)
+* stop
+- refuse | *refuse* arkasından *to* + fiil gelir. | *refuse* takes *to* + verb.
+- manage | *manage* arkasından *to* gelir. | *manage* takes *to* + verb.
+- keep | “Konuşmayı sürdürünce” dil ölmez. | A language doesn't die if parents keep speaking it.
+- decide | *decide* arkasından *to* gelir. | *decide* takes *to* + verb.
+e *stop speaking* = konuşmayı bırakmak. Boşluktan sonra *-ing* var.
+n *stop + -ing* = give up doing it.
+? mcq | (3)
+* is recorded
+- records | Bilgi kaydetmez, kaydedilir. | Knowledge doesn't record; it is recorded.
+- has recorded | Yine etken. | This is also active.
+- recording | Çekimli fiil gerekiyor. | A finite verb is needed.
+- to be recorded | *that* cümleciği çekimli fiil ister. | The *that* clause needs a finite verb.
+e *knowledge that is recorded nowhere else* = başka hiçbir yerde kayıtlı olmayan bilgi.
+n *knowledge that is recorded nowhere else*: passive.
+? mcq | (4)
+* brought back
+- put off | “Ertelenmek”; *from the edge* ile uymaz. | *put off* means postponed.
+- given up | “Vazgeçilmek” tersini söylerdi. | *given up* would mean abandoned.
+- broken down | “Bozulmak, çökmek”. | *broken down* means stopped working.
+- held back | “Engellenmek”; okullar engellemiyor. | *held back* means prevented from moving forward.
+e *bring back from the edge* = yok olmanın eşiğinden döndürmek.
+n *bring back from the edge* = save something that has almost died.
+? mcq | (5)
+* Whether
+- Although | Özne olacak bir cümlecik gerekiyor. | The clause must act as the subject of *depends*.
+- Unless | Koşul cümlesi *depends* fiiline özne olamaz. | A condition can't be the subject.
+- Because | *Because …* burada özne olamaz. | *Because …* can't be the subject here.
+- Despite | *Despite* arkasından cümle gelmez. | *Despite* isn't followed by a clause.
+e *Whether … depends on* = “… olup olmayacağı … bağlıdır”. Bütün cümlecik özne.
+n *Whether such efforts succeed* is the subject of *depends*.
+
+@@ yds-tamamla-01 | YDS | tamamla | B2 | genel | 2026-YDS/1
+h Önce yapıyı (bağlaç, zaman), sonra mantığı denetle. | Check the structure first (linker, tense), then the logic.
+? mcq | Although the painting had hung in the gallery for over a century, ----.
+* nobody had noticed the second figure beneath the paint
+- it was regarded as one of the museum's greatest treasures | Uzun süre asılı kalması buna aykırı değil; *although* karşıtlık ister. | This is no contrast with hanging there for a century.
+- because the light in the room had always been poor | *Although …* yan cümle; ikinci yarı ana cümle olmalı. | The second half must be a main clause.
+- so the owner finally decided to put it up for sale | *Although* ile *so* aynı cümlede kullanılmaz. | *Although* and *so* can't be combined.
+- visitors will still be able to see it there next year | Zamanlar uyuşmuyor: *had hung … will*. | The tenses don't match.
+e Yüz yıl asılı kalmış *ama* kimse fark etmemiş: karşıtlık ve zaman uyumlu.
+n It hung there for a century, yet nobody noticed: the contrast and the tenses fit.
+? mcq | ----, the company decided to test the drug on a much larger group of volunteers.
+* Since the first trial had produced promising results
+- Unless the first trial produces promising results | *Unless* + geniş zaman geleceği anlatır; karar geçmişte. | This looks to the future, but the decision is past.
+- So that the first trial would produce promising results | Sonraki karar, önceki denemenin amacı olamaz. | A later decision can't serve an earlier trial.
+- Even if nobody will volunteer for the first trial | *Even if* arkasında *will* gelmez; zaman da uymaz. | *Even if* isn't followed by *will* here.
+- As though the first trial had not yet finished | “Bitmemiş gibi” bir karar nedeni değildir. | “As if it hadn't finished” isn't a reason.
+e Karar bir nedene dayanıyor: ilk deneme umut verici çıkmış (*Since* = -dığı için).
+n The promising results explain the decision; *since* = because.
+? mcq | Bees can be trained to recognise human faces ----.
+* even though their brains contain fewer than a million neurons
+- as if human beings were able to recognise them as well | Anlamsız bir benzetme kuruyor. | The comparison makes no sense.
+- so that scientists have proved it in several experiments | Kanıt, tanımanın amacı değil. | Proof isn't the purpose of recognising.
+- in case the flowers had looked like human faces | *in case* önlem bildirir. | *in case* expresses a precaution.
+- unless they were trained with sugar water | *can be trained … unless they were trained* çelişir. | This contradicts *can be trained*.
+e Küçük beyinle büyük iş: *even though* şaşırtıcı karşıtlığı kuruyor.
+n A tiny brain makes the ability surprising: *even though*.
+? mcq | The more a language is written down, ----.
+* the more slowly it tends to change
+- it changes more slowly than before | İkinci yarıda da *the* + karşılaştırma gerekir. | The second half needs *the* + comparative.
+- the slowest change will be in its spelling | Kalıp en üstünlük almaz. | The pattern doesn't take a superlative.
+- as slowly as its spelling changes | *as … as* bu kalıbı tamamlamaz. | *as … as* doesn't complete this pattern.
+- which makes it change more slowly | Ana cümle kalmıyor. | There would be no main clause.
+e *The more …, the more slowly …*: ne kadar … o kadar …
+n *The more …, the more slowly …*
+? mcq | What distinguishes a symptom from a sign ----.
+* is that only the patient can feel it
+- which only the patient can describe | Cümlenin ana fiili eksik kalıyor. | The sentence would have no main verb.
+- because the patient is able to feel it | *What …* özne; arkasından fiil gelmeli. | *What …* is the subject and needs a verb.
+- are the feelings that the patient has | Özne tekil sayılır: *is* gerekir. | The subject is singular, so *is* is needed.
+- to be felt by the patient alone | Çekimli fiil yok. | There's no finite verb.
+e *What distinguishes …* bütünüyle özne; ana fiil *is*, arkasından *that* cümleciği.
+n The whole *What* clause is the subject; it needs *is that …*.
+? mcq | The ship's captain refused to leave the harbour ----.
+* until the storm had passed
+- by the time the storm will pass | *by the time* arkasından *will* gelmez. | *will* isn't used after *by the time*.
+- despite the storm had not passed | *despite* arkasından cümle gelmez. | *despite* can't be followed by a clause.
+- so as the storm would pass | Doğrusu *so that*; anlam da uymaz. | The form is wrong, and so is the meaning.
+- during the storm was passing | *during* arkasından isim gelir. | *during* takes a noun.
+e *refuse … until* = …-ene kadar reddetmek; önce fırtına geçmeli (*had passed*).
+n He would leave only after it: *until the storm had passed*.
+? mcq | Not only does regular exercise strengthen the heart, ----.
+* but it also improves the quality of sleep
+- and doctors recommend it for the heart | *Not only* karşılığını *but also* ile bulur. | *Not only* must be answered by *but also*.
+- neither does it improve the quality of sleep | *neither* olumsuz cümleden sonra gelir. | *neither* follows a negative statement.
+- so that people sleep much better at night | Amaç cümlesi kalıbı tamamlamaz. | A purpose clause doesn't complete the pattern.
+- than it improves the quality of sleep | *than* karşılaştırma ister. | *than* needs a comparative.
+e *Not only does X …, but it also …*: başta *Not only* varsa devrik yapı.
+n *Not only does …, but it also …*
+? mcq | Had the letter been delivered on time, ----.
+* the two families might never have quarrelled
+- the two families will not have quarrelled | Gerçek dışı geçmiş *would/might have* ister. | An unreal past needs *would/might have*.
+- the two families had never quarrelled | Sonuç cümlesinde *had* tek başına olmaz. | The result clause can't have *had* alone.
+- if the two families had quarrelled | İkinci bir koşul; sonuç cümlesi yok. | That's another condition, not a result.
+- the two families never quarrel | Geniş zaman gerçek dışı geçmişle bağlanmaz. | The present doesn't fit an unreal past.
+e *Had + özne + V3* = *If … had*. Sonuç: *might have + V3*.
+n *Had the letter been* = *If the letter had been*; result: *might have + past participle*.
+
+@@ yds-tamamla-02 | YDS | tamamla | C1 | genel | 2026-YDS/1
+? mcq | Even after the volcano had been silent for four hundred years, ----.
+* the villagers went on leaving gifts at its edge
+- the villagers have forgotten its name | *had been … have forgotten* zaman olarak bağdaşmaz. | *had been* and *have forgotten* don't match.
+- unless the villagers were still afraid of it | İki yan cümle var, ana cümle yok. | There would be no main clause.
+- it will erupt again before the end of the century | Geçmiş çerçeve içinde *will* olmaz. | *will* doesn't fit a past setting.
+- the villagers being certain that it was dead | Çekimli fiil yok. | There's no finite verb.
+e *Even after …* = “-dikten sonra bile”: beklenmedik biçimde sürmüş.
+n *Even after* leads to something unexpected: the custom continued.
+? mcq | Scientists were surprised to find fish at a depth of eight kilometres, ----.
+* where the pressure would crush most submarines
+- which the pressure would crush most submarines | *which* cümlecikte bir göreve sahip olmalı; burada boşta. | *which* has no role in this clause.
+- that no sunlight ever reaches them | Virgülden sonra *that* gelmez. | *that* isn't used after this comma.
+- there the water is completely dark | İki ana cümle yalnız virgülle bağlanamaz. | A comma can't join two main clauses.
+- whose fish are able to live in the dark | “Derinliğin balıkları” anlamı bozuk. | A depth can't own fish.
+e Yer (*depth*) + tam cümle: *where*.
+n A place followed by a complete clause takes *where*.
+? mcq | ----, many people continue to believe that we use only ten per cent of our brains.
+* Despite clear evidence to the contrary
+- Although clear evidence to the contrary | *Although* arkasından cümle ister. | *Although* needs a full clause.
+- In spite of brain scans have shown the opposite | *In spite of* arkasından cümle gelmez. | *In spite of* can't be followed by a clause.
+- As a result of careful research on the brain | Araştırma bu yanlış inanca yol açmaz. | Careful research wouldn't cause a false belief.
+- Because it has been proved to be wrong | Yanlışlığı, inanmanın nedeni olamaz. | Being wrong isn't a reason to believe it.
+e *continue to believe* bir engele karşın sürüyor: *Despite* + isim.
+n *continue to* suggests an obstacle: *Despite* + noun phrase.
+? mcq | Some museums now lend their objects to schools ----.
+* so that children can touch the past for themselves
+- so as children to touch the past for themselves | *so as to* özne almaz. | *so as to* can't have its own subject.
+- in order that touching the past for themselves | Cümleciğin çekimli fiili yok. | The clause has no finite verb.
+- lest children should take an interest in the past | *lest* “-masın diye”; amaç tersine döner. | *lest* means “so that … not”, which reverses the aim.
+- as a result children are touching the past | *as a result* iki cümleyi virgülle bile bağlayamaz. | *as a result* can't join two clauses like this.
+e Amaç + ayrı özne: *so that + özne + can*.
+n A purpose with its own subject: *so that + subject + can*.
+? mcq | It was only when the harbour was drained ----.
+* that the size of the wreck became clear
+- did the size of the wreck become clear | Devrik yapı *Only when* ile başlayan cümlede olur. | Inversion follows *Only when …*, not *It was only when …*.
+- which made the size of the wreck clear | *It was … that* kalıbı bozuluyor. | The pattern is *It was … that*.
+- so the size of the wreck became clear | *so* kalıba girmez. | *so* doesn't belong in this pattern.
+- the wreck then appeared to be huge | Bağlantı ögesi (*that*) yok. | The linking word *that* is missing.
+e *It was only when … that …* vurgu kalıbı; *that* zorunlu.
+n The emphatic pattern is *It was only when … that …*.
+? mcq | The treaty guaranteed freedom of trade ----.
+* while leaving the question of borders open
+- while left the question of borders open | *while* arkasından *-ing* ya da özneli cümle gelir. | After *while* we need *-ing* or a subject.
+- it left the question of borders open | Bağlaç yok. | There's no linking word.
+- whereas opening the question of borders | *whereas* arkasından cümle gelir. | *whereas* needs a full clause.
+- despite the question of borders was open | *despite* arkasından cümle gelmez. | *despite* can't take a clause.
+e Özne aynı (*the treaty*): *while + -ing*.
+n The subject is the same, so *while + -ing* is possible.
+? mcq | Anyone who has tried to learn a language as an adult ----.
+* knows how much easier it is to read than to speak
+- who knows that reading is easier than speaking | Ana fiil yok; iki *who* üst üste. | There's no main verb.
+- know that reading is much easier than speaking | *Anyone* tekildir: *knows*. | *Anyone* is singular.
+- knowing how much easier reading is than speaking | Çekimli fiil gerekiyor. | A finite verb is needed.
+- it is much easier to read than to speak | *Anyone …* özne olarak boşta kalıyor. | The subject *Anyone* would be left without a verb.
+e Özne *Anyone who …*; ana fiil tekil: *knows*.
+n The subject is *Anyone who …*, so the main verb is *knows*.
+? mcq | The restaurant was so successful ----.
+* that a second branch was opened within a year
+- as a second branch was opened within a year | *so* + sıfat, sonuç için *that* ister. | The result clause needs *that*.
+- than any other restaurant in the town | *than* karşılaştırma eki ister. | *than* needs a comparative.
+- enough to open a second branch in a year | *so* ile *enough* birlikte kullanılmaz. | *so* and *enough* can't be combined.
+- to open a second branch within a year | *too … to* ile karışıyor. | This confuses it with *too … to*.
+e *so + sıfat + that + sonuç*.
+n *so + adjective + that + result*.
+
+@@ yds-tamamla-03 | YDS | tamamla | B2 | genel | 2026-YDS/1
+? mcq | Coffee was banned in Mecca in 1511, ----.
+* but the ban did not last long
+- however the ban did not last long | *however* iki cümleyi virgülle bağlayamaz; noktalı virgül ister. | *however* can't join clauses with a comma.
+- which the ban did not last long | *which* cümlecikte görevsiz. | *which* has no role here.
+- unless the ban lasted for a long time | Koşulla ilgisi yok. | There's no condition.
+- so the ban will not last very long | 1511'den söz ederken *will* olmaz. | *will* doesn't fit an event in 1511.
+e İki ana cümle karşıtlıkla bağlanıyor: *, but*.
+n Two main clauses with a contrast: *, but*.
+? mcq | Unless the bridge is repaired this summer, ----.
+* the island may be cut off in the winter
+- the island may not be cut off in the winter | Onarılmazsa kopma *olasılığı artar*; olumsuzu mantığa aykırı. | Without repairs the danger grows, so the negative is illogical.
+- the island had been cut off every winter | *Unless* + geniş zaman, sonuçta gelecek ister. | The result should refer to the future.
+- the island might have been cut off last winter | Geçmiş sonuç, gelecek koşulla uymaz. | A past result doesn't fit a future condition.
+- so that the island is not cut off in winter | Ana cümle yok. | There's no main clause.
+e *Unless* = eğer … -mezse. Sonuç geleceğe dönük: *may be cut off*.
+n *Unless* = if … not; the result refers to the future.
+? mcq | There was a time when salt was so valuable ----.
+* that wars were fought over it
+- for wars being fought over it | *so … for* kalıbı yok. | *so … for* isn't a pattern.
+- as if wars were fought over it | Benzetme değil sonuç gerekiyor. | A result is needed, not a comparison.
+- than gold was in some countries | *than* için *more valuable* gerekirdi. | *than* would need *more valuable*.
+- which wars were fought over it | *which* ve *it* aynı ögeyi iki kez veriyor. | *which* and *it* repeat the same object.
+e *so valuable that …*: “uğruna savaşılacak kadar”.
+n *so valuable that …*
+? mcq | ----, the researchers repeated the measurement with three different instruments.
+* To make sure that the result was not an accident
+- Made sure that the result was not an accident | *Made* çekimli fiil gibi duruyor; öznesiz. | *Made* can't begin the sentence like this.
+- The result seemed to have been an accident | İki ana cümle yalnız virgülle bağlanamaz. | A comma can't join two main clauses.
+- Not making sure that the result was an accident | Tekrar etmelerinin nedeni olamaz. | This can't explain why they repeated it.
+- So that the result had not been an accident | Tekrar, geçmişteki sonucu değiştiremez. | Repeating can't change what has happened.
+e Amaç: *To + fiil*. Özne ana cümledekiyle aynı.
+n A purpose with the same subject: *To + verb*.
+? mcq | Whatever the reasons for the collapse of the city may have been, ----.
+* it was not abandoned overnight
+- but nobody abandoned it overnight | *Whatever …* yan cümle; *but* ana cümleyi bozar. | After *Whatever …* we need a main clause without *but*.
+- which was not abandoned overnight | Ana cümle yok. | There's no main clause.
+- its people not having left overnight | Çekimli fiil yok. | There's no finite verb.
+- it is not abandoned overnight | Geçmişteki çöküş anlatılıyor. | The collapse is in the past.
+e *Whatever … may have been* = “nedeni ne olursa olsun”; arkasından ana cümle.
+n *Whatever … may have been* is followed by a main clause.
+? mcq | Children understand the word “no” long before ----.
+* they are able to say it
+- they will be able to say it | *before* zaman cümlesinde *will* olmaz. | *will* isn't used after *before* in time clauses.
+- that they are able to say it | *before that* + cümle kurulmaz. | *before that* + clause isn't possible.
+- to be able to say it | *before* arkasından *to* gelmez. | *before* isn't followed by *to*.
+- being able they say it | Yapı bozuk. | The structure is broken.
+e *before* + özne + geniş zaman.
+n *before + subject + present simple*.
+? mcq | Penguins are often described as clumsy; under water, however, ----.
+* they move with astonishing grace
+- they are just as clumsy as on land | *however* karşıtlık ister. | *however* needs a contrast.
+- moving with astonishing grace | Çekimli fiil yok. | There's no finite verb.
+- which they move with great grace | *which* görevsiz. | *which* has no role.
+- because they are unable to fly | Yan cümle tek başına kalıyor. | A dependent clause can't stand alone.
+e *clumsy* karşıtı: *grace*. *however* bunu haber veriyor.
+n *however* prepares the opposite of *clumsy*: *grace*.
+? mcq | Some of the best-known medicines were discovered by accident, ----.
+* penicillin being the most famous example
+- penicillin is the most famous example | İki ana cümle virgülle bağlanmış. | This joins two main clauses with a comma.
+- which penicillin is the most famous example | *of which* gerekirdi. | It would have to be *of which*.
+- whose penicillin is a famous example | *whose* iyelik bildirir. | *whose* expresses possession.
+- for example penicillin was the most famous | Bağlantısız ikinci cümle. | It's a second sentence without a link.
+e Kendi öznesi olan ortaç yapısı: *penicillin being …* (mutlak yapı).
+n An absolute construction: *penicillin being …* has its own subject.
