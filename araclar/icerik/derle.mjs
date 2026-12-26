@@ -129,8 +129,58 @@ function paket() {
   return out;
 }
 
-const R = { okuma: okuma(), dinleme: dinleme(), ders: ders(), paket: paket() };
+/* ---------- yazma: @@ id | grup | düzey | Type | Tür | en az kelime | dakika | aynı görev sayılan eski kimlik ---------- */
+const sayilar = (t) => (t.match(/\d+(?:[.,]\d+)?/g) || []).map((x) => +x.replace(",", "."));
+const GORSEL = ["cizgi", "sutun", "tablo", "pasta", "surec", "harita"];
+/* görselin verisi: G tür | başlık | birim | eksen (alt;üst;adım) ya da not, altında g satırları */
+function gorsel(l) {
+  const G = l.find((x) => x.i === "G"); if (!G) return null;
+  const [tip, ad, birim, ek] = bol(G.v), r = alt(l, "g").map((x) => bol(x.v)), g = { tip, ad, birim }; if (!GORSEL.includes(tip) || !birim) throw new Hata(`${G.no} görsel satırı eksik`);
+  if (tip === "surec") { g.a = r; if (ek === "dongu") g.dongu = 1; if (r.length < 5 || r.some((x) => x.length !== 3)) throw new Hata(`${G.no} süreçte en az beş aşama, her birinde simge | söz | not`); return g; }
+  if (tip === "harita") { g.k = r.map(([ad2, s]) => [ad2, s.split(/\s*;\s*/).map((x) => { const m = /^(\S+) (\d+) (\d+) (\d+) (\d+) (.+)$/.exec(x); if (!m) throw new Hata(`${G.no} harita öğesi: ${x}`); return [m[1], +m[2], +m[3], +m[4], +m[5], m[6]]; })]); return g; }
+  g.x = r[0][1].split(/\s*;\s*/); if (r[0][0] !== "x") throw new Hata(`${G.no} ilk g satırı x olmalı`);
+  g.s = r.slice(1).map(([n, v]) => [n, v.split(/\s*;\s*/).map(Number)]); for (const [n, v] of g.s) if (v.length !== g.x.length || v.some(Number.isNaN)) throw new Hata(`${G.no} ${n}: değer sayısı x ile aynı olmalı`);
+  if (ek === "toplam") g.toplam = 1; else if (ek) g.eksen = ek.split(";").map(Number);
+  if (/^%/.test(birim)) for (const [n, v] of g.s) if (Math.abs(v.reduce((a, b) => a + b, 0) - 100) > 1e-9) throw new Hata(`${G.no} ${n}: yüzdelerin toplamı 100 değil`);
+  return g;
+}
+/* "Belport@2010 / Ashford@2010 = 2" gibi hesapları veriden doğrular; geçen sayıları döndürür */
+function hesap(g, v, no) {
+  const deger = (a, b) => { let i = g.s.findIndex((s) => s[0] === a), j = g.x.indexOf(b); if (i < 0) { i = g.s.findIndex((s) => s[0] === b); j = g.x.indexOf(a); } if (i < 0 || j < 0) throw new Hata(`${no} veride yok: ${a}@${b}`); return g.s[i][1][j]; };
+  const m = /^(.+?) (=|<|>) ([\d.]+)$/.exec(v); if (!m) throw new Hata(`${no} hesap satırı: ${v}`);
+  const t = m[1].split(/ ([-+/*]) /).map((x, i) => (i % 2 ? x : x.includes("@") ? deger(...x.split("@")) : +x)); while (t.length > 1) { let i = t.findIndex((x) => x === "*" || x === "/"); if (i < 0) i = 1; const [a, o, b] = t.slice(i - 1, i + 2); t.splice(i - 1, 3, o === "*" ? a * b : o === "/" ? a / b : o === "+" ? a + b : a - b); }
+  const s = t[0], h = +m[3]; if (!(m[2] === "=" ? Math.abs(s - h) < 1e-9 : m[2] === "<" ? s < h : s > h)) throw new Hata(`${no} hesap tutmuyor: ${v} (sonuç ${s})`); return h;
+}
+function yazma() {
+  const G = {}, out = [], uyar = [];
+  for (const d of dosyalar("yazma")) for (const b of dene(() => bloklar(d)) || []) dene(() => {
+    if (b.tur === "@=") { const [k, sinav, en, tr] = b.ust; G[k] = { sinav, ad: [tr, en], ol: [] }; for (const x of b.l) { if (x.i === "##") { const [e, t] = bol(x.v); G[k].ol.push([t, e, []]); } else if (x.i === "z") G[k].ol.at(-1)[2].push(bol(x.v)); } return; }
+    const [id, gr, lv, ad, tr, en, dk, eski] = b.ust, L = b.l, iki = (i) => alt(L, i).map((x) => { const v = bol(x.v); if (v.length !== 2) throw new Hata(`${x.no} iki dil bekleniyor`); return v; }); kimlik(id, b.yer);
+    if (!G[gr] || !DUZEY.includes(lv) || !(+en > 0) || !(+dk > 0)) throw new Hata(`${b.yer} başlık hatalı`);
+    const o = { id, gr, lv, ad, tr, en: +en, dk: +dk, q: alt(L, "q").map((x) => x.v), h: iki("h")[0], p: alt(L, "1").map((x) => bol(x.v)), S: alt(L, "S").map((x) => x.v), n: iki("N"), y: sozluk(alt(L, "y").map((x) => x.v).join(" ; ")), x: alt(L, "x").map((x) => { const [s, t, e] = bol(x.v), k = s.split(" => "); if (k.length !== 2 || !e) throw new Hata(`${x.no} "yanlış => doğru | neden | why" bekleniyor`); return [k[0], k[1], t, e]; }), z: iki("z") };
+    if (eski) o.eski = eski; const R = alt(L, "R").map((x) => x.v); if (R.length) o.r = R;
+    const D = alt(L, "D").map((x) => { const k = x.v.indexOf(": "); return [x.v.slice(0, k), x.v.slice(k + 2)]; }); if (D.length) o.d = D;
+    const kay = kaynakSatir(L); if (kay.length) o.kaynak = kay;
+    const eksik = [["görev", o.q.length], ["hedef", o.h], ["plan", o.p.length >= 3], ["not", o.n.length >= 2], ["kalıp", o.y.length >= 4], ["yanlış", o.x.length >= 2], ["denetim", o.z.length >= 2], ["tartışma", gr !== "td" || D.length === 3]].filter((x) => !x[1]).map((x) => x[0]); if (eksik.length) throw new Hata(`${b.yer} ${id}: eksik ${eksik.join(", ")}`);
+    const kn = kelimeSay(o.S.join(" ")); if (kn < o.en) throw new Hata(`${b.yer} ${id}: örnek ${kn} kelime, en az ${o.en} olmalı`); o.kn = kn;
+    if (gr === "i1") {
+      const g = gorsel(L); if (!g) throw new Hata(`${b.yer} ${id}: görsel yok`); o.g = g; o.o = bol(tek(L, "o") || ""); o.c = iki("c"); if (o.o.length !== 2 || o.c.length < 2) throw new Hata(`${b.yer} ${id}: genel görünüm (o) ya da iki karşılaştırma (c) eksik`);
+      if (g.s) { const izin = new Set([...g.x.flatMap(sayilar), ...g.s.flatMap((s) => [...s[1], ...sayilar(s[0])]), ...alt(L, "!").map((x) => hesap(g, x.v, x.no))]); for (const [ne, t] of [["örnek", o.S.join(" ")], ["genel görünüm", o.o.join(" ")], ...o.c.map((c) => ["karşılaştırma", c.join(" ")])]) for (const s of sayilar(t.replace(/yüzde (\d)/g, "$1"))) if (!izin.has(s)) throw new Hata(`${b.yer} ${id}: ${ne} içindeki ${s} veride yok`); }
+    }
+    /* kalıplar örnekte gerçekten geçmeli: kelimelerden birinin kökü aranır, kuşkulu olanlar uyarı olur */
+    const T = o.S.join(" ").toLowerCase(); for (const [k] of o.y) { const u = k.toLowerCase().match(/[a-z']+/g), uz = Math.max(...u.map((w) => w.length)); if (!u.some((w) => (w.length >= 4 || w.length === uz) && T.includes({ overtake: "overtook", lead: "led" }[w] || w.slice(0, Math.max(3, w.length - 2))))) uyar.push(`${id}: "${k}" örnekte görünmüyor`); }
+    /* desteye eklenince kalıbın yanında örnekten bir cümle dursun: köklerinin en çok geçtiği cümle */
+    const cum = o.S.filter((x) => !x.startsWith("# ")).flatMap((x) => x.match(/(?:[^.!?]|\.(?=\d))+[.!?]*/g).map((c) => c.replace(/^- /, "").trim())).filter((c) => kelimeSay(c) > 3), kok = (w) => ({ overtake: "overtook", lead: "led" }[w] || w.slice(0, Math.max(3, w.length - 2)));
+    o.y = o.y.map(([k, tr]) => { const u = k.toLowerCase().match(/[a-z']+/g), p = cum.map((c) => { const l = c.toLowerCase(); return (l.includes(k.toLowerCase()) ? 50 : 0) + u.reduce((a, w) => a + (l.includes(kok(w)) ? w.length : 0), 0); }); return [k, tr, cum[p.indexOf(Math.max(...p))]]; });
+    out.push(o);
+  });
+  if (uyar.length) console.log("yazma uyarı:\n  " + uyar.join("\n  "));
+  if (out.length) yaz("yazma.json", { v: 1, g: G, t: out });
+  return out;
+}
+
+const R = { okuma: okuma(), dinleme: dinleme(), ders: ders(), paket: paket(), yazma: yazma() };
 yaz("beceri.json", { b: BECERI, k: KONU });
-const say = { okuma: [R.okuma.length, R.okuma.reduce((a, x) => a + x.s.length, 0)], dinleme: [R.dinleme.length, R.dinleme.reduce((a, x) => a + x.s.length, 0)], ders: [R.ders.length, R.ders.reduce((a, x) => a + x.s1.length + x.s2.length + x.s3.length, 0)], paket: [R.paket.length, R.paket.reduce((a, x) => a + x.s.length, 0)] };
+const say = { okuma: [R.okuma.length, R.okuma.reduce((a, x) => a + x.s.length, 0)], dinleme: [R.dinleme.length, R.dinleme.reduce((a, x) => a + x.s.length, 0)], ders: [R.ders.length, R.ders.reduce((a, x) => a + x.s1.length + x.s2.length + x.s3.length, 0)], paket: [R.paket.length, R.paket.reduce((a, x) => a + x.s.length, 0)], yazma: [R.yazma.length, 0] };
 for (const [k, [a, q]] of Object.entries(say)) console.log(`${k.padEnd(8)} ${String(a).padStart(4)} birim ${String(q).padStart(5)} soru`);
 if (hatalar.length) { console.error(`\n${hatalar.length} HATA\n` + hatalar.slice(0, 60).join("\n")); process.exitCode = 1; }

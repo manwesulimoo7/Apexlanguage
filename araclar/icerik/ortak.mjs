@@ -38,7 +38,7 @@ export function bloklar({ ad, metin }) {
   const out = []; let b = null;
   metin.split("\n").forEach((ham, j) => {
     const s = ham.trimEnd(); if (!s.trim() || s.startsWith("//")) return;
-    const m = /^(@@|@=|##|#[123]|!!|==|\?\d*|[%PDWTMOphqrsenikxcbdwva]|[*\-+=]|\d)(?: (.*))?$/.exec(s);
+    const m = /^(@@|@=|##|#[123]|!!|==|\?\d*|[%PDWTMORGSNphqrsenikxcbdwvagyoz]|[*\-+=!]|\d)(?: (.*))?$/.exec(s);
     if (!m) throw new Hata(`${ad}:${j + 1} anlaşılmayan satır: ${s.slice(0, 70)}`);
     if (m[1] === "@@" || m[1] === "@=") { b = { tur: m[1], ust: bol(m[2] || ""), l: [], yer: `${ad}:${j + 1}` }; out.push(b); return; }
     if (!b) throw new Hata(`${ad}:${j + 1} başlıktan önce satır var`);

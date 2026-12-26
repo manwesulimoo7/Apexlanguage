@@ -1,0 +1,240 @@
+// IELTS Academic Writing Task 1: altı görsel türü. Bütün veriler kurgudur ve ekranda öyle yazar.
+// @@ kimlik | grup | düzey | Type | Tür | en az kelime | dakika | eski: içerik deposundaki kimlik aynı kaldı
+// q görev · h hedef · 1.. plan · G görsel, g verisi · o genel görünüm · c karşılaştırma · S örnek cevap · N örnek neden iyi
+// y kalıp = Türkçesi · x yanlış => doğru · z göreve özel denetim · ! hesap (derleyici veriden denetler)
+
+@@ wr_x2_ielts_t1_graph | i1 | B2 | Line graph | Çizgi grafik | 150 | 20
+q The graph below shows the number of international tourists who visited three cities between 2010 and 2020.
+q Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+h Eğilimi önce bütün hâlinde gör, sonra yalnız önemli sayıları seç. | See the overall trend first, then choose only the numbers that matter.
+G cizgi | International tourists visiting three cities, 2010–2020 | millions of tourists | 0;3;0.5
+g x | 2010; 2012; 2014; 2016; 2018; 2020
+g Ashford | 1.2; 1.5; 1.9; 2.3; 2.6; 1.0
+g Belport | 2.4; 2.3; 2.1; 2.0; 2.2; 0.9
+g Crosshaven | 0.8; 1.1; 1.3; 1.7; 2.1; 0.7
+1 Giriş (1 cümle): grafiğin ne gösterdiğini kendi sözlerinle yaz. "shows the number of" yerine "compares how many" gibi. | Introduction (1 sentence): say what the graph shows in your own words, for example "compares how many".
+1 Genel görünüm (1–2 cümle): sayı verme. Hangi çizgiler yükseliyor, hangisi yatay, sonda ne oluyor? | Overview (1–2 sentences): no numbers. Which lines rise, which one stays level, what happens at the end?
+1 Birinci ayrıntı: başlangıç sıralaması ve Ashford'un Belport'u geçmesi. | First detail paragraph: the order at the start, and how Ashford overtakes Belport.
+1 İkinci ayrıntı: Crosshaven'ın yükselişi ve 2020'deki ortak düşüş. | Second detail paragraph: the rise of Crosshaven and the common fall in 2020.
+o Overall, visitor numbers rose in Ashford and Crosshaven until 2018 but changed little in Belport, and all three cities saw a sharp fall in 2020. | Genel olarak ziyaretçi sayısı 2018'e kadar Ashford ve Crosshaven'da arttı, Belport'ta pek değişmedi; 2020'de ise üç şehirde de sert biçimde düştü.
+c In 2010 Belport received twice as many tourists as Ashford (2.4 million against 1.2 million), but by 2016 Ashford had overtaken it. | 2010'da Belport'a Ashford'un iki katı turist geldi (1.2 milyona karşı 2.4 milyon); 2016'ya gelindiğinde ise Ashford onu geçmişti.
+c Crosshaven started with only a third of Belport's visitors, yet by 2018 the two cities were almost level, at 2.1 and 2.2 million. | Crosshaven başta Belport'un ancak üçte biri kadar ziyaretçi alıyordu; 2018'de ise ikisi neredeyse eşitlendi: 2.1 ve 2.2 milyon.
+S The line graph compares how many international tourists visited three cities between 2010 and 2020.
+S Overall, Ashford and Crosshaven attracted more and more visitors until 2018, while the figure for Belport changed relatively little. In the final two years, however, all three cities experienced a sharp fall.
+S In 2010, Belport was by far the most popular destination, with 2.4 million tourists, twice as many as Ashford (1.2 million). Its numbers then slipped gradually to 2.0 million in 2016 before recovering slightly to 2.2 million in 2018. Ashford, by contrast, grew steadily. It overtook Belport between 2014 and 2016 and reached a peak of 2.6 million in 2018.
+S Crosshaven followed a similar path from a lower starting point. Its figure rose from 0.8 million to 2.1 million over the first eight years, which brought it almost level with Belport. By 2020, however, visitor numbers had dropped to 1.0 million in Ashford, 0.9 million in Belport and only 0.7 million in Crosshaven, the lowest figure recorded in any of the three cities.
+N Genel görünüm ayrı bir paragrafta ve içinde sayı yok. Sınavda en çok unutulan bölüm budur. | The overview has its own paragraph and contains no numbers. It is the part that candidates forget most often.
+N On sekiz sayının hepsi değil, yalnız anlamlı olanlar seçilmiş: başlangıç, geçiş, tepe, son. | Not all eighteen numbers are used, only the ones that matter: the start, the crossing, the peak and the end.
+N Düşüşün nedeni yazılmamış, çünkü grafikte neden yok. | No reason is given for the fall, because the graph does not show one.
+! Belport@2010 / Ashford@2010 = 2
+! Belport@2010 / Crosshaven@2010 = 3
+! 2018 - 2010 = 8
+y by far the most popular = açık arayla en popüler
+y slip gradually to = yavaş yavaş …e gerilemek
+y overtake = geçmek, önüne geçmek
+y reach a peak of = … ile en yüksek noktasına ulaşmak
+y be almost level with = … ile neredeyse eşit olmak
+y by contrast = buna karşılık
+x Ashford increased to 1.4 million between 2010 and 2018. => Ashford increased by 1.4 million between 2010 and 2018. | **To** varılan sayıyı, **by** aradaki farkı gösterir: 1.2'den 2.6'ya çıktı, yani 1.4 arttı. | **To** gives the final number, **by** gives the difference: it went from 1.2 to 2.6, so it rose *by* 1.4.
+x The tourists of Ashford were more than Belport. => Ashford had more tourists than Belport. | Türkçedeki "Ashford'un turistleri Belport'tan fazlaydı" sırası İngilizcede kurulmaz; özne şehir olur, fiil *had*. | English does not copy the Turkish word order: the city is the subject and the verb is *had*.
+x In 2020 all cities were decreased. => In 2020 the figures for all three cities fell. | Azalan şehir değil, sayı. **Decrease** burada edilgen olmaz. | The figures fell, not the cities, and **decrease** is not passive here.
+z Ashford'un Belport'u 2014 ile 2016 arasında geçtiğini söyledin mi? | Did you say that Ashford overtook Belport between 2014 and 2016?
+z 2020'deki düşüşü üç şehir için birlikte anlattın mı? | Did you describe the fall in 2020 for all three cities together?
+z Grafikte olmayan bir neden (salgın, fiyat…) yazmaktan kaçındın mı? | Did you avoid giving a reason that the graph does not show?
+
+@@ wr_x5_ielts_process | i1 | B2 | Process diagram | Süreç şeması | 150 | 20
+q The diagram below shows how paper is recycled.
+q Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+h Aşamaları say, başını ve sonunu söyle, sonra edilgen fiillerle sırayla anlat. | Count the stages, name the first and the last, then describe them in order with passive verbs.
+G surec | How paper is recycled | Simplified diagram | dongu
+g toplama | Used paper is collected | homes and offices
+g ayirma | Paper is sorted | newspapers, office paper, cardboard
+g kamyon | Sorted paper is taken to a paper mill | by lorry
+g tank | Paper is mixed with water and chemicals | it becomes pulp
+g temizleme | Pulp is cleaned | ink, staples and glue are removed
+g elek | Pulp is spread on a moving screen | water drains away
+g merdane | Wet sheet is pressed and dried | heated rollers
+g rulo | New paper is wound onto reels | delivered to shops and printers
+1 Giriş (1 cümle): şemanın ne anlattığını kendi sözlerinle yaz. | Introduction (1 sentence): say what the diagram shows in your own words.
+1 Genel görünüm: kaç aşama var, nerede başlıyor, nerede bitiyor? Bu bir döngü mü? | Overview: how many stages, where does it begin and end? Is it a cycle?
+1 Birinci ayrıntı: fabrikaya kadar olan üç aşama. | First detail paragraph: the three stages before the mill.
+1 İkinci ayrıntı: fabrikadaki beş aşama ve döngünün kapanışı. | Second detail paragraph: the five stages at the mill and the end of the cycle.
+o Overall, the recycling of paper is a cycle of eight stages, from the collection of used paper to the delivery of new reels that may one day be collected again. | Genel olarak kâğıdın geri dönüşümü, kullanılmış kâğıdın toplanmasından yeni ruloların dağıtımına uzanan sekiz aşamalı bir döngüdür; bu rulolar da bir gün yeniden toplanabilir.
+c The first three stages consist of collecting, sorting and transport, whereas the remaining five take place at the paper mill. | İlk üç aşama toplama, ayırma ve taşımadan oluşur; kalan beşi ise kâğıt fabrikasında gerçekleşir.
+c Ink and glue are removed only after the paper has been turned into pulp, and before it is shaped into a sheet. | Mürekkep ve yapıştırıcı, ancak kâğıt hamura dönüştükten sonra ve tabaka hâline getirilmeden önce ayrılır.
+S The diagram illustrates how used paper is turned into new paper.
+S Overall, the process is a cycle that consists of eight stages. It begins with the collection of waste paper and ends with new reels, which are sold, used and eventually collected again.
+S In the first stage, used paper is collected from homes and offices. It is then sorted by type, so that newspapers, office paper and cardboard are kept apart, before it is transported to a paper mill by lorry.
+S At the mill, the paper is mixed with water and chemicals, which turn it into a soft mass known as pulp. After that, the pulp is cleaned: ink, staples and glue are removed. Once it is clean, it is spread on a moving screen, where the water drains away. The wet sheet is subsequently pressed and dried by heated rollers.
+S Finally, the finished paper is wound onto large reels and delivered to shops and printers. After it has been used, it can be collected once more, and the whole process starts again.
+N Bütün aşamalar edilgen: önemli olan kimin yaptığı değil, kâğıda ne olduğu. | Every stage is in the passive: what matters is what happens to the paper, not who does it.
+N Sıra sözleri çeşitli: in the first stage, then, before, after that, once, subsequently, finally. | The sequence words vary: in the first stage, then, before, after that, once, subsequently, finally.
+N Genel görünüm döngüyü ve aşama sayısını söylüyor; tek tek aşama anlatmıyor. | The overview gives the number of stages and says that it is a cycle, without describing single steps.
+y consist of = …dan oluşmak
+y be turned into = …e dönüştürülmek
+y be kept apart = ayrı tutulmak
+y once it is clean = temizlenince, temizlendikten sonra
+y subsequently = ardından
+y the whole process starts again = bütün süreç yeniden başlar
+x First, the paper is collecting. => First, the paper is collected. | Kâğıt kendi kendini toplamaz: **is** + üçüncü hâl. | The paper does not collect anything; it is a passive: **is** + past participle.
+x After the paper sorted, it is taken to a mill. => After the paper has been sorted, it is taken to a mill. | **After** cümle kurar; edilgen yardımcı fiil (has been) düşürülemez. | **After** begins a clause, so the auxiliary (has been) cannot be left out.
+x The process consists from eight stages. => The process consists of eight stages. | "-den oluşmak" Türkçede ayrılma eki alır ama İngilizcesi **consist of**. | Turkish uses a "from" ending here, but English says **consist of**.
+z Sekiz aşamanın hepsini, hiçbirini atlamadan anlattın mı? | Did you describe all eight stages without leaving one out?
+z Sürecin bir döngü olduğunu genel görünümde söyledin mi? | Did you say in the overview that the process is a cycle?
+z Fiillerin çoğu edilgen mi (is collected, is cleaned)? | Are most of your verbs in the passive (is collected, is cleaned)?
+
+@@ yz_i1_sutun | i1 | B2 | Bar chart | Sütun grafik | 150 | 20
+q The bar chart below shows how the employees of one company travelled to work in 2005 and 2025.
+q Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+h İki yılı kategori kategori değil, yönlerine göre grupla: azalanlar ve artanlar. | Group the categories by direction, those that fell and those that rose, rather than going through them one by one.
+G sutun | How employees travelled to work, 2005 and 2025 | % of employees | 0;70;10
+g x | Car; Bus; Train; Bicycle; On foot
+g 2005 | 62; 18; 9; 4; 7
+g 2025 | 38; 14; 17; 19; 12
+1 Giriş (1 cümle): ne, kim, hangi yıllar? | Introduction (1 sentence): what, who, which years?
+1 Genel görünüm: birinci sıradaki değişti mi? Hangi yönde bir kayma var? | Overview: did the most common choice change? What is the general shift?
+1 Birinci ayrıntı: azalanlar (araba, otobüs). | First detail paragraph: the categories that fell (car, bus).
+1 İkinci ayrıntı: artanlar; en büyük artıştan başla. | Second detail paragraph: the categories that rose, beginning with the largest increase.
+o Overall, the car remained the most common means of transport, but its lead shrank considerably as more employees cycled or took the train. | Genel olarak araba en yaygın ulaşım aracı olarak kaldı; ancak bisiklete ve trene binenler arttıkça arayı açtığı fark epey daraldı.
+c The share of employees who drove fell from 62 to 38 percent, while the share who cycled rose from 4 to 19 percent. | Arabayla gelenlerin oranı yüzde 62'den 38'e düşerken bisikletle gelenlerinki yüzde 4'ten 19'a çıktı.
+c Cycling was the least common choice in 2005 but the second most common twenty years later. | Bisiklet 2005'te en az seçilen yoldu; yirmi yıl sonra ikinci sıradaydı.
+S The bar chart compares the ways in which the employees of one company travelled to work in 2005 and 2025.
+S Overall, the car was the most common means of transport in both years, but its lead shrank considerably. Cycling and train travel, by contrast, became far more popular.
+S In 2005, 62 percent of employees drove to work. Twenty years later, this figure had fallen to 38 percent, a drop of 24 percentage points. Bus travel also declined, although only slightly, from 18 to 14 percent.
+S The other three categories moved in the opposite direction. The most striking change concerned the bicycle. A mere 4 percent of employees cycled in 2005, compared with 19 percent in 2025, which made cycling the second most common choice. The share of train passengers almost doubled, from 9 to 17 percent, and the proportion of people who walked grew from 7 to 12 percent.
+S As a result, the gap between the most and the least popular form of transport narrowed from 58 to 26 percentage points.
+N Ayrıntılar yıllara göre değil, yöne göre gruplanmış; bu yüzden metin sayı listesine dönmüyor. | The details are grouped by direction, not by year, so the text does not turn into a list.
+N "Percent" ile "percentage points" ayrılmış: 62'den 38'e düşüş yüzde 24 değil, 24 puandır. | "Percent" and "percentage points" are kept apart: a fall from 62 to 38 is 24 points, not 24 percent.
+N Son cümle iki veriden hesaplanan yeni bir karşılaştırma sunuyor. | The last sentence offers a comparison that is calculated from the data.
+! Car@2005 - Car@2025 = 24
+! Car@2005 - Bicycle@2005 = 58
+! Car@2025 - On foot@2025 = 26
+y means of transport = ulaşım aracı
+y its lead shrank = arayı açtığı fark daraldı
+y a drop of 24 percentage points = 24 puanlık düşüş
+y a mere 4 percent = yalnızca yüzde 4
+y almost double = neredeyse ikiye katlanmak
+y the gap narrowed = aradaki fark daraldı
+x The people who go to work with car decreased. => The proportion of people who drove to work decreased. | Azalan insanlar değil, oranları. "Arabayla" **by car** ya da **drive** ile söylenir, *with car* ile değil. | The proportion fell, not the people, and we say **by car** or **drive**, not *with car*.
+x The percent of cyclists rose. => The percentage of cyclists rose. | **Percent** sayıdan sonra gelir (19 percent); sayı yoksa **the percentage of**. | **Percent** follows a number (19 percent); without a number use **the percentage of**.
+x Car was the most common in 2005 than in 2025. => The car was more common in 2005 than in 2025. | **Than** varsa **more** gerekir; **the most** ile kullanılmaz. | **Than** needs **more**, not **the most**.
+z Azalanları ve artanları ayrı paragraflarda topladın mı? | Did you put the falls and the rises in separate paragraphs?
+z En çarpıcı değişimi (bisiklet) sayılarıyla verdin mi? | Did you give the figures for the most striking change (cycling)?
+z "Percent" ile "percentage points" farkına dikkat ettin mi? | Did you keep "percent" and "percentage points" apart?
+
+@@ yz_i1_tablo | i1 | B2 | Table | Tablo | 150 | 20
+q The table below shows the average amount of water used per person per day in three towns, in litres.
+q Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+h Tabloda çizgi yok, eğilimi sen bulursun: önce toplamlara, sonra en büyük ve en küçük farklara bak. | A table has no lines, so you have to find the pattern: look at the totals first, then at the largest and smallest differences.
+G tablo | Average daily water use per person in three towns | litres | toplam
+g x | Northfield; Millbrook; Eastbay
+g Bathroom | 68; 61; 54
+g Laundry | 22; 24; 19
+g Kitchen | 18; 17; 21
+g Garden | 45; 26; 8
+1 Giriş (1 cümle): ne ölçülmüş, kaç kasaba, kaç kullanım alanı? | Introduction (1 sentence): what is measured, in how many towns, for how many purposes?
+1 Genel görünüm: en çok ve en az kullanan kasaba; her yerde birinci sıradaki alan. | Overview: the towns that use most and least, and the purpose that comes first everywhere.
+1 Birinci ayrıntı: toplamlar ve banyo. | First detail paragraph: the totals and the bathroom.
+1 İkinci ayrıntı: en büyük fark (bahçe), sonra birbirine yakın olanlar. | Second detail paragraph: the widest gap (the garden), then the figures that are close to each other.
+o Overall, people in Northfield used the most water and those in Eastbay the least, and the bathroom accounted for the largest share in every town. | Genel olarak en çok suyu Northfield'da, en azını Eastbay'de yaşayanlar kullandı; her kasabada en büyük pay banyonundu.
+c Garden use varied most: 45 litres in Northfield compared with only 8 litres in Eastbay. | En çok değişen bahçe kullanımıydı: Northfield'da 45 litreye karşı Eastbay'de yalnız 8 litre.
+c Eastbay was the only town where more water was used in the kitchen than for laundry (21 against 19 litres). | Mutfakta çamaşırdan daha çok su harcanan tek kasaba Eastbay'di (19 litreye karşı 21 litre).
+S The table compares average daily water use per person in three towns and shows what the water was used for.
+S Overall, residents of Northfield used the most water and those of Eastbay the least. In all three towns, the bathroom accounted for the largest share, whereas the amount used in the garden differed greatly.
+S The average person in Northfield used 153 litres a day, compared with 128 litres in Millbrook and 102 litres in Eastbay. Bathroom use ranged from 54 litres in Eastbay to 68 litres in Northfield. In Eastbay, it made up more than half of the total.
+S By far the widest gap can be seen in the garden. People in Northfield used 45 litres a day for this purpose, more than five times the figure for Eastbay, where it was only 8 litres. Millbrook lay in between, with 26 litres.
+S The other two categories showed little variation. Laundry required between 19 and 24 litres, and the kitchen between 17 and 21. Eastbay was the only town where more water was used in the kitchen than for laundry.
+N Satır satır okumak yerine büyük farktan küçük farka doğru ilerliyor. | Instead of reading the table row by row, it moves from the largest difference to the smallest.
+N Aralık verme kalıbı ("between 19 and 24 litres") üç sayıyı tek cümlede topluyor. | Giving a range ("between 19 and 24 litres") covers three numbers in one sentence.
+N Oran karşılaştırmaları (more than half, more than five times) tablodan hesaplanmış. | The ratios (more than half, more than five times) are calculated from the table.
+! Bathroom@Northfield + Laundry@Northfield + Kitchen@Northfield + Garden@Northfield = 153
+! Bathroom@Millbrook + Laundry@Millbrook + Kitchen@Millbrook + Garden@Millbrook = 128
+! Bathroom@Eastbay + Laundry@Eastbay + Kitchen@Eastbay + Garden@Eastbay = 102
+! Bathroom@Eastbay / 102 > 0.5
+! Garden@Northfield / Garden@Eastbay > 5
+y account for = (payı) oluşturmak
+y range from … to … = … ile … arasında değişmek
+y make up more than half = yarısından fazlasını oluşturmak
+y by far the widest gap = açık arayla en büyük fark
+y lie in between = ikisinin arasında yer almak
+y show little variation = pek değişmemek
+x Northfield people used water more than Eastbay. => People in Northfield used more water than people in Eastbay. | **More** isimden önce gelir (more water) ve aynı türden iki şey karşılaştırılır: insanlarla insanlar. | **More** comes before the noun (more water), and we compare like with like: people with people.
+x The garden use was 45 liter. => Garden use was 45 litres. | İngilizcede sayıdan sonra birim çoğul olur: 45 **litres**. | After a number the unit is plural in English: 45 **litres**.
+x There is a big difference between Northfield with Eastbay. => There is a big difference between Northfield and Eastbay. | "-ile" burada **and** olur: between A **and** B. | We say between A **and** B, not *with*.
+z Üç kasabanın toplamlarını verdin mi? | Did you give the totals for the three towns?
+z En büyük farkın bahçede olduğunu söyledin mi? | Did you say that the widest gap was in the garden?
+z Bütün sayıları sırayla yazmak yerine aralık verdin mi? | Did you use ranges instead of listing every number?
+
+@@ yz_i1_pasta | i1 | B2 | Pie charts | Pasta grafikler | 150 | 20
+q The pie charts below show how households in one country divided their spending in 1980 and 2020.
+q Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+h İki pastada dilim dilim gezme; yer değiştiren kalemleri bul. | Do not walk around the two charts slice by slice; find the items that changed places.
+G pasta | Household spending by category, 1980 and 2020 | % of total spending
+g x | Food; Housing; Clothing; Transport; Leisure
+g 1980 | 34; 22; 18; 15; 11
+g 2020 | 16; 33; 12; 18; 21
+1 Giriş (1 cümle): iki pasta neyi, hangi yıllar için gösteriyor? | Introduction (1 sentence): what do the two charts show, and for which years?
+1 Genel görünüm: birinci sıra kimden kime geçti? Başka hangi pay belirgin biçimde büyüdü? | Overview: which item lost first place, and to which? Which other share grew clearly?
+1 Birinci ayrıntı: payı küçülenler (yiyecek, giyim). | First detail paragraph: the shares that shrank (food, clothing).
+1 İkinci ayrıntı: payı büyüyenler ve en az değişen. | Second detail paragraph: the shares that grew and the one that changed least.
+o Overall, food was the largest item in 1980, but by 2020 it had been replaced by housing, and leisure had gained in importance. | Genel olarak 1980'de en büyük kalem yiyecekti; 2020'ye gelindiğinde yerini konuta bırakmış, eğlence de önem kazanmıştı.
+c The share spent on food more than halved, from 34 to 16 percent, while the share spent on housing rose from 22 to 33 percent. | Yiyeceğe ayrılan pay yüzde 34'ten 16'ya inerek yarısından da aza düşerken konuta ayrılan pay yüzde 22'den 33'e çıktı.
+c Leisure moved from the smallest share in 1980 (11 percent) to the second largest in 2020 (21 percent). | Eğlence 1980'de en küçük paydan (yüzde 11) 2020'de ikinci en büyük paya (yüzde 21) yükseldi.
+S The two pie charts show how households in one country divided their spending between five categories in 1980 and 2020.
+S Overall, food was the largest item in 1980, but by 2020 its place had been taken by housing. Leisure also gained in importance, while the share spent on clothing shrank.
+S In 1980, just over a third of the household budget (34 percent) went on food. Forty years later, this proportion had more than halved, to 16 percent. Spending on clothing followed the same direction and fell from 18 to 12 percent.
+S Housing showed the opposite trend, rising from 22 to 33 percent. The share spent on leisure nearly doubled, from 11 to 21 percent, so that the smallest item of 1980 became the second largest. Transport changed least, with a modest rise from 15 to 18 percent.
+S Taken together, housing and leisure accounted for 54 percent of spending in 2020, compared with only 33 percent in 1980.
+N Dilimler tek tek sayılmamış; küçülenler ve büyüyenler gruplanmış. | The slices are not listed one by one; they are grouped into those that shrank and those that grew.
+N "Had been taken by housing": 2020'den geriye bakıldığı için past perfect. | "Had been taken by housing": the past perfect looks back from 2020.
+N Son cümle iki dilimi toplayarak grafikte yazmayan ama ondan çıkan bir bilgi veriyor. | The last sentence adds two slices and gives a fact that the charts contain but do not print.
+! Food@2020 / Food@1980 < 0.5
+! Housing@2020 + Leisure@2020 = 54
+! Housing@1980 + Leisure@1980 = 33
+! 2020 - 1980 = 40
+y just over a third = üçte birinden biraz fazlası
+y more than halve = yarısından da aza inmek
+y its place had been taken by = yerini … almıştı
+y gain in importance = önem kazanmak
+y a modest rise = küçük bir artış
+y taken together = birlikte ele alındığında
+x People spent 34 percent of their money to food. => People spent 34 percent of their money on food. | "Yiyeceğe harcamak" İngilizcede **spend … on**. | English says **spend … on** something.
+x The housing was the biggest percent. => Housing accounted for the largest share. | **Percent** bir isim gibi "en büyük" olmaz; **share** ya da **percentage** gerekir. | You cannot say "the biggest percent"; use **share** or **percentage**.
+x In 2020 it is seen a decrease in food. => In 2020 there was a decrease in spending on food. | "Bir azalma görülmektedir" kalıbı böyle çevrilmez: **there was a decrease in …** | This is a word-for-word translation; English says **there was a decrease in …**
+z Birinci sıranın yiyecekten konuta geçtiğini genel görünümde söyledin mi? | Did you say in the overview that housing replaced food as the largest item?
+z En az değişen kalemi (ulaşım) belirttin mi? | Did you mention the item that changed least (transport)?
+z Paylardan söz ederken "share", "proportion", "accounted for" gibi sözler kullandın mı? | Did you use words such as "share", "proportion" and "accounted for"?
+
+@@ yz_i1_harita | i1 | B2 | Maps | Haritalar | 150 | 20
+q The maps below show the village of Saltby in 1990 and today.
+q Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+h Önce neyin yerinde kaldığını, sonra neyin eklendiğini, kalktığını ve dönüştüğünü bul. | First find what has stayed the same, then what has been added, removed or converted.
+G harita | The village of Saltby in 1990 and today | Not to scale
+g 1990 | deniz 0 58 100 14 The sea; yol 0 34 100 5 Main Road; orman 2 3 26 26 Woodland; tarla 34 3 62 26 Farmland; ev 6 43 26 9 Cottages; bina 37 43 29 9 Fish market; iskele 49 52 5 12 Pier; bina 72 43 22 9 School
+g Today | deniz 0 58 100 14 The sea; yol 0 34 100 5 Main Road; orman 2 3 26 13 Woodland; otopark 2 17 26 12 Car park; ev 34 3 38 26 New houses; bina 76 3 20 26 School; ev 6 43 26 9 Cottages; bina 37 43 29 9 Restaurant; iskele 49 52 5 12 Pier; otel 72 43 22 9 Hotel
+1 Giriş (1 cümle): neresi, hangi iki dönem? | Introduction (1 sentence): which place, which two periods?
+1 Genel görünüm: köyün karakteri nasıl değişti? Neler yerinde duruyor? | Overview: how has the character of the village changed? What has stayed the same?
+1 Birinci ayrıntı: Main Road'un kuzeyi. | First detail paragraph: the area north of Main Road.
+1 İkinci ayrıntı: yol ile deniz arası. | Second detail paragraph: the area between the road and the sea.
+o Overall, Saltby has changed from a small farming and fishing village into a larger place with new homes and facilities for visitors, although the road, the cottages and the pier are still there. | Genel olarak Saltby küçük bir çiftçi ve balıkçı köyünden, yeni evleri ve ziyaretçilere yönelik tesisleri olan daha büyük bir yere dönüştü; yine de yol, eski evler ve iskele yerinde duruyor.
+c North of Main Road, the farmland has been replaced by new houses, and about half of the woodland has been cleared to make room for a car park. | Main Road'un kuzeyinde tarlaların yerini yeni evler aldı; ormanlık alanın yaklaşık yarısı da otopark yapmak için kesildi.
+c Near the sea, the fish market has been converted into a restaurant, and a hotel now stands where the school used to be. | Deniz kıyısında balık pazarı restorana çevrildi; eskiden okulun olduğu yerde bugün bir otel var.
+S The maps show how the village of Saltby has developed since 1990.
+S Overall, it has changed from a small farming and fishing village into a larger place with new homes and facilities for visitors. The main road, the cottages and the pier, however, are still in the same position.
+S The most noticeable changes have taken place to the north of Main Road. In 1990, this area consisted of woodland in the west and farmland in the east. The farmland has since been replaced by new houses and by the school, which has moved to the north-eastern corner of the village. About half of the woodland has been cleared to make room for a car park.
+S There have also been changes between the road and the sea. The fish market, which stood in front of the pier, has been converted into a restaurant. To the east of it, a hotel has been built on the site of the old school. The row of cottages in the west is the only group of buildings that has kept both its place and its function.
+N Yönler (to the north of, in the west) okuru haritada gezdiriyor. | Directions (to the north of, in the west) guide the reader across the map.
+N Geçmişteki durum past simple, bugüne uzanan değişim present perfect ile verilmiş. | The past simple describes 1990; the present perfect describes changes up to today.
+N Dönüşümler ayrı fiillerle anlatılmış: replaced by, converted into, moved to, cleared. | Each kind of change has its own verb: replaced by, converted into, moved to, cleared.
+y be replaced by = yerini … almak
+y be converted into = …e dönüştürülmek
+y be cleared to make room for = …e yer açmak için temizlenmek
+y on the site of = …in bulunduğu yerde
+y to the north of = …in kuzeyinde
+y facilities for visitors = ziyaretçilere yönelik tesisler
+x In the north of Main Road there were farmland. => To the north of Main Road there was farmland. | **Farmland** sayılamaz: there **was**. Yolun dışında kalan yer için **to the north of**. | **Farmland** is uncountable: there **was**. For a place outside the road, say **to the north of**.
+x The fish market changed to restaurant. => The fish market has been converted into a restaurant. | Binayı insanlar dönüştürdü: edilgen ve **into a**. | People converted the building: use the passive and **into a**.
+x A hotel is made instead of the school. => A hotel has been built where the school used to be. | Bina **build** ile kurulur; "eskiden … olan yerde" için **where … used to be**. | Buildings are **built**; for the old position say **where … used to be**.
+z Değişmeden kalanları (yol, evler, iskele) söyledin mi? | Did you mention what has not changed (road, cottages, pier)?
+z Okulun taşındığını ve yerine otel yapıldığını anlattın mı? | Did you explain that the school has moved and a hotel stands in its place?
+z Yer bildirirken yön sözleri kullandın mı? | Did you use directions to say where things are?
