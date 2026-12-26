@@ -1,0 +1,185 @@
+// IELTS Academic Reading, ikinci dizi: başlık, bilgi bulma, cümle sonu, kısa cevap
+
+@@ ielts-baslik-02 | IELTS | baslik | B2 | genel | IELTS Academic Reading
+h Başlık, paragrafın *bütününü* söylemeli. Paragrafta geçen bir kelimeyi yineleyen başlığa hemen atlama. | The heading must fit the *whole* paragraph. Don't choose one only because it repeats a word from the text.
+P By the beginning of the eighteenth century, sailors could work out fairly easily how far north or south they were: the height of the sun at midday told them. How far east or west they had come was another matter. Captains estimated it from their speed and direction, and small errors added up week after week. Ships missed islands where they had hoped to find water, or ran onto rocks that, according to the map, were still a day away. In 1707 four British warships were lost off the Isles of Scilly, and well over a thousand men with them.
+P The solution was easy to describe. The Earth turns once in twenty-four hours, which makes fifteen degrees in an hour. Suppose that it is noon where you are, and that a clock which still shows the time of your home port says three. You are then forty-five degrees west of home. All that a ship needed was a clock that kept time. But the best clocks of the period had pendulums, which are useless on a rolling deck, and metal parts that grew longer or shorter with every change of temperature. At the equator, a clock that was wrong by four minutes meant an error of more than a hundred kilometres.
+P In 1714 Parliament offered up to £20,000, a fortune at that time, to anyone who could show a ship its position to within half a degree. Suggestions poured in. One proposal was to anchor ships right across the ocean and to have them fire a gun at fixed times. More serious minds looked to the sky: if the path of the moon could be predicted exactly, the stars themselves would serve as a clock. Hardly anyone expected the answer to come from a village in the north of England.
+P John Harrison was a carpenter who had taught himself to make clocks. In his first sea clock, finished in 1735, two swinging balances were connected in such a way that the movement of the ship made no difference. On the way back from a trial voyage to Lisbon, he was able to tell the officers that the land ahead was not the point they took it for and that they were some sixty miles off course. Harrison, however, saw only what was wrong with it. He built a second clock, discovered a fault and never let it go to sea. The third occupied him for nineteen years, and in the end he gave that up as well.
+P What changed his mind was an ordinary object in his own pocket. A watch that had been made for him kept far better time than he had thought possible, and he realised that he had been working on the wrong scale. His fourth timekeeper weighed little more than a kilogram, measured thirteen centimetres across and looked like a large pocket watch. In 1761 his son William took it to Jamaica. After eighty-one days at sea it was five seconds slow.
+P The prize, one might think, was won. The commissioners who had to decide, some of them astronomers with a method of their own, were not so sure. Perhaps it had been luck, and a single watch was of little use to a whole navy. They asked for a second voyage, then for the drawings, then for proof that other craftsmen could copy it. Harrison was given half of the sum in 1765. The full reward was never paid, although Parliament, once the King had taken his side, granted him a further amount when he was eighty. By the early nineteenth century clocks of this kind were becoming part of a ship's normal equipment.
+W estimated=tahmin ederdi; warships=savaş gemileri; pendulums=sarkaçlar; deck=güverte; anchor=demirlemek; carpenter=marangoz; swinging balances=salınan denge kolları; off course=rotanın dışında; fault=kusur; scale=ölçek; commissioners=kurul üyeleri; craftsmen=zanaatkârlar; granted=verdi, bağışladı
+O A maker who was never satisfied; Why the sun was no help to sailors; Smaller proves better; Success without full recognition; A reward that attracted strange ideas; The price of not knowing one's position; How astronomers found the answer; Simple in theory, hard in practice; A copy that surpassed the original
+% Royal Museums Greenwich: Harrison's clocks and the longitude problem | https://www.rmg.co.uk/stories/time/harrisons-clocks-longitude-problem
+% Wikipedia: John Harrison | https://en.wikipedia.org/wiki/John_Harrison
+? sec ana-fikir | Paragraph A
+= 6
+x 2 | Güneş işe yarıyordu: kuzey ile güneyi gösteriyordu. | The sun did help: it told them how far north or south they were.
+k small errors added up week after week // four British warships were lost
+e Yerini bilmemenin bedeli: kaçırılan adalar, kayalar, batan gemiler.
+n Not knowing one's position cost ships and lives.
+? sec ana-fikir | Paragraph B
+= 8
+k The solution was easy to describe. // useless on a rolling deck
+e Anlatması kolay (*easy to describe*), ama saat gemide çalışmıyor.
+n The idea is *easy to describe*, but no clock would work on a ship.
+? sec ana-fikir | Paragraph C
+= 5
+x 7 | Gökyüzü yalnız bir öneriydi; astronomlar burada cevabı bulmuyor. | The sky was only one of the suggestions; nobody finds the answer here.
+k Suggestions poured in.
+e Ödül ve ona gelen öneriler, okyanusa dizilen gemiler gibi.
+n The reward, and proposals such as ships anchored across the ocean.
+? sec ana-fikir | Paragraph D
+= 1
+x 4 | Bu paragrafta sorun başkalarının değil, kendisinin beğenmemesi. | Here it's Harrison himself who isn't pleased, not other people.
+k Harrison, however, saw only what was wrong with it.
+e İlki işe yaradı ama o yine kusur gördü; ikincisini ve üçüncüsünü de bıraktı.
+n The first clock worked, but he saw only its faults, and he gave up two more.
+? sec ana-fikir | Paragraph E
+= 3
+x 9 | Cep saati bir kopya değil, fikir verdi. | The watch gave him an idea; it wasn't a copy.
+k he had been working on the wrong scale // looked like a large pocket watch
+e Yanlış ölçekte çalıştığını anladı: küçük olan daha iyi çıktı.
+n He had been *working on the wrong scale*: the small one was better.
+? sec ana-fikir | Paragraph F
+= 4
+x 7 | Kurulda astronomlar var, ama işe yarayan yine Harrison'ın saati. | There are astronomers on the board, but it is Harrison's clock that is used.
+k The full reward was never paid
+e Saat başarılı, ama ödülün tamamı hiç verilmedi.
+n The clock succeeded, but the full reward was never paid.
+
+@@ ielts-bilgi-02 | IELTS | bilgi | C1 | genel | IELTS Academic Reading
+h Her maddede aranan *tür*ü bul: bir görüş mü, bir neden mi, bir işlem mi? Sonra o türü taşıyan paragrafı ara. | First decide what *kind* of information is meant: an opinion, a reason, a process? Then look for the paragraph that contains it.
+P Until about two hundred years ago, there were only a few ways of keeping food for the winter or for a long voyage. It could be dried, salted, smoked or laid in vinegar. All of these methods worked, and all of them changed the food so much that it hardly tasted of what it had been. Worse still, sailors who lived for months on salt meat and dry bread often fell ill. In 1795, with a war to fight on several fronts, the French government offered 12,000 francs to anyone who could find something better.
+P The man who won the money was neither a chemist nor an officer but a maker of sweets. Nicolas Appert knew how to handle sugar, syrup and fruit, and he went on experimenting for fourteen years. He filled strong glass jars with soup, beans, milk or cherries, closed them with corks, sealed the corks with wax, wrapped the jars in cloth in case they should burst, and stood them in boiling water. How long they had to stay there he found out by trying, separately for each kind of food.
+P The navy tested his jars at sea, and a famous Paris gourmet recommended the peas to his readers. But the prize had a condition attached to it: the winner was to make his method public. Appert's book came out in 1810, and from that moment anyone who could read was free to imitate him. Before the year was over, a patent for keeping food in containers of tin had been taken out in London.
+P What neither Appert nor his imitators could say was why the method worked. Appert only knew that two things mattered, heat and the absence of air. One of the leading chemists of the day examined the jars and declared that food was spoilt by oxygen. It took another fifty years before Louis Pasteur showed that the real enemies were living things too small to be seen, and that the boiling water had killed them. A technique had been feeding thousands of people for half a century before science caught up with it.
+P Tinned food was welcome on ships and expeditions long before it reached the ordinary kitchen. One reason was the price. Another was that nobody had given much thought to how to get at the contents. The walls of the first tins were so thick that people attacked them with a hammer and chisel, and soldiers used their bayonets. A proper opener did not appear until several decades later.
+P Today the tin has a poor reputation. It is something for the back of the cupboard, for camping or for bad days. This is hardly fair. Vegetables are often sealed within hours of being picked, while the “fresh” ones in the shop may have spent a week on the road. It is true that some vitamins are lost in the heat, but others survive it. And in a world that wastes about a third of its food, there is something to be said for a meal that can wait for years. Appert, who died poor and was buried in a common grave, might have been comforted by that.
+W voyage=deniz yolculuğu; vinegar=sirke; fronts=cepheler; syrup=şurup; sealed=mühürledi, hava geçirmez biçimde kapattı; burst=patlamak; gourmet=yemek uzmanı; condition=koşul; imitate=taklit etmek; patent=patent; spoilt=bozulmuş; caught up with=yetişti; chisel=keski; bayonets=süngüler; reputation=ün; common grave=toplu mezar
+% Smithsonian Magazine: The Father of Canning Knew His Process Worked, But Not Why | https://www.smithsonianmag.com/smart-news/father-canning-knew-his-process-worked-not-why-it-worked-180961960/
+% HISTORY: What It Says on the Tin, a Brief History of Canned Food | https://www.history.com/articles/what-it-says-on-the-tin-a-brief-history-of-canned-food
+? par ayrinti | an explanation by an expert that later turned out to be wrong
+= D
+x F | F'de yanlış çıkan bir açıklama yok; konserveye ilişkin bir önyargı var. | F deals with a prejudice, not with a scientific explanation.
+k One of the leading chemists of the day examined the jars and declared that food was spoilt by oxygen.
+e Kimyacı “oksijen bozar” dedi; Pasteur gerçek nedenin canlılar olduğunu gösterdi.
+n The chemist blamed oxygen; Pasteur showed that tiny living things were the cause.
+? par ayrinti | a step-by-step account of how something was done
+= B
+x E | E'de yalnız kutuların neyle açıldığı var, bir işlemin basamakları değil. | E mentions tools for opening tins, but not the steps of a process.
+k He filled strong glass jars with soup, beans, milk or cherries, closed them with corks, sealed the corks with wax
+e Doldurdu, kapattı, mühürledi, sardı, kaynattı: işlemin basamakları.
+n Filled, closed, sealed, wrapped, boiled: the steps are listed in order.
+? par neden-sonuc | the reason why an inventor could not keep a secret
+= C
+k the winner was to make his method public
+e Ödülün koşulu, yöntemi herkese açıklamaktı.
+n The condition of the prize was that he had to publish his method.
+? par tutum | a common opinion with which the writer disagrees
+= F
+x A | A eski yöntemlerin sakıncalarını anlatıyor; yazar bir görüşe karşı çıkmıyor. | A describes the drawbacks of old methods; the writer isn't arguing against an opinion.
+k This is hardly fair.
+e Yaygın görüş: konserve kötüdür. Yazar: *This is hardly fair.*
+n People look down on tins; the writer says *This is hardly fair.*
+? par ayrinti | the disadvantages of earlier methods
+= A
+k it hardly tasted of what it had been // often fell ill
+e Tat kayboluyor, denizciler hastalanıyordu.
+n The taste was lost, and sailors fell ill.
+? par ayrinti | an example of a new product that was difficult to use
+= E
+k nobody had given much thought to how to get at the contents
+e Kutu vardı ama açacağı yoktu.
+n The tin existed, but there was no good way to open it.
+
+@@ ielts-sonu-02 | IELTS | sonu | B2 | genel | IELTS Academic Reading
+h Önce dil bilgisi uyan sonları ayır, sonra anlamı metinle karşılaştır. Doğru görünen ama metinde olmayan sonlara dikkat. | First find the endings that fit the grammar, then check the meaning in the text. Beware of endings that sound true but aren't in the passage.
+P The thin black sheets that are wrapped round sushi are made from a seaweed called nori. People in Japan have been gathering it for centuries, yet until the middle of the twentieth century nobody knew where it came from. Every autumn the growers put branches or nets into the shallow water and hoped that the young plants would settle on them. In some years they did; in others the nets remained empty. In 1948, after a series of typhoons, the nori disappeared almost completely, and with it the income of whole villages.
+P The answer came from the other side of the world. Kathleen Drew had taught botany at the University of Manchester until she married in 1928. The university did not employ married women as lecturers, so she lost her post, but she went on with her research without a salary. For nine years she tried to grow laver, a close relative of nori that is eaten in Wales, from its spores. Nothing came of it. Then she put some old oyster shells into the tank, and before long fine pink threads were spreading over them.
+P Such threads were nothing new to botanists. They had long had a name of their own and had been regarded as a separate plant. Drew realised that they were laver at another stage of its life. During the summer the plant lives hidden in shells on the sea bed; when the water gets cooler, it releases spores that grow into the broad leaves which people eat. She described her discovery in 1949, in a short letter to the journal *Nature*.
+P Sokichi Segawa, a professor in the south of Japan, saw what this meant. If the plant spent the summer in shells, the growers could look after the shells. He and others developed a method in which the threads are kept in tanks full of oyster shells until a change of temperature makes them release their spores, at the very moment when the nets are ready. The harvest no longer depended on luck, and the method is still in use.
+P Kathleen Drew-Baker died in 1957 without ever having travelled to Japan. In her own country hardly anyone knows her name. In the town of Uto, however, a monument to her stands beside a shrine overlooking the sea. Every year on 14 April people gather there to thank the woman they call the Mother of the Sea.
+W seaweed=deniz yosunu; shallow=sığ; settle=yerleşmek, tutunmak; typhoons=tayfunlar; income=gelir; botany=bitki bilimi; lecturers=öğretim görevlileri; salary=maaş; spores=sporlar; oyster shells=istiridye kabukları; threads=ince iplikler; releases=salar; shrine=tapınak
+O because her experiments had come to nothing.; could not tell whether there would be a harvest.; honour someone who never visited their country.; allows growers to decide when the spores are released.; had taken one plant for two different ones.; because she had got married.; brought the first oyster shells to Japan.; gave up growing seaweed for good.; revealed a part of the plant's life that had been overlooked.
+% Smithsonian Ocean: the mother of nori | https://ocean.si.edu/node/110708
+% AFP: The UK botanist who helped revive Japan's seaweed industry | https://www.afpbb.com/articles/-/3471498
+% Wikipedia: Kathleen Drew-Baker | https://en.wikipedia.org/wiki/Kathleen_Drew-Baker
+? sec ayrinti | Before 1949, Japanese nori growers …
+= 2
+x 8 | 1948 kötüydü, ama yetiştiriciliği temelli bıraktıkları söylenmiyor; yöntem sonradan işe yaradı. | 1948 was a bad year, but the text doesn't say that they stopped for good.
+k hoped that the young plants would settle on them. In some years they did; in others the nets remained empty.
+e Bazı yıllar tutuyor, bazı yıllar tutmuyordu: önceden bilemezlerdi.
+n Some years were good and others weren't; they could only hope.
+? sec neden-sonuc | Kathleen Drew lost her post …
+= 6
+x 1 | Deneyleri dokuz yıl sonuç vermedi, ama işini bu yüzden kaybetmedi. | Her experiments failed for years, but that isn't why she lost her job.
+k The university did not employ married women as lecturers, so she lost her post
+e Üniversite evli kadınları çalıştırmıyordu.
+n The university did not employ married women.
+? sec neden-sonuc | The oyster shells in the tank …
+= 9
+x 7 | Kabukların Japonya'ya götürülmesinden söz edilmiyor. | Nothing is said about bringing shells to Japan.
+k During the summer the plant lives hidden in shells on the sea bed
+e Kabuklarda çıkan iplikler, bitkinin gözden kaçmış evresiydi.
+n The threads on the shells were a stage of its life that nobody had recognised.
+? sec ayrinti | Earlier botanists …
+= 5
+k had been regarded as a separate plant
+e Aynı bitkinin iki evresini iki ayrı bitki sanmışlardı.
+n They regarded the threads as a separate plant.
+? sec ayrinti | The method developed in Japan …
+= 4
+k a change of temperature makes them release their spores, at the very moment when the nets are ready
+e Sıcaklığı değiştirerek sporun salınma zamanını belirliyorlar.
+n By changing the temperature, growers choose the moment.
+? sec ayrinti | The people who meet in Uto every April …
+= 3
+k without ever having travelled to Japan
+e Andıkları kişi Japonya'ya hiç gitmedi.
+n The woman they thank never travelled to Japan.
+
+@@ ielts-kisa-02 | IELTS | kisa | B2 | genel | IELTS Academic Reading
+h Cevabı metindeki kelimelerle yaz: en çok ÜÇ KELİME ya da bir sayı. Sorular metnin sırasını izler. | Use words from the text: NO MORE THAN THREE WORDS or a number. The questions follow the order of the text.
+P One evening in November 2009, Norwegian television broadcast a railway journey. There was no murder, no romance and no famous face. For more than seven hours, viewers saw what the driver of the train between Bergen and Oslo sees: rails, snow and more rails. Whenever the train entered one of the 182 tunnels, the screen was filled with old films or with interviews. The line was a hundred years old that year, and a programme of this kind, one would think, was for railway enthusiasts only. More than a million people, about a quarter of the population, watched at least part of it.
+P Encouraged by this success, the broadcaster went to sea. In the summer of 2011 it followed the ship that carries passengers and goods along the coast from Bergen to Kirkenes in the far north. The programme was live and went on day and night, for 134 hours. At least half of the country tuned in at some point, and people came down to the harbours to wave at the cameras.
+P Since then “slow television”, as it is called, has looked at the most ordinary things. One evening was devoted to firewood. Experts discussed how to cut, stack and dry it, and after that the camera simply watched a fire burn. On another evening, four hours of conversation about knitting were followed by an attempt on a world record: a team tried to turn the wool of a sheep into a finished jumper faster than anyone had done before. They failed. A plan to accompany reindeer on their long walk to the summer pastures had to be changed again and again, because the animals took no notice of the timetable.
+P Why do people watch? Those who make the programmes insist that they are not about nothing. An ordinary documentary, they say, decides for us what is important and leaves out the hours in between. Here nothing is left out, and so all viewers have to choose for themselves what to look at: a house on a slope, a cow, a stranger hanging out the washing. What is missing is not events but speed.
+W broadcast=yayımladı; viewers=izleyiciler; enthusiasts=meraklılar; tuned in=yayını açtı; devoted to=ayrılmıştı; stack=istiflemek; knitting=örgü; jumper=kazak; accompany=eşlik etmek; pastures=otlaklar; slope=yamaç
+% Life in Norway: Norway's Slow TV | https://lifeinnorway.net/norway-slow-tv
+% Wikipedia: Slow television | https://en.wikipedia.org/wiki/Slow_television
+? fill ayrinti | What did viewers see during the tunnels, apart from interviews? ____
+= old films / old film / films
+x snow | Kar, tünellerin dışında görülüyordu. | They saw snow outside the tunnels.
+k the screen was filled with old films or with interviews
+e *apart from interviews* = röportajlar dışında: *old films*.
+n *apart from interviews* leaves *old films*.
+? fill sayi-ad | For how long was the sea journey broadcast? ____
+= 134 hours / 134 / a hundred and thirty-four hours / one hundred and thirty-four hours
+x seven hours | Yedi saat tren yolculuğunun süresi. | Seven hours was the length of the railway programme.
+x more than seven hours | Bu, tren yolculuğunun süresi. | This was the length of the railway programme.
+k went on day and night, for 134 hours
+e Deniz yolculuğu: *134 hours*. Yedi saat trenindi.
+n The sea journey took *134 hours*; seven hours was the train.
+? fill ayrinti | What could people watch after the experts had talked about firewood? ____
+= a fire / fire / a fire burn / a burning fire
+k after that the camera simply watched a fire burn
+e Önce konuşma, sonra yanan ateş.
+n First the discussion, then a burning fire.
+? fill ayrinti | What did the knitting team fail to break? ____
+= a world record / world record / the world record
+k followed by an attempt on a world record
+e *an attempt on a world record* … *They failed*: rekoru kıramadılar.
+n They made an attempt on *a world record*, and *they failed*.
+? fill ayrinti | Who or what made it impossible to keep to a plan? ____
+= reindeer / the reindeer / the animals / animals
+x a team | Takım rekoru kıramadı; planı bozan hayvanlardı. | The team failed to break a record; it was the animals that upset the plan.
+k the animals took no notice of the timetable
+e *took no notice of the timetable* = programa aldırmadılar: ren geyikleri.
+n The reindeer *took no notice of the timetable*.
+? fill tutum | According to the last sentence, what does this kind of television lack? ____
+= speed
+x events | *not events but speed*: eksik olan olay değil. | *not events but speed*: events aren't what is missing.
+k What is missing is not events but speed.
+e *What is missing* = *what it lacks*: *speed*.
+n *What is missing* = *what it lacks*: *speed*.
