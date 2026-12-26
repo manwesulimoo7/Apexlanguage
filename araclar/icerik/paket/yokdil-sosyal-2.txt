@@ -1,0 +1,499 @@
+// YÖKDİL Sosyal Bilimler, ikinci dizi: gerçek sınavın cümle uzunluğuna daha yakın
+
+@@ yokdil-kelime_sosyal-03 | YOKDIL | kelime | B2 | sosyal | 2026-YÖKDİL/2
+? mcq | The rapid growth of the city led to a serious housing ----, and rents rose beyond the reach of ordinary families.
+* shortage
+- heritage | *heritage* “miras”. | *heritage* means what the past has left us.
+- percentage | *percentage* “yüzde, oran”. | A *percentage* is a part of a hundred.
+- voyage | *voyage* “deniz yolculuğu”. | A *voyage* is a long journey by sea.
+- advantage | *advantage* “üstünlük”; kiraları yükseltmez. | An *advantage* wouldn't push rents up.
+e *housing shortage* = konut açığı; kiralar bu yüzden yükselir.
+n *a housing shortage* = not enough homes, which is why rents rose.
+? mcq | The discovery of silver ---- thousands of workers to the region within a few years.
+* attracted
+- extracted | *extract* “çıkarmak”; gümüş için kullanılır, işçi için değil. | *extract* is what you do with silver, not with workers.
+- subtracted | *subtract* “(sayıdan) çıkarmak”. | *subtract* means to take one number from another.
+- distracted | *distract* “dikkatini dağıtmak”. | *distract* means to take someone's attention away.
+- contracted | *contract* “kasılmak, hastalık kapmak”. | *contract* means to get smaller or to catch an illness.
+e *attract somebody to a place* = bir yere çekmek.
+n *attract somebody to a place* = make them want to go there.
+? mcq | The two brothers ruled the country ----, each of them for six months of the year.
+* alternately
+- simultaneously | “Aynı anda” demek; oysa altışar ay. | *simultaneously* means at the same time, but each ruled for six months.
+- accidentally | “Kazara” hüküm sürülmez. | Nobody rules a country by accident.
+- previously | *previously* “daha önce”. | *previously* means before that time.
+- reluctantly | “İsteksizce” olabilir ama cümlenin ikinci yarısı sırayı anlatıyor. | The second half is about taking turns, not about how willing they were.
+e “Her biri yılın altı ayında” → *alternately* = dönüşümlü olarak.
+n Each for six months: *alternately* = in turns.
+? mcq | The government ---- pensions for people over seventy, which made a great difference to the poor.
+* brought in
+- took after | *take after* “(ailesinden birine) benzemek”. | *take after* means to be like an older relative.
+- ran into | *run into* “rastlamak, çarpmak”. | *run into* means to meet by chance or to hit.
+- fell behind | *fall behind* “geride kalmak”. | *fall behind* means to make less progress than others.
+- looked into | *look into* “araştırmak”; araştırmak yoksulun yaşamını değiştirmez. | *look into* means to examine, which alone changes nothing for the poor.
+d ds_b1_phrasal_verbs
+e *bring in a law, a tax, a pension* = yürürlüğe koymak.
+n *bring in* = introduce something official.
+? mcq | By the time the treaty was finally signed, the war ---- more than a million lives.
+* had cost
+- has cost | Bugüne uzanan bir durum değil. | The war isn't connected to the present.
+- costs | Geniş zaman geçmişteki olayla bağdaşmaz. | The present doesn't fit a past event.
+- would cost | Gelecek ya da varsayım değil. | It's neither a future nor an imagined event.
+- was costing | *by the time* o ana kadar biten toplamı ister. | *by the time* asks for the total up to that moment.
+d gr_x6_past_perfect
+e *By the time* + geçmiş zaman, ana cümlede *had* + üçüncü biçim.
+n *By the time* + past simple, *had* + past participle in the main clause.
+? mcq | Many historians object ---- the view that the empire collapsed simply ---- account of foreign invasions.
+* to / on
+- against / by | *object against* Türkçe düşünmenin sonucu. | *object against* isn't English.
+- with / for | İki ilgeç de uymaz. | Neither preposition fits.
+- from / in | *in account of* diye bir kalıp yok. | There's no phrase *in account of*.
+- at / of | *of account of* denmez. | *of account of* isn't English.
+d ds_b2_prepositions_verbs
+e *object to* = karşı çıkmak; *on account of* = yüzünden.
+n *object to* something; *on account of* = because of.
+? mcq | ---- nearly half of the population was under eighteen, it is hardly surprising that the city spent so much on schools.
+* Given that
+- In case | Önlem alınmıyor. | There's no precaution here.
+- So that | Amaç anlatılmıyor. | This isn't a purpose.
+- Even though | Karşıtlık yok; şaşırtıcı değil deniyor. | There's no contrast: it is *not* surprising.
+- Unless | İstisna yok. | There's no exception.
+e *it is hardly surprising* bir gerekçe ister: *Given that* = -diği göz önüne alınırsa.
+n *it is hardly surprising* needs a reason: *Given that* = considering that.
+? mcq | The painting, which ---- to be a copy for over a century, turned out to be an original.
+* had been thought
+- had thought | Tablo düşünemez; edilgen gerekir. | A painting can't think, so a passive is needed.
+- has been thought | Yanılgı bitti; artık öyle sanılmıyor. | The mistake is over, so the present perfect doesn't fit.
+- was thinking | Etken ve süren iş. | This is active and continuous.
+- thinks | Etken ve geniş zaman. | This is active and in the present.
+d gr_x6_passive_reporting
+e *turned out*'tan önceki sanı, edilgen: *had been thought to be*.
+n The belief came before *turned out* and is passive: *had been thought to be*.
+
+@@ yokdil-kelime_sosyal-04 | YOKDIL | kelime | B2 | sosyal | 2026-YÖKDİL/2
+? mcq | The new tax met with fierce ---- from farmers, who blocked the roads to the capital.
+* opposition
+- proposition | *proposition* “öneri, önerme”. | A *proposition* is a suggestion or a statement.
+- composition | *composition* “bileşim, beste”. | *composition* is what something is made of, or a piece of music.
+- disposition | *disposition* “mizaç”. | *disposition* is a person's character.
+- exposition | *exposition* “ayrıntılı açıklama”. | An *exposition* is a detailed explanation.
+e *meet with opposition* = tepkiyle, karşı çıkışla karşılaşmak.
+n *meet with fierce opposition* = be strongly resisted.
+? mcq | Although the law ---- employers from paying women less than men, the difference in wages has not disappeared.
+* prohibits
+- obliges | *oblige someone to do* kalıbıyla kullanılır. | *oblige* takes *to do*, not *from doing*.
+- encourages | Hem kalıp hem anlam ters. | Both the pattern and the meaning are wrong.
+- permits | *permit* izin vermek; *from* almaz. | *permit* means to allow and doesn't take *from*.
+- requires | *require someone to do* gerekir. | *require* takes *to do*.
+d gr_x2_gerund_infinitive
+e *prohibit someone from doing* = birinin … -mesini yasaklamak.
+n *prohibit someone from doing something*.
+? mcq | The figures are only ----, since many people in remote villages were never counted.
+* approximate
+- irreplaceable | *irreplaceable* “yeri doldurulamaz”. | *irreplaceable* means that nothing can take its place.
+- unanimous | *unanimous* “oybirliğiyle”. | *unanimous* means that everyone agrees.
+- hereditary | *hereditary* “kalıtsal”. | *hereditary* means passed on from parents.
+- identical | *identical* “tıpatıp aynı”. | *identical* means exactly the same.
+e Herkes sayılmadıysa rakam ancak yaklaşıktır: *approximate*.
+n If not everyone was counted, the figures can only be roughly right.
+? mcq | The novel was ---- ignored when it appeared, but fifty years later it was being taught in every school.
+* largely
+- closely | *closely* “yakından”; *watch closely* denir. | *closely* goes with *watch* or *study*.
+- deeply | *deeply* duygularla kullanılır: *deeply moved*. | *deeply* goes with feelings.
+- mutually | “Karşılıklı” için iki taraf gerekir. | *mutually* needs two sides.
+- precisely | *precisely* “tam olarak”; bir şey tam olarak görmezden gelinmez. | You can't ignore something precisely.
+e *largely ignored* = büyük ölçüde görmezden gelindi.
+n *largely ignored* = noticed by very few people.
+? mcq | The museum, ---- in a former railway station, attracts more than three million visitors a year.
+* housed
+- houses | Ana fiil zaten *attracts*. | The main verb is already *attracts*.
+- housing | Etken: “bir şeyi barındıran” olurdu, nesnesi yok. | This is active and would need an object.
+- to house | Amaç bildirir; cümleye uymaz. | This would express a purpose.
+- having housed | Etken ve geçmişte bitmiş. | This is active and finished in the past.
+d gr_x5_participle_clauses
+e *which is housed in* kısalmış hâli: *housed in*.
+n This is short for *which is housed in*.
+? mcq | The letter is written with a modern kind of ink, so it ---- in the sixteenth century, as the seller claims.
+* cannot have been written
+- must have been written | Tam tersi: modern mürekkep satıcıyı yalanlıyor. | The modern ink proves the seller wrong, so this is the opposite.
+- ought to have been written | “Yazılmış olmalıydı” bir beklentidir. | This expresses an expectation.
+- need not be written | Gereklilikten söz edilmiyor. | This isn't about what is necessary.
+- may be written | Hem zaman hem anlam uymuyor. | Both the time and the meaning are wrong.
+d gr_x5_modals_deduction
+e Kanıt olanaksız gösteriyor: *cannot have been* + üçüncü biçim.
+n The evidence makes it impossible: *cannot have been written*.
+? mcq | The committee interviewed two hundred families, ---- had moved to the city within the last ten years.
+* most of whom
+- most of them | İki ana cümle virgülle birleşmez. | A comma can't join two main clauses.
+- most of which | Aileler insan; *whom* gerekir. | Families are people here, so *whom* is needed.
+- whom most | Söz dizimi bozuk. | The word order is wrong.
+- most who | *of* eksik, biçim de yanlış. | *of* is missing and the form is wrong.
+d gr_x2_relative_clauses
+e *families, most of whom* = ki çoğu.
+n *most of whom* joins the second clause to *families*.
+? mcq | ---- being the smallest country in the region, it has the highest number of universities per head.
+* Despite
+- Although | *Although* arkasından cümle gelir. | *Although* is followed by a clause.
+- Owing to | Küçüklük neden olarak verilmiyor. | Its size isn't given as the reason.
+- Instead of | “Yerine” anlamı yok; ülke hâlâ en küçük. | The country still is the smallest.
+- In case of | *in case of* “durumunda”: *in case of fire*. | *in case of* means “if there is”.
+d gr_x6_contrast_purpose
+e *Despite* + isim ya da *-ing*: küçük olmasına karşın.
+n *Despite* + noun or *-ing*: a contrast between small and highest.
+
+@@ yokdil-tamamla_sosyal-02 | YOKDIL | tamamla | B2 | sosyal | 2026-YÖKDİL/2
+? mcq | Even though the constitution guarantees free speech, ----.
+* several journalists were arrested last year
+- so newspapers can publish whatever they want | *Even though* ile *so* birlikte kullanılmaz. | *Even though* and *so* can't be combined.
+- everyone is allowed to say what they think | Karşıtlık yok; aynı düşünce. | There's no contrast; it's the same idea.
+- because journalists had criticised the government | Ana cümle yok. | There's no main clause.
+- which is why nobody is afraid of speaking openly | Ana cümle yok. | There's no main clause.
+d gr_x6_contrast_purpose
+e Güvence var, *ama* gazeteciler tutuklanıyor.
+n Free speech is guaranteed, but journalists were arrested.
+? mcq | ----, museums would have very little to show from this period.
+* Had the tombs not been discovered by chance
+- If the tombs will not be discovered by chance | *If* bölümünde *will* olmaz; ayrıca geçmiş gerekir. | *will* isn't used here, and the event is in the past.
+- Unless the tombs had not been discovered by chance | İki olumsuz anlamı tersine çevirir. | Two negatives reverse the meaning.
+- When the tombs were not discovered by chance | Gerçek bir olay gibi anlatıyor. | This treats it as something that really happened.
+- The tombs had not been discovered by chance | İki ana cümle virgülle birleşmez. | A comma can't join two main clauses.
+d gr_x5_mixed_conditionals
+e *Had … not been discovered* = *If … had not been discovered*; sonuç bugüne ait.
+n *Had … not been discovered* = *If … had not been discovered*; the result is about today.
+? mcq | Economists still disagree about ----.
+* whether the new tax has helped the poor
+- that the new tax has helped the poor | *about* arkasından *that* gelmez. | *about* isn't followed by *that*.
+- if or not the new tax has helped the poor | İlgeçten sonra *if* kullanılmaz. | *if* isn't used after a preposition.
+- what the new tax has helped the poor | *what* burada bir göreve sahip değil. | *what* has no role in this clause.
+- has the new tax helped the poor | Soru sırası ilgeçten sonra gelmez. | Question order isn't used after a preposition.
+d gr_x5_noun_clauses
+e İlgeç + *whether* + düz cümle sırası.
+n Preposition + *whether* + normal word order.
+? mcq | The earliest cities were founded near rivers, ----.
+* where the soil was rich and water was never far away
+- which the soil was rich and water was never far away | *which* burada boşta kalır. | *which* has no role in this clause.
+- in where the soil was rich and water was never far away | *in where* denmez. | *in where* isn't possible.
+- there the soil was rich and water was never far away | İki ana cümle virgülle birleşmez. | A comma can't join two main clauses.
+- their soil was rich and water was never far away from them | İki ana cümle virgülle birleşmez. | A comma can't join two main clauses.
+d gr_x2_relative_clauses
+e *near rivers, where* = ki orada.
+n *where* refers to a place: near rivers.
+? mcq | So widespread was the fear of the disease ----.
+* that many shops refused to accept coins
+- as many shops refused to accept coins | *so … as* karşılaştırma için kullanılır. | *so … as* is used for comparison.
+- than many shops refused to accept coins | *than* karşılaştırma derecesi ister. | *than* needs a comparative.
+- which many shops refused to accept coins | *which* burada boşta kalır. | *which* has no role in this clause.
+- because many shops refused to accept coins | Neden ile sonuç yer değiştirmiş, kalıp da yarım. | Cause and result are swapped, and the pattern is unfinished.
+d gr_x6_so_such_too_enough
+e *So* + sıfat + *was* + özne + *that*: o kadar … ki.
+n *So* + adjective + *was* + subject + *that*.
+? mcq | ----; on the contrary, it made them more determined than before.
+* The punishment did not frighten the workers
+- The punishment frightened many of the workers | *on the contrary* olumsuz bir cümleyi düzeltir. | *on the contrary* corrects a negative statement.
+- The punishment was announced early in the morning | Saatin karşıtı olmaz. | There's nothing here to be contrary to.
+- The workers had not expected any punishment at all | Beklememek ile kararlılık karşıt değil. | Not expecting it isn't the opposite of being determined.
+- The workers accepted the punishment without a word | Sessizce kabul, *on the contrary* ile değil *however* ile bağlanırdı. | This would need *however*, not *on the contrary*.
+d gr_x6_discourse_markers
+e *on the contrary* = tam tersine: korkutmadı, kararlılıklarını artırdı.
+n *on the contrary* = it did the opposite of frightening them.
+? mcq | It was not the invention of printing alone ----.
+* that made books cheap; paper, too, had come down in price
+- what made books cheap; paper, too, had come down in price | Vurgu cümlesi *that* ister. | A cleft sentence needs *that*.
+- which it made books cheap; paper, too, had come down in price | İki özne var. | There are two subjects.
+- but made books cheap; paper, too, had come down in price | *but* bu kalıbı tamamlamaz. | *but* doesn't complete the pattern.
+- to make books cheap; paper, too, had come down in price | Çekimli fiil gerekir. | A finite verb is needed.
+d gr_x5_cleft_sentences
+e *It was not X alone that …* = yalnız X değildi … -en.
+n *It was not X alone that …* puts the focus on X.
+? mcq | As soon as the new road was completed, ----.
+* people began to leave the villages for the city
+- so people began to leave the villages for the city | *As soon as* ile *so* birlikte kullanılmaz. | *As soon as* and *so* can't be combined.
+- people have begun to leave the villages for the city | Zaman uyumu yok. | The tenses don't match.
+- people leaving the villages for the city | Çekimli fiil yok. | There's no finite verb.
+- people will begin to leave the villages for the city | Geçmişteki olayla gelecek bağdaşmaz. | The future doesn't fit a past event.
+e *As soon as* + geçmiş zaman, ana cümle de geçmiş zaman.
+n *As soon as* + past simple, past simple in the main clause.
+
+@@ yokdil-tamamla_sosyal-03 | YOKDIL | tamamla | B2 | sosyal | 2026-YÖKDİL/2
+? mcq | ----, the emperor rarely left his palace during the last years of his life.
+* Fearing that he would be murdered
+- He feared that he would be murdered | İki ana cümle virgülle birleşmez. | A comma can't join two main clauses.
+- It was feared that he would be murdered | İki ana cümle virgülle birleşmez. | A comma can't join two main clauses.
+- Feared that he would be murdered | Edilgen ortaç burada anlamsız. | The passive participle makes no sense here.
+- To fear that he would be murdered | “Korkmak için” amaç bildirir. | This would express a purpose.
+d gr_x5_participle_clauses
+e *Because he feared* → *Fearing*: özne aynı.
+n *Because he feared* → *Fearing*; the subject is the same.
+? mcq | Children learn a second language best ----.
+* when they need it to make friends
+- unless they need it to make friends | Anlam tersine döner. | This reverses the meaning.
+- so that they need it to make friends | Amaç ile sonuç karışmış. | Purpose and result are confused.
+- although they need it to make friends | Karşıtlık yok. | There's no contrast.
+- in spite of needing it to make friends | İhtiyaç bir engel değil. | Needing it isn't an obstacle.
+e Hangi durumda en iyi? *when they need it*.
+n The clause says in what situation they learn best.
+? mcq | What distinguishes the writer from others of her generation ----.
+* is the humour with which she treats painful subjects
+- the humour with which she treats painful subjects | Ana fiil yok. | There's no main verb.
+- it is the humour with which she treats painful subjects | İki özne var. | There are two subjects.
+- which is the humour with which she treats painful subjects | Ana fiil yok. | There's no main verb.
+- being the humour with which she treats painful subjects | Çekimli fiil yok. | There's no finite verb.
+d gr_x5_noun_clauses
+e *What … generation* bütünüyle özne; arkasından *is* gelir.
+n The whole *What* clause is the subject, so *is* must follow.
+? mcq | The population of the island fell sharply ----.
+* after a ship had brought smallpox from Europe
+- so that a ship brought smallpox from Europe | Nüfus bunun için azalmaz. | This isn't a purpose.
+- although a ship had brought smallpox from Europe | Karşıtlık değil, neden. | Smallpox is the cause, not a contrast.
+- in case a ship brought smallpox from Europe | Önlem anlamı yok. | There's no precaution.
+- by the time a ship brings smallpox from Europe | Zaman uyumu yok. | The tenses don't match.
+d gr_x6_past_perfect
+e Önce hastalık geldi (*had brought*), sonra nüfus düştü (*fell*).
+n First the disease came (*had brought*), then the number fell.
+? mcq | Few people realise ----.
+* how recently the custom was invented
+- how recently was the custom invented | Dolaylı soruda düz cümle sırası olur. | An indirect question has normal word order.
+- that how recently the custom was invented | *that* ile *how* bir arada olmaz. | *that* and *how* can't be combined.
+- how recent the custom was invented | *invented* bir belirteç ister: *recently*. | *invented* needs an adverb: *recently*.
+- the custom how recently was invented | Söz dizimi bozuk. | The word order is wrong.
+d gr_x5_noun_clauses
+e *how recently* + özne + fiil = ne kadar yakın zamanda.
+n *how recently* + subject + verb.
+? mcq | ----, but they also shape the way we remember it.
+* Photographs not only record the past
+- Not only photographs record the past | “Yalnız fotoğraflar değil, başka şeyler de” anlamına gelir. | This would mean that other things record it too.
+- Photographs neither record the past | *neither* yanına *nor* ister. | *neither* needs *nor*.
+- Although photographs record the past | *Although* ile *but* birlikte kullanılmaz. | *Although* and *but* can't be combined.
+- Because photographs record the past | *Because* ile *but* birlikte kullanılmaz. | *Because* and *but* can't be combined.
+e *not only* fiilin hemen önünde, *but … also* ikinci fiille.
+n *not only* stands before the first verb and *but … also* goes with the second.
+? mcq | Had it not been for the letters that he wrote to his brother, ----.
+* we would know very little about the painter's thoughts
+- we knew very little about the painter's thoughts | Koşulun sonucu *would* ister. | The result of the condition needs *would*.
+- so we would know very little about the painter's thoughts | Koşul cümlesinden sonra *so* gelmez. | *so* doesn't follow a condition.
+- we will know very little about the painter's thoughts | Mektuplar var; gerçek gelecek değil. | The letters do exist, so this isn't a real future.
+- knowing very little about the painter's thoughts | Çekimli fiil yok. | There's no finite verb.
+d gr_x5_mixed_conditionals
+e *Had it not been for* = … olmasaydı; sonuç bugüne ait: *would know*.
+n *Had it not been for* = without; the result is about today: *would know*.
+? mcq | The witness could describe the car in detail, ----.
+* yet she was unable to say who had been driving it
+- however she was unable to say who had been driving it | *however* iki cümleyi virgülle bağlamaz. | *however* can't join two clauses with a comma.
+- despite she was unable to say who had been driving it | *despite* arkasından cümle gelmez. | *despite* isn't followed by a clause.
+- nor was she unable to say who had been driving it | *nor* olumsuz bir cümleden sonra gelir. | *nor* follows a negative statement.
+- yet unable to say who had been driving it at that time | Fiil eksik. | The verb is missing.
+d gr_x6_contrast_purpose
+e *yet* bağlaçtır; virgülden sonra tam cümle alır.
+n *yet* is a conjunction and is followed by a full clause.
+
+@@ yokdil-ceviri_sosyal-03 | YOKDIL | ceviri | B2 | sosyal | 2026-YÖKDİL/2
+? mcq | Had the two governments shared what they knew, the attack might well have been prevented.
+* İki hükûmet bildiklerini paylaşmış olsaydı saldırı büyük olasılıkla önlenebilirdi.
+- İki hükûmet bildiklerini paylaştığı için saldırı büyük olasılıkla önlenmiş oldu. | Gerçekleşmemiş durum gerçekmiş gibi verilmiş. | Something that didn't happen is presented as a fact.
+- İki hükûmet bildiklerini paylaşmış olsaydı bile saldırının önlenmesi olanaksızdı. | *might well* “olanaksız” olmuş. | *might well* has become “impossible”.
+- İki hükûmet bildiklerini paylaşırsa bundan sonraki saldırılar büyük olasılıkla önlenebilir. | Geçmiş, geleceğe dönmüş. | The past has become the future.
+- İki hükûmet, saldırıyı önleyebilmek için bildiklerini birbiriyle paylaşmak zorunda kaldı. | Koşul, zorunluluğa dönmüş. | The condition has become an obligation.
+d gr_x6_conditional_alternatives
+e *Had … shared* = paylaşmış olsaydı; *might well have* = büyük olasılıkla … -irdi.
+n *Had … shared* = if they had shared; *might well have* = quite possibly would have.
+? mcq | Not all of the buildings that are described as medieval were in fact built in the Middle Ages.
+* Orta Çağ yapısı diye tanıtılan binalardan bazıları aslında Orta Çağ'da yapılmamıştır.
+- Orta Çağ yapısı diye tanıtılan binaların hiçbiri aslında Orta Çağ'da yapılmamıştır. | *Not all* “hiçbiri” olmuş. | *Not all* has become “none”.
+- Orta Çağ yapısı diye tanıtılan binaların büyük bölümü aslında Orta Çağ'da yapılmıştır. | “Çoğu yapılmıştır” diye bir bilgi yok. | The sentence doesn't say that most of them were.
+- Orta Çağ'da yapılan binalardan bazıları aslında Orta Çağ yapısı diye tanıtılmamaktadır. | Yapılan ile tanıtılan yer değiştirmiş. | “Built” and “described” have been swapped.
+- Orta Çağ'da yapılan binaların tümü, aslında olduğundan daha yeni diye tanıtılmaktadır. | Cümlede olmayan bir bilgi. | This isn't in the sentence.
+d bc_kapsam
+e *Not all … were* = hepsi değil → bazıları öyle değil.
+n *Not all … were* means that some weren't.
+? mcq | The author is said to have burned her early poems because she no longer considered them worth keeping.
+* Yazarın, artık saklanmaya değer bulmadığı için ilk şiirlerini yaktığı söylenir.
+- Yazar, artık saklanmaya değer bulmadığı için ilk şiirlerini yakacağını söylemiştir. | Söyleyen yazar değil; iş de gelecekte değil. | It isn't the author who says it, and it isn't in the future.
+- Yazar, ilk şiirlerini artık saklanmaya değer bulmamış ve hepsini tek tek yakmıştır. | *is said to* kaybolmuş; söylenti kesin bilgi olmuş. | *is said to* is lost, and the rumour has become a fact.
+- Yazarın ilk şiirlerinin, saklanmaya değer bulunmadığı için başkalarınca yakıldığı söylenir. | Yakan kişi değişmiş. | Somebody else has burned them.
+- Yazarın, hâlâ saklanmaya değer bulduğu için ilk şiirlerini yakmaktan vazgeçtiği söylenir. | *no longer* tersine dönmüş. | *no longer* has been reversed.
+d gr_x6_passive_reporting
+e *is said to have burned* = yaktığı söylenir.
+n *is said to have burned* = people say that she burned them.
+? mcq | Yasanın yürürlüğe girmesinin üzerinden on yıl geçmesine karşın işyerlerinin çoğu hâlâ kurallara uymuyor.
+* Although ten years have passed since the law came into force, most workplaces still do not follow the rules.
+- Because ten years have passed since the law came into force, most workplaces no longer follow the rules. | Karşıtlık nedene dönmüş. | The contrast has become a reason.
+- Although ten years have passed since the law came into force, few workplaces still break the rules. | “Çoğu uymuyor” “pek azı çiğniyor” olmuş. | “Most don't follow” has become “few break”.
+- Although the law came into force ten years later, most workplaces still do not follow the rules. | On yıl önce değil, “on yıl sonra” olmuş. | “Ten years ago” has become *ten years later*.
+- The law will come into force in ten years, although most workplaces still do not follow the rules. | Yasa henüz yürürlükte değilmiş gibi. | The law hasn't come into force yet in this version.
+d gr_x6_presentperfect_vs_past
+e “üzerinden on yıl geçti” = *ten years have passed since* + geçmiş zaman.
+n *ten years have passed since* + past simple.
+? mcq | Okula başlama yaşının düşürülmesi, beklenenin aksine, okuma başarısını artırmamıştır.
+* Contrary to expectations, lowering the age at which children start school has not improved reading.
+- As expected, lowering the age at which children start school has not improved reading. | “Beklenenin aksine” tersine dönmüş. | “Contrary to expectations” has been reversed.
+- Contrary to expectations, lowering the age at which children start school has improved reading. | Olumsuzluk kaybolmuş. | The negative has been lost.
+- It was not expected that the age at which children start school would be lowered so soon. | Beklenmeyen şey değişmiş. | A different thing is unexpected here.
+- Contrary to expectations, children who start school later do not read better than others. | Başka bir karşılaştırma yapılmış. | This makes a different comparison.
+e “beklenenin aksine” = *contrary to expectations*; “-mamıştır” = *has not*.
+n “beklenenin aksine” = *contrary to expectations*.
+? mcq | Ressamın son yıllarında yaptığı tablolar sağlığında hiç ilgi görmemişti, bugün ise milyonlarca dolara satılıyor.
+* The paintings that the artist made in his last years attracted no attention in his lifetime, but today they sell for millions of dollars.
+- The paintings that the artist made in his early years attracted no attention in his lifetime, but today they sell for millions of dollars. | “Son yıllar” “ilk yıllar” olmuş. | “Last years” has become *early years*.
+- The paintings that the artist made in his last years attracted attention only in his lifetime, and today nobody is willing to buy them. | İki bilgi de tersine dönmüş. | Both statements have been reversed.
+- The artist, whose paintings sell for millions of dollars today, attracted no attention in his last years and stopped painting altogether. | Resmi bıraktığı bilgisi yok. | Nothing says that he stopped painting.
+- The paintings that the artist made in his last years attracted no attention in his lifetime, nor do they sell for much today. | Karşıtlık kaybolmuş. | The contrast has been lost.
+d gr_x2_relative_clauses
+e “sağlığında” = *in his lifetime*; “ise” = *but*.
+n “sağlığında” here means *in his lifetime*, not “in his health”.
+
+@@ yokdil-paragraf_sosyal-02 | YOKDIL | paragraf | B2 | sosyal | 2026-YÖKDİL/2
+% FORRT Open Social Psychology: groups (Ringelmann; Ingham 1974) | https://forrt.org/open-social-psychology/chapter7.html
+% Freedman ve Fraser (1966): compliance without pressure | https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf
+% American Mathematical Society: The legend of Abraham Wald | https://www.ams.org/samplings/feature-column/fc-2016-06
+% University of Missouri–St. Louis: labour laws after the Black Death | https://www.umsl.edu/~gradyf/medieval/aers$$.htm
+% Bank of England Museum: the invention of banknotes | https://www.bankofengland.co.uk/museum/online-collections/blog/world-first-central-bank-invention-of-banknotes
+? mcq yapi | Which sentence completes the paragraph?
+p In 1913 the French engineer Max Ringelmann described what happens when people pull on a rope together. One man pulled with a force that he called one hundred. ---- In groups of eight the loss was greater still. Part of it comes from the fact that people do not all pull at exactly the same moment. Yet in a later experiment, blindfolded volunteers who only believed that others were pulling with them also made less effort.
+* Two men together, however, did not reach two hundred.
+- Ropes of this kind were used for pulling boats along canals. | Halatın kullanım yeri konu değil. | What ropes are used for isn't the topic.
+- Pulling a heavy load is easier than pushing it up a hill. | *the loss* henüz söylenmemiş olurdu. | *the loss* would refer to nothing.
+- Most of the men were students at an agricultural college. | Kim oldukları *the loss* sözünü açıklamaz. | Who they were doesn't explain *the loss*.
+- He repeated the measurement several times on the same day. | Tekrar, bir kayıp değildir. | Repeating it isn't a loss.
+k In groups of eight the loss was greater still.
+e *greater still* önceki bir kaybı ister: iki kişi 200'e ulaşamadı.
+n *greater still* needs an earlier loss: two men didn't reach 200.
+? mcq yapi | Which sentence completes the paragraph?
+p In 1966 two American psychologists reported on a request that they had made to house owners: would they allow a large and rather ugly sign saying “Drive Carefully” in their front gardens? Only about seventeen per cent agreed. ---- Of these people, seventy-six per cent later accepted the big sign as well. Having once done something small for a good cause, they had perhaps begun to see themselves as people who support such things. Advertisers and salespeople rely on the same trick.
+* Others had first been asked to put up just a tiny sign about safe driving.
+- Road accidents were a serious problem in California in those years. | *these people* için kimse yok. | There'd be no people for *these people* to refer to.
+- The sign was so large that it hid much of the house from the street. | *these people* tabelaya bağlanamaz. | *these people* can't refer to a sign.
+- Most of the families had been living in the same street for many years. | Komşuluk süresi, *as well* sözünü açıklamaz. | This doesn't explain *as well*.
+- The psychologists then gave up the idea and turned to another question. | Araştırma sürüyor; sonraki cümle bunu gösteriyor. | The next sentence shows that the study went on.
+k Of these people, seventy-six per cent later accepted the big sign as well.
+e *these people* ikinci bir grup; *as well* önce küçük bir şeyi kabul ettiklerini gösterir.
+n *these people* are a second group, and *as well* shows that they had accepted something smaller first.
+? mcq yapi | Which sentence completes the paragraph?
+p The plague that reached England in 1348 killed a large part of the population. ---- Those who had survived could therefore ask for two or three times their former wages. In 1351 parliament passed a law that forbade workers to take more than they had earned before the plague. Historians still argue about how much effect it had, but the anger that it caused helped to bring about the great revolt of 1381.
+* Suddenly there were too few hands to bring in the harvest.
+- Doctors at that time had no idea what caused the disease. | Bilgisizlik ücretleri yükseltmez. | Not knowing the cause doesn't raise wages.
+- Rats had probably carried it from one port to the next. | Nasıl yayıldığı, *therefore* ile ücretlere bağlanmaz. | How it spread doesn't lead to higher wages.
+- The king himself did not fall ill and ruled until 1377. | Kralın sağlığı konu değil. | The king's health isn't the topic.
+- Many of the dead had to be buried outside the churchyards. | Mezarlar, ücretlerin nedeni değil. | Burials aren't a reason for higher wages.
+k Those who had survived could therefore ask for two or three times their former wages.
+e *therefore* bir neden ister: çalışacak insan azaldı.
+n *therefore* needs a reason: there weren't enough workers.
+? mcq yapi | Which sentence completes the paragraph?
+p During the Second World War the statistician Abraham Wald studied the damage to American bombers that had come back from battle. According to a well-known account, there were many holes in the wings but few near the engines, so officers wanted to strengthen the wings. ---- Planes that had been hit in the engine, he explained, had not returned to be counted. The story is told today to warn us against studying only the winners. A book about successful companies, for example, says nothing about those that did the same things and failed.
+* Wald advised them to do exactly the opposite.
+- The wings of these planes were over thirty metres long. | *he explained* bir görüş ister. | *he explained* must follow an opinion.
+- Extra metal, of course, makes a plane heavier and slower. | Ağırlık, motorlardaki delikleri açıklamaz. | Weight doesn't explain the holes near the engines.
+- Building a new bomber took thousands of hours of work. | Yapım süresi konu değil. | The time needed to build one isn't the topic.
+- Wald had left Austria shortly before the war began. | Yaşam öyküsü, açıklamayla bağ kurmaz. | His life story doesn't lead to the explanation.
+k Planes that had been hit in the engine, he explained, had not returned to be counted.
+e *he explained*: önce Wald'ın karşı önerisi gelmeli.
+n *he explained* gives the reason for advice that must come first.
+? mcq yapi | Which sentence completes the paragraph?
+p In the seventeenth century Sweden made some of its money out of copper. ---- The largest piece weighed almost twenty kilograms. It is therefore not surprising that people were delighted when, in 1661, a bank in Stockholm began to hand out pieces of paper that could be exchanged for metal. They were the first real banknotes in Europe. Unfortunately, the bank printed more and more of them, and a few years later it collapsed.
+* Since copper was cheap, the coins had to be very heavy.
+- The metal had been known in the region since the Bronze Age. | Eskiliği ağırlığını açıklamaz. | How old it was doesn't explain the weight.
+- Paper money had appeared in China several centuries earlier. | *The largest piece* kâğıt para olamaz. | *The largest piece* can't be paper money.
+- The king wanted his own portrait to appear on every new coin. | Portre, ağırlıkla ilgili değil. | A portrait has nothing to do with weight.
+- Swedish merchants traded with most of the ports on the Baltic. | Ticaret yolları konu değil. | Trade routes aren't the topic.
+k The largest piece weighed almost twenty kilograms.
+e Sonraki cümle ağırlıktan söz ediyor; nedeni bakırın ucuzluğu.
+n The next sentence is about weight, and the reason is that copper was cheap.
+
+@@ yokdil-akis_sosyal-02 | YOKDIL | akis | B2 | sosyal | 2026-YÖKDİL/2
+% Plus Magazine (University of Cambridge): Not just knots, the secrets of khipu | https://plus.maths.org/not-just-knots-secrets-khipu
+% Emerging Infectious Diseases (CDC): etymologia, quarantine | https://wwwnc.cdc.gov/eid/article/19/2/ET-1902
+% UNESCO: the rescue of the Nubian monuments and Abu Simbel | https://whc.unesco.org/en/story-abu-simbel
+% Library of Congress: the Finnish baby box at 85 | https://blogs.loc.gov/law/2022/12/collection-highlights-the-finnish-baby-box-at-85-years-old/
+% Science News: newborn babies may cry in their mother tongues | https://www.sciencenews.org/article/newborn-babies-may-cry-their-mother-tongues.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) The Incas had no writing in the usual sense, but they kept careful records on coloured strings. (II) The kind of knot and its place on the string showed a number, and an empty space stood for zero. (III) Llamas carried goods along the roads of the empire, which were tens of thousands of kilometres long. (IV) Specially trained officials could read these strings, and for a time even Spanish courts accepted them. (V) Whether some of them also told stories is a question that has still not been settled.
+- I | Konuyu veriyor. | It introduces the topic.
+- II | Kayıtların nasıl tutulduğunu açıklıyor. | It explains how the records were kept.
+* III
+- IV | *these strings* I ve II'ye bağlı. | *these strings* refers to I and II.
+- V | *them* düğümlü ipler. | *them* means the strings.
+e Konu ipteki kayıtlar; lamalar ve yollar değil.
+n The paragraph is about records on strings, not about roads and transport.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) In 1377 the city of Ragusa, today's Dubrovnik, passed a law against the plague. (II) Anyone who arrived from an infected area had to spend thirty days away from the city before they were allowed to enter. (III) In the following decades other ports copied the idea and extended the period to forty days. (IV) Venice was built on more than a hundred small islands in a lagoon. (V) The Italian word for “forty”, *quaranta*, has given us the word “quarantine”.
+- I | Öyküyü başlatıyor. | It begins the story.
+- II | Yasanın içeriği. | It says what the law was.
+- III | *the idea* II'deki bekletme. | *the idea* is the waiting period in II.
+* IV
+- V | *forty* III'teki kırk gün. | *forty* is the forty days in III.
+e Konu karantinanın doğuşu; Venedik'in kuruluşu değil.
+n The paragraph is about the origin of quarantine, not about how Venice was built.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) When Egypt decided to build a huge dam on the Nile, the temples of Abu Simbel were in danger of disappearing under the new lake. (II) The Nile is usually regarded as the longest river in the world. (III) In 1960 UNESCO asked the whole world for help. (IV) The temples were cut into more than a thousand blocks and rebuilt over sixty metres higher. (V) The campaign was one of the experiences that led to the World Heritage Convention of 1972.
+- I | Sorunu veriyor. | It gives the problem.
+* II
+- III | I'deki tehlikeye verilen yanıt. | It's the response to the danger in I.
+- IV | Yardımla ne yapıldığını anlatıyor. | It says what was done with the help.
+- V | *The campaign* III ve IV'teki çaba. | *The campaign* is the effort in III and IV.
+e Konu tapınakların kurtarılması; ırmağın uzunluğu değil.
+n The paragraph is about saving the temples, not about the length of the river.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) Since 1938 expectant mothers in Finland have been able to receive a box of things for their baby. (II) It was introduced because far too many children were dying at that time. (III) At first only poorer families had a right to it, but since 1949 it has been offered to everyone. (IV) With a small mattress at the bottom, the box itself can serve as the baby's first bed. (V) The Finnish language is related to Estonian but not to Swedish.
+- I | Konuyu veriyor. | It introduces the topic.
+- II | *It* I'deki kutu. | *It* is the box in I.
+- III | *a right to it* yine kutu. | *a right to it* means the box.
+- IV | *the box itself* konuyu sürdürüyor. | *the box itself* continues the topic.
+* V
+e Konu bebek kutusu; Fincenin akrabaları değil.
+n The paragraph is about the baby box, not about the language.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) Babies seem to begin learning the melody of their language before they are born. (II) French is spoken on five continents. (III) In 2009 researchers reported on the cries of thirty French and thirty German babies who were only a few days old. (IV) The cries of the French babies tended to rise, while those of the German babies tended to fall, like the melody of the two languages. (V) The likely reason is that a child can already hear its mother's voice in the last months of pregnancy.
+- I | Ana düşünce. | It gives the main idea.
+* II
+- III | Kanıtı başlatıyor. | It begins the evidence.
+- IV | III'teki bebeklerin bulgusu. | It gives the result for the babies in III.
+- V | *The likely reason* IV'teki farkı açıklıyor. | *The likely reason* explains the difference in IV.
+e Fransızcanın nerede konuşulduğu, bebeklerin ağlamasıyla ilgili değil.
+n Where French is spoken has nothing to do with how babies cry.
+
+@@ yokdil-cloze_sosyal-03 | YOKDIL | cloze | B2 | sosyal | 2026-YÖKDİL/2
+P Since 1973 hundreds of thin wooden tablets (1) ____ at Vindolanda, a Roman fort in the north of England. Most of them are about as large as a postcard and are covered with writing in ink. They have survived for almost two thousand years (2) ____ the wet soil, which kept the air out. Among lists of food and requests for leave, there is a letter from about the year 100 (3) ____ Claudia Severa, the wife of an officer, invites a friend to her birthday party. The main part seems (4) ____ by somebody else, perhaps a professional writer, but at the end Claudia has added a few words in her own hand. As far as we know, no (5) ____ example of Latin in a woman's own handwriting has survived.
+% Archaeology Magazine: Vindolanda writing tablet | https://archaeology.org/issues/september-october-2013/artifacts/writing-tablet-roman-fort-northumberland/
+? mcq | (1)
+* have been dug up
+- were dug up | *Since 1973* bugüne uzanır; geçmiş zaman yetmez. | *Since 1973* reaches the present, so the past simple doesn't fit.
+- have dug up | Tabletler kazmaz, kazılıp çıkarılır. | The tablets don't dig; they are dug up.
+- had been dug up | Geçmişteki bir andan öncesi değil. | There's no later past event.
+- are being dug up | *Since* süren sonucu ister: *have been*. | *Since* needs the present perfect.
+d gr_x6_presentperfect_vs_past
+e *Since* + yıl → *have been* + üçüncü biçim (edilgen).
+n *Since* + a year → present perfect, here passive.
+? mcq | (2)
+* thanks to
+- in spite of | Hava almayan ıslak toprak korur; engel değil. | The wet soil protected them; it wasn't an obstacle.
+- instead of | “Yerine” anlamı kurulmaz. | Nothing is replaced.
+- in addition to | Eklenen bir şey yok. | Nothing is being added.
+- as opposed to | Karşılaştırma yapılmıyor. | Two things aren't being contrasted.
+e Toprak havayı kesti, tahta çürümedi: *thanks to*.
+n The soil kept the air out, so the wood didn't rot: *thanks to*.
+? mcq | (3)
+* in which
+- which | *which* bu cümlede görevsiz kalır; “mektupta” için *in* gerekir. | *in* is needed: she invites a friend *in* the letter.
+- whose | *whose Claudia Severa* denmez. | *whose* must come before a thing that belongs to someone.
+- whom | Mektup insan değil. | A letter isn't a person.
+- of which | Davet mektubun içinde yapılıyor: *in*. | The invitation is *in* the letter.
+d gr_x2_relative_clauses
+e *a letter in which* = içinde … olan bir mektup.
+n *a letter in which she invites* = she invites a friend in this letter.
+? mcq | (4)
+* to have been written
+- to have written | Etken: mektup yazmış olurdu. | This is active: the letter would have written something.
+- to be writing | Etken ve süren iş. | This is active and continuous.
+- writing | *seem* arkasından *to* gelir. | *seem* is followed by *to*.
+- wrote | *seems* çekimli; ikinci bir çekimli fiil gelmez. | A second finite verb can't follow *seems*.
+d gr_x6_passive_reporting
+e *seem* + *to have been written* = yazılmış gibi görünüyor.
+n *seems to have been written* = it looks as if it was written.
+? mcq | (5)
+* earlier
+- early | Karşılaştırma gerekir: bundan daha eskisi yok. | A comparative is needed: none is older than this one.
+- earliest | *no* ile en üstünlük kullanılmaz. | A superlative isn't used after *no*.
+- as early | *no as early* denmez. | *no as early* isn't possible.
+- too early | “Fazla erken” anlamı yok. | The meaning isn't “too early”.
+d gr_x2_comparatives
+e *no earlier example* = bundan daha eski bir örnek yok; yani en eskisi bu.
+n *no earlier example* means that this one is the oldest.

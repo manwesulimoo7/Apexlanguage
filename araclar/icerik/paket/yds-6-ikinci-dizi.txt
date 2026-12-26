@@ -1,0 +1,500 @@
+// YDS, ikinci dizi: kelime, yapı, yakın anlam, diyalog, paragraf tamamlama, akışı bozan cümle
+
+@@ yds-kelime-04 | YDS | kelime | B2 | genel | 2026-YDS/1
+? mcq | The ---- of the railway in the 1840s allowed fishermen on the coast to sell their catch in cities hundreds of kilometres away.
+* arrival
+- rehearsal | *rehearsal* “prova”. | A *rehearsal* is practice before a performance.
+- burial | *burial* “gömme”. | A *burial* is putting a dead body in the ground.
+- withdrawal | *withdrawal* “geri çekilme”; tam tersi bir anlam. | *withdrawal* means taking something away, the opposite idea.
+- denial | *denial* “inkâr”. | *denial* means saying that something isn't true.
+e *the arrival of the railway* = demiryolunun gelişi.
+n *the arrival of the railway* = the moment when it reached the coast.
+? mcq | Residents ---- the noise of the new airport so bitterly that the authorities agreed to ban flights at night.
+* resented
+- resembled | *resemble* “benzemek”. | *resemble* means to look like.
+- rescued | *rescue* “kurtarmak”. | *rescue* means to save from danger.
+- restored | *restore* “onarmak, geri getirmek”. | *restore* means to bring back to its earlier state.
+- resumed | *resume* “(kaldığı yerden) sürdürmek”. | *resume* means to begin again after a pause.
+e *resent something bitterly* = bir şeye çok içerlemek.
+n *resent something bitterly* = feel angry about it because it seems unfair.
+? mcq | The drug works well against the disease, but its price makes it ---- to most of the patients who need it.
+* inaccessible
+- indispensable | “Vazgeçilmez” *but* ile çelişir. | *indispensable* means necessary, which doesn't fit *but*.
+- indifferent | *indifferent* “kayıtsız”; ilaç kayıtsız olamaz. | *indifferent* describes someone who doesn't care.
+- inevitable | *inevitable* “kaçınılmaz”. | *inevitable* means that it can't be avoided.
+- inferior | *inferior* “daha düşük nitelikli”; hastalarla karşılaştırılamaz. | *inferior to* compares quality; a drug isn't compared with patients.
+e *inaccessible to somebody* = birinin ulaşamadığı.
+n *inaccessible to somebody* = impossible for them to get.
+? mcq | Although the two species are ---- related, they have evolved on different continents and can no longer interbreed.
+* closely
+- hardly | *Although* karşıtlık ister; akraba değillerse şaşırtıcı bir şey yok. | *Although* needs a contrast; if they're hardly related, nothing is surprising.
+- highly | *highly related* denmez. | *highly* doesn't go with *related*.
+- rarely | *rarely* sıklık bildirir. | *rarely* tells us how often.
+- fluently | *fluently* konuşma için kullanılır. | *fluently* is used for speaking a language.
+e *closely related* = yakın akraba.
+n *closely related* = belonging to almost the same family.
+? mcq | In her best-known novel, the author ---- her own experiences as a nurse in a field hospital.
+* drew on
+- set off | *set off* “yola çıkmak”. | *set off* means to begin a journey.
+- turned down | *turn down* “geri çevirmek”. | *turn down* means to refuse.
+- ran out of | *run out of* “tükenmek, -siz kalmak”. | *run out of* means to have none left.
+- got along with | *get along with* insanlarla kullanılır. | *get along with* is used with people.
+d ds_b1_phrasal_verbs
+e *draw on one's experience* = deneyiminden yararlanmak.
+n *draw on* = use something that you have gained.
+? mcq | There is a striking ---- between what people say about the environment and what they actually do.
+* discrepancy
+- tendency | *tendency* “eğilim”; *a tendency to do*. | *tendency* takes *to do*, not *between*.
+- frequency | *frequency* “sıklık”. | *frequency* means how often something happens.
+- emergency | *emergency* “acil durum”. | An *emergency* is a sudden danger.
+- currency | *currency* “para birimi”. | A *currency* is the money of a country.
+e *a discrepancy between A and B* = tutarsızlık.
+n *a discrepancy between A and B* = a difference where there shouldn't be one.
+? mcq | Scientists had to ---- the theory when new measurements failed to confirm its predictions.
+* abandon
+- advertise | *advertise* “reklamını yapmak”. | *advertise* means to tell people about a product.
+- accompany | *accompany* “eşlik etmek”. | *accompany* means to go with someone.
+- anticipate | *anticipate* “önceden tahmin etmek”; kuram zaten var. | *anticipate* means to expect, but the theory already exists.
+- appoint | *appoint* “(göreve) atamak”. | *appoint* means to give someone a job.
+e Ölçümler kuramı doğrulamadı: *abandon* = terk etmek.
+n The predictions failed, so the theory had to be given up.
+? mcq | In the last weeks of the war the archives were ---- destroyed so that nobody could ever learn who had given the orders.
+* systematically
+- spontaneously | “Kendiliğinden” ile amaç bildiren *so that* çelişir. | *spontaneously* doesn't fit a purpose.
+- coincidentally | “Rastlantıyla” ile *so that* çelişir. | *coincidentally* doesn't fit a purpose.
+- temporarily | Geçici olarak yok edilmez. | You can't destroy something temporarily.
+- comparatively | *comparatively* “görece”; sıfatlarla kullanılır. | *comparatively* goes with adjectives.
+e *so that* bir amaç gösteriyor: düzenli, planlı biçimde.
+n *so that* shows a plan: *systematically* = in an organised way.
+
+@@ yds-kelime-05 | YDS | kelime | C1 | genel | 2026-YDS/1
+? mcq | His years of work with deaf children had given the inventor of the telephone a deep ---- into the nature of sound.
+* insight
+- output | *output* “üretim, çıktı”. | *output* is what is produced.
+- outlook | *outlook* “genel görünüm, bakış”; *on* alır. | *outlook* takes *on*.
+- intake | *intake* “(besin) alımı”. | *intake* is the amount that you eat or drink.
+- outbreak | *outbreak* “(salgın, savaş) patlak verme”. | An *outbreak* is a sudden start of illness or war.
+e *an insight into something* = bir şeye ilişkin derin kavrayış.
+n *an insight into something* = a clear understanding of it.
+? mcq | Low interest rates were meant to ---- investment, but most companies preferred to wait.
+* stimulate
+- simulate | *simulate* “benzetimini yapmak”; yazılışı benzer. | *simulate* means to imitate; only the spelling is similar.
+- isolate | *isolate* “yalıtmak”. | *isolate* means to separate.
+- translate | *translate* “çevirmek”. | *translate* means to put into another language.
+- hesitate | *hesitate* nesne almaz. | *hesitate* doesn't take an object.
+e *stimulate investment, growth, demand* = canlandırmak.
+n *stimulate* = make something grow or become more active.
+? mcq | The disease is still ---- in areas without clean water, where almost every family has lost a child to it.
+* prevalent
+- extinct | *extinct* “soyu tükenmiş”. | *extinct* means that none are left.
+- obsolete | *obsolete* “modası geçmiş”. | *obsolete* means no longer used because something newer exists.
+- negligible | “Önemsiz” ikinci yarıyla çelişir. | *negligible* means too small to matter, which contradicts the second half.
+- immune | *immune* “bağışık”; insanlar için kullanılır. | *immune* describes people, not a disease.
+e *prevalent* = yaygın; neredeyse her aile etkilenmiş.
+n *prevalent* = very common in a place.
+? mcq | The treaty ---- the end of a conflict that had lasted for thirty years.
+* brought about
+- brought up | *bring up* “yetiştirmek; gündeme getirmek”. | *bring up* means to raise a child or a topic.
+- brought back | *bring back* “geri getirmek”. | *bring back* means to return something.
+- brought round | *bring round* “ayıltmak, ikna etmek”. | *bring round* means to persuade or to wake someone who has fainted.
+- brought out | *bring out* “piyasaya sürmek, ortaya çıkarmak”. | *bring out* means to publish or to make something noticeable.
+d ds_b1_phrasal_verbs
+e *bring about the end of* = sonunu getirmek, yol açmak.
+n *bring about* = cause to happen.
+? mcq | The island is ---- independent, but all the decisions that matter are taken abroad.
+* nominally
+- mutually | “Karşılıklı” için iki taraf gerekir. | *mutually* needs two sides.
+- scarcely | “Hemen hemen hiç” ile *but* çelişir. | *scarcely* leaves no contrast for *but*.
+- abruptly | *abruptly* “aniden”. | *abruptly* means suddenly.
+- hastily | *hastily* “aceleyle”. | *hastily* means in a hurry.
+e *nominally* = adı öyle, gerçeği başka; *but* bunu gösteriyor.
+n *nominally* = in name only, which *but* confirms.
+? mcq | Critics say that the documentary sacrifices accuracy for the ---- of drama.
+* sake
+- cost | *at the cost of* denir ve anlamı farklıdır. | The phrase is *at the cost of*, with another meaning.
+- favour | *in favour of* denir. | The phrase is *in favour of*.
+- aim | *with the aim of* denir. | The phrase is *with the aim of*.
+- spite | *in spite of* denir. | The phrase is *in spite of*.
+e *for the sake of* = uğruna.
+n *for the sake of* = in order to get or keep something.
+? mcq | The findings should be treated with ----, since the study was paid for by a company that sells the product.
+* caution
+- courtesy | *courtesy* “nezaket”; insanlara gösterilir. | You show *courtesy* to people.
+- obedience | *obedience* “itaat”. | *obedience* means doing what you're told.
+- generosity | *generosity* “cömertlik”. | *generosity* means giving a lot.
+- enthusiasm | Parayı ödeyen satıcı; coşku için neden yok. | The seller paid for it, so there's no reason for enthusiasm.
+e *treat something with caution* = temkinli yaklaşmak.
+n *treat something with caution* = not believe it too quickly.
+? mcq | In an attempt to ---- the shortage of doctors, the region now offers young graduates free housing.
+* alleviate
+- aggravate | *aggravate* “kötüleştirmek”; tam tersi. | *aggravate* means to make worse, the opposite.
+- advocate | *advocate* “savunmak”; kıtlık savunulmaz. | *advocate* means to support an idea.
+- allocate | *allocate* “(pay, para) ayırmak”. | *allocate* means to give out for a purpose.
+- alienate | *alienate* “yabancılaştırmak, küstürmek”. | *alienate* means to lose someone's support.
+e *alleviate a shortage, pain, poverty* = hafifletmek.
+n *alleviate* = make a problem less severe.
+
+@@ yds-yapi-04 | YDS | yapi | B2 | genel | 2026-YDS/1
+? mcq | The company ---- electric buses since 2012, and by the end of this decade it ---- the last of its diesel vehicles.
+* has been producing / will have replaced
+- produced / replaces | *since 2012* bugüne uzanır; geçmiş zaman yetmez. | *since 2012* reaches the present, so the past simple doesn't fit.
+- is producing / has replaced | *since* sürerlik ister, *by the end of* gelecekte biteni. | *since* needs the present perfect, and the second gap is in the future.
+- had produced / would replace | İkisi de geçmişten bakıyor. | Both look at things from the past.
+- has produced / had replaced | İkinci boşluk gelecekte bitecek bir iş. | The second gap is about the future.
+d gr_x6_present_perfect_continuous
+e *since* + yıl → *has been producing*; *by the end of* + gelecek → *will have replaced*.
+n *since* → *has been producing*; *by the end of* a future time → *will have replaced*.
+? mcq | Unless the bed of the river ---- before the spring floods, hundreds of houses ---- under water again.
+* is cleared / will be
+- will be cleared / are | *unless* bölümünde *will* olmaz. | *will* isn't used after *unless*.
+- was cleared / will be | Geçmiş zaman, gerçek bir gelecek koşuluna uymaz. | The past doesn't fit a real condition about the future.
+- clears / would be | Yatak temizlenir, temizlemez; ayrıca *would* uymaz. | The river bed is cleared by someone, and *would* doesn't fit.
+- had been cleared / have been | Geçmişten söz edilmiyor. | This isn't about the past.
+d g_conditionals
+e *Unless* + geniş zaman (edilgen), sonuçta *will*.
+n *Unless* + present (passive), *will* in the result.
+? mcq | Newton admitted that he could not explain ---- gravity acts over such enormous distances.
+* how
+- which | Cümlede eksik isim yok. | No noun is missing from the clause.
+- what | *acts* nesne almaz; *what* boşta kalır. | *acts* has no object, so *what* has no role.
+- whose | *whose gravity* birine ait olurdu. | *whose* would mean that gravity belongs to someone.
+- whom | *whom* insanlar için kullanılır. | *whom* is used for people.
+d gr_x5_noun_clauses
+e *explain how* + tam cümle: nasıl … -diğini açıklamak.
+n *explain how* + a complete clause.
+? mcq | The photographs were taken ---- a height of four hundred kilometres ---- an astronaut on the space station.
+* from / by
+- at / with | Çeken kişi *by* ile verilir. | The person who does it needs *by*.
+- in / from | *in a height* denmez. | *in a height* isn't English.
+- on / by | *on a height of* denmez. | *on a height of* isn't English.
+- over / through | İki ilgeç de uymaz. | Neither preposition fits.
+d gr_x2_passive
+e *from a height of* = … yükseklikten; edilgende yapan *by* ile.
+n *from a height of*; in the passive the doer follows *by*.
+? mcq | ---- of the two proposals was acceptable to the union, so the talks had to begin all over again.
+* Neither
+- None | İki şey için *neither* kullanılır. | *neither* is used for two things.
+- Both | Çoğul fiil ister, anlam da ters. | *Both* needs a plural verb and reverses the meaning.
+- Either | “Biri kabul edilebilirdi” olurdu; o zaman yeniden başlanmazdı. | If one had been acceptable, the talks wouldn't have begun again.
+- Every | *Every of* denmez. | *Every of* isn't possible.
+d gr_x5_quantifiers
+e *Neither of the two* + tekil fiil = ikisinden hiçbiri.
+n *Neither of the two* + singular verb = not one and not the other.
+? mcq | The old bridge, ---- had been built for horses and carts, could not carry the weight of modern lorries ---- being strengthened.
+* which / without
+- that / by | Virgülden sonra *that* kullanılmaz. | *that* can't be used after a comma.
+- it / before | İki cümle bağlaçsız iç içe geçemez. | Two clauses can't be put together like this.
+- where / after | *where* özne olamaz; güçlendirilince taşırdı. | *where* can't be the subject, and after the work it could carry them.
+- whose / instead of | *whose* arkasından isim gelir. | *whose* is followed by a noun.
+d gr_x2_relative_clauses
+e *which* = köprü; *without being strengthened* = güçlendirilmeden.
+n *which* refers to the bridge; *without* + *-ing* = if it wasn't strengthened.
+? mcq | Had the passengers been told about the delay in advance, many of them ---- to travel by train.
+* would have chosen
+- had chosen | Koşulun sonucu *would have* ister. | The result needs *would have*.
+- will have chosen | Gelecekten söz edilmiyor. | This isn't about the future.
+- chose | Gerçekleşmiş gibi anlatır. | This would mean that it really happened.
+- have chosen | Bugüne uzanan bir durum değil. | This isn't connected to the present.
+d gr_x2_conditionals
+e *Had … been told* = *If … had been told* → *would have chosen*.
+n *Had … been told* = *If … had been told* → *would have chosen*.
+? mcq | It was only when the statue was cleaned ---- the artist's signature became visible.
+* that
+- than | *than* karşılaştırma ister. | *than* needs a comparative.
+- what | *what* burada boşta kalır. | *what* has no role here.
+- before | İki zaman bağlacı çelişir. | Two time words contradict each other.
+- which | Vurgu cümlesi zaman için *that* ister. | A cleft sentence about time needs *that*.
+d gr_x5_cleft_sentences
+e *It was only when … that …* = ancak … -ince.
+n *It was only when … that …* = not before that moment.
+
+@@ yds-yapi-05 | YDS | yapi | C1 | genel | 2026-YDS/1
+? mcq | The committee recommended that the school ---- its own budget and that it ---- an annual report to the ministry.
+* manage / submit
+- managed / had submitted | Geçmişte olmuş gibi anlatır. | This would describe something that happened.
+- to manage / to submit | *that* arkasından *to* gelmez. | *to* doesn't follow *that*.
+- managing / submitting | Çekimli fiil gerekir. | A finite verb is needed.
+- has managed / will submit | Öneri, bilgi olmaktan çıkmaz. | This would report facts, not a recommendation.
+d gr_x5_subjunctive
+e *recommend that* + özne + yalın fiil: *it submit*.
+n *recommend that* + subject + base form: *it submit*, without *-s*.
+? mcq | Scarcely ---- in the shops ---- the publisher received an offer for the film rights.
+* had the novel appeared / when
+- the novel had appeared / when | *Scarcely* başta olunca devrik cümle gerekir. | *Scarcely* at the beginning needs inversion.
+- had the novel appeared / that | *Scarcely* ile *when* kullanılır. | *Scarcely* goes with *when*.
+- did the novel appear / than | *had* ve *when* gerekir. | *had* and *when* are needed.
+- has the novel appeared / when | *received* geçmiş; *has* uymaz. | *received* is past, so *has* doesn't fit.
+d gr_x2_inversion
+e *Scarcely had* + özne + üçüncü biçim … *when* = -er -mez.
+n *Scarcely had* + subject + past participle … *when*.
+? mcq | The region is rich in minerals, many of ---- have yet ---- exploited.
+* which / to be
+- them / to be | *them* iki cümleyi virgülle bağlamış olur. | *them* would join two main clauses with a comma.
+- that / being | *of that* burada kullanılmaz. | *that* can't follow *of* here.
+- which / been | *have yet* arkasından *to* gelir. | *have yet* is followed by *to*.
+- whom / to have been | Mineraller insan değil. | Minerals aren't people.
+d gr_x2_relative_clauses
+e *many of which* = çoğu; *have yet to be* = henüz … -mış değil.
+n *many of which* joins the clauses; *have yet to be* = haven't been … so far.
+? mcq | Contemporary readers, ---- as they were to happy endings, found the last chapter deeply disturbing.
+* accustomed
+- accustoming | Etken: “alıştıran” olurdu. | This is active: “making someone used to”.
+- to accustom | Amaç bildirir. | This would express a purpose.
+- having accustomed | Etken ve nesne ister. | This is active and needs an object.
+- customary | *customary* “alışılmış”; okurlar için kullanılmaz. | *customary* means usual and doesn't describe readers.
+e *accustomed as they were to* = -e alışkın oldukları için.
+n *accustomed as they were to* = because they were used to.
+? mcq | ---- convincing the evidence may seem at first sight, it rests on a sample of only eleven people.
+* However
+- Although | *Although* hemen önünde sıfat almaz. | *Although* isn't followed directly by an adjective like this.
+- Despite | *Despite* isim ya da *-ing* ister. | *Despite* needs a noun or *-ing*.
+- Whatever | *Whatever* isimle ya da tek başına kullanılır. | *Whatever* goes with a noun or stands alone.
+- So | *So … that* sonuç ister; burada karşıtlık var. | *So* needs *that*; here there's a contrast.
+d gr_x6_contrast_purpose
+e *However* + sıfat + özne + *may* = ne kadar … -se de.
+n *However* + adjective + subject + *may* = no matter how.
+? mcq | The archive contains thousands of letters, the vast majority of them ---- by people whose names mean nothing to us today.
+* written
+- were written | İki ana cümle virgülle birleşmiş olurdu. | This would join two main clauses with a comma.
+- wrote | Mektuplar yazmaz; ayrıca çekimli fiil. | Letters don't write, and a finite verb isn't possible here.
+- writing | Etken; mektuplar yazılır. | This is active; letters are written.
+- to write | Amaç ya da gelecek bildirir. | This would express a purpose or the future.
+d gr_x6_absolute_constructions
+e Virgülden sonra çekimsiz yapı: *the majority of them written*.
+n After the comma there's no finite verb: *the majority of them written*.
+? mcq | The epidemic could have been stopped much earlier ---- the first reports been taken seriously.
+* had
+- if | *if* olsaydı *had been* gerekirdi. | *if* would need *had been*.
+- were | *were … been* denmez. | *were … been* isn't possible.
+- should | *should … been* denmez. | *should … been* isn't possible.
+- unless | Anlam ters döner, *had* da eksik. | This reverses the meaning, and *had* is missing.
+d gr_x6_conditional_inversion
+e *had the first reports been taken* = *if the first reports had been taken*.
+n *had … been taken* = *if … had been taken*.
+? mcq | Not only ---- the price of the metal doubled, but its quality ---- as well.
+* has / has declined
+- did / has declined | *did … doubled* olmaz. | *did* can't be followed by *doubled*.
+- is / declines | *is … doubled* “iki katına çıkarılır” gibi okunur. | *is … doubled* would mean that someone keeps doubling it.
+- does / is declined | *does … doubled* olmaz. | *does* can't be followed by *doubled*.
+- had / declines | Zamanlar uyuşmuyor. | The tenses don't match.
+d gr_x2_inversion
+e *Not only has the price doubled* = devrik; ikinci bölüm düz.
+n *Not only has the price doubled* is inverted; the second part isn't.
+
+@@ yds-yakin-04 | YDS | yakin | B2 | genel | 2026-YDS/1
+? mcq esanlam | No other Roman building is as well preserved as the Pantheon.
+* The Pantheon is the best-preserved building from Roman times.
+- The Pantheon is one of the best-preserved Roman buildings. | “Birincisi” “birkaçından biri” olmuş. | “The best” has become “one of the best”.
+- No Roman building except the Pantheon has survived to our day. | Ötekilerin yok olduğu söylenmiyor. | The sentence doesn't say that the others have disappeared.
+- The Pantheon is not as well preserved as some other Roman buildings. | Tam tersi. | This is the opposite.
+- The Pantheon was built with greater care than any other Roman building. | Korunma değil, yapılış anlatılmış. | This is about how it was built, not how it has survived.
+d gr_x2_comparatives
+e *No other … as … as* = en iyi korunmuş olan.
+n *No other … as … as* has the same meaning as the superlative.
+? mcq esanlam | The museum can't have been closed on Monday, because I saw people coming out of it.
+* Since I saw people leaving the museum on Monday, it must have been open.
+- The museum should have been closed on Monday, but I saw people coming out of it. | “Kapalı olmalıydı” başka bir anlam. | “It was supposed to be closed” is a different meaning.
+- The museum may have been closed on Monday, although I saw people coming out of it. | Kesinlik kaybolmuş. | The certainty has been lost.
+- I saw people coming out of the museum on Monday because it was about to close. | Kapanıyor olduğu söylenmiyor. | The sentence doesn't say that it was closing.
+- The people whom I saw on Monday had not been able to get into the museum. | İçeriden çıkıyorlardı. | They were coming out, so they had been inside.
+d gr_x5_modals_deduction
+e *can't have been closed* = *must have been open*.
+n *can't have been closed* = *must have been open*.
+? mcq esanlam | But for the light of the full moon, the rescuers would not have found the children.
+* The rescuers were able to find the children thanks to the light of the full moon.
+- In spite of the light of the full moon, the rescuers did not find the children. | Çocuklar bulundu. | The children were found.
+- The rescuers found the children, although there was hardly any moonlight. | Ay ışığı vardı ve işe yaradı. | There was moonlight, and it helped.
+- The rescuers would find the children more easily if the moon were full. | Geçmişte olmuş bir iş, varsayıma dönmüş. | A past event has become a supposition.
+- The rescuers had to wait for the full moon before they could look for the children. | Beklemekten söz edilmiyor. | Nothing is said about waiting.
+d gr_x6_conditional_alternatives
+e *But for* = … olmasaydı: ay ışığı sayesinde bulundular.
+n *But for* = without: the moonlight made it possible.
+? mcq esanlam | She was anything but pleased when she heard that the exhibition had been postponed.
+* The news that the exhibition had been put off did not please her at all.
+- The only thing that pleased her was the news that the exhibition had been put off. | *anything but* “tek şey” demek değil. | *anything but* doesn't mean “the only thing”.
+- She was pleased with everything about the exhibition except its new date. | “Her şeyden memnun” denmiyor. | Nothing says that she liked everything else.
+- She did not care whether the exhibition was held now or at a later date. | Kayıtsız değil, memnun değil. | She wasn't indifferent; she was unhappy.
+- She was relieved to hear that the exhibition would be held later than planned. | Tam tersi. | This is the opposite.
+d bc_esanlam
+e *anything but pleased* = hiç memnun değil; *postpone* = *put off*.
+n *anything but pleased* = not pleased at all; *postpone* = *put off*.
+? mcq esanlam | The number of people who speak the language has fallen by half since 1990.
+* In 1990 the language had twice as many speakers as it has now.
+- In 1990 only half as many people spoke the language as they do now. | Artmış gibi anlatıyor. | This would mean that the number has risen.
+- Half of the people who speak the language today were born after 1990. | Yaştan söz edilmiyor. | Nothing is said about age.
+- Since 1990 the language has lost fewer than half of its speakers. | Tam yarısı kaybedilmiş. | It has lost exactly half.
+- The number of people who speak the language had fallen to half a million by 1990. | *by half* “yarım milyona” olmuş. | *by half* has become “to half a million”.
+d bc_sayi
+e Yarıya indiyse 1990'da şimdikinin iki katıydı.
+n If it has halved, there were twice as many in 1990.
+
+@@ yds-diyalog-03 | YDS | diyalog | B2 | genel | 2026-YDS/1
+? mcq konusan | Which line completes the dialogue?
+p Reporter: You were the only doctor on this island for forty years. Didn't you ever want to leave?
+p Doctor: Every winter, to be honest.
+p Reporter: ----
+p Doctor: The spring. And the fact that I had helped half the people here into the world.
+* And what made you stay?
+- How many patients did you see in a week? | “İlkbahar” bir sayı sorusunun cevabı olamaz. | “The spring” can't answer a question about numbers.
+- When did you finally move back to the city? | Ayrılmadı; ayrıca cevap bir neden. | She never left, and the answer gives a reason.
+- Is there a hospital on the island nowadays? | Cevap evet ya da hayır olurdu. | The answer would be yes or no.
+- Who looks after the islanders now that you've retired? | Cevap bir kişi olurdu. | The answer would be a person.
+e Cevap iki neden sayıyor: kalmasını sağlayan şeyler.
+n The answer gives two reasons for staying.
+? mcq konusan | Which line completes the dialogue?
+p Selin: Have you finished the book I lent you?
+p Mark: I gave up after fifty pages. Nothing happens in it.
+p Selin: ----
+p Mark: All right, I'll give it another chance. But only until page one hundred.
+* That's what I thought at first, but the second part is quite different.
+- I've never read anything by that author, either. | Kitabı ödünç veren o. | She lent him the book, so this makes little sense.
+- I'm glad you enjoyed it as much as I did. | Mark beğenmedi. | Mark didn't enjoy it.
+- I'm afraid I've promised it to my sister for the weekend. | Mark o zaman kitabı geri verirdi. | Then Mark would have to give it back.
+- You must be the fastest reader I've ever met. | Elli sayfada bıraktı. | He gave up after fifty pages.
+e *I'll give it another chance*: Selin onu ikna etmiş olmalı.
+n *I'll give it another chance* shows that Selin has persuaded him.
+? mcq konusan | Which line completes the dialogue?
+p Engineer: The bridge is safe, but we'd like to close it to lorries for a month.
+p Mayor: If it's safe, why close it?
+p Engineer: ----
+p Mayor: I see. Better a month now than a year later.
+* Because small cracks tend to turn into large ones.
+- Because it was the first bridge ever built over this river. | Yaşı, kapatma nedeni olarak verilmiyor. | Being the first isn't a reason to close it.
+- Because it might fall down at any moment. | “Güvenli” sözüyle çelişir. | This contradicts “the bridge is safe”.
+- Because lorry drivers rarely keep to the speed limit in town. | “Şimdi bir ay, sonra bir yıl” sözüne bağlanmaz. | This doesn't lead to “a month now, a year later”.
+- Because the repairs were finished sooner than we expected. | O zaman kapatmak gerekmezdi. | Then there'd be no need to close it.
+e “Şimdi bir ay, sonra bir yıl”: küçük sorun büyümeden onarılacak.
+n “A month now, a year later”: a small problem is to be repaired before it grows.
+? mcq konusan | Which line completes the dialogue?
+p Guest: I booked a room with a view of the sea, but mine looks onto the car park.
+p Receptionist: I'm very sorry. We're full tonight, but I can move you tomorrow morning.
+p Guest: ----
+p Receptionist: Of course not. I'll charge you the lower rate for tonight.
+* Then I hope I won't have to pay the full price for this one.
+- Could you tell me what time breakfast is served? | *Of course not* bu soruya uymaz. | *Of course not* doesn't answer this.
+- In that case, could you wake me up at seven o'clock? | *Of course not* kabaca bir ret olurdu. | *Of course not* would be a rude refusal.
+- Is the sea warm enough for swimming at this time of year? | Ücretle ilgisi yok. | This has nothing to do with the price.
+- I'd rather park my car a little closer to the entrance. | Ücretle ilgisi yok. | This has nothing to do with the price.
+e *Of course not … the lower rate*: konuk tam ücret ödemek istemiyor.
+n *Of course not … the lower rate* answers a worry about the price.
+? mcq konusan | Which line completes the dialogue?
+p Host: Some people say that museums should give back everything that was taken from other countries.
+p Historian: I'm afraid it isn't as simple as that.
+p Host: ----
+p Historian: Take the objects that were bought legally, or those whose origin nobody can prove.
+* Could you give us an example of a difficult case?
+- So you think that nothing should ever be returned? | Cevap evet, hayır ya da bir düzeltme olurdu. | The answer would be yes, no or a correction.
+- Which museum do you personally like best? | Cevap bir müze olurdu. | The answer would be a museum.
+- When did the first country ask for its treasures? | Cevap bir tarih olurdu. | The answer would be a date.
+- Do visitors have to pay to see these objects? | Ücret konu değil. | Tickets aren't the topic.
+e *Take …* = örneğin …; sunucu örnek istemiş.
+n *Take …* introduces examples, so the host has asked for one.
+
+@@ yds-paragraf-03 | YDS | paragraf | B2 | genel | 2026-YDS/1
+% Institution of Civil Engineers: stabilising the Leaning Tower of Pisa | https://www.ice.org.uk/what-is-civil-engineering/what-do-civil-engineers-do/stabilising-the-leaning-tower-of-pisa/
+% La tour Eiffel: how did radio save the Tower? | https://www.toureiffel.paris/en/news/130-years/how-did-radio-save-tower
+% Dugatkin (2018), Evolution: Education and Outreach: the silver fox experiment | https://evolution-outreach.biomedcentral.com/track/pdf/10.1186/s12052-018-0090-x
+% Parks Canada: Banff wildlife crossings | https://parks.canada.ca/pn-np/ab/banff/nature/conservation/transport/tch-rtc/passages-crossings
+% Historic UK: Give us our eleven days | https://historic-uk.com/HistoryUK/HistoryofBritain/Give-us-our-eleven-days
+? mcq yapi | Which sentence completes the paragraph?
+p The Leaning Tower of Pisa began to lean while it was still being built, because the ground beneath it is softer on one side. By 1990 the danger of a collapse had become so great that it was closed to visitors. ---- Instead of pushing the tower up on the lower side, they carefully removed soil from under the higher one. This straightened it by about thirty-eight centimetres, and in 2001 it was opened again.
+* Engineers then came up with a surprisingly simple solution.
+- Its architect probably never saw the building completed. | *they* tek bir mimar olamaz. | *they* can't refer to one architect.
+- The shops in the square complained about their losses. | Toprağı dükkân sahipleri kaldırmadı. | The shopkeepers didn't remove the soil.
+- Other leaning towers can be seen in several Italian towns. | Öteki kuleler toprağı kaldıramaz. | Other towers can't have removed the soil.
+- The bells at the top had not been rung for many years. | Çanlar konu değil. | The bells aren't the topic.
+k they carefully removed soil from under the higher one
+e *they* mühendisler; *Instead of* çözümün ne olduğunu açıklıyor.
+n *they* are the engineers, and *Instead of* explains their solution.
+? mcq yapi | Which sentence completes the paragraph?
+p When the Eiffel Tower was built for the World's Fair of 1889, the city gave it permission to stand for only twenty years. ---- He therefore encouraged scientists to use it: for observing the weather, for measuring air resistance and, above all, for sending radio signals. By the time the permission ended, the tower had become too valuable as an antenna to be pulled down. A technology that hardly existed when it was designed had saved it.
+* Eiffel knew that it would survive only if it was useful.
+- Many artists had protested against it before it was finished. | *He* çoğul bir özneye bağlanamaz. | *He* can't refer to several artists.
+- It remained the tallest building in the world until 1930. | *He* için bir kişi gerekli. | *He* needs a person.
+- Nearly two million people visited it during the first year. | Ziyaretçi sayısı *therefore* ile bilime bağlanmaz. | The number of visitors doesn't lead to science.
+- Its iron parts had been made in a factory outside Paris. | *He* için bir kişi gerekli. | *He* needs a person.
+k He therefore encouraged scientists to use it
+e *He therefore* bir kişi ve bir neden ister: Eiffel, yararlı olursa kalacağını biliyordu.
+n *He therefore* needs a man and a reason: Eiffel knew that it had to be useful.
+? mcq yapi | Which sentence completes the paragraph?
+p In 1959 a biologist in Siberia began to breed foxes in an unusual way. In each generation only the tamest tenth of the animals were allowed to have young. ---- More surprisingly, their bodies changed as well: in less than ten years there were animals with hanging ears and curly tails, although nobody had chosen them for these features. The experiment suggests that many typical features of dogs may be a by-product of tameness.
+* Before long, some foxes were behaving almost like dogs.
+- Foxes and dogs, of course, belong to the same family. | *as well* bir değişiklik ister. | *as well* needs an earlier change.
+- The fur of these animals was sold all over the world. | Kürk satışı bir değişiklik değil. | Selling fur isn't a change in the animals.
+- In the wild a fox seldom lives for more than four years. | Ömür uzunluğu konu değil. | How long they live isn't the topic.
+- The winters there are long, and food is hard to find. | İklim, *as well* sözünü açıklamaz. | The climate doesn't explain *as well*.
+k More surprisingly, their bodies changed as well
+e *their bodies changed as well*: önce davranışları değişti.
+n *their bodies changed as well* means that their behaviour had changed first.
+? mcq yapi | Which sentence completes the paragraph?
+p When the motorway through Banff National Park in Canada was widened, fences were put up to keep animals off the road. ---- The park therefore built bridges covered with grass and trees, as well as tunnels, for wildlife alone. At first the animals were suspicious, and some of them took up to five years to use the crossings. Since then they have been counted there more than 150,000 times, and the number of accidents with animals has fallen by about eighty per cent.
+* A fence, however, also cuts the animals' world in two.
+- Drivers are fined if they stop there to take photographs. | Cezalar, köprülere neden olmaz. | Fines don't lead to bridges for animals.
+- The park is the oldest in Canada and extremely popular. | Yaşı, *therefore* ile bağlanmaz. | Its age doesn't lead to the bridges.
+- Bears, wolves and elk are among the animals that live there. | Bir sorun bildirmiyor. | This doesn't state a problem.
+- The work took several years and cost millions of dollars. | Masraf, köprü yapmanın nedeni değil. | The cost isn't a reason to build bridges.
+k The park therefore built bridges covered with grass and trees, as well as tunnels, for wildlife alone.
+e *therefore* köprülerin nedenini ister: çit yaşam alanını bölüyor.
+n *therefore* needs a reason for the bridges: the fence divides the animals' living space.
+? mcq yapi | Which sentence completes the paragraph?
+p In September 1752 the people of Britain went to bed on Wednesday the second and got up on Thursday the fourteenth. ---- The old one had been drifting away from the sun by about one day every 128 years, and most of Europe had already given it up. It is often said that angry crowds demanded their eleven days back. Most historians now believe that these riots never took place and that the story goes back to a painting by William Hogarth.
+* Parliament had decided to adopt a more accurate calendar.
+- Few of them owned a clock or could read the time. | *The old one* takvimi göstermeli. | *The old one* must refer to a calendar.
+- The king was told about the event only a few days later. | *The old one* krala bağlanırdı. | *The old one* would seem to mean the king.
+- The harvest of that year had been unusually poor. | *The old one* için bir ad yok. | There's nothing for *The old one* to refer to.
+- Such long periods of sleep are extremely rare. | On iki gün uyumadılar; tarih değişti. | They didn't sleep for twelve days; the date changed.
+k The old one had been drifting away from the sun by about one day every 128 years
+e *The old one* = eski takvim; öyleyse önce yeni takvim söylenmeli.
+n *The old one* is the old calendar, so a new one must come first.
+
+@@ yds-akis-03 | YDS | akis | B2 | genel | 2026-YDS/1
+% Lemelson-MIT: George de Mestral | https://lemelson.mit.edu/resources/george-de-mestral
+% Merriam-Webster: the history of OK | https://www.merriam-webster.com/wordplay/the-hilarious-history-of-ok-okay
+% CBS News: no holes in your Swiss cheese? | https://www.cbsnews.com/news/no-holes-in-your-swiss-cheese-heres-why
+% Science History Institute: William Henry Perkin | https://www.sciencehistory.org/education/scientific-biographies/william-henry-perkin/
+% Royal Museums Greenwich: ice cores and climate change | https://www.rmg.co.uk/stories/ocean/ice-cores-climate-change
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) The Swiss engineer George de Mestral got his best idea while he was walking in the hills with his dog. (II) Dogs have been living with people for at least fourteen thousand years. (III) The animal's coat was full of burrs, small round seed cases that cling to everything they touch. (IV) Under the microscope he saw that they were covered with tiny hooks, which caught in the loops of the hair. (V) Copying this principle was harder than he had expected, but in 1955 he patented the fastener that we now know as Velcro.
+- I | Öyküyü başlatıyor. | It begins the story.
+* II
+- III | *The animal* I'deki köpek. | *The animal* is the dog in I.
+- IV | *they* III'teki tohum kapsülleri. | *they* are the seed cases in III.
+- V | *this principle* IV'teki kancalar. | *this principle* is the hooks in IV.
+e Konu bir buluşun doğuşu; köpeklerin evcilleşmesi değil.
+n The paragraph is about how an invention began, not about the history of dogs.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) The word “OK” probably began as a joke. (II) In the 1830s American newspapers amused their readers with abbreviations of words that had been spelt wrongly on purpose. (III) “All correct” became “oll korrect” and was printed as “o.k.” in a Boston paper in 1839. (IV) A year later it was taken up in the election campaign of Martin Van Buren, whose nickname was Old Kinderhook. (V) Newspapers were sold in the streets by boys, often for a single cent.
+- I | Ana düşünce. | It gives the main idea.
+- II | Şakanın ne olduğunu açıklıyor. | It explains the joke.
+- III | II'deki kısaltmalara örnek. | It gives an example of the abbreviations in II.
+- IV | *it* III'teki kısaltma. | *it* is the abbreviation in III.
+* V
+e Konu bir sözcüğün kökeni; gazetelerin nasıl satıldığı değil.
+n The paragraph is about the origin of a word, not about how papers were sold.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) For years nobody could explain why modern Swiss cheese had fewer holes than the cheese of earlier generations. (II) In 2015 researchers at a Swiss institute suggested that the holes begin with tiny bits of hay that fall into the milk. (III) Gas collects around these particles while the cheese is ripening. (IV) Switzerland sells a large part of its cheese abroad. (V) Since milk now travels from the cow to the tank through closed pipes, hardly any hay gets in.
+- I | Bilmeceyi veriyor. | It gives the puzzle.
+- II | Bilmecenin olası cevabı. | It gives a possible answer.
+- III | *these particles* II'deki saman kırıntıları. | *these particles* are the bits of hay in II.
+* IV
+- V | Deliklerin neden azaldığını açıklıyor. | It explains why there are fewer holes.
+e Konu delikler; peynirin nereye satıldığı değil.
+n The paragraph is about the holes, not about where the cheese is sold.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) In 1856 William Perkin, a student of eighteen, was spending his holidays trying to make quinine, a medicine against malaria. (II) What he obtained instead was a dark substance that coloured silk purple. (III) Malaria is passed on by mosquitoes and is most common in Africa. (IV) With his father's money he opened a factory near London the following year. (V) His colour, called mauve, was the first synthetic dye to be sold commercially, and many others soon followed.
+- I | Öyküyü başlatıyor. | It begins the story.
+- II | *instead* I'deki amaca bağlı. | *instead* refers to the aim in I.
+* III
+- IV | *the following year* 1856'ya bağlı. | *the following year* refers to 1856.
+- V | *His colour* II'deki mor. | *His colour* is the purple in II.
+e Konu ilk yapay boya; sıtmanın nasıl bulaştığı değil.
+n The paragraph is about the first synthetic dye, not about how malaria spreads.
+? mcq! yapi | Which sentence breaks the flow of the paragraph?
+p (I) The ice of Antarctica is a kind of archive. (II) Every year new snow falls on the old and is slowly pressed into ice, together with bubbles of the air between the flakes. (III) Most tourists who visit the continent come by ship from the south of Argentina. (IV) By drilling down for about three kilometres, scientists have obtained air that is over 800,000 years old. (V) It allows them to measure how much carbon dioxide there was long before people could influence the climate.
+- I | Ana düşünce. | It gives the main idea.
+- II | Arşivin nasıl oluştuğunu açıklıyor. | It explains how the archive is made.
+* III
+- IV | II'deki kabarcıklara ulaşmayı anlatıyor. | It says how the bubbles in II are reached.
+- V | *It* IV'teki eski hava. | *It* is the old air in IV.
+e Konu buzdaki eski hava; turistlerin yolculuğu değil.
+n The paragraph is about old air in the ice, not about how tourists travel.
