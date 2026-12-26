@@ -11,6 +11,7 @@ Metin biçimi (ielts-*.txt, toefl-*.txt):
   * doğru   - yanlış | gerekçe | reason   mcq seçenekleri (yerleri denge için derlerken dağıtılır; ! ile başlayan soru dağıtılmaz)
   = yanıt / kabul edilen başka yazım      tfng ynng: T F NG Y N · match: listedeki harf · fill: yazılacak yanıt · dizi: tam cümle / kurulabilen başka doğru cümle
   o parça / parça / parça   o+ fazla      dizi (Build a Sentence) parçaları, doğru sırayla
+  o! parça / parça                        parçaların ekrandaki sırası (yazılmazsa derlerken karıştırılır)
   h kelime | anlam | meaning              harf (Complete the Words) sözlüğü
   e açıklama   n explanation   k kanıt // kanıt   t beceri   d ders kimliği
 Kanıt, okuma metninde ya da konuşmada harfi harfine geçmelidir; fill yanıtı da öyle.
@@ -59,13 +60,14 @@ def oku(f):
         if m: hedef=g if g is not None else b; assert m[1] in hedef["kim"],yer; hedef["ses"].append([m[1],m[2].strip()]); continue
         if l.startswith("/ "): g.setdefault("sec",[]).append("ABCDEFGHIJKLMNOP"[len(g.get("sec",[]))]+"  "+l[2:].strip() if not re.match(r"[ivx]+ ",l[2:]) else l[2:].strip()); continue
         if l.startswith("h "): w,tr,en=[x.strip() for x in l[2:].split("|")]; g["_h"][w.lower()]=(tr,en); continue
-        if l=="?" or l.startswith("? ") or l.startswith("! "): q={"q":l[2:].strip(),"_yer":yer,"_sabit":l[0]=="!"}; g["s"].append(q); continue
+        if l in("?","!") or l.startswith("? ") or l.startswith("! "): q={"q":l[2:].strip(),"_yer":yer,"_sabit":l[0]=="!"}; g["s"].append(q); continue
         assert q is not None,(yer,l[:50])
         if l.startswith("s "): sp,x=l[2:].split("|",1); q["ses"]=[[sp.strip(),x.strip()]]; continue
         if l.startswith("* "): assert "_a" not in q,yer; q["_a"]=len(q.setdefault("_o",[])); q["_o"].append((l[2:].strip(),None)); continue
         if l.startswith("- "): a=[x.strip() for x in l[2:].split("|")]; q.setdefault("_o",[]).append((a[0],a[1:3] if len(a)>2 else None)); continue
         if l.startswith("= "): q["a"]=l[2:].strip(); continue
         if l.startswith("o+ "): q["_f"]=[x.strip() for x in l[3:].split(" / ")]; continue
+        if l.startswith("o! "): q["_s"]=[x.strip() for x in l[3:].split(" / ")]; continue
         if l.startswith("o "): q["_p"]=[x.strip() for x in l[2:].split(" / ")]; continue
         m=re.match(r"([entkd]) (.+)",l); assert m,(yer,"anlaşılmayan satır",l[:60]); q[m[1]]=[x.strip() for x in m[2].split("//")] if m[1]=="k" else m[2].strip()
     return bitir(d)
@@ -94,6 +96,8 @@ def bitir(d):
                 if g["tur"]=="dizi":
                     kabul=[x.strip() for x in q["a"].split(" / ")]; tam=kabul[0]; p=q.pop("_p"); assert re.sub(r"\s+"," "," ".join(p)).lower()==re.sub(r"[.?!]$","",tam).lower() or re.sub(r" ,",",",re.sub(r"\s+"," "," ".join(p))).lower()==re.sub(r"[.?!]$","",tam).lower(),(q["_yer"],p,tam)
                     o=p+q.pop("_f",[]); once=o[:]
+                    sabit=q.pop("_s",None); assert not sabit or sorted(sabit)==sorted(o),(q["_yer"],"o! satırı parçalarla uyuşmuyor")
+                    if sabit: o=sabit
                     while o==once: zar.shuffle(o)
                     q["o"]=o; q["a"]=kabul
                 for k in [k for k in q if k.startswith("_") and k!="_yer"]: del q[k]

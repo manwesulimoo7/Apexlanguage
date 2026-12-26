@@ -2,7 +2,7 @@
 
 Bu dosyayı `node araclar/denetim.mjs` üretir; elle değiştirme. Sayılar depodaki gerçek sorulardan gelir. Denetim makineyle yapılır, insan editör onayı anlamına gelmez.
 
-Toplam **3770** soru. 427 hata, 122 uyarı.
+Toplam **3770** soru. 240 hata, 122 uyarı.
 
 "Metinden kanıt" yalnız metni ya da ses kaydı olan sorular için sayılır. "Anahtarsız çözüldü": soru, anahtar görülmeden yeniden çözüldü ve cevap anahtarla aynı çıktı.
 
@@ -89,23 +89,23 @@ Toplam **3770** soru. 427 hata, 122 uyarı.
 
 | Deneme | Birim | Soru | TR açıklama | EN açıklama | Yanlış şık gerekçesi | Metinden kanıt | Anahtarsız çözüldü | Son denetim |
 |---|---|---|---|---|---|---|---|---|
-| yds1 | 1 | 80 | 100% | 0% | 0% | 0% | 0% | yok |
-| yds2 | 1 | 80 | 100% | 0% | 0% | 0% | 0% | yok |
-| yds3 | 1 | 80 | 100% | 100% | 32% | 67% | 0% | yok |
-| yokdil-fen1 | 1 | 80 | 100% | 100% | 26% | 60% | 0% | yok |
-| yokdil-saglik1 | 1 | 80 | 100% | 100% | 22% | 60% | 0% | yok |
-| yokdil-sosyal2 | 1 | 80 | 100% | 100% | 32% | 60% | 0% | yok |
-| yokdil1 | 1 | 80 | 100% | 0% | 0% | 0% | 0% | yok |
-| ielts-r1 | 1 | 40 | 100% | 0% | 0% | 0% | 0% | yok |
-| ielts-r2 | 1 | 40 | 100% | 100% | 100% | 93% | 0% | yok |
-| ielts-l1 | 1 | 40 | 100% | 0% | 0% | 0% | 0% | yok |
-| ielts-l2 | 1 | 40 | 100% | 100% | 100% | 100% | 0% | yok |
-| toefl-r1 | 1 | 50 | 100% | 0% | 0% | 0% | 0% | yok |
-| toefl-r2 | 1 | 50 | 100% | 100% | 100% | 40% | 0% | yok |
-| toefl-l1 | 1 | 47 | 100% | 0% | 0% | 0% | 0% | yok |
-| toefl-l2 | 1 | 47 | 100% | 100% | 57% | 100% | 0% | yok |
-| toefl-w1 | 1 | 10 | 100% | 0% | – | – | 0% | yok |
-| toefl-w2 | 1 | 10 | 100% | 100% | – | – | 0% | yok |
+| yds1 | 1 | 80 | 100% | 0% | 0% | 0% | 100% | 2026-12-26 |
+| yds2 | 1 | 80 | 100% | 0% | 0% | 0% | 100% | 2026-12-26 |
+| yds3 | 1 | 80 | 100% | 100% | 32% | 67% | 100% | 2026-12-26 |
+| yokdil-fen1 | 1 | 80 | 100% | 100% | 26% | 60% | 100% | 2026-12-26 |
+| yokdil-saglik1 | 1 | 80 | 100% | 100% | 22% | 60% | 100% | 2026-12-26 |
+| yokdil-sosyal2 | 1 | 80 | 100% | 100% | 32% | 60% | 100% | 2026-12-26 |
+| yokdil1 | 1 | 80 | 100% | 0% | 0% | 0% | 100% | 2026-12-26 |
+| ielts-r1 | 1 | 40 | 100% | 100% | 100% | 93% | 100% | 2026-12-26 |
+| ielts-r2 | 1 | 40 | 100% | 100% | 100% | 93% | 100% | 2026-12-26 |
+| ielts-l1 | 1 | 40 | 100% | 100% | 100% | 100% | 100% | 2026-12-26 |
+| ielts-l2 | 1 | 40 | 100% | 100% | 100% | 100% | 100% | 2026-12-26 |
+| toefl-r1 | 1 | 50 | 100% | 100% | 100% | 40% | 100% | 2026-12-26 |
+| toefl-r2 | 1 | 50 | 100% | 100% | 100% | 40% | 100% | 2026-12-26 |
+| toefl-l1 | 1 | 47 | 100% | 100% | 57% | 100% | 57% | 2026-12-26 |
+| toefl-l2 | 1 | 47 | 100% | 100% | 57% | 100% | 100% | 2026-12-26 |
+| toefl-w1 | 1 | 10 | 100% | 100% | – | – | 100% | 2026-12-26 |
+| toefl-w2 | 1 | 10 | 100% | 100% | – | – | 100% | 2026-12-26 |
 
 ## Yazma ve konuşma
 
@@ -164,7 +164,7 @@ Rastgele yazılmış dört şıklı bir sette doğru şık soruların dörtte bi
 | YOKDIL okuma | 27 | 37% | 6 / 5 / 3 / 4 / 9 |
 | dosya | 171 | 1% | 43 / 42 / 43 / 43 |
 | yds1 | 75 | 16% | 14 / 17 / 13 / 16 / 15 |
-| yds2 | 75 | 13% | 17 / 14 / 15 / 15 / 14 |
+| yds2 | 75 | 12% | 17 / 14 / 15 / 15 / 14 |
 | yds3 | 75 | 21% | 16 / 15 / 15 / 14 / 15 |
 | yokdil-fen1 | 74 | 18% | 16 / 15 / 14 / 14 / 15 |
 | yokdil-saglik1 | 74 | 20% | 16 / 14 / 15 / 14 / 15 |
@@ -172,7 +172,7 @@ Rastgele yazılmış dört şıklı bir sette doğru şık soruların dörtte bi
 | yokdil1 | 74 | 15% | 13 / 15 / 17 / 15 / 14 |
 | ielts-r1 | 7 | 29% | 1 / 2 / 2 / 2 |
 | ielts-r2 | 4 | 50% | 1 / 1 / 1 / 1 |
-| ielts-l1 | 10 | 30% | 3 / 5 / 2 |
+| ielts-l1 | 10 | 10% | 3 / 5 / 2 |
 | ielts-l2 | 10 | 20% | 4 / 3 / 3 |
 | toefl-r1 | 20 | 35% | 5 / 6 / 5 / 4 |
 | toefl-r2 | 20 | 20% | 5 / 5 / 5 / 5 |
@@ -181,7 +181,7 @@ Rastgele yazılmış dört şıklı bir sette doğru şık soruların dörtte bi
 
 ## Hatalar
 
-### açıklama (427)
+### açıklama (240)
 
 - `dn:yds1:0` İngilizce açıklama yok
 - `dn:yds1:1` İngilizce açıklama yok
@@ -243,7 +243,7 @@ Rastgele yazılmış dört şıklı bir sette doğru şık soruların dörtte bi
 - `dn:yds1:57` İngilizce açıklama yok
 - `dn:yds1:58` İngilizce açıklama yok
 - `dn:yds1:59` İngilizce açıklama yok
-- … ve 367 tane daha
+- … ve 180 tane daha
 
 ## Uyarılar
 

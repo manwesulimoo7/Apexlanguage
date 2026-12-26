@@ -16,8 +16,9 @@ const [, , is, A, B, C] = process.argv;
 
 function yazdir(q, no, son) {
   const s = [], bas = q.metinAd || q.malz + (q.kay === "ders" ? (q.metin ? "/3" : "") : "");
-  if (bas !== son.bas) {
-    son.bas = bas; s.push(`\n===== ${bas}${q.sinav ? " · " + q.sinav : ""}${q.altTur ? " · " + q.altTur : ""}${q.lv ? " · " + q.lv : ""}`);
+  const govde = JSON.stringify([q.metin, q.ses]); // aynı bölümde birkaç konuşma ya da paragraf olabilir: her biri kendi sorusundan önce yazılır
+  if (bas !== son.bas || govde !== son.govde) {
+    son.bas = bas; son.govde = govde; s.push(`\n===== ${bas}${q.sinav ? " · " + q.sinav : ""}${q.altTur ? " · " + q.altTur : ""}${q.lv ? " · " + q.lv : ""}`);
     if (q.metin) q.metin.forEach((p, i) => s.push(`[${HARF[i]}] ${p}`));
     if (q.ses) q.ses.forEach(([k, m]) => s.push(`${k}: ${m}`));
   }
@@ -57,7 +58,7 @@ if (is === "durum") {
     const [cevap, ...not] = c.split(/\s+\?\s*/), kusku = /\s\?/.test(c);
     let dogru, anahtar;
     if (q.tur === "hata") { anahtar = `${HARF[q.a]} → ${q.duzelt}`; const [h, ...d] = cevap.split(/\s*→\s*|\s+->\s+/); dogru = h.trim() === HARF[q.a] && (!d.length || liste(q.duzelt).some((x) => sade(x) === sade(d.join(" ")))); }
-    else if (q.yanit) { anahtar = q.yanit.join(" / "); dogru = q.yanit.some((x) => sade(x) === sade(cevap)); }
+    else if (q.yanit) { anahtar = q.yanit.join(" / "); dogru = q.yanit.some((x) => sade(x) === sade(cevap) || (q.tur === "harf" && sade((q.on_ || "") + x) === sade(cevap))); }
     else if (typeof q.a === "string") { anahtar = q.a; dogru = cevap.trim() === q.a; }
     else { anahtar = HARF[q.a]; dogru = cevap.trim() === anahtar; }
     if (dogru && !kusku) { tuttu++; KAYIT[id] = [iz(q), gun]; return; }

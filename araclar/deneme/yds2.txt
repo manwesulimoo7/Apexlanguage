@@ -200,7 +200,7 @@ P c2
 E "until the twentieth century" ile geçmiş zaman, edilgen: was not identified.
 #B Cümle tamamlama | Sentence completion | Verilen cümleyi uygun şekilde tamamlayan ifadeyi bulun.
 Q Although the new material is stronger than steel, ----.
-- it weighs only a fraction as much
+- it is now replacing steel in bridges and ships
 - engineers hope to use it in aircraft
 * it is still far too expensive for everyday use
 - it was developed in a laboratory in Japan

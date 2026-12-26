@@ -1,0 +1,256 @@
+@ toefl-r1 | TOEFL | t-reading | TOEFL Reading 1 | 1800 | bicim=TOEFL iBT 2026
+## Words | Complete the Words
+#G harf | Fill in the missing letters in the paragraph. | Paragraftaki eksik harfleri tamamlayın. | Hibernation
+. Some animals avoid the winter by sleeping through it. During hibernation, the body temperature of a small animal such as a dormouse falls until it is only slightly warmer than the air around it. The heart beats only a few times a minute, and breathing almost stops. In this way the animal uses very little energy and can live for months on the fat that it stored in autumn. When the weather grows warmer, it slowly wakes and begins to search for food again.
+h hibernation | kış uykusu | a deep sleep through the winter
+h body | vücut | the physical form of a person or animal
+h of | -ın, -in (tamlama) | belonging to
+h small | küçük | not big
+h such | gibi (such as: örneğin) | "such as" introduces an example
+h dormouse | yediuyur (fındık faresi) | a small animal that sleeps all winter
+h until | -e kadar | up to the time that
+h is | -dır (it ile kullanılan "be") | the form of "be" used with "it"
+h slightly | biraz, azıcık | a little
+h than | -den (karşılaştırma) | used after a comparative: "warmer than"
+#G harf | Fill in the missing letters in the paragraph. | Paragraftaki eksik harfleri tamamlayın. | Paper money
+. Paper money was first used in China more than a thousand years ago. Merchants who travelled long distances did not want to carry heavy metal coins with them. Instead, they left their coins with a trusted person and received a piece of paper that showed the amount. The paper could then be exchanged for goods in another city. The government soon saw the advantages of the system and began to print notes of its own. Visitors from Europe were amazed that people accepted paper as if it were gold.
+h who | -en, -an (kişi için) | refers back to people: "merchants who …"
+h long | uzun | far from one end to the other
+h did | "did not" geçmişte olumsuzluk kurar | "did not" makes a past verb negative
+h want | istemek | to wish to do something
+h carry | taşımak | to hold something and take it somewhere
+h metal | metal | a hard material such as iron or copper
+h with | ile, yanında | "with them": in their company
+h instead | onun yerine | in place of that
+h left | bıraktı (leave) | the past form of "leave"
+h coins | madeni paralar | round pieces of metal money
+#G harf | Fill in the missing letters in the paragraph. | Paragraftaki eksik harfleri tamamlayın. | The Moon
+. The Moon does not produce any light of its own. What we see from Earth is sunlight that has been reflected by its dusty grey surface. As the Moon travels around our planet, we see different parts of the side that is lit, and this is why its shape appears to change. The complete cycle, from one new moon to the next, takes about twenty-nine and a half days. Many early calendars were based on this pattern, and some religious holidays still follow it.
+h we | biz | the speaker and other people
+h from | -den, -dan | shows where something starts
+h is | -dır (it ile kullanılan "be") | the form of "be" used with "it"
+h that | -en, -an (ilgi zamiri) | refers back to a thing: "sunlight that …"
+h been | "has been reflected" edilgeninde "be"nin üçüncü hâli | the past participle of "be", used in the passive
+h by | tarafından | shows who or what does the action
+h dusty | tozlu | covered with fine dry powder
+h surface | yüzey | the outside or top of something
+h the | belirli tanımlık (bilinen, tek olan) | used for something that is one of a kind
+h travels | yol alır, dolaşır | moves from one place to another
+## Notice | Read a notice. | kisa
+. Library Hours During Exam Week
+. From 8 to 15 May, the main library will stay open until 2 a.m. After 10 p.m., please use the side entrance on Mill Street and have your student card ready. The café on the ground floor will close at its usual time, 8 p.m. Group study rooms must be booked online. Each group may book one room for a maximum of two hours a day.
+#G mcq | Read a notice. | Metni okuyup soruları cevaplayın.
+! What must students do if they arrive at 11 p.m.?
+- Book a group study room online | Çevrim içi rezervasyon yalnız grup çalışma odaları için gerekiyor. | Online booking is needed only for the group study rooms.
+* Enter through the door on Mill Street
+- Show their card to the staff of the café | Kart kütüphaneye girerken hazır olmalı; kafe zaten 20.00'de kapanıyor. | The card is needed at the entrance, and the café closes at 8 p.m. anyway.
+- Leave the building before midnight | Kütüphane gece ikiye kadar açık. | The library stays open until 2 a.m.
+e Saat 22.00'den sonra Mill Street'teki yan kapı kullanılıyor. 23.00 bu saatin sonrası.
+n After 10 p.m. the side entrance on Mill Street must be used, and 11 p.m. is after that time.
+k After 10 p.m., please use the side entrance on Mill Street
+t cikarim
+! What is stated about group study rooms?
+- They can be used only after 10 p.m. | 22.00 sınırı odalar için değil, kapı için. | The 10 p.m. rule is about the entrance, not the rooms.
+- They must be booked at the front desk. | Odalar danışmadan değil, internetten ayırtılıyor. | The rooms are booked online, not at a desk.
+* A group can use one for up to two hours a day.
+- They are next to the café on the ground floor. | Kafenin zemin katta olduğu yazıyor; odaların yeri belirtilmiyor. | The café is on the ground floor; the location of the rooms is not given.
+e Her grup günde bir odayı en çok iki saat ayırtabiliyor.
+n Each group may book one room for no more than two hours a day.
+k Each group may book one room for a maximum of two hours a day.
+t ayrinti
+## Email | Read an email. | kisa
+. Subject: Work in Building C
+. Dear residents,
+. The heating in Building C will be switched off on Thursday, 14 November, from 9 a.m. to about 3 p.m. while a new boiler is installed. Hot water will not be available during this time, but the electricity will not be affected.
+. A technician also needs to check one radiator in every apartment on Friday morning. You do not have to be at home, but please make sure that nothing is standing in front of the radiator in the living room. If you keep a pet, leave a note on your door.
+. We are sorry for the inconvenience.
+. Dana Wells, Housing Office
+#G mcq | Read an email. | Metni okuyup soruları cevaplayın.
+! What is the main purpose of the email?
+* To tell residents about work on the heating system
+- To apologise for a boiler that broke down last week | Kazan bozulmamış; yenisi takılacağı için özür dileniyor. | No boiler has broken down; the apology is for the work itself.
+- To ask residents to use less electricity on Thursday | Elektrik etkilenmeyecek, tasarruf da istenmiyor. | The electricity will not be affected, and nobody is asked to save it.
+- To arrange a meeting between residents and a technician | Teknisyen dairelere uğrayacak ama toplantı yok. | The technician will visit the apartments, but there is no meeting.
+e E-posta iki işi duyuruyor: perşembe yeni kazan takılırken ısıtma kapanacak, cuma radyatörler kontrol edilecek.
+n The email announces two pieces of work: the heating will be off on Thursday while a boiler is installed, and radiators will be checked on Friday.
+k The heating in Building C will be switched off on Thursday, 14 November
+t ana-fikir
+! What are residents asked to do before Friday morning?
+- Switch off the hot water | Sıcak su perşembe kendiliğinden kesilecek; sakinlerin bir şey kapatması istenmiyor. | The hot water will be off on Thursday anyway; residents are not asked to switch anything off.
+- Call the Housing Office about their pets | Evcil hayvanı olan, ofisi aramayacak, kapısına not bırakacak. | People with a pet should leave a note on the door, not call the office.
+- Stay at home until the technician arrives | "You do not have to be at home": evde beklemek gerekmiyor. | "You do not have to be at home": there is no need to wait.
+* Move objects away from a radiator
+e Oturma odasındaki radyatörün önünde hiçbir şey durmamalı: varsa çekilmeli.
+n Nothing should be standing in front of the living-room radiator, so anything there has to be moved.
+k please make sure that nothing is standing in front of the radiator in the living room
+t esanlam
+! What can be inferred about the technician?
+- The technician will check every radiator in the building. | Her dairede yalnız bir radyatöre bakılacak. | Only one radiator in each apartment will be checked.
+* The technician may enter an apartment when nobody is there.
+- The technician will also repair the electricity. | Elektrikle ilgili bir iş yok. | There is no work on the electricity.
+- The technician has already visited Building C. | Daha önce geldiğini gösteren bir bilgi yok. | Nothing shows that the technician has been there before.
+e Evde olmak gerekmiyor ama radyatöre bakılacak. Demek ki teknisyen kimse yokken de içeri girebilecek.
+n Residents need not be at home, yet the radiator will be checked. So the technician must be able to enter an empty apartment.
+k You do not have to be at home
+t cikarim
+d bc_cikarim
+## Messages | Read a text message chain. | kisa
+. Maya, 10:12: Are you still coming to the pottery workshop tonight?
+. Leo, 10:15: Wouldn't miss it! My last class ends at 6, though, so I'll be about ten minutes late.
+. Maya, 10:16: No problem, they always start with a short introduction. Bring an old shirt. It gets messy.
+. Leo, 10:18: Thanks for the tip. Do I have to pay at the door?
+. Maya, 10:19: I've already paid for both of us. You can buy me dinner afterwards.
+#G mcq | Read a text message chain. | Metni okuyup soruları cevaplayın.
+! Why will Leo be late?
+- He has to buy a shirt first. | Eski gömlek Maya'nın önerisi; satın alınacak bir şey değil. | The old shirt is Maya's advice, not something that he has to buy.
+- He does not know the way to the workshop. | Yolu bilmediğini söylemiyor. | He does not say that he is unsure of the way.
+* He has a class until six o'clock.
+- He is having dinner with a friend. | Yemek atölyeden sonra, Maya'yla. | The dinner is with Maya, after the workshop.
+e Leo'nun son dersi altıda bitiyor; bu yüzden on dakika kadar gecikecek.
+n Leo's last class ends at 6, so he will be about ten minutes late.
+k My last class ends at 6, though, so I'll be about ten minutes late.
+t neden-sonuc
+! What does Maya suggest when she writes "You can buy me dinner afterwards"?
+* Leo can pay her back in a different way.
+- The price of the workshop includes a meal. | Yemek atölyenin fiyatına dahil değil; sonradan, ayrıca ısmarlanacak. | The meal is not part of the price; it would come later and be paid for by Leo.
+- She would rather have dinner than go to the workshop. | Atölyeye gitmekten vazgeçmiyor; yemek "afterwards", yani sonra. | She is not giving up the workshop; dinner comes "afterwards".
+- She has forgotten to pay for Leo. | Tam tersi: Leo'nun ücretini de ödemiş. | The opposite is true: she has paid for him too.
+e Maya ikisinin ücretini ödemiş. "Sen de sonra yemek ısmarlarsın" diyerek ödeşmenin başka bir yolunu öneriyor.
+n Maya has already paid for both of them, so she suggests that Leo pay her back by buying dinner.
+k I've already paid for both of us.
+t cikarim
+## Advertisement | Read an advertisement. | kisa
+. Campus Garden: Summer Assistants Wanted
+. We are looking for two students to work in the campus garden from 10 June to 20 August. No experience is necessary, as training is given during the first week. Assistants work 20 hours a week, mostly in the mornings, and earn $17 an hour. They may also take home any vegetables that are not sold at the Friday market.
+. Applicants must be able to lift 15 kilograms and must be available for the whole period. To apply, send a short letter (no longer than one page) to the garden office by 1 May. Interviews will be held in the second week of May.
+#G mcq | Read an advertisement. | Metni okuyup soruları cevaplayın.
+! What is required of applicants?
+- They must have worked in a garden before. | "No experience is necessary": deneyim aranmıyor. | "No experience is necessary."
+* They must be free from June to late August.
+- They must be able to work every afternoon. | İş çoğunlukla sabahları. | The work is mostly in the mornings.
+- They must sell vegetables at the market. | Pazarda satış yapmak koşul olarak sayılmıyor. | Selling at the market is not listed as a requirement.
+e "The whole period" 10 Haziran-20 Ağustos arası: başvuranlar bu sürenin tamamında uygun olmalı.
+n "The whole period" is from 10 June to 20 August, so applicants must be free all that time.
+k must be available for the whole period
+t esanlam
+! What can assistants receive in addition to their pay?
+- Free meals on Fridays | Cuma, pazarın kurulduğu gün; bedava yemekten söz edilmiyor. | Friday is the day of the market; free meals are not mentioned.
+- A certificate at the end of the summer | Belge verileceği yazmıyor. | Nothing is said about a certificate.
+- Gardening tools that are no longer needed | Aletlerin verileceği yazmıyor. | Nothing is said about giving away tools.
+* Vegetables that have not been sold
+e Cuma pazarında satılmayan sebzeleri eve götürebiliyorlar.
+n They may take home any vegetables that are not sold at the Friday market.
+k They may also take home any vegetables that are not sold at the Friday market.
+t ayrinti
+! What should applicants send?
+* A letter that is not longer than one page
+- A list of the jobs that they have had | Daha önceki işlerin listesi istenmiyor; deneyim de aranmıyor. | A list of past jobs is not asked for, and no experience is needed.
+- A recommendation from a teacher | Öğretmen tavsiyesi istenmiyor. | A teacher's recommendation is not asked for.
+- A recent photograph of themselves | Fotoğraf istenmiyor. | A photograph is not asked for.
+e Başvuru için bahçe ofisine bir sayfayı geçmeyen kısa bir mektup gönderiliyor.
+n To apply, students send the garden office a short letter of no more than one page.
+k send a short letter (no longer than one page) to the garden office by 1 May
+t ayrinti
+## Academic 1 | Urban Heat Islands
+. On a summer evening, the centre of a large city can be several degrees warmer than the countryside around it. Scientists call this the urban heat island effect. Its main cause is not, as people often assume, the heat produced by cars and machines, although these play a part. More important are the materials from which cities are built. Dark roofs and roads absorb sunlight during the day and release it slowly after sunset, so the difference between city and countryside is usually greatest at night. In addition, cities have few trees. Plants cool the air by giving off water through their leaves, and where they have been replaced by concrete, this natural cooling is lost.
+. The effect is more than a matter of comfort. During heat waves, people who cannot cool down at night are at much greater risk of illness, and in many cities the hottest neighbourhoods are also the poorest. Some measures are surprisingly simple. Painting roofs white makes them reflect sunlight instead of storing it, and planting trees along streets provides both shade and moisture. Such changes have little effect when they are made to a single building. Carried out across an entire district, however, they can lower the temperature noticeably.
+#G mcq | Read an academic passage. | Akademik metni okuyup soruları cevaplayın.
+! According to the passage, what is the most important cause of the urban heat island effect?
+- The heat that comes from cars and machines | Bunların payı var ama asıl neden değil: "not, as people often assume". | These play a part, but they are not the main cause: "not, as people often assume".
+- The number of people who live in large cities | Nüfustan söz edilmiyor. | The size of the population is not mentioned.
+* The materials that cities are made of
+- The warm air that comes from the countryside | Kırsal bölge kentten daha serin; sıcaklığın kaynağı olamaz. | The countryside is cooler than the city, so it cannot be the source of the heat.
+e Metin önce sık yapılan yanlışı düzeltiyor, sonra asıl nedeni söylüyor: kentlerin yapıldığı malzemeler.
+n The passage first corrects a common mistake and then names the main cause: the materials from which cities are built.
+k More important are the materials from which cities are built.
+t neden-sonuc
+d bc_neden
+! The word "release" in the passage is closest in meaning to
+* give out
+- collect | Toplamak, cümledeki "absorb"un anlamına yakın; "release" onun tersi. | "Collect" is close to "absorb", which is the opposite of "release".
+- reflect | Yansıtmak beyaz çatıların yaptığı şey; koyu yüzeyler ısıyı önce içine alıyor. | Reflecting is what white roofs do; dark surfaces take the heat in first.
+- reduce | Azaltmak anlamı cümleye uymuyor. | "Reduce" does not fit the sentence.
+e release = salmak, dışarı vermek. Yollar gündüz soğurdukları ısıyı gece geri veriyor.
+n "Release" means "give out": the roads and roofs let go of the heat that they took in during the day.
+k absorb sunlight during the day and release it slowly after sunset
+t kelime-baglam
+d bc_kelime
+! Why is the difference in temperature usually greatest at night?
+- Trees stop giving off water after sunset. | Metin ağaçların azlığından söz ediyor, gece durduklarından değil. | The passage says that there are few trees, not that trees stop working after sunset.
+- People use more energy in the evenings. | Akşamları enerji kullanımının arttığı söylenmiyor. | Nothing is said about energy use in the evening.
+- The countryside warms up slowly after dark. | Kırsal bölge gece ısınmıyor; tersine serinliyor. | The countryside does not warm up after dark; it cools down.
+* Roofs and roads give back the heat of the day.
+e Çatılar ve yollar gündüz soğurdukları ısıyı güneş battıktan sonra yavaş yavaş veriyor; kent bu yüzden gece sıcak kalıyor.
+n Roofs and roads slowly give back after sunset the heat that they absorbed during the day, so the city stays warm at night.
+k release it slowly after sunset, so the difference between city and countryside is usually greatest at night
+t neden-sonuc
+! What can be inferred about people in the poorest neighbourhoods?
+- They use fewer cars and machines than other people. | Araç ve makine kullanımı mahallelere göre karşılaştırılmıyor. | The use of cars and machines is not compared between neighbourhoods.
+* They are more likely than others to become ill during heat waves.
+- They usually live far from the centre of the city. | Yoksul mahallelerin merkeze uzaklığı söylenmiyor. | The distance of poor neighbourhoods from the centre is not given.
+- They have refused to paint the roofs of their houses white for years. | Kimsenin çatısını boyamayı reddettiği yazmıyor. | Nobody is said to have refused to paint a roof.
+e İki bilgiyi birleştirmek gerekiyor: en sıcak mahalleler en yoksul olanlar, gece serinleyemeyenler ise daha çok hastalanıyor.
+n Two facts have to be combined: the hottest areas are often the poorest, and people who cannot cool down at night fall ill more often.
+k people who cannot cool down at night are at much greater risk of illness, and in many cities the hottest neighbourhoods are also the poorest
+t cikarim
+d bc_cikarim
+! Why does the author mention "a single building"?
+- To give an example of a house that was painted white | Belirli bir ev örnek verilmiyor. | No particular house is given as an example.
+- To explain why the measures are too expensive | Önlemlerin pahalı olduğu söylenmiyor; "surprisingly simple" deniyor. | The measures are not called expensive; they are "surprisingly simple".
+* To stress that the measures work only on a larger scale
+- To compare modern buildings with older ones | Yeni ve eski binalar karşılaştırılmıyor. | Modern and older buildings are not compared.
+e Tek binada etkisi az, bütün bir semtte belirgin: yazar ölçeğin önemini gösteriyor.
+n The effect is small for one building but noticeable for a whole district. The author is stressing the importance of scale.
+k Such changes have little effect when they are made to a single building.
+t amac
+## Academic 2 | Writing Music Down
+. Before the eleventh century, singers in European monasteries learned hundreds of melodies by heart. Small signs written above the words reminded them whether the tune went up or down, but not by how much, so nobody could sing an unfamiliar song from the page alone. Training a singer could take ten years. Around 1025 an Italian monk named Guido of Arezzo found a solution. He drew horizontal lines and placed the signs on or between them, so that the position of each sign showed an exact note. He also gave the notes names, taking the first syllables of the lines of a well-known hymn: ut, re, mi, fa, sol, la. With his method, he claimed, boys could sing songs they had never heard before within a month.
+. The consequences went far beyond the training of singers. Once music could be written down exactly, it could travel from one place to another without a teacher. Composers could also plan pieces in which several voices sang different melodies at the same time, something that would have been extremely hard to do from memory. The notation used by musicians today has many additional signs, but it still rests on Guido's lines.
+#G mcq | Read an academic passage. | Akademik metni okuyup soruları cevaplayın.
+! What was the problem with the signs that were used before Guido?
+- They could be read only by experienced composers. | İşaretleri şarkıcılar okuyordu; bestecilere özgü değildi. | The signs were read by singers; they were not reserved for composers.
+* They did not show how far the melody moved up or down.
+- They were written in a language that few people knew. | Sorun dil değil, işaretlerin kesin olmaması. | The problem was not the language but the lack of precision.
+- They covered the words of the songs. | İşaretler sözlerin üstüne yazılıyordu, onları örtmüyordu. | The signs were written above the words; they did not cover them.
+e İşaretler ezginin yükseldiğini ya da alçaldığını gösteriyordu ama ne kadar olduğunu göstermiyordu.
+n The signs showed that the tune went up or down, but not by how much.
+k reminded them whether the tune went up or down, but not by how much
+t ayrinti
+d bc_esanlam
+! The word "claimed" in the passage is closest in meaning to
+- demanded | "Claim a refund" gibi kullanımlarda "talep etmek" olur; burada bir şey istemiyor. | "Claim" can mean "demand", as in "claim a refund", but here he is not asking for anything.
+- discovered | Bir buluş değil, bir sav anlatılıyor. | The word describes a statement, not a discovery.
+- doubted | Kuşku duymak tam tersi olurdu. | "Doubted" would mean the opposite.
+* said
+e claim burada "öne sürmek, söylemek": Guido yönteminin bunu sağladığını söylüyor.
+n Here "claim" means to say that something is true: Guido said that his method achieved this.
+k With his method, he claimed, boys could sing songs they had never heard before within a month.
+t kelime-baglam
+d bc_kelime
+! Where did the names of the notes come from?
+* The beginnings of the lines of a hymn
+- The names of the monks in the monastery | Keşişlerin adlarından söz edilmiyor. | The names of the monks are not mentioned.
+- The words of an old Italian dance | Danstan söz edilmiyor; kaynak bir ilahi. | No dance is mentioned; the source was a hymn.
+- The letters of the Greek alphabet | Yunan harfleri geçmiyor. | Greek letters are not mentioned.
+e Adlar, bilinen bir ilahinin dizelerinin ilk hecelerinden geliyor: ut, re, mi, fa, sol, la.
+n The names are the first syllables of the lines of a well-known hymn: ut, re, mi, fa, sol, la.
+k taking the first syllables of the lines of a well-known hymn
+t ayrinti
+! Why does the author mention composers?
+- To explain why Guido became famous in his lifetime | Guido'nun yaşarken ünlü olup olmadığı söylenmiyor. | Nothing is said about Guido's fame during his lifetime.
+- To suggest that singers were no longer needed | Şarkıcılar hâlâ gerekliydi; eserleri onlar söylüyordu. | Singers were still needed to perform the pieces.
+* To show that the notation made more complex music possible
+- To give an example of people who disliked the new system | Yeni yöntemden hoşlanmayan birinden söz edilmiyor. | Nobody is said to have disliked the new system.
+e Yazıya geçen müzik sayesinde besteciler, aynı anda farklı ezgiler söyleyen birkaç ses için eser tasarlayabildi. Bunu ezberle yapmak çok zordu.
+n Written music allowed composers to plan pieces for several voices with different melodies, which would have been very hard to do from memory.
+k something that would have been extremely hard to do from memory
+t amac
+! What does the passage suggest about modern notation?
+- It is easier to learn than Guido's system. | Hangisinin daha kolay öğrenildiği karşılaştırılmıyor. | The two are not compared for difficulty.
+* It is a developed form of Guido's system.
+- It no longer uses horizontal lines. | Çizgiler bugün de kullanılıyor. | The lines are still used today.
+- It was invented independently of Guido. | Tam tersi: bugünkü yazım onun sistemine dayanıyor. | The opposite is true: modern notation is based on his system.
+e Bugünkü yazımda birçok ek işaret var ama temeli hâlâ Guido'nun çizgileri: geliştirilmiş bir biçimi.
+n Modern notation has many additional signs but still rests on Guido's lines, so it is a developed form of his system.
+k it still rests on Guido's lines
+t cikarim

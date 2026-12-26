@@ -71,12 +71,10 @@ if __name__=="__main__":
     for f in sorted(glob.glob(D+"/yds*.txt"))+sorted(glob.glob(D+"/yokdil*.txt")):
         d=oku(f); d.setdefault("en",d["ad"].replace("Sosyal Denemesi","Social Sciences Mock Test").replace("Denemesi","Mock Test")); print(d["id"],denetle(d,80,DAG[d["sinav"]],dersler)); yaz(d["id"],d)
         dizin.append({"id":d["id"],"sinav":d["sinav"],"ad":d["ad"],"en":d["en"],"n":len(d["s"]),"sure":d["sure"],**({"alan":d["alan"]} if "alan" in d else {})})
-    # bölümlü denemeler: ilk setler betikle (json), sonrakiler metinle (txt) yazıldı
-    for s in ("ielts-r","ielts-l","toefl-r","toefl-l","toefl-w"):
+    for s in ("ielts-r","ielts-l","toefl-r","toefl-l","toefl-w"):   # bölümlü denemeler
         for n in range(1,20):
-            t,j=f"{D}/{s}{n}.txt",f"{D}/{s}{n}.json"
-            if os.path.exists(t): d=bolumlu.oku(t); say=bolumlu.denetle(d,bolumlu.SAYI[d["sinav"],d["tur"]],dersler,BECERI)
-            elif os.path.exists(j): d=json.load(open(j,encoding="utf-8")); say=""
-            else: continue
+            t=f"{D}/{s}{n}.txt"
+            if not os.path.exists(t): continue
+            d=bolumlu.oku(t); say=bolumlu.denetle(d,bolumlu.SAYI[d["sinav"],d["tur"]],dersler,BECERI)
             yaz(d["id"],d); dizin.append({"id":d["id"],"sinav":d["sinav"],"ad":d["ad"],"n":sum(len(g["s"]) for p in d["bolum"] for g in p["g"]),"sure":d["sure"],"tur":d["tur"]}); print(d["id"],dizin[-1]["n"],say)
     yaz("dizin",{"d":dizin})

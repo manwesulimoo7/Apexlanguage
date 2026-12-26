@@ -1,0 +1,82 @@
+@ toefl-w1 | TOEFL | t-writing | TOEFL Build a Sentence 1 | 360 | bicim=TOEFL iBT 2026
+## Build a Sentence | Build a Sentence
+#G dizi | Move the words to make a correct reply. There may be one word that you do not need. | Kelimeleri sıralayıp doğru karşılığı kurun. Bazılarında bir kelime fazladır.
+? The bookstore is closed until Monday.
+= Do you know where else I can buy the textbook?
+o Do you know / where else / I can / buy / the textbook
+o+ can I
+o! I can / the textbook / where else / can I / buy / Do you know
+e Dolaylı soruda düz cümle sırası kullanılır: "Do you know where else I can buy …". "can I" bu yüzden fazla.
+n An indirect question keeps normal word order: "Do you know where else I can buy …?" This is why "can I" is not needed.
+d gr_x5_noun_clauses
+? How did you learn about the scholarship?
+= My adviser told me about it last week.
+o My adviser / told / me / about it / last week
+o+ said
+o! me / last week / said / My adviser / about it / told
+e "tell" kişi alır: told me about it. "said" ise doğrudan kişi alamaz: said me denmez.
+n "Tell" is followed by a person: "told me about it". "Said me" is not possible.
+d gr_x2_reported_speech
+? I heard the lab results were surprising.
+= They were not what we had expected.
+o They / were not / what / we / had expected
+o+ that
+o! we / that / were not / had expected / They / what
+e "what" = "-diği şey": beklediğimiz şey değildi. "that" burada olmaz, çünkü "had expected" fiilinin nesnesi eksik kalır.
+n "What" means "the thing that". "That" cannot be used here, because "had expected" would have no object.
+d gr_x5_noun_clauses
+? Are you coming to the concert tonight?
+= I would if I didn't have an exam tomorrow.
+o I would / if / I / didn't have / an exam / tomorrow
+o+ don't have
+o! an exam / I would / tomorrow / if / don't have / I / didn't have
+e Gerçek olmayan durum: "I would if I didn't have an exam" (gelirdim ama sınavım var). if'ten sonra geçmiş zaman gelir.
+n This is an unreal condition: the speaker does have an exam. After "if" we use the past simple, "didn't have".
+d gr_x2_conditionals
+? The bus was half an hour late again.
+= You should have taken the train instead.
+o You / should / have taken / the train / instead
+o+ took
+o! the train / took / You / instead / should / have taken
+e should have + V3 = yapmalıydın (ama yapmadın). should'dan sonra "took" gelmez.
+n "Should have" + past participle is advice about the past that was not followed. "Should took" is not possible.
+d gr_x6_past_modals
+? Where did you put the microscope?
+= It is on the shelf next to the window. / It is next to the window on the shelf.
+o It is / on / the shelf / next to / the window
+o! the shelf / next to / It is / the window / on
+e "on the shelf" ve "next to the window" yer bildirir; "next to the window" rafın hangisi olduğunu da söyler.
+n "On the shelf" and "next to the window" both say where it is. The second phrase also tells us which shelf.
+d gr_x6_prepositions_place
+? What did the professor say about the deadline?
+= She said that it could not be extended.
+o She said / that / it / could not / be extended
+o+ extend
+o! could not / that / extend / She said / be extended / it
+e Süreyi uzatan biri var ama kim olduğu önemli değil: edilgen, "could not be extended". "that" bağlacından sonra düz sıra gelir.
+n The deadline does not extend itself, so the passive is needed: "could not be extended". Normal word order follows "that".
+d gr_x2_passive
+? This essay is much better than your last one.
+= I spent twice as much time on it.
+o I spent / twice / as much / time / on it
+o+ more
+o! on it / twice / more / I spent / time / as much
+e twice as much + sayılamayan isim = iki katı kadar: twice as much time. "more" bu kalıba girmez.
+n "Twice as much" + uncountable noun means two times the amount. "More" does not belong in this pattern.
+d gr_x2_comparatives
+? Have you finished the group report?
+= We have only one section left to write.
+o We have / only / one section / left / to write
+o+ writing
+o! left / one section / writing / We have / to write / only
+e have … left to do = yapılacak … kaldı: one section left to write. "writing" bu kalıba uymaz.
+n "Have … left to do" means that something still has to be done: "one section left to write". "Writing" does not fit.
+d gr_x2_gerund_infinitive
+? Why is everyone standing outside?
+= The building is being checked by the fire department.
+o The building / is being / checked / by / the fire department
+o+ checking
+o! the fire department / is being / checking / by / The building / checked
+e Şu anda süren bir iş ve edilgen: is being + V3. "checking" olsaydı binanın kendisi denetliyor olurdu.
+n The action is happening now, and the building does not do it: "is being checked". With "checking", the building itself would be the checker.
+d gr_x2_passive
