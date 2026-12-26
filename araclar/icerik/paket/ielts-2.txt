@@ -1,0 +1,293 @@
+// IELTS Academic Reading: cümle sonu, boşluk, kısa cevap, çoktan seçmeli
+
+@@ ielts-sonu-01 | IELTS | sonu | B2 | genel | IELTS Academic Reading
+h Cümlenin başını oku, metinde yerini bul, sonra hem anlamı hem dil bilgisi uyan sonu seç. Fazladan sonlar vardır. | Read the beginning, find the place in the text, then choose an ending that fits both the meaning and the grammar. There are extra endings.
+P The greater honeyguide, a plain brown bird about the size of a starling, is fond of beeswax. In the woodlands of Africa, however, wax is found in the nests of wild bees, high up in the trees and well defended. The bird has therefore found itself a partner. With a chattering call it attracts the attention of a human being, flies from tree to tree, waits until he has caught up and finally falls silent beside a nest.
+P The human partner knows how to deal with bees. He lights a bundle of leaves, holds the smoke to the nest until the insects are calm, opens the tree with an axe, takes the honey and leaves the wax. Both have gained something that neither could easily have got alone. The arrangement is extremely rare, because the bird is neither tame nor trained. Nobody has ever taught a honeyguide what to do, nor can it learn from its parents, for the young grow up in the nests of other species.
+P The behaviour of the bird has been known to Europeans for centuries. What was less clear was whether it also understands human beings. In northern Mozambique, men of the Yao people use a special sound when they set out to look for honey, a loud trill followed by a grunt. When the biologist Claire Spottiswoode asked them why, they said that they had learned it from their fathers, and that it worked. She put this to the test. Walking through the woods with honey hunters, she played recordings of the traditional sound, of ordinary human words and of another bird. With the traditional sound, the chance of being led by a honeyguide was about sixty-six per cent, compared with thirty-three for the others, and the chance of ending up at a bees' nest rose from seventeen to fifty-four per cent.
+P In other parts of Africa, hunters call in other ways. A later study in Tanzania and Mozambique showed that the birds respond more readily to the signal of their own neighbours than to a foreign one. The partnership is thus a local tradition on both sides, and like every tradition it can be lost. Where people buy sugar in shops and keep bees in boxes, nobody calls any more, and the birds have hardly anybody left to guide.
+W starling=sığırcık; beeswax=balmumu; woodlands=seyrek ormanlar; chattering=cıvıltılı; bundle=demet; tame=evcil; trill=titrek ses; grunt=homurtu; put this to the test=sınadı; signal=işaret, sinyal; readily=kolayca, istekle
+O because it had proved successful.; doubled the chance of being guided.; because it cannot easily reach the wax by itself.; is taught by its parents.; works with people without having been trained.; frightened most of the birds away.; react to different signals.; have found other sources of sweet food.; warn the bees of danger.
+% Spottiswoode et al. (2016), Science 353: 387–389 | https://doi.org/10.1126/science.aaf4885
+% Spottiswoode & Wood (2023), Science 382: 1155–1158 | https://doi.org/10.1126/science.adh4129
+? sec neden-sonuc | The honeyguide leads people to a bees' nest …
+= 3
+k high up in the trees and well defended. The bird has therefore found itself a partner.
+e Balmumu yüksekte ve korunaklı; kuş tek başına kolayca ulaşamıyor.
+n The wax is high up and well defended, so the bird needs a partner.
+? sec karsilastirma | Unlike a hunting dog, the honeyguide …
+= 5
+x 4 | *nor can it learn from its parents* deniyor. | The text says *nor can it learn from its parents*.
+k the bird is neither tame nor trained
+e *neither tame nor trained*: köpeğin tersine eğitilmemiş.
+n *neither tame nor trained*, unlike a dog.
+? sec neden-sonuc | The Yao hunters used the special sound …
+= 1
+k they had learned it from their fathers, and that it worked
+e *it worked* = işe yarıyordu.
+n *it worked* = it had proved successful.
+? sec karsilastirma | In the experiment, the traditional sound …
+= 2
+x 6 | Kuşlar kaçmadı; tersine daha sık yol gösterdi. | The birds weren't frightened; they led people more often.
+k about sixty-six per cent, compared with thirty-three for the others
+e %33 → %66: iki katı.
+n From thirty-three to sixty-six per cent: twice as high.
+? sec karsilastirma | In different regions of Africa, the birds …
+= 7
+k the birds respond more readily to the signal of their own neighbours than to a foreign one
+e Her bölgenin kuşu kendi komşularının sesine yanıt veriyor.
+n Each region's birds respond to the local signal.
+? sec neden-sonuc | The partnership disappears where people …
+= 8
+k Where people buy sugar in shops and keep bees in boxes, nobody calls any more
+e Şeker dükkândan, bal kovandan: kuşa gerek kalmıyor.
+n Sugar from shops and honey from boxes are other sources of sweet food.
+
+@@ ielts-doldur-01 | IELTS | doldur | B2 | genel | IELTS Academic Reading
+h Metindeki kelimeyi değiştirmeden yaz: en çok İKİ KELİME ya da bir sayı. Boşluktan önceki ve sonraki kelimeler tekil mi çoğul mu olduğunu söyler. | Copy the word from the text without changing it: NO MORE THAN TWO WORDS or a number. The words round the gap show whether you need a singular or a plural.
+P For about six weeks in early spring, when the days are already mild and the nights still frosty, something remarkable happens in the maple forests of eastern Canada. Sap, which has spent the winter in the trunk and the roots, begins to move. Frost and thaw work together like a pump: the pressure inside the tree rises and falls, and wherever there is a hole, the sap drips out.
+P The Indigenous peoples of the region had discovered this long before Europeans arrived. They cut the shape of a V into the bark, collected the liquid and boiled it. European settlers learned the method from them, replaced the cuts with drilled holes and hung buckets under wooden spouts. The principle has not changed since then. What has changed is the equipment. In most modern forests the sap runs through a network of plastic tubes, helped by a vacuum pump, straight to a building that is known as the sugar house.
+P Fresh sap looks and tastes almost like water, for it contains only between two and five per cent sugar. The rest of the work consists in getting rid of the water. In large businesses the sap is first pressed through a membrane, which holds back the sugar and saves fuel. It is then boiled in wide, flat pans until it has become thick and golden. About forty litres of sap are needed for a single litre of syrup. Nothing is added; colour and taste are produced by the heat alone.
+P Since the harvest depends on the weather, it varies greatly from year to year. The producers of Quebec therefore keep part of the syrup of good years as a reserve, stored in barrels in huge warehouses, and sell it in bad ones. The reserve is so valuable that it has attracted thieves. In 2011 and 2012 almost three thousand tonnes disappeared from one of the warehouses, and inspectors discovered that some of the barrels had been filled with water.
+W maple=akçaağaç; sap=özsu; thaw=buz çözülmesi; pump=pompa; bark=ağaç kabuğu; drilled=delinmiş; buckets=kovalar; spouts=oluklar; membrane=zar; syrup=şurup; barrels=fıçılar; warehouses=depolar; inspectors=denetçiler
+% The Canadian Encyclopedia: Maple Syrup Industry | https://www.thecanadianencyclopedia.ca/en/article/acericulture
+? fill sira | The sap begins to flow when frosty ____ are followed by mild days.
+= nights
+x night | *are* çoğul istiyor. | *are* needs a plural.
+x winter | *frosty* kelimesi gecelerle birlikte kullanılıyor. | In the text *frosty* goes with *nights*.
+k when the days are already mild and the nights still frosty
+e *the nights still frosty*: ayaz geceler, ılık günler.
+n *the nights still frosty* and *the days already mild*.
+? fill ayrinti | The first people to use the sap cut the shape of a V into the ____.
+= bark
+x tree | Metin ağacın hangi parçasını söylüyor: *bark*. | The text names the part of the tree: *bark*.
+k They cut the shape of a V into the bark
+e *bark* = ağaç kabuğu.
+n *bark* is the outside of the tree.
+? fill sira | Today the sap usually travels to the sugar house through plastic ____.
+= tubes
+x tube | Başında *a* yok; metindeki gibi çoğul. | There's no *a* before the gap, so the plural is needed.
+x buckets | Kovalar eski yöntemdi. | Buckets belong to the old method.
+k the sap runs through a network of plastic tubes
+e *a network of plastic tubes* = plastik borulardan bir ağ.
+n *a network of plastic tubes*.
+? fill amac | Pressing the sap through a membrane reduces the amount of ____ that is needed.
+= fuel
+x water | Suyu azaltıyor ama “gereken” şey yakıt. | It removes water, but what is *needed* is fuel.
+x sugar | Şeker geride tutuluyor, azaltılmıyor. | The sugar is kept, not reduced.
+k which holds back the sugar and saves fuel
+e *saves fuel* = yakıttan tasarruf sağlar.
+n *saves fuel* = less fuel is needed.
+? fill sayi-ad | One litre of syrup is made from about ____ litres of sap.
+= forty / 40
+x 14 | *forty* 40, *fourteen* 14. | *forty* is 40; *fourteen* is 14.
+k About forty litres of sap are needed for a single litre of syrup.
+e *a single litre* = tek bir litre.
+n *a single litre* = one litre.
+? fill amac | In good years, part of the syrup is kept as a ____.
+= reserve
+x reserves | *a* tekil istiyor. | *a* needs a singular.
+k keep part of the syrup of good years as a reserve
+e *keep as a reserve* = yedek olarak saklamak.
+n *keep as a reserve* = store for bad years.
+? fill ayrinti | Inspectors found that some barrels contained ____ instead of syrup.
+= water
+k some of the barrels had been filled with water
+e Çalınan şurubun yerine su konmuş.
+n The stolen syrup had been replaced with water.
+
+@@ ielts-doldur-02 | IELTS | doldur | B2 | genel | IELTS Academic Reading
+P Cork is the outer bark of an oak that grows round the western Mediterranean. Most trees die when their bark is removed. The cork oak simply grows a new one, and it can do so for about two centuries. No tree has to be cut down.
+P Patience is needed, however. A tree has to be about twenty-five years old before its bark is taken for the first time, and this first cork is too irregular for bottles. After that, nine years must pass before the next harvest. So that nobody comes back too early, a number is painted on the trunk to show the year in which the tree was last visited.
+P The work is done between May and August, when the bark comes off most easily. No machine has replaced the axe so far. The workers cut round the top of the trunk and then down the side, and lift off the bark in large curved pieces. A careless blow that reaches the living wood can injure the tree for good, which is why this job is left to people with long experience.
+P The pieces lie in the open air for at least six months. Then they are boiled for an hour, which cleans them, makes them flat and elastic and increases their volume by about a fifth. After a few weeks of rest they are sorted by quality and cut into strips, from which the stoppers are punched. Nothing that is left over is thrown away. It is ground up and pressed into floors, boards and the soles of shoes.
+P When plastic stoppers and screw caps became popular, it was feared that the forests would be given up. They matter for more than wine. They hold the soil in place, slow down the spread of the desert and give shelter to deer, wild pigs and the rare Iberian lynx.
+W cork=mantar; oak=meşe; irregular=düzensiz; harvest=hasat; trunk=gövde; axe=balta; blow=darbe; for good=kalıcı olarak; elastic=esnek; volume=hacim; stoppers=tıpalar; punched=zımbayla çıkarılır; ground up=öğütülür; lynx=vaşak
+% APCOR (Portuguese Cork Association): Transformation process | https://apcor.pt/en/transformation-process
+% Smithsonian Magazine: Cork Trees, Soft-Skinned Monarchs of the Mediterranean | https://www.smithsonianmag.com/travel/cork-trees-soft-skinned-monarchs-of-the-mediterranean-31526/
+? fill sayi-ad | The bark is removed for the first time when the tree is about ____ years old.
+= twenty-five / 25 / twenty five
+x nine | Dokuz, iki hasat arasındaki yıl sayısı. | Nine is the number of years between two harvests.
+x 9 | Dokuz, iki hasat arasındaki yıl sayısı. | Nine is the number of years between two harvests.
+k A tree has to be about twenty-five years old before its bark is taken for the first time
+e İlk hasat 25 yaşında; sonra dokuz yılda bir.
+n The first harvest is at twenty-five; then every nine years.
+? fill neden-sonuc | The first cork is not regular enough to be used for ____.
+= bottles
+k this first cork is too irregular for bottles
+e *too irregular for bottles* = şişeler için fazla düzensiz.
+n *too irregular for bottles* = not regular enough for bottles.
+? fill ayrinti | The year of the last harvest is shown by a ____ painted on the trunk.
+= number
+x year | Boyanan şey bir sayı; yılı gösteriyor. | What is painted is a number; it shows the year.
+k a number is painted on the trunk to show the year
+e *a number is painted* = bir sayı boyanır.
+n *a number is painted on the trunk*.
+? fill ayrinti | The only tool that is used to cut the bark is an ____.
+= axe / ax
+x machine | *No machine has replaced the axe*. | The text says that *no machine* is used.
+k No machine has replaced the axe so far.
+e *an* ünlüyle başlayan bir kelime istiyor: *axe*.
+n *an* needs a word that begins with a vowel sound: *axe*.
+? fill sayi-ad | The pieces have to lie outside for at least ____.
+= six months / 6 months
+x six | Birim eksik: *months*. | The unit is missing: *months*.
+x an hour | Bir saat, kaynatma süresi. | One hour is the time for boiling.
+k The pieces lie in the open air for at least six months.
+e *in the open air* = *outside*.
+n *in the open air* = *outside*.
+? fill sira | Before they are sorted, the pieces are ____ to clean them and make them flat.
+= boiled
+x punched | Zımbalama ayıklamadan sonra. | Punching comes after sorting.
+k Then they are boiled for an hour, which cleans them, makes them flat
+e Sıra: açık havada bekletme → kaynatma → dinlendirme → ayıklama.
+n The order is: open air, boiling, rest, sorting.
+? fill ayrinti | Cork that is left over is used for making floors, boards and the ____ of shoes.
+= soles
+x sole | *shoes* çoğul; metinde de *soles*. | *shoes* is plural, and the text has *soles*.
+k pressed into floors, boards and the soles of shoes
+e *sole* = ayakkabı tabanı.
+n A *sole* is the bottom of a shoe.
+
+@@ ielts-kisa-01 | IELTS | kisa | B2 | genel | IELTS Academic Reading
+h Soruya metindeki kelimelerle cevap ver: en çok ÜÇ KELİME ya da bir sayı. Tam cümle kurma. | Answer with words from the text: NO MORE THAN THREE WORDS or a number. Don't write a full sentence.
+P The most famous post office in Antarctica stands on an island about the size of a football field. Port Lockroy, on the western side of the Antarctic Peninsula, was named in 1904 by the French explorer Jean-Baptiste Charcot after a politician who had helped to pay for his expedition. A few years later whalers began to use the bay as a harbour, and they came back every season until 1931.
+P The hut itself dates from the Second World War. In February 1944 Britain secretly sent a small group of men to the Antarctic in order to strengthen its claim to the region. They put up a building of ready-made timber and, among other things, opened a post office, for a state that delivers letters can argue that a territory belongs to it. After the war, scientists used the place to study the upper atmosphere. In January 1962 they moved to larger stations, and the hut was left to the snow.
+P By the time four carpenters arrived in 1996, the roof was leaking and penguins had settled all round the building. It took the men several months to bring it back to the condition of 1962, down to the tins of food on the shelves. Since then it has been a museum, a shop and a post office all in one.
+P From November to March a small team lives on the island. They have no running water and hardly any connection to the internet, share one bedroom and have to get used to the smell of about a thousand penguins. Up to eighteen thousand people visit the hut in a season, and some seventy thousand postcards leave it every year for more than a hundred countries. The part of the job that surprises most newcomers has nothing to do with stamps. Each summer the team counts the penguins and their chicks, in order to find out whether the visitors are doing them any harm.
+W peninsula=yarımada; expedition=keşif seferi; whalers=balina avcıları; claim=hak iddiası; ready-made timber=hazır kesilmiş kereste; territory=toprak, bölge; upper atmosphere=üst atmosfer; leaking=su sızdırıyor; tins=konserve kutuları; running water=akan su, şebeke suyu; chicks=yavrular
+% UK Antarctic Heritage Trust: Port Lockroy | https://www.ukaht.org/heritage/port-lockroy
+% PBS Nature: Port Lockroy history timeline | https://www.pbs.org/wnet/nature/penguin-post-office-port-lockroy-history-timeline/11557/
+% BBC Wildlife: The world's most southerly post office | https://www.discoverwildlife.com/holidays-days-out/antarctica/penguin-post-office
+? fill ayrinti | Who used the bay as a harbour until 1931? ____
+= whalers
+x scientists | Bilim insanları savaştan sonra geldi. | The scientists came after the war.
+k whalers began to use the bay as a harbour
+e *whalers* = balina avcıları.
+n *whalers* = people who hunt whales.
+? fill amac | What did Britain want to strengthen by sending men to the region? ____
+= its claim / claim / the claim
+x a post office | Postane araçtı, amaç değil. | The post office was the means, not the aim.
+k in order to strengthen its claim to the region
+e *in order to* amaç bildirir: hak iddiasını güçlendirmek.
+n *in order to* introduces the purpose.
+? fill ayrinti | What did scientists study at the hut after the war? ____
+= the upper atmosphere / upper atmosphere / atmosphere / the atmosphere
+x penguins | Penguen sayımı bugünkü ekibin işi. | Counting penguins is the work of today's team.
+k scientists used the place to study the upper atmosphere
+e *study* + *the upper atmosphere*.
+n *study the upper atmosphere*.
+? fill sayi-ad | How many carpenters repaired the hut in 1996? ____
+= four / 4
+k By the time four carpenters arrived in 1996
+e *four carpenters*.
+n *four carpenters*.
+? fill ayrinti | Apart from a good internet connection, what does the team have to do without? ____
+= running water / water
+k They have no running water and hardly any connection to the internet
+e *do without* = -sız idare etmek.
+n *do without* = manage although you don't have it.
+? fill amac | Whose effect on the penguins is the team trying to find out? ____
+= the visitors / visitors / visitors' / the visitors'
+x whalers | Balina avcıları 1931'den sonra gelmedi. | The whalers stopped coming in 1931.
+k in order to find out whether the visitors are doing them any harm
+e Sayımın amacı: ziyaretçiler zarar veriyor mu?
+n The aim is to learn whether *the visitors* do any harm.
+
+@@ ielts-secme-01 | IELTS | secme | C1 | genel | IELTS Academic Reading
+P You meet a man at a party. A week later you recognise him at once, remember that he is a baker, that he has a brother in Canada and that he cannot stand cheese, and are quite unable to recall that he is called Baker. The experience is so common that most people blame their age or their manners. In fact it tells us something about the way in which memory is organised.
+P In 1987 Kathryn McWeeny and her colleagues showed volunteers photographs of sixteen strangers, together with a surname and an occupation for each. Some of the words had been chosen with care, because they can be either: Baker, Cook, Potter. When the faces were shown again, the volunteers remembered the occupations far better than the names, and this was true even when the word was exactly the same. It is much harder, as the authors put it, to recall that a person's surname is Baker than that he is a baker.
+P The difference cannot lie, then, in the sound or the length of the word. The usual explanation is that the word “baker” arrives with company. It brings white clothes, early mornings and the smell of bread, and each of these offers a path back to it. The name Baker brings nothing. It does not describe the man, and he would be the same man if he were called Carter. Another experiment has supported this view. When occupations were replaced by invented words, while the names had a meaning, names were remembered just as well.
+P Bookshops are full of volumes that promise a better memory for names, and most of them recommend the same trick in different clothes: give the name the company that it lacks. Picture Mr Baker with flour on his nose. The method works, though it demands effort at precisely the moment when one is expected to make conversation. Perhaps the more comforting lesson is another. When a name escapes us, we have forgotten the one thing about a person that says nothing about him.
+W recognise=tanımak; cannot stand=dayanamaz, hiç sevmez; recall=hatırlamak; manners=görgü; occupation=meslek; potter=çömlekçi; lacks=yoksun; flour=un; precisely=tam da; comforting=rahatlatıcı; escapes us=aklımıza gelmez
+% McWeeny et al. (1987), Putting names to faces, British Journal of Psychology 78: 143–149 | https://doi.org/10.1111/j.2044-8295.1987.tb02235.x
+% Cohen (1990), Why is it difficult to put names to faces?, British Journal of Psychology 81: 287–297 | https://doi.org/10.1111/j.2044-8295.1990.tb02362.x
+? mcq amac | What is the writer doing in the first paragraph?
+* describing a situation that most readers will know
+- giving advice on how to behave at a party | Öğüt yok; tanıdık bir durum anlatılıyor. | There's no advice, only a familiar scene.
+- explaining why older people forget names | *most people blame their age*, ama yazar buna katılmıyor. | People blame their age, but the writer doesn't agree.
+- criticising people who do not listen carefully | Eleştiri yok. | Nobody is criticised.
+k The experience is so common that most people blame their age or their manners.
+e *You meet a man …*: okura tanıdık bir sahne.
+n *You meet a man at a party* invites readers to recognise themselves.
+? mcq amac | Why did the researchers use words such as Baker and Potter?
+* to make sure that the words themselves were not the cause
+- because the strangers in the pictures had these jobs | Meslek ve adları araştırmacılar verdi. | The researchers gave them the names and jobs.
+- because they are easier to pronounce than other names | Söyleyiş kolaylığından söz edilmiyor. | Pronunciation isn't mentioned.
+- to find out which occupations are the best known | Araştırmanın konusu bu değil. | That isn't what they wanted to know.
+k even when the word was exactly the same // The difference cannot lie, then, in the sound or the length of the word.
+e Aynı kelime hem ad hem meslek olunca fark kelimeden kaynaklanamaz.
+n If the same word is used for both, the word can't explain the difference.
+? mcq neden-sonuc | According to the usual explanation, an occupation is easier to remember because
+* it is connected with other things that we know
+- it is normally shorter than a name | *cannot lie … in the length of the word*. | The text rules out the length of the word.
+- people mention it more often in conversation | Kullanım sıklığından söz edilmiyor. | Frequency isn't mentioned.
+- it tells us how important somebody is | Önem konusu geçmiyor. | Importance isn't mentioned.
+k each of these offers a path back to it
+e Beyaz giysi, ekmek kokusu: kelimeye geri götüren yollar.
+n White clothes and the smell of bread are paths back to the word.
+? mcq tutum | What does the writer think of the method recommended in the books?
+* It is effective but not always convenient.
+- It is new and rather surprising. | *the same trick in different clothes*: yeni değil. | The writer calls it *the same trick*, so it isn't new.
+- It is useful only for unusual names. | Böyle bir sınırlama yok. | No such limit is mentioned.
+- It is a waste of time for most people. | *The method works*. | The writer says that *the method works*.
+k The method works, though it demands effort at precisely the moment when one is expected to make conversation.
+e İşe yarar, *ama* tam sohbet ederken çaba ister.
+n *The method works, though* it takes effort at the wrong moment.
+? mcq cikarim | The last sentence suggests that forgetting a name
+* does not mean that we have paid the person no attention
+- happens only when we dislike somebody | Hoşlanmamaktan söz edilmiyor. | Disliking people isn't mentioned.
+- is a sign that our memory is getting worse | Yazar rahatlatıcı bir ders veriyor; tersini söylüyor. | The writer finds the lesson *comforting*.
+- can be avoided by asking more questions | Böyle bir öneri yok. | No such suggestion is made.
+k we have forgotten the one thing about a person that says nothing about him
+e Kişi hakkında bir şey anlatan her şeyi hatırlıyoruz; yalnız adı gitmiş.
+n We remember what matters about the person; only the empty label is gone.
+
+@@ ielts-secme-02 | IELTS | secme | C1 | genel | IELTS Academic Reading
+P A story is told about an airport in Houston. Passengers complained that they had to wait too long for their suitcases, so the managers employed more staff, and the waiting time fell to eight minutes. The complaints continued. The managers then looked more closely and saw that passengers needed one minute to walk from the aircraft to the hall and spent seven standing beside the belt. Instead of bringing the suitcases faster, they moved the arrival gates further away. Now people walked for six minutes and waited for two, and the complaints stopped.
+P It is a wonderful story. It is short, it has a surprise at the end, and it teaches a lesson that is supported by serious research: time in which we have something to do seems shorter than time in which we have nothing. In 1987 Richard Larson, an expert on queues, argued that the length of a wait often matters less than what happens during it. People are more easily angered by somebody who jumps the queue than by ten additional minutes, and they bear a delay better if they are told how long it will last.
+P There is only one difficulty. Nobody seems to know whether the story is true. Hundreds of books, lectures and websites repeat it, and those that give a source nearly always point to the same newspaper article of 2012, which names neither the airline nor the year. A writer who recently went in search of a report, a date or a plan of the building found none. That does not prove that the thing never happened. Airports change their gates for many reasons, and nobody is obliged to publish a report about suitcases.
+P What should we do with such a story? To throw it away would be a pity, for the lesson does not depend on it; the research would stand even if Houston had never had an airport. But we should stop using it as a proof. An illustration shows what an idea would look like if it were true. Evidence shows that it is. The two are easily confused, and never more easily than when the illustration is good.
+W suitcases=bavullar; staff=personel; belt=bant; gates=uçuş kapıları; queues=kuyruklar; jumps the queue=sıraya kaynak yapar; bear=katlanmak; delay=gecikme; in search of=aramaya; obliged=zorunda; pity=yazık; illustration=örnekleme; evidence=kanıt
+% Larson (1987), Perspectives on queues, Operations Research 35: 895–905 | https://doi.org/10.1287/opre.35.6.895
+% airtraveler.club: The Houston baggage fix cut complaints, yet nobody can verify it happened | https://www.airtraveler.club/insider/airport-operations/houston-baggage-fix-cut-complaints-yet-nobody-can-verify-it-happened/
+? mcq ayrinti | In the story, the managers ended the complaints by
+* making passengers walk further
+- bringing the suitcases more quickly | İlk denemede hızlandırdılar; şikâyet sürdü. | That was the first attempt, and the complaints continued.
+- telling passengers how long they had to wait | Bu, Larson'ın araştırmasından bir nokta. | That point comes from Larson's research.
+- putting more chairs beside the belt | Sandalyeden söz edilmiyor. | Chairs aren't mentioned.
+k they moved the arrival gates further away
+e Kapıları uzaklaştırdılar: altı dakika yürüyüş, iki dakika bekleme.
+n They moved the gates further away: six minutes of walking and two of waiting.
+? mcq karsilastirma | According to Larson, people waiting in a queue
+* care about fairness more than about a few minutes
+- are happiest when nobody speaks to them | Süre bildirilince daha iyi katlanıyorlar. | They bear it better if they are told how long it will last.
+- usually think that a wait is shorter than it is | Bu ancak yapacak bir şey varsa böyle. | That's true only if they have something to do.
+- become angry only if the wait is very long | Uzunluk çoğu zaman daha az önemli. | The length often matters less.
+k People are more easily angered by somebody who jumps the queue than by ten additional minutes
+e Kaynak yapan, on dakikadan daha çok kızdırıyor: adalet duygusu.
+n A person who jumps the queue makes them angrier than ten extra minutes.
+? mcq kesinlik | What does the writer say about the truth of the story?
+* It has been neither proved nor disproved.
+- It was invented by a newspaper in 2012. | Kaynak o makale, ama uydurduğu söylenmiyor. | The article is the source, but the writer doesn't say that it was invented.
+- It has been confirmed by a report from the airport. | Rapor bulunamadı. | No report was found.
+- It is certainly false, because no airline is named. | *That does not prove that the thing never happened.* | The writer says that this doesn't prove it.
+k Nobody seems to know whether the story is true. // That does not prove that the thing never happened.
+e Kanıt yok; ama yokluğu, olmadığını da kanıtlamaz.
+n There's no evidence, but that doesn't prove that it never happened.
+? mcq tutum | The writer believes that the story
+* may be told, but not as evidence
+- should no longer be repeated by anyone | *To throw it away would be a pity*. | The writer says that it would be a pity to throw it away.
+- is more convincing than Larson's research | Araştırma öyküye bağlı değil. | The research doesn't depend on the story.
+- proves that airports understand passengers | Kanıt olarak kullanılmamalı. | It shouldn't be used as a proof.
+k But we should stop using it as a proof.
+e Anlatılabilir, ama kanıt yerine konamaz.
+n It's a good illustration, but not a proof.
+? mcq cikarim | In the last sentence the writer warns that
+* a good example can easily be mistaken for proof
+- good stories are always untrue | *always* yok; böyle bir genelleme yapılmıyor. | The writer doesn't make this general claim.
+- research is seldom explained by good examples | Böyle bir şey söylenmiyor. | This isn't said.
+- readers do not like surprising endings | Sürpriz, öykünün iyi yanı olarak anılıyor. | The surprise is mentioned as a strength.
+k The two are easily confused, and never more easily than when the illustration is good.
+e Örnek ne kadar iyiyse kanıt sanılması o kadar kolay.
+n The better the example, the easier it is to take it for evidence.
