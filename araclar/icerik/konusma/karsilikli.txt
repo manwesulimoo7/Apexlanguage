@@ -234,7 +234,7 @@ B Teşekkür et, ücretini sor. | Thank her and ask how much it is.
 A Four pounds twenty, please. Get well soon!
 = Dört pound yirmi, lütfen. Geçmiş olsun!
 K I've got a sore throat. = Boğazım ağrıyor. ; have a temperature = ateşi olmak ; allergic to = …-e alerjisi olan ; How often should I take them? = Ne sıklıkla almalıyım? ; Get well soon! = Geçmiş olsun!
-i *for two days* süreyi, *two days ago* başlangıcı söyler: *I've had it for two days.* ama *It started two days ago.* | *For two days* gives the length of time; *two days ago* gives the starting point: *I've had it for two days*, but *It started two days ago*.
+i *for two days* süreyi, *two days ago* başlangıcı söyler: *I've had it for two days*, ama *it started two days ago*. | *For two days* gives the length of time; *two days ago* gives the starting point: *I've had it for two days*, but *It started two days ago*.
 
 @@ rp_randevu | A2 | Making an appointment by phone | Telefonla randevu almak
 s Dişin sızlıyor. Randevu almak için diş kliniğini arıyorsun. | You have toothache. You phone a dental clinic to make an appointment.
@@ -506,7 +506,7 @@ B Dil kursu olup olmadığını ve nasıl kaydolacağını sor. | Ask if there i
 A There's one that starts on Monday. I'll send you the link.
 = Pazartesi başlayan bir tane var. Sana bağlantısını gönderirim.
 K except for = … dışında ; by the end of the month = en geç ay sonunda ; in time = zamanında ; before the deadline = son tarihten önce ; sign up for = …-e kaydolmak
-i *by Friday* "en geç cuma", *until Friday* "cumaya kadar sürekli" demektir: *Send it by Friday.* ama *The office is open until Friday.* | *By Friday* means no later than Friday; *until Friday* means all the time up to Friday: *Send it by Friday*, but *The office is open until Friday*.
+i *by Friday* "en geç cuma", *until Friday* "cumaya kadar sürekli" demektir: *send it by Friday*, ama *the office is open until Friday*. | *By Friday* means no later than Friday; *until Friday* means all the time up to Friday: *Send it by Friday*, but *The office is open until Friday*.
 
 @@ rp_gurultu | B1 | Talking to a flatmate about noise | Ev arkadaşınla gürültüyü konuşmak
 s Ev arkadaşın Alex gece geç saate kadar yüksek sesle oyun oynuyor. Yarın sınavın var. | Your flatmate Alex plays computer games loudly until late at night. You have an exam tomorrow.
